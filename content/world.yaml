@@ -5,50 +5,50 @@
     - name: Sarushima-Dai
       page: sarushima-dai
       text: >-
-        Sarushima-Dai is home to the First through Fourth Kingdoms of Mankind, where the Emperor forged His dominion through conquest, Edict, and unrelenting will. It spans the frostbitten peaks of Unkai-Mikuni, the shattered cities of the High Elves in Zhiyuanjing, the free-forged mountains of Volnyr, and the old, breathing woods of Sulin. It is the birthplace of the Emperor and the site where the old world ended.
+        Home to the First through Fourth Kingdoms of Mankind, and the birthplace of the Emperor. He forged His dominion here through conquest, Edict, and unrelenting will, and here the old world ended. The continent takes in the frostbitten peaks of Unkai-Mikuni, the shattered High Elven cities of Zhiyuanjing, the free-forged mountains of Volnyr, and the old, breathing woods of Sulin.
     - name: Sarushima-Ko
       page: sarushima-ko
       text: >-
-        The southern continent of jungles, deserts, and drowned ambition. Once ruled by the Southern Kingdom of Humanity, Sarushima-Ko is home to the Fifth through Seventh Kingdoms: Serraquema, Tortagrand, and Rayaume Doré. Its lands were first settled by human exiles from the north and conquered Lizardkin tribes. But the Southern Kingdoms fell and now all operate beneath the Emperor’s shadow.
+        The southern continent of jungles, deserts, and drowned ambition. Human exiles from the north settled here, conquered the Lizardkin tribes, and ruled it all as the Southern Kingdom of Humanity. Those kingdoms fell in their turn. Today the Fifth through Seventh Kingdoms, Serraquema, Tortagrand, and Rayaume Doré, sit beneath the Emperor’s shadow.
     - name: Taa-Msyt
       text: >-
-        The eastern continent of the scaled tribes. Birthplace of the 'first people': the dragonkin, the lizardkin, and the extinct saurikin.
+        The eastern continent of the scaled tribes, and the birthplace of the 'first people': the dragonkin, the lizardkin, and the saurikin, who are now extinct.
     - name: Ajolè
       text: >-
-        The smallest continent, home to the fae-tribes. Birthplace of satyrs, gnomes, halflings, and giants. Rumored to have formed when Astra Faewyld briefly contacted Astra Mundus during a cosmic syzygy many millenia prior
+        The smallest continent, home to the fae-tribes. Satyrs, gnomes, halflings, and giants all come from here. Rumor has it that Ajolè formed when Astra Faewyld briefly contacted Astra Mundus during a cosmic syzygy, many millennia ago.
 - heading: Kingdoms of the Rising Empire
   entries:
     - name: Royaume Doré, the Seventh Kingdom
       page: rayaume-dore
       text: >-
-        The most recent conquest of the Rising Empire. Known for its thick jungles, lush farmlands, and cosmopolitan culture. Agrarian and elegant, its noble class has embraced imperial bureaucracy with surprising grace.
+        The most recent conquest of the Rising Empire, known for its thick jungles, lush farmlands, and cosmopolitan culture. It is agrarian and elegant, and its noble class has taken to imperial bureaucracy with surprising grace.
     - name: Tortagrand, the Sixth Kingdom
       page: tortagrand
       text: >-
-        An arid realm of sun-scorched plains, red rock mesas, and slow-moving tortoise beasts long raised by the native lizardfolk. The name stems from an early colonial misidentification. Hardened and mystical, Tortagrand is a place of endurance and memory.
+        An arid realm of sun-scorched plains, red rock mesas, and the slow-moving tortoise beasts long raised by the native lizardfolk. Early colonists misidentified the beasts, and the name comes from their mistake. Tortagrand is hardened and mystical, a place of endurance and memory.
     - name: Serraquema, the Fifth Kingdom
       page: serraquema
       text: >-
-        A long, mountainous coastal strip home to highland lizardfolk. Terraced cities, stone bridges, and sun-forged traditions mark its skyline. Though conquered, its people still whisper in the winds of their sacred peaks.
+        A long, mountainous strip of coast, home to highland lizardfolk. Its skyline is all terraced cities, stone bridges, and sun-forged traditions. It was conquered, but its people still whisper in the winds of their sacred peaks.
     - name: Xún Lín zhī Suǒ, the Fourth Kingdom
       page: sulin
       text: >-
-        The forested realm of the Wood Elves. Known as “Sulin” in common parlance, this kingdom was never taken by fire or blade. Instead, it surrendered in wisdom, retaining its groves and councils under imperial recognition.
+        The forested realm of the Wood Elves, known as “Sulin” in common parlance. It was never taken by fire or blade. It surrendered in wisdom, and it kept its groves and its councils under imperial recognition.
     - name: Volnyr, the Third Kingdom
       page: volnyr
       text: >-
-        Once a dwarven refuge of free clans and high forges, Volnyr fell after eleven years of mountain war. Though now a province of the Empire, its deep halls still ring with steel—and its surrender is mourned but not forgotten.
+        Once a dwarven refuge of free clans and high forges. Volnyr fell after eleven years of mountain war and is a province of the Empire now. Its deep halls still ring with steel, and its people still mourn the surrender.
     - name: Zhǐyuán zhī Jìng, the Second Kingdom
       page: zhiyuanjing
       text: >-
-        Stretches of verdant, fertile grasslands and majestic cities built by the High Elves. Reclusive, proud, and the homeland of the Arcanist Trade Union. The Edict of the Sun ended its sovereignty—but not its elegance.
+        Verdant, fertile grasslands and majestic cities built by the High Elves, who are reclusive and proud. It is the homeland of the Arcanist Trade Union. The Edict of the Sun ended its sovereignty and left its elegance alone.
     - name: Unkai-Mikuni, the First Kingdom
       page: unkai-mikuni
       text: >-
-        An arboreal, mountainous kingdom of rocky steppes and thick forests; cold-forged tribes of men; and a deep connection to the Weave of the World. The birthplace of the Emperor, and the crucible of the Rising Empire.
+        A mountainous kingdom of rocky steppes, thick forests, and cold-forged tribes of men, with a deep connection to the Weave of the World. The Emperor was born here, and the Rising Empire was made here.
 - heading: Cities of Royaume Doré
   entries:
     - name: Galehaven
       page: galehaven
       text: >-
-        The lightning-struck, tropical forest city at the edge of Lake Drakon
+        The lightning-struck, tropical forest city at the edge of Lake Drakon.
