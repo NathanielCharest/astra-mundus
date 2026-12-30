@@ -6,7 +6,7 @@ sections:
   - title: Origins
     dc: 10
     text: >-
-      The Dogma Sanctis allows for two ways to end up with a demon. Either a mortal tampers with the Abyss and their soul is corrupted past saving, or the Abyss skips the mortal and intrudes on the world by itself. In either case, the result is considered fundamentally hostile to Creation and beyond redemption.
+      The Dogma Sanctis allows for two ways to end up with a demon. Either a mortal tampers with the Abyss and their soul is corrupted past saving, or the Abyss skips the mortal and intrudes on the world by itself. In either case, the result is considered fundamentally hostile to Creation and beyond redemption. Of the two, it is the first kind that fills the records. Those demons had names before they had titles.
   - title: Sanctic Daemonology
     dc: 12
     text: >-
@@ -14,15 +14,27 @@ sections:
   - title: Corruption
     dc: 14
     text: >-
-      Demons are contagious. The spiritual decay they carry travels through their magic, and it can enter by many routes: a physical wound, a whispered bargain, even a thought that lingers too long. The early symptoms are erratic behavior, nightmares, and magical abilities that have begun to warp. Generally they grow stronger. Full possession ends in a new demon or in a mortal fallen, irreversibly, into monstrosity.
+      Demons are contagious. The spiritual decay they carry travels through their magic, and it can enter by many routes: a physical wound, a whispered bargain, even a thought that lingers too long. The early symptoms are erratic behavior, nightmares, and magical abilities that have begun to warp. Generally they grow stronger. Demons are also known for their charisma, and the Templars warn that a demon's temptations are never crude. It seems to understand the person it is speaking to. Full possession ends in a new demon or in a mortal fallen, irreversibly, into monstrosity.
   - title: Imperial Enforcement
     dc: 16
     text: >-
-      The Templar Sanctis and the Imperial Judiciary keep constant watch for demonic outbreaks and for anyone practicing demonology without authorization. Even licensed academic institutions are subject to sudden inspection. Any citizen who encounters a demon is legally obligated to report it immediately. Hiding it, or trying to handle it yourself, may get you executed.
+      The Templar Sanctis and the Imperial Judiciary keep constant watch for demonic outbreaks and for anyone practicing demonology without authorization. Even licensed academic institutions are subject to sudden inspection. Any citizen who encounters a demon is legally obligated to report it immediately. Hiding it, or trying to handle it yourself, may get you executed. Written accounts of who a demon used to be are confiscated along with everything else, and the reason given is contagion.
   - title: Heretical Ontologies
     dc: 18
     text: >-
       The gnostic cults tell it differently. Their demonologists argue that a demon begins with a person: a fracture in the mind, a latent aptitude for magic, and no cosmic evil required. If they are right then a demon might, in theory, be understood. It might even be healed. At the highest levels of scholarship one may discuss this, and the tolerance is grudging. Practicing any of it is strictly forbidden and punishable by death.
+  - title: The Captive
+    dc: 20
+    text: >-
+      The case is an old teaching example among daemonologists, and it is not taught to students. A prisoner of war is tortured until they lose all faith in the goodness of people. What follows is a deep apathy, and inside it a willingness to kill anyone they judge to be a danger. The daemonologist labels this a wrath demon. Nothing in the case mentions the Abyss. The prisoner had a rare gift for magic, and they had been given a reason.
+  - title: The Thesis
+    dc: 22
+    text: >-
+      A demon is a mortal, one so profoundly estranged from their own kind that the estrangement has become the truest thing they know. In someone with an exceptional talent for the Weave, that talent grows around the wound like a cancer. A grievance hardens into a conviction, and the demon is wholly committed to it. One could call this a psychosis, but in a world with magic the word is much harder to define. It also explains the temptations. A demon knows what mortals want, and what they are ashamed of wanting, because it was one; what it offers is seldom simple and not always wicked.
+  - title: What the Empire Knows
+    dc: 25
+    text: >-
+      The Empire knows. Demonism arises from exceptional mortal magic, and this is among the most closely guarded facts it holds. Those trusted with it broadly agree on the reason for the silence: if people learned that demonic ascension could be achieved, some of them would set out to achieve it. The gnostics are not executed for being wrong.
 ---
 
-A demon is a corrupted soul, or else it is the Abyss itself made manifest. Sanctic Daemonology condemns both without exception: they are irredeemable, they are enemies of life and society, and the only righteous response to meeting one is to exterminate it. Imperial law agrees. The study of demons is tightly regulated, and any attempt to summon one, or to cooperate with one, is a capital crime.
+The Empire teaches that a demon is a corrupted soul, or else the Abyss itself made manifest. Sanctic Daemonology condemns both without exception: they are irredeemable, they are enemies of life and society, and the only righteous response to meeting one is to exterminate it. Imperial law agrees. The study of demons is tightly regulated, and any attempt to summon one, or to cooperate with one, is a capital crime.
