@@ -31,4 +31,8 @@ npm run dev     # preview while you edit
 npm run build   # write the finished site to dist/
 ```
 
-To publish, upload the contents of `dist/` to Neocities, not this repository itself.
+## Publishing
+
+Every change to the `main` branch is built and published to Neocities by `.github/workflows/publish.yml`. It needs the site's Neocities API key, saved in the repository settings as an Actions secret named `NEOCITIES_API_TOKEN`. To see whether a change was published, or to publish again, open **Publish to Neocities** on the repository's Actions tab.
+
+Publishing adds and updates files but never deletes any. If you remove or rename an entry, delete its old page in the Neocities dashboard.
