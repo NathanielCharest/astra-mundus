@@ -26,7 +26,13 @@ sections:
   - title: The Captive
     dc: 20
     text: >-
-      The case is an old one among daemonologists, and students are not shown it. A prisoner of war is tortured until they lose all faith in the goodness of people. What follows is a deep apathy, and inside it a willingness to kill anyone they judge to be a danger. The daemonologist labels this a wrath demon. Nothing in the case mentions the Abyss. The prisoner had a rare gift for magic, and they had been given a reason.
+      For the first month he counted the days. After that he counted boots: the heavy pair, the pair with the split heel, and the pair that belonged to the one who hummed. It was always the same lullaby. Some nights the humming man apologized before he started, and the prisoner had believed, early on, that a man who could apologize was a man who could stop.
+
+      He waited for the hatred to come; hatred, at least, would have been warm. What came was quiet. He lay in it for a long time. Then one night he looked at the lock – only looked at it, tired, the way one looks at a dish left in the basin – and the lock came apart.
+
+      The humming ended first. He went through the garrison room by room after that, without hurry, and of every face he asked the same question: would this one hurt me? The cook had brought him water once. He stood over the cook until nearly morning, trying to remember why that had mattered.
+
+      Wrath demon, the daemonologist wrote, and she listed the dead. There had been no wrath in that place that she could find. She noted a rare and untrained gift for the Weave. Where the form asked for evidence of the Abyss she left the line empty; then she thought about who would be reading it, and filled it in.
   - title: The Thesis
     dc: 22
     text: >-

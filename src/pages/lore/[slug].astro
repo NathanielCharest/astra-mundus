@@ -41,7 +41,7 @@ const { Content } = await render(Astro.props.entry);
                   </div>
                 </summary>
                 <div class="section-content">
-                  <p>{section.text}</p>
+                  {section.text.split('\n').map((paragraph) => <p>{paragraph}</p>)}
                 </div>
               </details>
             ))
