@@ -12,13 +12,13 @@ affiliations:
   - lady-josephine-bont
   - justice-brandt
 summary: >-
-  One of the few Dwarves in the Judiciary, Judge Moran Razvalnikof is a grim and implacable investigator known for her affinity with stone and her reputation for burying criminals alive to torture or execute.
+  One of the few Dwarves in the Judiciary. Judge Moran Razvalnikof is a grim and implacable investigator, known for her affinity with stone and for burying criminals alive, to torture them or to execute them.
 notes: >-
-  Judge Moran wears granite-studded steel plate and wields an oversized gavel as a two-handed warhammer. Her voice is low and spare, and her presence is often accompanied by a subtle trembling in the floor. She rarely travels with attendants and prefers subterranean courtrooms. Her gavel is carved with ancient Dwarven glyphs for silence, pressure, and remembrance.
+  Judge Moran wears granite-studded steel plate and wields an oversized gavel as a two-handed warhammer. It is carved with ancient Dwarven glyphs for silence, pressure, and remembrance. Her voice is low and spare, and the floor often trembles, subtly, when she is near. She rarely travels with attendants, and she prefers her courtrooms underground.
 ---
 
-Born in the Dwarven kingdom of Volnyr, Moran was exiled in youth for her refusal to conform to Dwarven cultural expectations, particularly its rigid gender roles. She traveled south to Royaume Doré and made a life as a village stoneworker. Though never formally trained, she discovered a preternatural ability to shape stone as though it were clay, guided not by tools but by an intuitive bond with the Weave.
+Moran was born in the Dwarven kingdom of Volnyr and exiled from it in her youth. She had refused to conform to Dwarven cultural expectations, its rigid gender roles in particular. She traveled south to Royaume Doré and made a life as a village stoneworker. Nobody had formally trained her, but she discovered that she could shape stone as though it were clay. She needed no tools for it, only an intuitive bond with the Weave.
 
-Recognized by a passing Bailiff, she was sent to the Judicial Academy in Amarantine, where she found—for the first time—a place that honored precision, will, and structure over bloodline or tradition. She excelled, and was assigned to a notorious province in Tortagrand where she made her name dismantling human trafficking rings and crushing criminal cabals—both figuratively and, at times, literally.
+A passing Bailiff recognized what she was, and she was sent to the Judicial Academy in Amarantine. There, for the first time, she found a place that honored precision, will, and structure over bloodline or tradition. She excelled. She was assigned to a notorious province in Tortagrand, and she made her name there dismantling human trafficking rings and crushing criminal cabals. At times the crushing was literal.
 
-Moran is known for her use of stone coffins shaped from the terrain itself. She buries the guilty and the merely reluctant alike, using fear and silence to extract truth. Though she rarely executes without sanction, her reputation ensures most do not test her patience.
+Moran is known for her stone coffins, which she shapes from the terrain itself. She buries the guilty and the merely reluctant alike, and lets fear and silence extract the truth. She rarely executes without sanction. Her reputation ensures that most do not test her patience.
