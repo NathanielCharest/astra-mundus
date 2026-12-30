@@ -1,0 +1,18 @@
+---
+import RefList from './RefList.astro';
+
+interface Props {
+  heading: string;
+  names: string[];
+}
+const { heading, names } = Astro.props;
+---
+
+{
+  names.length > 0 && (
+    <div class="taxonomy-block">
+      <h3>{heading}</h3>
+      <RefList names={names} />
+    </div>
+  )
+}

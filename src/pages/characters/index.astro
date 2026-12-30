@@ -1,0 +1,38 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageTitle from '../../components/PageTitle.astro';
+import { sorted } from '../../entries';
+
+const characters = await sorted('characters');
+const factions = [...new Set(characters.map((c) => c.data.faction))];
+---
+
+<Layout title="Characters of the Realm">
+  <PageTitle
+    title="Characters of the Realm"
+    tagline="Major Players in the History of Astra Mundus."
+  />
+  {
+    factions.map((faction) => (
+      <div class="faction-block">
+        <h2 class="faction-heading">{faction}</h2>
+        <div class="character-grid">
+          {characters
+            .filter((c) => c.data.faction === faction)
+            .map(({ id, data }) => (
+              <a class="character-card" href={`/characters/${id}/`}>
+                <img
+                  src={data.portrait}
+                  alt={`Portrait of ${data.title}`}
+                  class="character-portrait"
+                />
+                <div class="character-info">
+                  <h3>{data.title}</h3>
+                </div>
+              </a>
+            ))}
+        </div>
+      </div>
+    ))
+  }
+</Layout>

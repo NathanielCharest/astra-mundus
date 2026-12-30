@@ -1,0 +1,39 @@
+---
+import { render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import EntryHeader from '../../components/EntryHeader.astro';
+import History from '../../components/History.astro';
+import Notes from '../../components/Notes.astro';
+import TaxonomyBlock from '../../components/TaxonomyBlock.astro';
+import { entryPaths } from '../../entries';
+
+export const getStaticPaths = () => entryPaths('factions');
+
+const { data } = Astro.props.entry;
+const { Content } = await render(Astro.props.entry);
+const hasTaxonomy = data.members.length > 0 || data.locations.length > 0;
+---
+
+<Layout title={data.title}>
+  <div class="faction-detail">
+    <EntryHeader title={data.title} subtitle={data.subtitle} />
+    <div class="main-content">
+      <div class="emblem-pane">
+        <img src={data.emblem} alt={`Emblem of ${data.title}`} />
+      </div>
+      <div class="description-pane">
+        <Content />
+        <Notes text={data.notes} />
+        {
+          hasTaxonomy && (
+            <div class="taxonomy-pane">
+              <TaxonomyBlock heading="Notable Members" names={data.members} />
+              <TaxonomyBlock heading="Controlled Locations" names={data.locations} />
+            </div>
+          )
+        }
+        <History events={data.history} />
+      </div>
+    </div>
+  </div>
+</Layout>

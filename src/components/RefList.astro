@@ -1,0 +1,15 @@
+---
+// A list of other entries. Names with a page become links; the rest show as typed.
+import { findEntry } from '../entries';
+
+interface Props {
+  names: string[];
+}
+const items = await Promise.all(
+  Astro.props.names.map(async (name) => ({ name, entry: await findEntry(name) })),
+);
+---
+
+<ul>
+  {items.map(({ name, entry }) => <li>{entry ? <a href={entry.href}>{entry.title}</a> : name}</li>)}
+</ul>

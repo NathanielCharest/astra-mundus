@@ -1,0 +1,28 @@
+---
+import { parse } from 'yaml';
+import Layout from '../../layouts/Layout.astro';
+import source from '../../../content/world.yaml?raw';
+
+interface Block {
+  heading: string;
+  entries: { name: string; page?: string; text: string }[];
+}
+const blocks: Block[] = parse(source);
+---
+
+<Layout title="World Overview">
+  {
+    blocks.map((block) => (
+      <div class="content-block">
+        <h2>{block.heading}</h2>
+        <ul>
+          {block.entries.map(({ name, page, text }) => (
+            <li>
+              <strong>{page ? <a href={`/locations/${page}/`}>{name}</a> : name}:</strong>{' '}{text}
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))
+  }
+</Layout>
