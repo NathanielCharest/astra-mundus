@@ -10,17 +10,17 @@ affiliations:
   - rayaume-dore
   - amaranthine
 summary: >-
-  From a castaway orphan to the youngest Judge in imperial history, Justice Brandt of Mont-Blada embodies the flames of righteous absolution. His voice carried the Edict that leveled Neomonde and guaranteed the submission of the Seventh Kingdom.
+  A castaway orphan who became the youngest Judge in imperial history. Justice Brandt of Mont-Blada read the Edict that leveled Neomonde, and his voice guaranteed the submission of the Seventh Kingdom. The Empire sees in him the flames of righteous absolution.
 notes: >-
-  Justice Brandt is respected across the empire for his dignity, restraint, and terrifying power. Lizardkin call him 'The Emberborn'. His authority is second only to the Emperor’s in legal matters within the Royaume Doré.
+  Justice Brandt is respected across the empire for his dignity, his restraint, and the terrifying power he is restraining. Lizardkin call him 'The Emberborn'. In legal matters within the Royaume Doré, only the Emperor outranks him.
 ---
 
-Justice Brandt was born as a pure-blooded human named Alastair Brandt in Mont-Blada, a small mountain village nestled in the sun-scorched steppes of Serraquema. When his parents succumbed to illness, the villagers drove him out for fear of contagion. He was found and taken in by a nearby lizardfolk clan, whose druids nursed him to health, integrated him into their tribal society, and educated him in their magicks.
+Alastair Brandt was born a pure-blooded human in Mont-Blada, a small mountain village in the sun-scorched steppes of Serraquema. Illness took his parents. The villagers were afraid of catching it, and so they drove the boy out.
 
-He showed particular skill over fire, and his affinity for Weavecraft grew alongside his conviction that Luc the Conqueror’s crimes against the land and its people could not be forgotten. When Serraquema surrender to the Empire, Brandt enlisted with the Imperium Militaris under a peace accord to preserve his tribe's self-governance.
+A nearby lizardfolk clan found him and took him in. Their druids nursed him to health, taught him their magicks, and made him one of the tribe. He was good with fire. As his Weavecraft grew so did his conviction that Luc the Conqueror’s crimes against the land and its people could not be forgotten. When Serraquema surrendered to the Empire, Brandt enlisted with the Imperium Militaris; he did it under a peace accord, so that his tribe could go on governing itself.
 
-Brandt quickly rose through the ranks and was accepted into the Judicial Academy, where he shattered records in force magic comprehension and combat aptitude. By the time the conquest of Tortagrand concluded, he had already served as a magistrate across several fronts in Rayaume Doré and earned acclaim as a battlefield warhero. At the age of 34, he became the youngest human ever promoted to the title of Judge.
+He rose quickly. The Judicial Academy accepted him and he broke its records in force magic comprehension and combat aptitude. By the time the conquest of Tortagrand concluded he had already served as a magistrate across several fronts in Rayaume Doré and been acclaimed a war hero. At 34, he became the youngest human ever promoted to Judge.
 
-His skill and triumphs caught the Emperor’s attention. The night before the final assault on Neomonde, Brandt was summoned to the Emperor’s command tent and named Justice of the Seventh Kingdom. The following morning, he stood before the gates of the Holy City and read the Edict of Absolution. When he spoke, the earth cracked and the city fell to the fissures that opened beneath it.
+The Emperor noticed. The night before the final assault on Neomonde, Brandt was summoned to the command tent and named Justice of the Seventh Kingdom, which did not, strictly speaking, exist yet. In the morning he stood before the gates of the Holy City and read the Edict of Absolution. The earth cracked as he spoke. The city fell in.
 
-Today, Justice Brandt resides in the Imperial Courthouse of Amaranthine. He serves as the Emperor’s will in all matters of high law for the Seventh Kingdom.
+Today he resides in the Imperial Courthouse of Amaranthine, and serves as the Emperor’s will in all matters of high law for the Seventh Kingdom.
