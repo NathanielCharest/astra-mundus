@@ -1,0 +1,23 @@
+---
+interface Props {
+  events: { title: string; date: string; text: string }[];
+}
+const { events } = Astro.props;
+---
+
+{
+  events.length > 0 && (
+    <div class="history">
+      <h3>Historical Events</h3>
+      <ul>
+        {events.map((event) => (
+          <li>
+            <strong>{event.title}</strong>{' '}({event.date})
+            <br />
+            <em>{event.text}</em>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}

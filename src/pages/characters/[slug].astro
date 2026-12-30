@@ -1,0 +1,37 @@
+---
+import { render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import EntryHeader from '../../components/EntryHeader.astro';
+import Notes from '../../components/Notes.astro';
+import RefList from '../../components/RefList.astro';
+import { entryPaths } from '../../entries';
+
+export const getStaticPaths = () => entryPaths('characters');
+
+const { data } = Astro.props.entry;
+const { Content } = await render(Astro.props.entry);
+---
+
+<Layout title={data.title}>
+  <div class="character-detail">
+    <EntryHeader title={data.title} subtitle={data.subtitle} />
+    <div class="main-content">
+      <div class="portrait-pane">
+        <img src={data.portrait} alt={`Portrait of ${data.title}`} />
+        <p class="faction-tag"><strong>Faction:</strong> {data.faction}</p>
+        <div class="taxonomy-pane">
+          <h3>Affiliations</h3>
+          <RefList names={data.affiliations} />
+        </div>
+      </div>
+      <div class="bio-pane">
+        <p>{data.summary}</p>
+        <div class="biography">
+          <h3>Biography</h3>
+          <Content />
+        </div>
+        <Notes text={data.notes} />
+      </div>
+    </div>
+  </div>
+</Layout>

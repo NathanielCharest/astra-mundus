@@ -1,0 +1,34 @@
+# Astra Mundus Wiki
+
+The source of the Astra Mundus wiki. The writing lives in `content/`, and [Astro](https://astro.build) turns it into the finished pages.
+
+| To change | Edit |
+| --- | --- |
+| A character, location, faction or lore entry | its file in `content/characters`, `content/locations`, `content/factions` or `content/lore` |
+| The Locations overview page | `content/world.yaml` |
+| The menu, site name or footer | `src/site.ts` |
+| Colors, fonts and spacing | `src/styles/global.css` |
+| Pictures and maps | the matching folder in `public/` |
+
+## Adding an entry
+
+Copy an existing file in the same folder and change its contents. The file name becomes the page address, so `content/characters/bann-lothe.md` is `/characters/bann-lothe/`.
+
+The details go between the `---` lines, and the main text goes below them, with a blank line between paragraphs. The entry appears on its section's index page by itself, except for locations, which you also list in `content/world.yaml`.
+
+- **Links to other entries:** in lists such as `affiliations`, `contains` and `members`, write the other entry's file name without `.md`. It becomes a link with that entry's title. A name with no entry yet shows as plain text.
+- **Pictures:** put the file in `public/characters`, for example, and refer to it as `/characters/name.png`.
+- **Order:** `order` sets the position on index pages. Entries without it come last, alphabetically.
+- **Long text:** after `>-`, keep the text on the next line, indented as in the existing files.
+
+## Building
+
+With [Node.js](https://nodejs.org) 22.23.4 or later:
+
+```sh
+npm install
+npm run dev     # preview while you edit
+npm run build   # write the finished site to dist/
+```
+
+To publish, upload the contents of `dist/` to Neocities, not this repository itself.

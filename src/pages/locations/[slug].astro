@@ -1,0 +1,41 @@
+---
+import { render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import EntryHeader from '../../components/EntryHeader.astro';
+import History from '../../components/History.astro';
+import Notes from '../../components/Notes.astro';
+import TaxonomyBlock from '../../components/TaxonomyBlock.astro';
+import { entryPaths } from '../../entries';
+
+export const getStaticPaths = () => entryPaths('locations');
+
+const { data } = Astro.props.entry;
+const { Content } = await render(Astro.props.entry);
+---
+
+<Layout title={data.title}>
+  <div class="location-detail">
+    <EntryHeader title={data.title} subtitle={data.subtitle} />
+    <div class="main-content">
+      <div class="map-pane">
+        {
+          data.map && (
+            <a href={data.map.full} download>
+              <img src={data.map.thumb} alt={`Map of ${data.title}`} />
+              <p class="download-note">Click to download full map</p>
+            </a>
+          )
+        }
+        <div class="taxonomy-pane">
+          <TaxonomyBlock heading="Contained By" names={data.containedBy} />
+          <TaxonomyBlock heading="Contains" names={data.contains} />
+        </div>
+      </div>
+      <div class="description-pane">
+        <Content />
+        <Notes text={data.notes} />
+        <History events={data.history} />
+      </div>
+    </div>
+  </div>
+</Layout>

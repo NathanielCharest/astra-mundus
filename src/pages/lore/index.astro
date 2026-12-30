@@ -1,0 +1,55 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PageTitle from '../../components/PageTitle.astro';
+import { sorted } from '../../entries';
+
+const lore = await sorted('lore');
+---
+
+<Layout title="Lore Compendium">
+  <PageTitle
+    title="Lore Compendium"
+    tagline="An index of the recorded knowledge within Astra Mundus."
+  />
+  <div class="lore-list">
+    <ul>
+      {
+        lore.map(({ id, data }) => (
+          <li>
+            <a href={`/lore/${id}/`}><strong>{data.title}</strong></a>{' '}
+            <span class="lore-subtitle">– {data.subtitle}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</Layout>
+
+<style>
+  .lore-list {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  .lore-list ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  .lore-list li {
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+  }
+  .lore-list a {
+    text-decoration: none;
+    color: #2e2e2e;
+    font-weight: 700;
+  }
+  .lore-list a:hover {
+    text-decoration: underline;
+  }
+  .lore-subtitle {
+    font-style: italic;
+    color: #666;
+    margin-left: 0.5rem;
+  }
+</style>

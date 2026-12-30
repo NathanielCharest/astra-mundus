@@ -1,0 +1,30 @@
+---
+import '../styles/global.css';
+import { site } from '../site';
+
+interface Props {
+  title: string;
+}
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{title}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <header class="navbar parchment-panel">
+      <h1 class="site-title">{site.name}</h1>
+      <nav class="nav-links">
+        {site.menu.map((item) => <a href={item.href}>{item.label}</a>)}
+      </nav>
+    </header>
+    <main><slot /></main>
+    <footer>
+      <p>{site.footer}</p>
+    </footer>
+  </body>
+</html>
