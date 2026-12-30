@@ -26,7 +26,7 @@ sections:
   - title: The Captive
     dc: 20
     text: >-
-      The case is an old teaching example among daemonologists, and it is not taught to students. A prisoner of war is tortured until they lose all faith in the goodness of people. What follows is a deep apathy, and inside it a willingness to kill anyone they judge to be a danger. The daemonologist labels this a wrath demon. Nothing in the case mentions the Abyss. The prisoner had a rare gift for magic, and they had been given a reason.
+      The case is an old one among daemonologists, and students are not shown it. A prisoner of war is tortured until they lose all faith in the goodness of people. What follows is a deep apathy, and inside it a willingness to kill anyone they judge to be a danger. The daemonologist labels this a wrath demon. Nothing in the case mentions the Abyss. The prisoner had a rare gift for magic, and they had been given a reason.
   - title: The Thesis
     dc: 22
     text: >-
