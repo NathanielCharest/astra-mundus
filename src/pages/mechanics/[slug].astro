@@ -1,0 +1,45 @@
+---
+import { render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import EntryHeader from '../../components/EntryHeader.astro';
+import TaxonomyBlock from '../../components/TaxonomyBlock.astro';
+import { entryPaths, sorted } from '../../entries';
+
+export const getStaticPaths = () => entryPaths('mechanics');
+
+const { data } = Astro.props.entry;
+const { Content, headings } = await render(Astro.props.entry);
+const topics = headings.filter((heading) => heading.depth === 2);
+
+// The chapters before and after this one, in index order.
+const chapters = await sorted('mechanics');
+const position = chapters.findIndex((chapter) => chapter.id === Astro.props.entry.id);
+const previous = chapters[position - 1];
+const next = chapters[position + 1];
+---
+
+<Layout title={data.title}>
+  <div class="mechanic-detail">
+    <EntryHeader title={data.title} subtitle={data.subtitle} />
+    {
+      topics.length > 1 && (
+        <nav class="taxonomy-block" aria-label="In this chapter">
+          <h3>In This Chapter</h3>
+          <ul>
+            {topics.map(({ slug, text }) => (
+              <li>
+                <a href={`#${slug}`}>{text}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+    <div class="content-block rules-text"><Content /></div>
+    <TaxonomyBlock heading="Related Entries" names={data.related} />
+    <nav class="chapter-links" aria-label="Chapters">
+      {previous && <a href={`/mechanics/${previous.id}/`}>← {previous.data.title}</a>}
+      {next && <a class="next-chapter" href={`/mechanics/${next.id}/`}>{next.data.title} →</a>}
+    </nav>
+  </div>
+</Layout>

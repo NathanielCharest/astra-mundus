@@ -1,6 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 
-export type Section = 'characters' | 'locations' | 'factions' | 'lore';
+export type Section = 'characters' | 'locations' | 'factions' | 'lore' | 'mechanics';
 
 /** All entries of a section, in the order index pages list them. */
 export async function sorted<S extends Section>(section: S): Promise<CollectionEntry<S>[]> {
@@ -19,7 +19,7 @@ export async function entryPaths<S extends Section>(section: S) {
 
 /** The page an entry name refers to, or undefined if no entry has that name. */
 export async function findEntry(name: string) {
-  for (const section of ['locations', 'characters', 'factions', 'lore'] as const) {
+  for (const section of ['locations', 'characters', 'factions', 'lore', 'mechanics'] as const) {
     const entry = (await getCollection(section)).find((e) => e.id === name);
     if (entry) return { title: entry.data.title, href: `/${section}/${entry.id}/` };
   }

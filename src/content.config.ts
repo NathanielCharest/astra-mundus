@@ -60,4 +60,8 @@ export const collections = {
         .default([]),
     }),
   }),
+  mechanics: defineCollection({
+    loader: entries('mechanics'),
+    schema: base.extend({ related: refs }),
+  }),
 };
