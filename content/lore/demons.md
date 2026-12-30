@@ -14,7 +14,7 @@ sections:
   - title: Corruption
     dc: 14
     text: >-
-      Demons are contagious. The spiritual decay they carry travels through their magic, and it can enter by many routes: a physical wound, a whispered bargain, even a thought that lingers too long. The early symptoms are erratic behavior, nightmares, and magical abilities that have begun to warp. Generally they grow stronger. Demons are also known for their charisma, and the Templars warn that a demon's temptations are never crude. It seems to understand the person it is speaking to. Full possession ends in a new demon or in a mortal fallen, irreversibly, into monstrosity.
+      The Templars teach that demons are contagious. The spiritual decay they carry travels through their magic, and it can enter by many routes: a physical wound, a whispered bargain, even a thought that lingers too long. The early symptoms are erratic behavior, nightmares, and magical abilities that have begun to warp. Generally they grow stronger. Demons are also known for their charisma, and the same Templars warn that a demon's temptations are never crude. It seems to understand the person it is speaking to. Full possession ends in a new demon or in a mortal fallen, irreversibly, into monstrosity.
   - title: Imperial Enforcement
     dc: 16
     text: >-
@@ -28,15 +28,15 @@ sections:
     text: >-
       For the first month he counted the days. After that he counted boots: the heavy pair, the pair with the split heel, and the pair that belonged to the one who hummed. It was always the same lullaby. Some nights the humming man apologized before he started, and the prisoner had believed, early on, that a man who could apologize was a man who could stop.
 
-      He waited for the hatred to come; hatred, at least, would have been warm. What came was quiet. He lay in it for a long time. Then one night he looked at the lock – only looked at it, tired, the way one looks at a dish left in the basin – and the lock came apart.
+      He waited for the hatred to come; hatred, at least, would have been warm. What came was a conclusion. Some people could not be mended, and nobody would be safe while they lived. He spent weeks looking for the flaw in it, because he had not been raised to think such things. He could not find one. Then one night he looked at the lock – only looked at it, tired, the way one looks at a dish left in the basin – and the lock came apart.
 
-      The humming ended first. He went through the garrison room by room after that, without hurry, and of every face he asked the same question: would this one hurt me? The cook had brought him water once. He stood over the cook until nearly morning, trying to remember why that had mattered.
+      The humming ended first. The man apologized again, and the prisoner believed him, and it did not change the answer. After him went the heavy boots, and then the split heel. The cook was awake in the kitchen. The cook had brought him water once, when it was forbidden, and had been too ashamed to look at him. He told the cook to take the good coat by the door; it was a long road and there would be frost. He watched from the gate until the lantern was out of sight, and he hoped the coat was warm enough. Then he went back inside, because there were still some names left, and he wanted very much to sleep.
 
-      Wrath demon, the daemonologist wrote, and she listed the dead. There had been no wrath in that place that she could find. She noted a rare and untrained gift for the Weave. Where the form asked for evidence of the Abyss she left the line empty; then she thought about who would be reading it, and filled it in.
+      Wrath demon, the daemonologist wrote, and she listed the dead. She noted a rare and untrained gift for the Weave. The cook, when they found him, would only say that the prisoner had been kind; she did not write that down. Where the form asked for evidence of the Abyss she left the line empty. Then she thought about who would be reading it, and filled it in.
   - title: The Thesis
     dc: 22
     text: >-
-      A demon is a mortal, one so profoundly estranged from their own kind that the estrangement has become the truest thing they know. In someone with an exceptional talent for the Weave, that talent grows around the wound like a cancer. A grievance hardens into a conviction, and the demon is wholly committed to it. One could call this a psychosis, but in a world with magic the word is much harder to define. It also explains the temptations. A demon knows what mortals want, and what they are ashamed of wanting, because it was one; what it offers is seldom simple and not always wicked.
+      A demon is a mortal, one so profoundly estranged from their own kind that the estrangement has become the truest thing they know. In someone with an exceptional talent for the Weave, that talent grows around the wound like a cancer. A grievance hardens into a conviction, and the demon is wholly committed to it. The captive's was that some people are irredeemable and must be killed. None of this costs a demon their empathy. They can still grieve, and love, and be kind; what has changed is what they are willing to do. The captive was willing to kill in order to feel safe. One could call this a psychosis, but in a world with magic the word is much harder to define. It also explains the temptations. A demon was mortal once and still feels what mortals feel; that is how they know what a person wants, and what that person is ashamed of wanting. What they offer is seldom simple and not always wicked.
   - title: What the Empire Knows
     dc: 25
     text: >-
