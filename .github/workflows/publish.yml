@@ -1,0 +1,30 @@
+name: Publish to Neocities
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: bcomnes/deploy-to-neocities@3aacf5fffcde566990d808cf1015d906aca43ae0 # v3.0.7
+        with:
+          api_key: ${{ secrets.NEOCITIES_API_TOKEN }}
+          dist_dir: dist
+          # Leave files on Neocities that aren't in this repository alone.
+          cleanup: false
