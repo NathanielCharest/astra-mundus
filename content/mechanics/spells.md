@@ -279,6 +279,14 @@ The caster lends out what they can see, which is rather more than most people wo
 
 **Upcast:** one more creature for each rank.
 
+### Move With Grace
+
+*Rank 2. Channeling. Self.*
+
+The caster can see where the next step ought to go, and has the manners to put a foot there. While they channel the spell, for up to ten of their turns, they have +2 AC and +1 to attack rolls whenever they are using the Grace [Style](/mechanics/weapon-styles/).
+
+**Upcast:** at rank 4 or higher, the bonuses are +3 AC and +2 to attack rolls.
+
 ### Unravel the Mind
 
 *Rank 3. Channeling. One creature. Focus save, half.*
