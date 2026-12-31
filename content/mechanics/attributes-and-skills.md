@@ -40,6 +40,8 @@ Odd scores work the same way: a 13 gives +3, and succeeds 65% of the time at DC 
 
 Attributes cap at 20 until Master Level 10, when the limit comes off.
 
+A new character's scores come from the dice, and [Character Creation](/mechanics/character-creation/) says how.
+
 ## Skill Points
 
 Skills can also be raised by themselves. Each skill point goes into one skill and adds +1 to it, on top of what the attribute gives. A skill can take up to 5 points this way until Master Level 10, when that limit comes off too.

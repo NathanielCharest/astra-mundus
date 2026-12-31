@@ -1,0 +1,95 @@
+---
+title: Character Creation
+subtitle: Somebody, from scratch
+order: 0
+related:
+  - attributes-and-skills
+  - knowledge-bases
+  - master-levels
+---
+
+This chapter makes a character in the order that saves the most rubbing out. Everything it mentions has a chapter of its own, and the links go there. A new character starts at Master Level 1.
+
+## 1. Roll Your Scores
+
+Roll 3d6 six times and write down the six totals.
+
+You may reroll one of them. The new roll stands, no matter what it is; people have been known to regret this.
+
+Then decide which total goes to which [attribute](/mechanics/attributes-and-skills/).
+
+| Attribute | Worth having if you want to |
+| --- | --- |
+| Strength (STR) | Swing something heavy, stand your ground, wear real armor |
+| Dexterity (DEX) | Fence, shoot, move quickly, be somewhere else |
+| Constitution (CON) | Stay alive |
+| Abstraction (ABS) | Cast spells, and have the mana for them |
+| Memory (MEM) | Know things |
+| Willpower (WIL) | Notice, concentrate, and refuse to die |
+
+Each modifier is the score minus 10, and it applies to every skill under the attribute.
+
+## 2. Spend What Your Attributes Give You
+
+Four attributes come with points to spend, equal to their modifier. A modifier of zero or lower gives none.
+
+| Attribute | What its points buy |
+| --- | --- |
+| Strength | The Aggression and Defense [Styles](/mechanics/weapon-styles/) |
+| Dexterity | The Grace and Poise Styles |
+| Abstraction | [Magic affinities](/mechanics/magic/) and the Studious Style |
+| Memory | [Knowledge Bases](/mechanics/knowledge-bases/) |
+
+They all cost the same: 1 point in total for level 1, 3 points for level 2, and 6 points for level 3. No new character can go above level 3 in anything.
+
+## 3. Decide Where You Come From
+
+Everybody did something before this. Say what it was, and take two things from it:
+
+- one level in a Knowledge Base
+- one [proficiency](/mechanics/proficiency/)
+
+These are on top of anything you have bought or are about to choose. The level can be in a Knowledge Base you already have, as long as it does not go above level 3. A retired judge knows the law; a ferryman knows the river, and probably everyone who has ever crossed it.
+
+## 4. Pick Three Proficiencies
+
+Choose three more proficiencies, from Weapon Styles, skills and casting rolls. With the one from your background, that makes four. Your proficiency bonus starts at +1.
+
+## 5. Choose a Feat
+
+Master Level 1 comes with a Feat. The attribute points and the extra HP begin at Master Level 2. Some of them ask for a level in a Style or an affinity first, so check what you bought in step 2.
+
+- [General Feats](/mechanics/general-feats/) are open to anyone.
+- [Fighter Feats](/mechanics/fighter-feats/) build on the Weapon Styles.
+- [Domain Feats](/mechanics/domain-feats/) and [Mage Feats](/mechanics/mage-feats/) build on the affinities.
+
+## 6. Work Out the Numbers
+
+| Number | How to get it |
+| --- | --- |
+| [HP](/mechanics/health/) | 3 + Xd4, where X is your Conditioning modifier, and at least 1 |
+| [AC](/mechanics/armor/) | 8 + Nimbleness modifier, or your armor's Base AC and as much of the bonus as it lets you keep |
+| [Mana](/mechanics/magic/) | Master Level × Imagination modifier |
+| [Move speed](/mechanics/taking-a-turn/) | 20 feet + 5 feet for each point of your Nimbleness modifier |
+
+## 7. Find Something to Hold
+
+Choose [weapons](/mechanics/weapons/) that allow the Styles you have. What a new character can afford is still up to the DM.
+
+## An Example
+
+The player rolls 14, 13, 12, 11, 9 and 7. They reroll the 7 and get a 10, which is a relief.
+
+| STR | DEX | CON | ABS | MEM | WIL |
+| --- | --- | --- | --- | --- | --- |
+| 9 | 14 | 12 | 10 | 11 | 13 |
+| −1 | +4 | +2 | +0 | +1 | +3 |
+
+- **Points.** Dexterity gives 4: three for Grace at level 2, and one for Poise at level 1. Memory gives 1, which buys Cultural at level 1. Strength and Abstraction give nothing.
+- **Background.** They guarded a river ferry for eleven years. They take Natural at level 1 and a proficiency in Perception.
+- **Proficiencies.** Grace, Poise and Abstain.
+- **Feat.** Main Gauche.
+- **Numbers.** 3 + 2d4 HP, which is 8 on average. AC 12 with no armor. No mana. A move speed of 40 feet.
+- **Weapons.** A rapier, and a dagger for the other hand. Their attack bonus in Grace is +5: 4 for Precision, and 1 for proficiency.
+
+They will be very hard to catch, and it is important that they are not caught.

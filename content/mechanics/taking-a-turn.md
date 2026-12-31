@@ -23,6 +23,14 @@ On each turn, a player gets two actions and a reaction.
 
 These are the basics. A character may learn to do more.
 
+## Move Speed
+
+Your base move speed is 20 feet, plus 5 feet for each point of your Nimbleness modifier.
+
+**Move speed = 20 + 5 × Nimbleness modifier**
+
+A character with a Nimbleness modifier of +4 moves up to 40 feet for each action they spend on it.
+
 ## Reactions
 
 A reaction happens outside your own turn. There are two ways to use one.
