@@ -53,6 +53,7 @@ const current = (href: string) => (href === path ? 'page' : undefined);
       <nav class="menu" id="menu" aria-label="Rules">
         <a class="overview-link" href="/mechanics/" aria-current={current('/mechanics/')}>All chapters</a>
         <a class="finder-link" href="/mechanics/feats/" aria-current={current('/mechanics/feats/')}>Find a Feat</a>
+        <a class="finder-link" href="/mechanics/find-a-spell/" aria-current={current('/mechanics/find-a-spell/')}>Find a Spell</a>
         {
           groups.map(({ name, chapters }) => (
             <section>

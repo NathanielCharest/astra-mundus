@@ -203,7 +203,8 @@ mark {
   color: #084a8c;
   font-weight: 600;
 }
-.menu .overview-link {
+.menu .overview-link,
+.menu .finder-link {
   margin-bottom: 0.35rem;
 }
 .menu .finder-link {
@@ -418,6 +419,90 @@ footer {
   color: var(--link);
 }
 
+/* Spell cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr));
+  align-items: start;
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+.card {
+  --domain: #59636e;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--domain);
+  border-radius: 8px;
+  overflow-wrap: break-word;
+}
+.card.force {
+  --domain: #4a5568;
+}
+.card.primal {
+  --domain: #3f7d3a;
+}
+.card.divination {
+  --domain: #6b46a8;
+}
+.card.transformation {
+  --domain: #a06a00;
+}
+.card.thermal {
+  --domain: #c2410c;
+}
+.card :is(h2, h3) {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+.card h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+.card h2 a:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
+.card-line {
+  margin: 0.1rem 0 0.7rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--domain);
+}
+.card dl {
+  margin: 0 0 0.8rem;
+  padding: 0.5rem 0;
+  border: solid var(--line);
+  border-width: 1px 0;
+  font-size: 0.9rem;
+}
+.card dl div {
+  display: grid;
+  grid-template-columns: 4.75rem minmax(0, 1fr);
+}
+.card dt {
+  color: var(--muted);
+}
+.card dd {
+  margin: 0;
+}
+.card .rules-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.card .rules-text p {
+  margin-bottom: 0.6rem;
+}
+.card .flavor {
+  margin: 0.8rem 0 0;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--muted);
+}
+.filters.four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 @media (max-width: 64rem) {
   .wiki-links {
     display: none;
@@ -474,7 +559,38 @@ footer {
   .menu a {
     padding: 0.5rem 0.6rem;
   }
-  .filters {
+  .filters,
+  .filters.four {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* On paper: only the rules and the cards that are showing. */
+@media print {
+  .bar,
+  .menu,
+  .js .menu,
+  .filters,
+  .js .filters,
+  .tip,
+  .chapter-links,
+  footer {
+    display: none;
+  }
+  .columns {
+    display: block;
+  }
+  main {
+    max-width: none;
+    padding: 0;
+  }
+  .cards {
+    display: block;
+    columns: 2;
+  }
+  .card,
+  .feat {
+    break-inside: avoid;
+    margin-bottom: 1rem;
   }
 }

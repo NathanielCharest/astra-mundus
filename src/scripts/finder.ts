@@ -1,0 +1,51 @@
+// The filters on the Feat and spell finders.
+// Each entry lists what it is under the name of a field, as data-<name>="one|two".
+const form = document.querySelector<HTMLFormElement>('#filters')!;
+const entries = [...document.querySelectorAll<HTMLElement>('[data-entry]')];
+const count = document.querySelector<HTMLElement>('#count')!;
+const none = document.querySelector<HTMLElement>('#none')!;
+const clear = form.querySelector('button')!;
+const text = form.querySelector('input')!;
+const selects = [...form.querySelectorAll('select')];
+const noun = form.dataset.noun!;
+
+function filter() {
+  const words = text.value.toLowerCase().replace(/[\u2018\u2019]/g, "'").split(/\s+/).filter(Boolean);
+  let shown = 0;
+  for (const entry of entries) {
+    const data = entry.dataset;
+    const match =
+      words.every((word) => data.text!.includes(word)) &&
+      selects.every(({ name, value, dataset }) => {
+        if (!value) return true;
+        // data-most: the choice is a limit, not an exact match.
+        if ('most' in dataset) return Number(data[name]) <= Number(value);
+        return (data[name] ?? '').split('|').includes(value);
+      });
+    entry.hidden = !match;
+    if (match) shown++;
+    // Open a folded part when that is where the words were found.
+    const more = entry.querySelector('details');
+    if (more) {
+      const inside = more.textContent!.toLowerCase();
+      more.open = words.some((word) => inside.includes(word));
+    }
+  }
+  count.textContent = `${shown} ${noun}${shown === 1 ? '' : 's'}`;
+  none.hidden = shown > 0;
+  // Keep the filters in the address, so a list can be shared or returned to.
+  const params = new URLSearchParams();
+  for (const { name, value } of [text, ...selects]) if (value.trim()) params.set(name, value.trim());
+  clear.hidden = !params.size;
+  history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
+}
+
+const params = new URLSearchParams(location.search);
+for (const field of [text, ...selects]) field.value = params.get(field.name) ?? '';
+// A choice that does not exist leaves a menu blank, so go back to showing everything.
+for (const select of selects) if (select.selectedIndex < 0) select.value = '';
+form.addEventListener('input', filter);
+form.addEventListener('submit', (event) => event.preventDefault());
+form.addEventListener('reset', () => setTimeout(filter));
+filter();
+export {};

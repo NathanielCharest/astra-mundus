@@ -37,6 +37,35 @@ export const knowledge = [
   'Psychological',
 ];
 
+export interface Spell {
+  title: string;
+  domain: string;
+  /** 0 for a cantrip. */
+  rank: number;
+  mana: number;
+  /** What it is for, such as Damage or Healing. */
+  uses: string[];
+  /** The Casting Elements it can use, and how the chapter words them. */
+  elements: string[];
+  casting: string;
+  actions: number;
+  range: string;
+  target: string;
+  /** Whether it is rolled against AC, and the saving throw it allows. */
+  attack: boolean;
+  save: string;
+  damage: string;
+  healing: string;
+  href: string;
+  html: string;
+  upcast: string;
+  flavor: string;
+}
+
+export const uses = ['Damage', 'Healing', 'Control', 'Protection', 'Boost', 'Utility'];
+export const elements = ['Incantation', 'Sigil', 'Material', 'Channeling'];
+const manaCosts = [0, 1, 3, 6, 10, 15];
+
 const entities: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", '#x27': "'" };
 
 /** The words of a piece of HTML, without tags. */
@@ -112,4 +141,83 @@ export async function allFeats(): Promise<Feat[]> {
     }
   }
   return feats;
+}
+
+/** Reads a spell from its section. The README explains how a spell is written. */
+function readSpell(section: RuleSection, domain: string): Spell {
+  const problem = (what: string) => new Error(`The spell "${section.title}" ${what}.`);
+  const line = section.html.match(/^<p><em>(.*?)<\/em><\/p>/s);
+  if (!line) throw problem('needs its line of details in italics under the name');
+  const spell: Spell = {
+    title: section.title,
+    domain,
+    rank: -1,
+    mana: 0,
+    uses: [],
+    elements: [],
+    casting: '',
+    actions: 1,
+    range: '',
+    target: '',
+    attack: false,
+    save: '',
+    damage: '',
+    healing: '',
+    href: section.href,
+    html: '',
+    upcast: '',
+    flavor: '',
+  };
+  for (const part of plain(line[1]).replace(/\.$/, '').split('. ')) {
+    const named = (names: string[]) => names.filter((name) => new RegExp(`\\b${name}\\b`, 'i').test(part));
+    if (part === 'Cantrip') spell.rank = 0;
+    else if (/^Rank \d$/.test(part)) spell.rank = Number(part.slice(5));
+    else if (part === 'Against AC') spell.attack = true;
+    else if (/^\w+ save\b/.test(part)) spell.save = part;
+    else if (/^(\d+ feet|Touch|Self|Within .* of the caster)$/.test(part)) spell.range = part;
+    else if (named(elements).length) {
+      spell.elements = named(elements);
+      spell.casting = part;
+      // "And" asks for every element, which takes both actions.
+      spell.actions = /\band\b/.test(part.replace(/:.*/, '')) ? 2 : 1;
+    } else if (new RegExp(`^(${uses.join('|')})( and \\w+)?$`).test(part)) spell.uses = named(uses);
+    else spell.target = part;
+  }
+  if (spell.rank < 0) throw problem('needs a rank, or Cantrip');
+  if (!spell.uses.length) throw problem('needs to say what it is for, such as Damage');
+  if (!spell.casting) throw problem('needs a Casting Element');
+  spell.mana = manaCosts[spell.rank];
+  if (!spell.range) spell.range = /the caster$/.test(spell.target) ? 'From the caster' : '60 feet';
+
+  spell.html = section.html
+    .slice(line[0].length)
+    .replace(/<p><strong>Upcast:<\/strong>(.*?)<\/p>/s, (_, text) => ((spell.upcast = text.trim()), ''))
+    .replace(/<p><em>\((.*?)\)<\/em><\/p>\s*$/s, (_, text) => ((spell.flavor = text), ''))
+    .trim();
+  const words = plain(spell.html);
+  if (spell.uses.includes('Damage')) {
+    const types = 'Piercing|Slashing|Impact|lightning|cold|necrotic|psychic|heat';
+    const dice = [...words.matchAll(new RegExp(`\\d+d\\d+ (?:${types})\\b`, 'g'))].map(([found]) => found);
+    const later = words.match(/another (\d+d\d+) at/);
+    spell.damage = dice.join(words.includes(`${dice[0]} or `) ? ' or ' : ' and ') + (later ? `, then ${later[1]}` : '');
+    if (!dice.length) throw problem('is for Damage, but names no damage dice');
+  }
+  if (spell.uses.includes('Healing')) spell.healing = words.match(/(\d+d\d+) HP/)?.[0] ?? '';
+  return spell;
+}
+
+/** A chapter's sections, with each spell read into a card. */
+export function spellSections(chapter: CollectionEntry<'mechanics'>) {
+  let domain = '';
+  return sectionsOf(chapter).map((section) => {
+    if (section.depth === 2) domain = section.title;
+    const isSpell = section.depth === chapter.data.spellHeading && domains.includes(domain);
+    return { section, spell: isSpell ? readSpell(section, domain) : undefined };
+  });
+}
+
+export async function allSpells(): Promise<Spell[]> {
+  return (await sorted('mechanics'))
+    .filter((chapter) => chapter.data.spellHeading)
+    .flatMap((chapter) => spellSections(chapter).flatMap(({ spell }) => spell ?? []));
 }

@@ -1,7 +1,9 @@
 ---
 import { render } from 'astro:content';
 import RulesLayout from '../../layouts/RulesLayout.astro';
+import SpellCard from '../../components/SpellCard.astro';
 import { entryPaths, findEntry, sorted } from '../../entries';
+import { spellSections, type Spell } from '../../rules';
 
 export const getStaticPaths = () => entryPaths('mechanics');
 
@@ -10,6 +12,21 @@ const { Content } = await render(Astro.props.entry);
 const related = await Promise.all(
   data.related.map(async (name) => (await findEntry(name)) ?? { title: name, href: undefined }),
 );
+
+// A chapter of spells shows each one as a card, with the cards of a domain side by side.
+const blocks: { html?: string; spells?: Spell[] }[] = [];
+if (data.spellHeading) {
+  for (const { section, spell } of spellSections(Astro.props.entry)) {
+    const last = blocks.at(-1);
+    if (spell && last?.spells) last.spells.push(spell);
+    else if (spell) blocks.push({ spells: [spell] });
+    else {
+      const id = section.href.split('#')[1];
+      const heading = id ? `<h${section.depth} id="${id}">${section.title}</h${section.depth}>` : '';
+      blocks.push({ html: heading + section.html });
+    }
+  }
+}
 
 // The chapters before and after this one, in reading order.
 const chapters = await sorted('mechanics');
@@ -29,7 +46,34 @@ const next = chapters[position + 1];
       </p>
     )
   }
-  <article class="rules-text"><Content /></article>
+  {
+    data.spellHeading && (
+      <p class="tip">
+        Looking for something in particular? <a href="/mechanics/find-a-spell/">Find a Spell</a> has every card, with filters.
+      </p>
+    )
+  }
+  {
+    blocks.length > 0 ? (
+      <article>
+        {blocks.map(({ html, spells }) =>
+          spells ? (
+            <div class="cards">
+              {spells.map((spell) => (
+                <SpellCard spell={spell} inChapter />
+              ))}
+            </div>
+          ) : (
+            <div class="rules-text" set:html={html} />
+          ),
+        )}
+      </article>
+    ) : (
+      <article class="rules-text">
+        <Content />
+      </article>
+    )
+  }
   {
     related.length > 0 && (
       <p class="related">

@@ -1,17 +1,19 @@
 ---
 import RulesLayout from '../../layouts/RulesLayout.astro';
-import { allFeats, chapterGroups } from '../../rules';
+import { allFeats, allSpells, chapterGroups } from '../../rules';
 
 const groups = await chapterGroups();
 const feats = await allFeats();
+const spells = await allSpells();
 ---
 
 <RulesLayout title="Game Mechanics" path="/mechanics/">
   <h1>Game Mechanics</h1>
   <p class="lead">The rules of play in Astra Mundus.</p>
   <p class="tip">
-    New here? Start with <a href="/mechanics/character-creation/">Character Creation</a>. Choosing a Feat?{' '}
-    <a href="/mechanics/feats/">Find a Feat</a> has all {feats.length}, with filters.
+    New here? Start with <a href="/mechanics/character-creation/">Character Creation</a>. To look something up,
+    <a href="/mechanics/feats/">Find a Feat</a> has all {feats.length} Feats, and
+    <a href="/mechanics/find-a-spell/">Find a Spell</a> has all {spells.length} spells.
   </p>
   <div class="overview">
     {
