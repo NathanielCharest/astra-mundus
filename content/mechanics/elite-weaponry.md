@@ -31,20 +31,41 @@ Every firearm extends a bow. It has the same [Styles](/mechanics/weapon-styles/)
 
 The ranks of dice go d4, d6, d8, d10, d12.
 
-| Firearm | Extends | Kind | Damage | Range | Styles |
-| --- | --- | --- | --- | --- | --- |
-| His Mercy 9, a pistol | Hand crossbow | Power | 1d8 | 60 feet | Poise, Studious |
-| His Word 22, a machine pistol | Hand crossbow | Burst | 1d6 | 60 feet | Poise, Studious |
-| His Patience 12, a carbine | Shortbow | Power | 2d6 | 90 feet | Grace, Poise |
-| His Holiness 68, an assault rifle | Shortbow | Burst | 2d4 | 90 feet | Grace, Poise |
-| His Reach 17, a long arm rifle | Longbow | Power | 2d8 | 150 feet | Poise, Studious |
-| His Sermon 50, a machine gun | Longbow | Burst | 2d6 | 150 feet | Poise, Studious |
+| Model | Title | Extends | Kind | Damage | Range | Styles |
+| --- | --- | --- | --- | --- | --- | --- |
+| HM-9 | His Mercy 9, pistol | Hand crossbow | Power | 1d8 | 60 feet | Poise, Studious |
+| HW-22 | His Word 22, machine pistol | Hand crossbow | Burst | 1d6 | 60 feet | Poise, Studious |
+| HP-15 | His Patience 15, carbine | Shortbow | Power | 2d6 | 90 feet | Grace, Poise |
+| HH-68 | His Holiness 68, assault rifle | Shortbow | Burst | 2d4 | 90 feet | Grace, Poise |
+| HR-17 | His Reach 17, long arm rifle | Longbow | Power | 2d8 | 150 feet | Poise, Studious |
+| HS-54 | His Sermon 54, machine gun | Longbow | Burst | 2d6 | 150 feet | Poise, Studious |
 
-All of them deal Piercing damage and land a [critical hit](/mechanics/attack-rolls/#critical-hits) on a natural 20. The pistols are one-handed, and the rest take two. Somebody with a burst pistol in each hand still gets only 1 more attack.
+All of them deal Piercing damage and land a [critical hit](/mechanics/attack-rolls/#critical-hits) on a natural 20. The HM-9 and the HW-22 are one-handed, and the rest take two. Somebody with an HW-22 in each hand still gets only 1 more attack.
 
-**His Holiness 68** is the one on the recruiting posters. It fires high velocity bullets in short bursts, and most of the infantry will tell you that they have never needed the third one. **His Reach 17** has a long barrel and a patient owner.
+The title is for the license, the register and the chaplain. Everybody else uses the letters.
+
+The **HH-68** is the one on the recruiting posters. It fires high velocity bullets in short bursts, and most of the infantry will tell you that they have never needed the third one. The **HR-17** has a long barrel and a patient owner.
 
 A firearm is a ranged weapon, so any Feat that works with a bow works with one. The exception is [Quiet Shot](/mechanics/fighter-feats/#quiet-shot). There is no quiet shot. Firing always ends [stealth](/mechanics/taking-a-turn/#stealth), and everybody in earshot knows roughly where it came from.
+
+### Reading the Model Number
+
+The numbers are not in any order, and the Trade Union will not explain them. Anybody who has worked in one of its armories can explain them perfectly well.
+
+1. **Odd or even.** An odd number is a power weapon, and an even one is a burst weapon. If it is odd, take 1 away.
+2. **Divide by 8, and keep the remainder.** That is the damage die. If nothing is left over, it is a d8.
+3. **Count the hands.** It rolls one die for each hand it takes to hold.
+
+| Model | Kind | Divided by 8 | Remainder | Hands | Damage |
+| --- | --- | --- | --- | --- | --- |
+| HM-9 | Odd, power | 8 is 1 eight | 0 | 1 | 1d8 |
+| HW-22 | Even, burst | 22 is 2 eights | 6 | 1 | 1d6 |
+| HP-15 | Odd, power | 14 is 1 eight | 6 | 2 | 2d6 |
+| HH-68 | Even, burst | 68 is 8 eights | 4 | 2 | 2d4 |
+| HR-17 | Odd, power | 16 is 2 eights | 0 | 2 | 2d8 |
+| HS-54 | Even, burst | 54 is 6 eights | 6 | 2 | 2d6 |
+
+It works the other way around for a DM who wants a new one. Take any multiple of 8, add 4 for a d4, 6 for a d6 or nothing for a d8, and add 1 more if it is a power weapon.
 
 ## Enchanted Melee Weapons
 
