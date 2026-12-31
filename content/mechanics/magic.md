@@ -42,6 +42,18 @@ Affinities follow the same rules as [Knowledge Bases](/mechanics/knowledge-bases
 
 Level 3 is as high as a new character can go, and level 5 is as high as an affinity goes. After creation, an affinity gains experience by being used, and by being studied during a rest.
 
+## Spell Ranks
+
+Spells come in five ranks. To cast a spell, you need an affinity level in its domain at least as high as its rank, and enough mana to pay for it.
+
+| Rank | Affinity level needed | Mana cost |
+| --- | --- | --- |
+| 1 | 1 | 1 |
+| 2 | 2 | 3 |
+| 3 | 3 | 6 |
+| 4 | 4 | 10 |
+| 5 | 5 | 15 |
+
 ## Casting Elements
 
 Every spell lists the Casting Elements it is made of. There are four kinds.
@@ -56,6 +68,8 @@ Every spell lists the Casting Elements it is made of. There are four kinds.
 The spell says whether it needs only one of its listed elements or all of them. Casting with one element takes one action. Casting with more than one takes both actions of a [turn](/mechanics/taking-a-turn/).
 
 ## Casting Rolls
+
+Some spells need a casting roll, and some do not. A spell that needs one says what DC the roll has to beat.
 
 The Casting Element decides which skill the caster rolls.
 
@@ -78,10 +92,12 @@ Every character has a pool of mana. At base, it is their Master Level multiplied
 
 **Mana = Master Level × Imagination modifier**
 
-A character at Master Level 3 with an Imagination modifier of +4 has 12 mana.
+A character at Master Level 3 with an Imagination modifier of +4 has 12 mana. The pool can be empty: an Imagination modifier of zero or lower gives no mana at any level. Some people really are hopeless at it.
+
+At base, mana comes back with a full rest.
 
 ## Channeling
 
 A caster can have only one channeled spell at a time.
 
-Damage can interrupt a channeled spell, and so can certain special actions and spells. In general, the caster defends against the interruption with a Focus or an Insouciance roll.
+Damage can interrupt a channeled spell, and so can certain special actions and spells. In general, the caster defends against the interruption with a Focus or an Insouciance roll. When the interruption is damage, the DC is 10 plus the damage taken.
