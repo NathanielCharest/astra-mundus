@@ -87,7 +87,13 @@ It works on dogs, and it works on people. The target's move speed is 0 until the
 
 The caster takes hold of something without going over to fetch it. They choose one creature, or one loose object no bigger than a person. While they channel the spell, for up to ten of their turns, they can spend an action to move it 10 feet for each rank of the spell, in any direction, as long as it stays in range.
 
-An unwilling creature makes a Brace save each time, and a success means it does not move. A creature is let go at the end of each move, and [falls](/mechanics/health/) if there is nothing under it. An object can be left hanging in the air.
+An unwilling creature makes a Brace save each time, and a success means it escapes and does not move.
+
+Lifting is harder than dragging. If a move would raise an unwilling creature more than 10 feet, it also makes an Exertion save when it reaches 10 feet. On a success it escapes, and drops from there.
+
+Whenever a creature escapes, the caster makes a Focus or Insouciance save against DC 15 to keep channeling. If they fail, the spell ends. If they succeed, they can spend another action to try again.
+
+A creature is let go at the end of each move, and [falls](/mechanics/health/) if there is nothing under it. An object can be left hanging in the air.
 
 If the target has been moved more than 20 feet in a single turn when it strikes a solid object or another creature, it takes 1d6 Impact damage for each rank of the spell. A creature it strikes takes the same, unless it gets out of the way with a Reaction save.
 
