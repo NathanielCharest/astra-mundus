@@ -1,0 +1,19 @@
+---
+title: Attack Rolls
+subtitle: Which skill does the hitting
+order: 4
+related:
+  - attributes-and-skills
+---
+
+An attack is rolled on the d20, like anything else that might go wrong. The kind of attack decides the skill.
+
+| Attack | Skill |
+| --- | --- |
+| Melee weapons | Stability (STR) |
+| Ranged weapons | Precision (DEX) |
+| Reactive attacks | Perception (WIL) |
+
+The first two are general rules, and some weapons will be exceptions.
+
+A melee weapon wants Stability because a blow is only as good as the footing under it. A ranged weapon wants Precision because the shot cannot be corrected once it has left. A reactive attack wants Perception because the opening has to be seen before it can be taken.

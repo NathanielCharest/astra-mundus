@@ -44,7 +44,7 @@ Odd scores work the same way: a 13 gives +3, and succeeds 65% of the time at DC 
 
 **Brace** is strength staying put: holding the door while someone else tries to break it down.
 
-**Stability** is strength keeping its balance: a sure footing on a moving deck, a heavy load carried level.
+**Stability** is strength keeping its balance: a sure footing on a moving deck, a heavy load carried level, a sword swung without being dragged along after it.
 
 ## Dexterity
 
@@ -52,7 +52,7 @@ Odd scores work the same way: a 13 gives +3, and succeeds 65% of the time at DC 
 
 **Reaction** is movement you did not have time to choose: ducking, catching, drawing first.
 
-**Precision** is movement that has to be exact: threading the needle, working the lock, lifting a purse without troubling its owner.
+**Precision** is movement that has to be exact: threading the needle, working the lock, putting the arrow where you meant it to go.
 
 ## Constitution
 
@@ -78,4 +78,4 @@ Odd scores work the same way: a 13 gives +3, and succeeds 65% of the time at DC 
 
 **Abstain** is refusing a thing you want. It answers temptation, provocation and the well-made offer, and it is seldom the easier choice.
 
-**Perception** is attention, paid on purpose: the footstep under the rain, the wire across the doorway, the face that does not belong in the crowd.
+**Perception** is attention, paid on purpose: the footstep under the rain, the wire across the doorway, the moment an opponent drops their guard.
