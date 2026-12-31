@@ -1,0 +1,107 @@
+---
+// Every weapon, suit of armor and spell material as a card, with filters.
+import Layout from '../../layouts/Layout.astro';
+import { allGear, gearGroups } from '../../gear';
+import { plain, styles } from '../../rules';
+
+const gear = await allGear();
+const groups = gearGroups.map((name) => ({
+  name,
+  id: name.toLowerCase().replaceAll(' ', '-'),
+  gear: gear.filter((item) => item.group === name),
+}));
+const types = [...new Set(gear.map(({ type }) => type))].filter(Boolean).sort();
+const filters = [
+  { label: 'Kind', name: 'kind', any: 'Anything', options: gearGroups },
+  { label: 'Style', name: 'style', any: 'Any Style', options: styles },
+  { label: 'Damage type', name: 'type', any: 'Any type', options: types },
+  { label: 'License', name: 'license', any: 'Either way', options: ['Not needed', 'Required'] },
+];
+---
+
+<Layout title="The Armory" path="/mechanics/armory/">
+  <h1>The Armory</h1>
+  <p class="lead">Every weapon, suit of armor and spell material, one card each.</p>
+  <form class="filters four" id="filters" data-noun="item">
+    <label class="wide">
+      Name, effect or model number
+      <input type="search" name="q" placeholder="rapier, push, HR-17" autocomplete="off" />
+    </label>
+    {
+      filters.map(({ label, name, any, options }) => (
+        <label>
+          {label}
+          <select name={name}>
+            <option value="">{any}</option>
+            {options.map((option) => (
+              <option>{option}</option>
+            ))}
+          </select>
+        </label>
+      ))
+    }
+    <p class="count"><span id="count" aria-live="polite">{gear.length} items</span> <button type="reset" hidden>Clear filters</button></p>
+  </form>
+  <div class="card decoded" id="decoded" aria-live="polite" hidden>
+    <h2></h2>
+    <p class="card-line"></p>
+    <p class="rules-text"></p>
+  </div>
+  <p class="none" id="none" hidden>Nothing in the Armory matches all of that. Try clearing a filter.</p>
+  <nav class="jumps" aria-label="Jump to">
+    {groups.map(({ name, id }) => <a href={`#${id}`}>{name}</a>)}
+  </nav>
+  {
+    groups.map(({ name, id, gear }) => (
+      <section data-group>
+        <h2 id={id}>{name}</h2>
+        {name === 'Armor' && (
+          <form class="filters four fitting" id="fitting" aria-label="Try it on">
+            <p class="wide"><strong>Try it on.</strong> Put in your scores, and each suit of armor shows your AC in it.</p>
+            <label>Strength <input type="number" name="str" min="1" max="30" inputmode="numeric" /></label>
+            <label>Dexterity <input type="number" name="dex" min="1" max="30" inputmode="numeric" /></label>
+            <label>Nimbleness points <input type="number" name="nim" min="0" max="20" placeholder="0" inputmode="numeric" /></label>
+            <p class="count" id="unarmored" aria-live="polite"></p>
+          </form>
+        )}
+        <div class="cards">
+          {gear.map((item) => (
+            <article
+              data-entry
+              data-kind={item.group}
+              data-style={item.styles.join('|')}
+              data-type={item.type}
+              data-license={item.licensed ? 'Required' : 'Not needed'}
+              data-text={plain(
+                `${item.title} ${item.group} ${item.line} ${item.type} ${item.styles.join(' ')} ${item.facts.flat().join(' ')} ${item.effect ?? ''}`,
+              ).toLowerCase()}
+              data-base={item.armor?.base}
+              data-rating={item.armor?.rating}
+            >
+              <div class:list={['card', { elite: item.licensed }]}>
+                <h3 id={item.id}>
+                  <a href={item.href}>{item.title}</a>
+                </h3>
+                <p class="card-line">{item.line}</p>
+                <dl>
+                  {item.facts
+                    .filter(([, value]) => value)
+                    .map(([name, value]) => (
+                      <div>
+                        <dt>{name}</dt>
+                        <dd set:html={value} />
+                      </div>
+                    ))}
+                </dl>
+                {item.armor && <p class="on-you" hidden />}
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))
+  }
+</Layout>
+
+<script src="../../scripts/finder.ts"></script>
+<script src="../../scripts/armory.ts"></script>

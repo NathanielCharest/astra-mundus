@@ -39,6 +39,10 @@ Take a suit of medium armor, with a strength rating of 12. A character with a St
 
 A shield is carried in the off hand, and adds **+2 to AC**. It works with any armor or with none. It has no strength rating, and the bonus does not depend on Nimbleness.
 
+| Shield | AC | Strength rating |
+| --- | --- | --- |
+| Shield | +2 | None |
+
 **AC with a shield = AC + 2**
 
 The hand that holds it cannot do anything else. There is no off-hand attack, so a full attack combo with one weapon and a shield starts at two attacks. A two-handed weapon leaves no hand for one at all.

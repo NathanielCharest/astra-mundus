@@ -1,5 +1,6 @@
 // Everything the search looks through: one item for each wiki entry, and one for each heading.
 import { sorted } from '../entries';
+import { allGear } from '../gear';
 import { plain, sectionsOf } from '../rules';
 
 interface Item {
@@ -48,6 +49,15 @@ export async function GET() {
         ...(depth === 1 && { page: true }),
       });
     }
+  }
+  // Weapons, armor and materials are rows in tables, so they need results of their own.
+  for (const { id, title, line, facts } of await allGear()) {
+    items.push({
+      title,
+      where: 'The Armory',
+      href: `/mechanics/armory/#${id}`,
+      text: plain(`${line}. ${facts.filter(([, value]) => value).map(([name, value]) => `${name}: ${value}`).join('. ')}.`),
+    });
   }
   return new Response(JSON.stringify(items), { headers: { 'Content-Type': 'application/json' } });
 }

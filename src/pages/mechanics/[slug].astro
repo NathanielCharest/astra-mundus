@@ -60,6 +60,13 @@ const next = chapters[position + 1];
     )
   }
   {
+    ['weapons', 'armor', 'elite-weaponry'].includes(id) && (
+      <p class="tip">
+        Looking for something in particular? <a href="/mechanics/armory/">The Armory</a> has a card for everything, with filters.
+      </p>
+    )
+  }
+  {
     data.spellHeading && (
       <p class="tip">
         Looking for something in particular? <a href="/mechanics/find-a-spell/">Find a Spell</a> has every card, with filters.
