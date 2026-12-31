@@ -55,7 +55,6 @@ powers:
   - name: Shadow Host
     when: Always on
     rules: Other cultists of Master Level 7 or lower within 30 feet have +2 on attack rolls and saving throws.
-    proposed: true
   - name: Voice of Ending
     when: Always on
     rules: Enemies within 30 feet regain half as much HP from any healing.
@@ -68,7 +67,6 @@ powers:
   - name: Shadow Coronation
     when: Once per Long Rest, one action
     rules: For five of its turns, the Curse stands 10 feet above the ground and has Flight. It takes half damage. Enemies within 60 feet have disadvantage on death checks.
-    proposed: true
 tactics:
   - Leads from the front, with at least four cultists inside Shadow Host.
   - Makes full attack combos with advantage from Aggression level 4. The Bite adds necrotic damage, and Slow to Mend does not apply to it.

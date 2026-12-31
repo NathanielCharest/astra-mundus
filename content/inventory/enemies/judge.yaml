@@ -65,7 +65,6 @@ powers:
       The first time each turn that a creature breaks the law, it makes a Focus save against DC 20. It takes 6d6 psychic damage and loses one action on its next turn; on a success, it takes half the damage and loses nothing.
 
       Examples: Nobody may cast a spell without the court's permission. Nobody may heal an enemy of the Empire. Nobody may move more than 20 feet in a turn.
-    proposed: true
 tactics:
   - Reads the Edict before the fight, and chooses the law that hurts the enemy's plan most. Its own side has been drilled to obey it.
   - Puts the Inverted Barrier on one enemy and fights the others.

@@ -51,7 +51,6 @@ powers:
   - name: Mantra Imperialis
     when: Once per Long Rest
     rules: This takes no action and lasts for three of the Sohei's turns. The Sohei takes half damage. Its allies within 30 feet have +2 on saving throws, and gain 5 temporary HP at the start of each of their turns.
-    proposed: true
 tactics:
   - Opens with the longbow, then crosses the field in one turn.
   - Makes a full attack combo every turn. The first two hits lower the target's AC, and the rest use it.

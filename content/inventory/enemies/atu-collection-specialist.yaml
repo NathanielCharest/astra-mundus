@@ -44,7 +44,6 @@ powers:
   - name: Numb State
     when: Always on
     rules: An implant blocks what the Specialist feels. It takes half psychic damage. Nothing can frighten or charm it, and spells cannot change what it believes or whom it trusts.
-    proposed: true
 tactics:
   - Announces the amount owed.
   - Opens with a Mindfog Canister on the group, then goes after the debtor alone.

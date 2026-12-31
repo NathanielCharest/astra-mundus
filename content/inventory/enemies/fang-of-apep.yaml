@@ -47,7 +47,6 @@ powers:
   - name: Shadowstep
     when: Once every three turns
     rules: The Fang vanishes and appears in another patch of dim light or darkness that it can see within 30 feet. This takes no action. Its next attack this turn has advantage.
-    proposed: true
   - name: Cruel Precision
     when: Once per turn
     rules: An attack that hits a creature whose move speed is lowered, or who cannot use reactions, deals an extra 2d6 damage.

@@ -66,7 +66,6 @@ powers:
       When the Savant drops to a quarter of its HP or less, and is still above 0, its robes react by themselves. Every other creature within 10 feet makes a Conditioning save against DC 19. It takes 6d6 poison damage and cannot see until the end of its next turn; on a success, it takes half the damage and can still see.
 
       The Savant turns to gas until the end of its next turn. It cannot attack, cast or be damaged, and it can pass through any gap.
-    proposed: true
 tactics:
   - Opens with Flashfire at the highest rank it can pay for, then Bolt of Blue as a reaction.
   - Alternates heat and cold on one target for Thermal Shock.
