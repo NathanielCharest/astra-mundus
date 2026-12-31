@@ -34,8 +34,8 @@ Some abilities widen a weapon's critical range. With +1 to the range, a natural 
 
 ## AC
 
-An attack is rolled against the target's AC, which is 10 plus their Reaction modifier.
+An attack is rolled against the target's AC. Without armor, that is 8 plus their Nimbleness modifier.
 
-**AC = 10 + Reaction**
+**AC = 8 + Nimbleness modifier**
 
-[Armor](/mechanics/armor/) changes how much of that bonus you keep.
+[Armor](/mechanics/armor/) replaces the 8 with a number of its own, and decides how much of the Nimbleness bonus you keep.
