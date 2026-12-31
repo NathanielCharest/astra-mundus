@@ -636,6 +636,10 @@ main > form > h2,
   text-decoration: underline;
 }
 .card-line {
+  margin: 0.1rem 0 0.7rem;
+  color: var(--muted);
+}
+.card > .card-line {
   margin: 0 -1.1rem 0.8rem;
   padding: 0.1rem 1.1rem 0.65rem;
   background: var(--domain);
@@ -1148,6 +1152,11 @@ main > form > h2,
   .cards {
     display: block;
     columns: 2;
+  }
+  /* Printers leave backgrounds out, so the headers are dark on white. */
+  .card > :is(h2, h3, .card-line) {
+    background: none;
+    color: var(--domain);
   }
   .card {
     break-inside: avoid;
