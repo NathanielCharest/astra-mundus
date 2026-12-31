@@ -13,8 +13,8 @@ Every suit of armor has a Base AC, a strength rating and a hardening value.
 | --- | --- | --- | --- |
 | None | 8 | None | 0 |
 | Light | 10 | 8 | 0 |
-| Medium | 13 | 12 | 0 |
-| Heavy | 16 | 16 | 0 |
+| Medium | 12 | 12 | 0 |
+| Heavy | 15 | 16 | 0 |
 
 ## Base AC
 
@@ -32,7 +32,7 @@ How your Strength compares with the armor's strength rating decides how well you
 | Equal to the rating | No penalty, and no Nimbleness bonus to AC |
 | Above the rating | You keep 1 point of your Nimbleness bonus to AC for every point you have to spare, up to your full bonus |
 
-Take a suit of medium armor, with a strength rating of 12. A character with a Strength of 10 is 2 points short, so their Dexterity drops by 4 while they wear it, and everything that depends on Dexterity drops with it. A character with a Strength of 15 has 3 points to spare. They keep up to 3 points of their Nimbleness bonus, for an AC of up to 16. It takes a Dexterity of 16 to use all of it.
+Take a suit of medium armor, with a strength rating of 12. A character with a Strength of 10 is 2 points short, so their Dexterity drops by 4 while they wear it, and everything that depends on Dexterity drops with it. A character with a Strength of 15 has 3 points to spare. They keep up to 3 points of their Nimbleness bonus, for an AC of up to 15. It takes a Dexterity of 16 to use all of it.
 
 ## Hardening
 

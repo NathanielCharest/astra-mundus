@@ -216,7 +216,7 @@ Whenever the caster casts a spell, they may use a reaction to cast a Thermal spe
 
 Two spells that close together do not always come apart cleanly, and the second can **backfire**. When the caster casts a spell with this reaction, they make a Focus saving throw. On a failure, they take half the damage they rolled for that spell.
 
-**Backfire DC = 10 + the spell's ordinary mana cost**
+**Backfire DC = 8 + the spell's ordinary mana cost**
 
 Heat and cold also begin to answer each other. When the caster deals damage of one kind to a single target within 10 feet, they may use a reaction to deal half as much again of the other. The caster takes the extra damage too.
 

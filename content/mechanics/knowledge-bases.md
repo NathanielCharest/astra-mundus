@@ -54,7 +54,7 @@ Each level adds +1, or 5%, to the rolls the Knowledge Base applies to. It also s
 
 ## Choosing Them
 
-At [character creation](/mechanics/character-creation/), you have points to spend on Knowledge Bases equal to your Memory [reserve](/mechanics/attributes-and-skills/). If the reserve is zero or lower, Memory gives you none. Your background adds one level on top.
+At [character creation](/mechanics/character-creation/), you have points to spend on Knowledge Bases equal to your Memory [reserve](/mechanics/attributes-and-skills/). If the reserve is zero or lower, Memory gives you none. Your background can also give you a level or two to start from.
 
 Each level costs its own number: one point for level 1, two more for level 2, three more for level 3. Level 3 is as high as a new character can go.
 
