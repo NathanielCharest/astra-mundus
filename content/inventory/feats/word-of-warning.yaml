@@ -1,0 +1,11 @@
+name: Word of Warning
+section: Divination
+requires: Divination level 3
+uses:
+  - Protection
+  - Teamwork
+when: Reaction
+suits:
+  - Bards
+rules: When an ally within 60 feet is attacked, the caster can use a reaction to make the spotting check for them. If the ally wants to dodge, the caster adds the ally's Reaction modifier to the roll. On a success, the attack is spotted; the ally can use their own reaction to parry or dodge it.
+flavor: '"Left."'

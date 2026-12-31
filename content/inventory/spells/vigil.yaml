@@ -1,0 +1,11 @@
+name: Vigil
+domain: Primal
+rank: 3
+uses:
+  - Healing
+elements:
+  - Channeling
+range: 30 feet
+rules: One creature of the caster's choice in range regains 2d4 HP. This happens again at the start of each of the caster's turns while they channel the spell. The later healing takes no action. The vigil lasts for up to five of the caster's turns.
+upcast: +1d4 each turn for each rank.
+flavor: Sleep now. I will keep the lamp lit, and I will be here when you wake.

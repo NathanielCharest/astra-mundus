@@ -1,0 +1,13 @@
+name: Unravel the Mind
+domain: Divination
+rank: 3
+uses:
+  - Damage
+  - Control
+elements:
+  - Channeling
+target: One creature
+save: Focus save, half
+rules: The target takes 2d6 psychic damage and cannot use reactions until the caster's next turn. On a successful save, it takes half the damage and keeps its reactions. This happens again at the start of each of the caster's turns while they channel the spell, with a new save each time. It takes no action after the first turn. The spell lasts for up to ten of the caster's turns.
+upcast: +1d6 each turn for each rank.
+flavor: There is a thread hanging out of your thoughts. Something is pulling the other end.

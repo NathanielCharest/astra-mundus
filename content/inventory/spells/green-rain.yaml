@@ -1,0 +1,12 @@
+name: Green Rain
+domain: Primal
+rank: 2
+uses:
+  - Healing
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+rules: Each creature of the caster's choice within 10 feet of a point they can see regains 2d4 HP.
+upcast: +1d4 for each rank.
+flavor: Come in under the rain, all of you. Nobody is turned away.

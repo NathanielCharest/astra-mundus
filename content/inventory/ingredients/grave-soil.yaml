@@ -1,0 +1,11 @@
+name: Grave Soil
+rarity: Ubiquitous
+knowledge: Arcane
+use: Combination
+core: Poison
+biomes:
+  - Forest
+  - Jungle
+  - Ruins
+  - Wetland
+flavor: Ask the dead first.

@@ -1,0 +1,10 @@
+name: Read the Blow
+domain: Divination
+rank: 0
+uses:
+  - Protection
+elements:
+  - Sigil
+target: One creature the caster can see
+rules: The caster's next [spotting](/mechanics/taking-a-turn/) check against that creature, before the start of their next turn, has advantage.
+flavor: You have already swung. I watched it happen yesterday.

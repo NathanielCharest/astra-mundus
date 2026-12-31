@@ -1,0 +1,12 @@
+name: Spike of Will
+domain: Force
+rank: 1
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+againstAC: true
+rules: The target takes 2d6 Piercing damage.
+upcast: +1d6 for each rank.
+flavor: '"A sentence should be short, and it should arrive." Judge Moran'

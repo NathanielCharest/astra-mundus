@@ -1,0 +1,10 @@
+name: Rimefoot
+domain: Primal
+rank: 0
+uses:
+  - Control
+elements:
+  - Incantation
+save: Conditioning save
+rules: The target's move speed is halved until the end of its next turn.
+flavor: Run, little rabbit. The frost loves a chase it has already won.

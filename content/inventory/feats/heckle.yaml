@@ -1,0 +1,11 @@
+name: Heckle
+section: Psychological
+requires: Psychological level 1
+uses:
+  - Protection
+  - Teamwork
+when: Reaction
+suits:
+  - Bards
+rules: When a creature within 60 feet makes an attack roll, the character can use a reaction to subtract 1d4 from it. The creature must be able to hear and understand them. The character must decide before anyone knows whether the attack hit.
+flavor: '"Is that how you hold it?"'

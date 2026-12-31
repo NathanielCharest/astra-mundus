@@ -1,0 +1,11 @@
+name: Longbow
+group: Ranged
+twoHanded: true
+damage: 2d6
+type: Piercing
+range: 150
+criticalOn: "20"
+styles:
+  - Poise
+  - Studious
+rarity: Common

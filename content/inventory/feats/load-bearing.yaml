@@ -1,0 +1,8 @@
+name: Load-Bearing
+section: Industrial
+requires: Industrial level 1
+uses:
+  - Damage
+when: One action
+rules: The character spends an action to study one object or suit of armor that they can see within 30 feet. Until the end of their next turn, their next weapon attack that hits it, or its wearer, ignores [hardening](/mechanics/armor/) equal to their Industrial level. If the target is an object, that hit also deals extra damage equal to their Industrial level.
+flavor: Third rivet from the left. It is rusted through.

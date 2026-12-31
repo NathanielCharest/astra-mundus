@@ -1,0 +1,10 @@
+name: Burn the Furniture
+section: Thermal
+requires: Thermal level 3
+uses:
+  - Utility
+when: Once per turn
+suits:
+  - Black Mages
+rules: Once per turn, the caster can pay for all or part of a Thermal spell with their own HP, at 3 HP for each point of mana. They cannot use temporary HP. Mana paid in HP does not count toward recovering mana.
+flavor: The firewood is gone. Use the chair.

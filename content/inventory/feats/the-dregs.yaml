@@ -1,0 +1,10 @@
+name: The Dregs
+section: Transformation
+requires: Transformation level 1
+uses:
+  - Utility
+when: Long Rest
+suits:
+  - Concoctors
+rules: Once per Long Rest, when the caster brews a potion, they get one extra dose. It is one strength lower than the others. If the others are Ubiquitous, so is the extra dose.
+flavor: Residue is cloudy, bitter and effective.

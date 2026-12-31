@@ -1,0 +1,11 @@
+name: Everyone Knows This One
+section: Cultural
+requires: Cultural level 1
+uses:
+  - Accuracy
+  - Teamwork
+when: One action
+suits:
+  - Bards
+rules: The character spends an action on a song, a story or an old joke. Until the start of their next turn, every ally within 30 feet who can hear it has +1 on attack rolls and saving throws. This does not stack with itself.
+flavor: The whole tavern joins in on the second line.

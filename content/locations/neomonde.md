@@ -3,7 +3,6 @@ title: Neomonde
 subtitle: The Necrohall of Neomonde, The Fallen Pride
 map:
   full: /maps/neomonde-full.jpg
-  thumb: /maps/neomonde-thumb.jpg
 containedBy:
   - rayaume-dore
 contains:

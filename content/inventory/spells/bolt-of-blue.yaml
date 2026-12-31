@@ -1,0 +1,14 @@
+name: Bolt of Blue
+domain: Thermal
+rank: 3
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+target: A line 60 feet long and 5 feet wide, starting at the caster
+save: Reaction save, half
+rules: Every creature in the line takes 5d6 lightning damage.
+upcast: +1d6 for each rank.
+flavor: My heart slams once. I measure the line, clear my friends from it, and let go.

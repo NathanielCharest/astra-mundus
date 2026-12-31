@@ -1,0 +1,10 @@
+name: Verdigris
+rarity: Common
+knowledge: Industrial
+use: Augmentation
+core: Poison
+biomes:
+  - City
+  - Coast
+  - Ruins
+flavor: Green crust from old copper pots.

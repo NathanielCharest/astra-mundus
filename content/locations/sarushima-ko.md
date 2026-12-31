@@ -3,7 +3,6 @@ title: Sarushima-Ko
 subtitle: The Southern Reach, Lesser Sarushima
 map:
   full: /maps/sarushima-ko-full.jpg
-  thumb: /maps/sarushima-ko-thumb.jpg
 contains:
   - rayaume-dore
   - tortagrand

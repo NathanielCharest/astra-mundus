@@ -3,7 +3,6 @@ title: Unkai-Mikuni
 subtitle: The First Kingdom, The Cloud-Forged Realm, Homeland of the Emperor
 map:
   full: /maps/unkai-mikuni-full.jpg
-  thumb: /maps/unkai-mikuni-thumb.jpg
 containedBy:
   - sarushima-dai
 contains:

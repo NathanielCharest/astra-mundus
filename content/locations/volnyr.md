@@ -3,7 +3,6 @@ title: Volnyr
 subtitle: The Third Kingdom of Mankind, the Shieldlands, Dwarvenholm
 map:
   full: /maps/volnyr-full.jpg
-  thumb: /maps/volnyr-thumb.jpg
 contains:
   - Zhelezgrad
   - Cauric's Folly

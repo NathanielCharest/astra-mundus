@@ -1,0 +1,14 @@
+name: Kneel
+domain: Force
+rank: 3
+uses:
+  - Damage
+  - Control
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+save: Brace save, half
+rules: The target takes 6d6 Impact damage and cannot move until the end of its next turn. On a successful save, it takes half the damage and can still move.
+upcast: +2d6 for each rank.
+flavor: '"Before His Holiness every knee bends. I am here for the ones that are late." Justice Brandt'

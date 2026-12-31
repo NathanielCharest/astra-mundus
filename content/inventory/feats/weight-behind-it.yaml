@@ -1,0 +1,10 @@
+name: Weight Behind It
+section: Defense
+requires: Defense level 1
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Tanks
+rules: If the fighter has not moved this turn, the first melee attack they hit with deals an extra 1d6 damage.
+flavor: The whole body turns with it.

@@ -1,0 +1,11 @@
+name: Weak Points
+section: Studious
+requires: Studious level 2
+worksIn: Studious or Grace
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Tacticians
+rules: Once per turn, when an attack made in Studious or Grace hits, add the fighter's Abstraction modifier to the damage.
+flavor: A strap, a seam, the gap under the arm.

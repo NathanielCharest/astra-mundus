@@ -1,0 +1,14 @@
+name: The Tell
+section: Psychological
+requires: Psychological level 1
+uses:
+  - Accuracy
+when: One action
+suits:
+  - Tacticians
+  - Bards
+rules: |-
+  The character spends an action to watch a creature they can see. It makes a Focus saving throw. On a failure, the character's next roll against it has advantage.
+
+  **Save DC = 10 + Perception modifier**
+flavor: He touches the ring when he lies.

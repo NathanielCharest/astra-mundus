@@ -1,0 +1,9 @@
+name: Sunken Gold
+rarity: Very Rare
+knowledge: Industrial
+use: Solvation
+core: Constitution
+biomes:
+  - Coast
+  - Ruins
+flavor: A century underwater, and no tarnish.

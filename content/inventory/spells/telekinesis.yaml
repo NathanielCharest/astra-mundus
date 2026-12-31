@@ -1,0 +1,22 @@
+name: Telekinesis
+domain: Force
+rank: 1
+uses:
+  - Control
+elements:
+  - Channeling
+save: Brace save
+rules: |-
+  The caster chooses one creature, or one loose object no bigger than a person. They can channel the spell for up to ten of their turns. While they do, they can spend an action to move the target 10 feet for each rank of the spell, in any direction within range.
+
+  An unwilling creature makes a Brace save each time. On a success, it escapes and does not move.
+
+  Lifting is harder than dragging. If a move would raise an unwilling creature more than 10 feet, it also makes an Exertion save when it reaches 10 feet. On a success, it escapes and falls from there.
+
+  Whenever a creature escapes, the caster makes a Focus or Insouciance save against DC 15 to keep channeling. If they fail, the spell ends. If they succeed, they can spend another action to try again.
+
+  The caster releases a creature at the end of each move. It [falls](/mechanics/health/) if there is nothing under it. An object can stay in the air.
+
+  If the target moves more than 20 feet in one turn and then strikes a solid object or another creature, it takes 1d6 Impact damage for each rank of the spell. A creature it strikes takes the same damage, unless it succeeds on a Reaction save.
+upcast: 10 feet farther for each action, and +1d6 damage, for each rank.
+flavor: '"All things beneath Heaven are His to move. We move them in His name." Oath of the Judicial Academy'

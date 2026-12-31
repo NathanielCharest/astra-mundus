@@ -1,0 +1,11 @@
+name: Shortbow
+group: Ranged
+twoHanded: true
+damage: 2d4
+type: Piercing
+range: 90
+criticalOn: "20"
+styles:
+  - Grace
+  - Poise
+rarity: Common

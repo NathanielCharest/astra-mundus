@@ -1,0 +1,18 @@
+name: Animal Focus
+section: Aggression
+requires: Aggression level 1 and Primal level 1
+uses:
+  - Accuracy
+  - Protection
+when: One action
+suits:
+  - Berserkers
+rules: |-
+  The berserker spends an action to take on the focus of an animal for ten of their turns. This costs no mana. They can hold only one at a time; choosing another replaces it.
+
+  | Animal | What it gives |
+  | --- | --- |
+  | Wolf | +2 to melee attack rolls against an enemy who has one of the berserker's allies within 5 feet of it |
+  | Bear | Each weapon hit on the berserker deals 1 less damage, or 2 less from Primal level 3 |
+  | Cat | +10 feet of move speed, and +2 to Nimbleness rolls |
+flavor: The noise stops. There is only the prey.

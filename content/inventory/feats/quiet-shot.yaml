@@ -1,0 +1,11 @@
+name: Quiet Shot
+section: Poise
+requires: Poise level 1
+uses:
+  - Utility
+when: Always on
+suits:
+  - Rogues
+  - Snipers
+rules: When the rogue makes a ranged attack from stealth and misses, the attack does not end the stealth.
+flavor: An arrow in the doorframe. No sign of the archer.

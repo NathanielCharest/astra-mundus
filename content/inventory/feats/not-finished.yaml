@@ -1,0 +1,10 @@
+name: Not Finished
+section: Aggression
+requires: Aggression level 1
+uses:
+  - Protection
+when: Always on
+suits:
+  - Berserkers
+rules: When the fighter drops to 0 HP or lower, they stay conscious until the end of their next turn. They are still [bleeding out](/mechanics/health/), and still make their death checks.
+flavor: They should be down.

@@ -1,0 +1,11 @@
+name: One for the Pot
+section: Transformation
+requires: Transformation level 1
+uses:
+  - Utility
+  - Teamwork
+when: Once per turn
+suits:
+  - Concoctors
+rules: Once per turn, when the caster casts a Transformation spell, they can also use one [potion](/mechanics/potions/) without spending an action. They can drink it or give it to a creature within reach.
+flavor: "Left hand: spell. Right hand: bottle. Do not reverse."

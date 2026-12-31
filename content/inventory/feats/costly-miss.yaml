@@ -1,0 +1,8 @@
+name: Costly Miss
+section: Poise
+requires: Poise level 1
+uses:
+  - Damage
+when: Once per round
+rules: Once per round, when a melee attack misses the fighter, the attacker takes 1d4 damage of the same type as the fighter's melee weapon. The attacker must be within its reach.
+flavor: They overreached. Take the elbow.

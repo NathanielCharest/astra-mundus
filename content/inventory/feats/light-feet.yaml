@@ -1,0 +1,8 @@
+name: Light Feet
+section: Grace
+requires: Grace level 1
+uses:
+  - Movement
+when: After a full attack combo
+rules: After a full attack combo, the fighter can move up to half their base move speed without spending an action.
+flavor: Strike, then step.

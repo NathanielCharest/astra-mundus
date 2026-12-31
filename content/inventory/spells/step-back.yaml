@@ -1,0 +1,11 @@
+name: Step Back
+domain: Force
+rank: 0
+uses:
+  - Control
+elements:
+  - Sigil
+range: 30 feet
+save: Brace save
+rules: The target is pushed 10 feet away from the caster. The distance becomes 15 feet at Force level 3 and 20 feet at level 5.
+flavor: '"The accused will keep their distance from the bench." Standing order of the Imperial courts'

@@ -1,0 +1,17 @@
+name: You Know Me
+domain: Divination
+rank: 2
+uses:
+  - Control
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+range: 30 feet
+save: Focus save
+rules: |-
+  For an hour, the target believes the caster is someone it knows and likes. It will not attack them, and the caster has advantage on rolls to persuade it. The spell ends early if the caster or their allies harm it. Afterward, the target remembers everything.
+
+  A creature that is already fighting the caster has advantage on the save.
+upcast: one more target for each rank.
+flavor: You have always known me. I am in all of the pictures.

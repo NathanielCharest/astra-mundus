@@ -1,0 +1,10 @@
+name: Due Notice
+section: Force
+requires: Force level 1
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Black Mages
+rules: Once per turn, before casting a spell at a creature that can hear and understand them, the caster can state the charge against it. If the spell damages that creature, it takes an extra 1d4 Impact damage.
+flavor: The accused has a right to hear it.

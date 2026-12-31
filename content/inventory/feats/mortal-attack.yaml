@@ -1,0 +1,15 @@
+name: Mortal Attack
+section: Anatomical
+requires: Anatomical level 1
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Rogues
+rules: |-
+  Once per turn, when the character attacks a humanoid enemy with advantage, using a slashing or piercing weapon, a hit deals extra damage.
+
+  **Extra damage = 1d6 for each level of Anatomical**
+
+  As with other Feats, a critical hit does not double these dice.
+flavor: Under the arm, between the third and fourth ribs.

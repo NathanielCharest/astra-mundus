@@ -1,0 +1,8 @@
+name: Long Arm
+section: Force
+requires: Force level 3
+uses:
+  - Utility
+when: Always on
+rules: The caster's melee weapon attacks reach 10 feet farther than the weapon does. That includes the free attack from a parry.
+flavor: The cut lands ten feet past the blade.

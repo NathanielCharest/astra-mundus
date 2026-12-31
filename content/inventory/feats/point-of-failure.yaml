@@ -1,0 +1,8 @@
+name: Point of Failure
+section: Studious
+requires: Studious level 1
+uses:
+  - Damage
+when: Once per turn
+rules: Once per turn, after rolling damage for an attack, the fighter can change one of the weapon's damage dice to its highest number.
+flavor: Hit the crack.

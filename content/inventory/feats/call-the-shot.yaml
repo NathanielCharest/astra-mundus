@@ -1,0 +1,10 @@
+name: Call the Shot
+section: Studious
+requires: Studious level 1
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Tinkerers
+rules: Once per turn, before making a ranged attack, the fighter can announce what they will hit. If the attack hits, it deals an extra 1d6 damage. If it misses, the fighter has -2 on attack rolls until the end of their next turn.
+flavor: Third button from the top. No, the top.

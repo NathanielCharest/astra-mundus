@@ -1,0 +1,8 @@
+name: Feint
+section: Grace
+requires: Grace level 1
+uses:
+  - Accuracy
+when: Once per combo
+rules: The fighter can give up one attack of a full attack combo. The rest of the combo has advantage against a single target of their choice.
+flavor: Watch the left hand. No, the other left.

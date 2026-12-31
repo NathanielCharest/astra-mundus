@@ -1,0 +1,9 @@
+name: Seen This One
+section: Arcane
+requires: Arcane level 1
+uses:
+  - Protection
+  - Teamwork
+when: Reaction, once per scene
+rules: Once per scene, when the character sees or hears a spell being cast, they can use a reaction to give one creature advantage on its saving throw against it. They can choose themselves or an ally within 30 feet who can hear them. The spell's rank cannot be higher than the character's Arcane level.
+flavor: '"Duck!"'

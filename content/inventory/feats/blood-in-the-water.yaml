@@ -1,0 +1,10 @@
+name: Blood in the Water
+section: Aggression
+requires: Aggression level 1
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Berserkers
+rules: Once per turn, when an attack hits a creature at half its full HP or less, it deals an extra 1d6 damage.
+flavor: They are slowing down. Finish it.

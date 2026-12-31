@@ -3,7 +3,6 @@ title: Serraquema
 subtitle: The Fifth Kingdom of Mankind, The Burnt Range, Citadel of Stone and Steppe
 map:
   full: /maps/serraquema-full.jpg
-  thumb: /maps/serraquema-thumb.jpg
 containedBy:
   - sarushima-ko
 contains:

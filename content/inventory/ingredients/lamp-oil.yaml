@@ -1,0 +1,9 @@
+name: Lamp Oil
+rarity: Ubiquitous
+knowledge: Industrial
+use: Solvation
+core: Volatile
+biomes:
+  - City
+  - Desert
+flavor: Keep it away from the stove.

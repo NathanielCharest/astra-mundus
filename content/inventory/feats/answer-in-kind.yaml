@@ -1,0 +1,10 @@
+name: Answer in Kind
+section: Defense
+requires: Defense level 1
+uses:
+  - Damage
+when: After taking damage
+suits:
+  - Tanks
+rules: When a creature damages the fighter, the fighter's first attack to hit it on their next turn deals an extra 1d8 damage.
+flavor: Fair is fair.

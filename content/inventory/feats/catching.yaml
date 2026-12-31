@@ -1,0 +1,10 @@
+name: Catching
+section: Primal
+requires: Primal level 2
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Black Mages
+rules: Once per turn, when necrotic damage from one of the caster's spells drops a creature to 0 HP, another creature of their choice within 10 feet of it takes 2d4 necrotic damage. This damage cannot trigger Catching again.
+flavor: Rot spreads.

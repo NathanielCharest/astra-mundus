@@ -1,0 +1,10 @@
+name: Surface Treatment
+section: Transformation
+requires: Transformation level 3
+uses:
+  - Protection
+when: Long Rest
+suits:
+  - Concoctors
+rules: As a Crafting activity during a [Long Rest](/mechanics/long-rest/), the caster can treat one suit of [armor](/mechanics/armor/). Until the next Long Rest, its hardening against one damage type of their choice is 1 higher, or 2 higher from Transformation level 5. A suit can hold only one treatment at a time.
+flavor: Apply in thin coats. Do not inhale.

@@ -1,0 +1,10 @@
+name: Evil Eye
+section: Primal
+requires: Primal level 1
+uses:
+  - Control
+when: One action
+suits:
+  - Black Mages
+rules: As an action, the caster marks one creature they can see within 60 feet. For ten of the caster's turns, that creature has -2 on saving throws against the caster's Primal spells. Only one creature can be marked at a time.
+flavor: People have crossed rivers to escape that look.

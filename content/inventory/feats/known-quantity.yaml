@@ -1,0 +1,11 @@
+name: Known Quantity
+section: Divination
+requires: Divination level 3
+uses:
+  - Accuracy
+  - Teamwork
+when: Always on
+suits:
+  - Bards
+rules: When a creature fails a saving throw against one of the caster's Divination spells, the next attack roll anyone makes against it before the start of the caster's next turn has advantage.
+flavor: It has already decided to turn left. The diviner watched it decide.

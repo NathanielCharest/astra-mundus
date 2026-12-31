@@ -1,0 +1,9 @@
+name: Halberd
+group: Two-Handed
+damage: 2d6
+type: Slashing
+criticalOn: "20"
+styles:
+  - Poise
+  - Defense
+rarity: Common

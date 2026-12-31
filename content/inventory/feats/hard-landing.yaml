@@ -1,0 +1,8 @@
+name: Hard Landing
+section: Force
+requires: Force level 3
+uses:
+  - Damage
+when: Always on
+rules: When the caster pushes or launches a creature and something solid stops it early, the creature takes 1d6 Impact damage for every full 10 feet it had left to go, up to 3d6. If it hits another creature, that creature takes the same damage. This does not add to the damage Telekinesis already deals.
+flavor: The wall does the rest.

@@ -1,0 +1,18 @@
+name: One After Another
+section: More Than One Style
+worksIn: Aggression or Grace
+uses:
+  - Damage
+when: During a combo
+suits:
+  - Berserkers
+rules: |-
+  During an attack combo in Aggression or Grace, each attack that hits deals +1 damage for every attack in the same combo that has already hit.
+
+  | Hits so far in the combo | Bonus to the next hit |
+  | --- | --- |
+  | 0 | None |
+  | 1 | +1 |
+  | 2 | +2 |
+  | 3 | +3 |
+flavor: Again. Again. Again.

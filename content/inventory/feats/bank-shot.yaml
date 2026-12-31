@@ -1,0 +1,10 @@
+name: Bank Shot
+section: Studious
+requires: Studious level 1
+uses:
+  - Utility
+when: Once per turn
+suits:
+  - Tinkerers
+rules: Once per turn, the fighter can bounce a ranged attack off something solid within 10 feet of the target. It can reach a target around a corner, if the fighter knows where the target is. It cannot be spotted.
+flavor: Off the bell, off the wall, into the hat.

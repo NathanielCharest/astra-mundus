@@ -1,0 +1,9 @@
+name: Temple Dust
+rarity: Ubiquitous
+knowledge: Arcane
+use: Augmentation
+core: Willpower
+biomes:
+  - City
+  - Ruins
+flavor: Centuries of prayer settle into the cracks.

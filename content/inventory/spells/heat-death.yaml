@@ -1,0 +1,13 @@
+name: Heat Death
+domain: Thermal
+rank: 3
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+save: Conditioning save, half
+rules: The target takes 3d6 heat damage and 3d6 cold damage.
+upcast: +1d6 heat and +1d6 cold for each rank.
+flavor: One hand burning, one hand numb. Hold both steady until there is nothing left to feel.

@@ -1,0 +1,10 @@
+name: Stormspark
+domain: Primal
+rank: 0
+uses:
+  - Damage
+elements:
+  - Sigil
+againstAC: true
+rules: The target takes 1d4 lightning damage.
+flavor: The sky spirit likes you. It wants to hear the noise you make.

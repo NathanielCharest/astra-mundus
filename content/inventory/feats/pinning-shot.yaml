@@ -1,0 +1,11 @@
+name: Pinning Shot
+section: Poise
+requires: Poise level 2
+uses:
+  - Control
+when: Once per turn
+suits:
+  - Rogues
+  - Snipers
+rules: Once per turn, when the rogue makes a ranged attack with advantage and hits, the target's move speed is halved until the end of its next turn.
+flavor: Through the boot and into the floor.

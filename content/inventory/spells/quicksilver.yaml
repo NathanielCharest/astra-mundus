@@ -1,0 +1,14 @@
+name: Quicksilver
+domain: Transformation
+rank: 2
+uses:
+  - Boost
+elements:
+  - Incantation
+  - Material
+allElements: true
+material: a bead of mercury
+range: Touch
+rules: For ten of the caster's turns, the target's move speed is doubled.
+upcast: one more target for each rank.
+flavor: "Dose: one bead, applied to the skin. Not by mouth. This has come up."

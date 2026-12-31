@@ -1,0 +1,9 @@
+name: Lightning Glass
+rarity: Very Rare
+knowledge: Arcane
+use: Augmentation
+core: Swiftness
+biomes:
+  - Coast
+  - Desert
+flavor: Dig where the lightning struck the sand.

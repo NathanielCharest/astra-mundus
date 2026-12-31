@@ -1,0 +1,10 @@
+name: Two Against One
+section: Grace
+requires: Grace level 1
+uses:
+  - Accuracy
+when: Once per turn
+suits:
+  - Rogues
+rules: Once per turn, the rogue has advantage on a melee attack against an enemy who has one of the rogue's allies within 5 feet of it.
+flavor: It was never going to be a fair fight.

@@ -1,0 +1,15 @@
+name: Total Dissolution
+domain: Transformation
+rank: 3
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+  - Material
+allElements: true
+material: a sealed vial of acid
+save: Conditioning save, half
+rules: The target takes 8d4 necrotic damage. If this kills it, only a fine gray sediment is left.
+upcast: +2d4 for each rank.
+flavor: Step one, tissue. Step two, bone. Step three, label the residue and date it.

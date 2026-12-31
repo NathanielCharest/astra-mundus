@@ -10,12 +10,7 @@ related:
 
 Every suit of armor has a Base AC, a strength rating, a hardening value and a [rarity](/mechanics/weapons/#rarity).
 
-| Armor | Base AC | Strength rating | Hardening | Rarity |
-| --- | --- | --- | --- | --- |
-| None | 8 | None | 0 | None |
-| Light | 10 | 8 | 0 | Common |
-| Medium | 12 | 12 | 0 | Common |
-| Heavy | 15 | 16 | 0 | Uncommon |
+{{ armor }}
 
 ## Base AC
 

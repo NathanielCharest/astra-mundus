@@ -1,0 +1,9 @@
+name: Blind Eel Oil
+rarity: Rare
+knowledge: Natural
+use: Solvation
+core: Quiet
+biomes:
+  - Coast
+  - Wetland
+flavor: It lives in water too deep for sound.

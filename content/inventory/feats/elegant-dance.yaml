@@ -1,0 +1,8 @@
+name: Elegant Dance
+section: More Than One Style
+worksIn: any Style
+uses:
+  - Utility
+when: Reaction
+rules: The fighter can use a reaction to change the Style they are using. The weapon still has to support the new one.
+flavor: The feet change before the blade does.

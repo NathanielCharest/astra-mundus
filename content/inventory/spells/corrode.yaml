@@ -1,0 +1,13 @@
+name: Corrode
+domain: Transformation
+rank: 1
+uses:
+  - Damage
+elements:
+  - Sigil
+  - Material
+material: a pinch of lye
+save: Conditioning save
+rules: The target takes 3d4 necrotic damage.
+upcast: +1d4 for each rank.
+flavor: "Tissue loss begins at the point of contact. Observed rate: ten years of rust in one second."

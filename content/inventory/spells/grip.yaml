@@ -1,0 +1,12 @@
+name: Grip
+domain: Force
+rank: 3
+uses:
+  - Control
+elements:
+  - Channeling
+range: 30 feet
+save: Brace save
+rules: While the spell is channeled, the target cannot move by itself and has one action on its turn instead of two. At the start of each of the caster's turns, they can push it up to 10 feet in any direction without spending an action. The target makes a new save at the end of each of its own turns; a success ends the spell. The spell lasts for up to ten of the caster's turns.
+upcast: the caster can push it 5 feet farther for each rank.
+flavor: '"You are in custody. You have been since I entered the room." Judge Moran'

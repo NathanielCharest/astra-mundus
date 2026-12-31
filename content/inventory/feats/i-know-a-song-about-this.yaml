@@ -1,0 +1,11 @@
+name: I Know a Song About This
+section: Cultural
+requires: Cultural level 1
+uses:
+  - Accuracy
+  - Teamwork
+when: One action, once per scene
+suits:
+  - Bards
+rules: The character looks at one creature and makes a Long Recall check at DC 14. They add the Knowledge Base that covers it. On a success, the DM tells them one true fact about the creature that would help in a fight. The next attack against it from an ally who can hear them has advantage.
+flavor: It dies in the ninth verse.

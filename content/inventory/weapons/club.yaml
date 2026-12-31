@@ -1,0 +1,9 @@
+name: Club
+group: One-Handed
+damage: 1d4
+type: Impact
+criticalOn: "20"
+styles:
+  - Aggression
+  - Defense
+rarity: Ubiquitous

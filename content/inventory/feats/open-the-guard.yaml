@@ -1,0 +1,11 @@
+name: Open the Guard
+section: Studious
+requires: Studious level 1
+uses:
+  - Accuracy
+  - Teamwork
+when: Once per turn
+suits:
+  - Tacticians
+rules: Once per turn, when a melee attack hits, the fighter can choose to deal no damage. The next attack an ally makes against the target before the start of the fighter's next turn has advantage. Another exploit cannot use the same hit.
+flavor: The shield goes wide. "Now!"

@@ -1,0 +1,10 @@
+name: Quiet Work
+section: Grace
+requires: Grace level 2
+uses:
+  - Accuracy
+when: During a combo from stealth
+suits:
+  - Rogues
+rules: When the rogue starts a full attack combo from stealth, the first two attacks have advantage.
+flavor: Two cuts before anyone shouts.

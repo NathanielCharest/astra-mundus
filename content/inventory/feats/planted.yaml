@@ -1,0 +1,10 @@
+name: Planted
+section: Defense
+requires: Defense level 1
+uses:
+  - Protection
+when: Always on
+suits:
+  - Tanks
+rules: If the fighter does not move during their turn, they have +2 AC and advantage on Brace saving throws until the start of their next turn.
+flavor: Feet set. Knees bent.

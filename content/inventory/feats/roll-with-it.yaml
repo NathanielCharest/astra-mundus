@@ -1,0 +1,8 @@
+name: Roll With It
+section: Kinesthetic
+requires: Kinesthetic level 1
+uses:
+  - Protection
+when: Once per round
+rules: Once per round, when the character takes Impact damage, they reduce it by 1d6. This includes damage from a fall, a shove or a hit.
+flavor: Tuck the chin. Land on the shoulder.

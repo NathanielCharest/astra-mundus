@@ -9,10 +9,10 @@ const groups = gearGroups.map((name) => ({
   name,
   id: name.toLowerCase().replaceAll(' ', '-'),
   gear: gear.filter((item) => item.group === name),
-}));
+})).filter(({ gear }) => gear.length);
 const types = [...new Set(gear.map(({ type }) => type))].filter(Boolean).sort();
 const filters = [
-  { label: 'Kind', name: 'kind', any: 'Anything', options: gearGroups },
+  { label: 'Kind', name: 'kind', any: 'Anything', options: groups.map(({ name }) => name) },
   { label: 'Style', name: 'style', any: 'Any Style', options: styles },
   { label: 'Damage type', name: 'type', any: 'Any type', options: types },
   { label: 'Rarity', name: 'rarity', any: 'Any rarity', options: gearRarities.filter((name) => gear.some(({ rarity }) => rarity === name)) },
@@ -82,7 +82,7 @@ const filters = [
             >
               <div class:list={['card', item.rarity?.toLowerCase().replace(' ', '-')]}>
                 <h3 id={item.id}>
-                  <a href={item.href}>{item.title}</a>
+                  {item.href ? <a href={item.href}>{item.title}</a> : item.title}
                 </h3>
                 <p class="card-line">{[item.rarity, item.line].filter(Boolean).join(' · ')}</p>
                 <dl>

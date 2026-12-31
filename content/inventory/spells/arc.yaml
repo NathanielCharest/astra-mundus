@@ -1,0 +1,12 @@
+name: Arc
+domain: Thermal
+rank: 1
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+againstAC: true
+rules: The target takes 2d6 lightning damage.
+upcast: +1d6 for each rank.
+flavor: Let the anger build on one side only. Then give it somewhere to go.

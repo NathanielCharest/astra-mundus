@@ -1,0 +1,9 @@
+name: Goat Thistle
+rarity: Common
+knowledge: Natural
+use: Augmentation
+core: Strength
+biomes:
+  - Mountains
+  - Tundra
+flavor: The goats that eat it can break a fence.

@@ -1,6 +1,7 @@
 // Reads the weapons, armor and items out of the rules, for the Armory.
-// The tables in the Weapons, Armor and Elite Weaponry chapters are the only place any of it is written.
+// The tables in the Weapons, Armor and Elite Weaponry chapters are filled in from the inventories.
 import { sorted } from './entries';
+import { inventory } from './inventory';
 import { allFeats, allSpells, plain, sectionsOf, styles } from './rules';
 
 export interface Gear {
@@ -19,8 +20,8 @@ export interface Gear {
   licensed: boolean;
   /** What the Feat or spells on the card do, so that a search can find it by that. */
   effect?: string;
-  /** Where the rules for it are. */
-  href: string;
+  /** Where the rules for it are. Items have no chapter. */
+  href?: string;
   /** For armor: what it takes to work out somebody's AC in it. */
   armor?: { base: number; rating: number };
   /** For weapons: what a character sheet needs to know. */
@@ -35,6 +36,7 @@ export const gearGroups = [
   'Firearms',
   'Enchanted Weapons',
   'Armor',
+  'Items',
   'Spell Materials',
 ];
 
@@ -211,6 +213,24 @@ export async function allGear(): Promise<Gear[]> {
     }
   }
 
+  for (const { name, kind, rarity, license, effect } of inventory('items')) {
+    const escaped = effect.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
+    gear.push({
+      id: slug(name),
+      title: name,
+      group: 'Items',
+      rarity,
+      line: kind,
+      facts: [
+        ['Effect', escaped],
+        ['License', license ? 'Required' : ''],
+      ],
+      styles: [],
+      type: '',
+      licensed: license,
+    });
+  }
+
   const materials = new Map<string, string[]>();
   const does = new Map<string, string>();
   for (const spell of spells) {
@@ -241,6 +261,7 @@ export async function allGear(): Promise<Gear[]> {
     if (group === 'Spell Materials') continue;
     const rank = gearRarities.indexOf(rarity ?? '');
     if (rank < 0) throw new Error(`"${title}" needs a rarity: ${gearRarities.join(', ')}.`);
+    if (group === 'Items') continue;
     // Military issue is Rare or above, and everything else is Uncommon or below.
     if (licensed !== rank >= gearRarities.indexOf('Rare')) {
       throw new Error(`"${title}" is ${rarity}, but military issue is always Rare or above, and nothing else is.`);

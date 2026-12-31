@@ -1,0 +1,11 @@
+name: The Choir Below
+domain: Divination
+rank: 2
+uses:
+  - Boost
+elements:
+  - Channeling
+range: 30 feet
+rules: Up to three creatures of the caster's choice have +2 on the first attack roll they make on each of their turns. The caster can be one of them. The spell lasts while the caster channels it, for up to ten of their turns.
+upcast: one more creature for each rank.
+flavor: They are singing for you. Do not look for where it is coming from.

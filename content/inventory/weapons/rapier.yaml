@@ -1,0 +1,10 @@
+name: Rapier
+group: One-Handed
+damage: 1d6
+type: Piercing
+criticalOn: 19–20
+styles:
+  - Grace
+  - Poise
+  - Studious
+rarity: Uncommon

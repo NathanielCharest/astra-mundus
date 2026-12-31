@@ -1,0 +1,14 @@
+name: Shear
+domain: Force
+rank: 2
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+target: A line 30 feet long and 5 feet wide, starting at the caster
+save: Reaction save, half
+rules: Every creature in the line takes 3d6 Slashing damage.
+upcast: +1d6 for each rank.
+flavor: '"Draw the line once, and draw it cleanly." Judge Galbraith, on sentencing'

@@ -1,0 +1,16 @@
+name: Nothing Wasted
+section: Primal
+requires: Primal level 3
+uses:
+  - Healing
+when: Once per round
+suits:
+  - Healers
+  - Black Mages
+rules: |-
+  Once per round, when one of the caster's Primal spells kills a creature, the caster or an ally within 30 feet of it regains HP.
+
+  **HP regained = Primal level × d4**
+
+  It can never restore more HP than the creature had at full health.
+flavor: The fallen feed the living.

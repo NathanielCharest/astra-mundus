@@ -1,0 +1,9 @@
+name: Spear
+group: One-Handed
+damage: 1d6
+type: Piercing
+criticalOn: "20"
+styles:
+  - Poise
+  - Defense
+rarity: Common

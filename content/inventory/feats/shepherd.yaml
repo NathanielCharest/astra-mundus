@@ -1,0 +1,11 @@
+name: Shepherd
+section: Primal
+requires: Primal level 2
+uses:
+  - Protection
+  - Teamwork
+when: Once per turn
+suits:
+  - Healers
+rules: Once per turn, when one of the caster's spells heals, one creature it heals has +2 AC until the start of the caster's next turn.
+flavor: Stay behind me.

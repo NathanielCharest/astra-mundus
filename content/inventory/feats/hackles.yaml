@@ -1,0 +1,8 @@
+name: Hackles
+section: Primal
+requires: Primal level 3
+uses:
+  - Protection
+when: Once per round
+rules: Once per round, when someone attacks the caster, they can make a [spotting](/mechanics/taking-a-turn/) check without having entered spotting. It must still be that enemy's first attack of the round.
+flavor: The hair on the neck rises first.

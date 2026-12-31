@@ -1,0 +1,10 @@
+name: Through the Gap
+section: Poise
+requires: Poise level 2
+uses:
+  - Accuracy
+when: Once per turn
+suits:
+  - Snipers
+rules: Once per turn, before making a ranged attack, the fighter can aim for a gap in the target's armor. The attack ignores the target's [shield](/mechanics/armor/#shields) and any hardening its armor has.
+flavor: Every helmet has an eye slit.

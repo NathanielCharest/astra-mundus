@@ -1,0 +1,8 @@
+name: Catalyst
+section: Transformation
+requires: Transformation level 3
+uses:
+  - Damage
+when: Always on
+rules: When one of the caster's spells deals heat damage to a creature, their next spell to deal necrotic damage to it deals an extra 2d4. This lasts until the end of the caster's next turn.
+flavor: Heat speeds the reaction.

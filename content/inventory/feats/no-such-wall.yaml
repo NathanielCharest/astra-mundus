@@ -1,0 +1,10 @@
+name: No Such Wall
+section: Aggression
+requires: Aggression level 2
+uses:
+  - Movement
+when: Once per round
+suits:
+  - Berserkers
+rules: Once per round, the berserker can ignore one effect as it pushes them, slows them or holds them in place. If the effect lasts, it ends for them.
+flavor: The wall loses.

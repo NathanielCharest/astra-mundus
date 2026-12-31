@@ -1,0 +1,13 @@
+name: Under the Skin
+section: Psychological
+requires: Psychological level 1
+uses:
+  - Control
+when: One action
+suits:
+  - Tanks
+rules: |-
+  The character spends an action to taunt a creature that can hear them. It makes a Focus saving throw. On a failure, it has disadvantage on attacks against anyone else until the start of the character's next turn.
+
+  **Save DC = 10 + Perception modifier**
+flavor: Somebody mentioned his mother.

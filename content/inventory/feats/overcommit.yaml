@@ -1,0 +1,10 @@
+name: Overcommit
+section: Aggression
+requires: Aggression level 1
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Berserkers
+rules: Before attacking, the fighter can choose to take -2 AC until the start of their next turn. The first melee attack that hits this turn then deals an extra 1d6 damage.
+flavor: Put everything behind it.

@@ -1,0 +1,8 @@
+name: Turn Aside
+section: Poise
+requires: Poise level 1
+uses:
+  - Accuracy
+when: After a dodge
+rules: When the fighter dodges an attack, their next attack against that attacker, before the end of their next turn, has advantage.
+flavor: A missed swing leaves the ribs open.

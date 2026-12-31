@@ -1,0 +1,10 @@
+name: Read the Wound
+section: Primal
+requires: Primal level 1 and Anatomical level 1
+uses:
+  - Healing
+when: Once per turn
+suits:
+  - Healers
+rules: Once per turn, when one of the caster's spells restores HP, one creature it heals regains extra HP equal to the caster's Anatomical level.
+flavor: Clean edges. No bone. Good.

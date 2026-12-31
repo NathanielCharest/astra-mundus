@@ -1,0 +1,14 @@
+name: Slag
+domain: Transformation
+rank: 2
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Material
+allElements: true
+material: a lump of lead
+save: Reaction save, half
+rules: The target takes 3d6 heat damage, and its AC is 2 lower until the start of the caster's next turn. On a successful save, it takes half the damage and its AC does not change.
+upcast: +1d6 for each rank.
+flavor: Steel loses half its strength long before it melts. Melting is not required.

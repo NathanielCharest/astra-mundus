@@ -1,0 +1,10 @@
+name: Applied Theory
+section: Studious
+requires: Studious level 1
+uses:
+  - Accuracy
+when: Once per turn
+suits:
+  - Tacticians
+rules: Once per turn, the fighter can add the level of one of their [Knowledge Bases](/mechanics/knowledge-bases/) to an attack roll. They must explain how it helps, and the DM must agree. Anatomical works on most people; Industrial works on most doors.
+flavor: Chapter four covered this.

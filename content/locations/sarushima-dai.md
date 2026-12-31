@@ -3,7 +3,6 @@ title: Sarushima-Dai
 subtitle: The First Continent, The Cradle of Mankind
 map:
   full: /maps/sarushima-full.jpg
-  thumb: /maps/sarushima-thumb.jpg
 contains:
   - unkai-mikuni
   - zhiyuanjing

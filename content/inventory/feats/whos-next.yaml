@@ -1,0 +1,13 @@
+name: Who's Next?
+section: Aggression
+requires: Aggression level 1
+uses:
+  - Control
+when: Once per turn
+suits:
+  - Berserkers
+rules: |-
+  Once per turn, when the berserker's melee attack drops an enemy to 0 HP, every enemy within 15 feet who saw it makes a Focus saving throw. Those who fail have -2 on attack rolls against the berserker until the end of their next turn.
+
+  **Save DC = 10 + Exertion modifier**
+flavor: Nobody steps forward.

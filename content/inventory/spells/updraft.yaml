@@ -1,0 +1,13 @@
+name: Updraft
+domain: Thermal
+rank: 3
+uses:
+  - Utility
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+range: 30 feet
+rules: One willing creature gains Flight, at its usual move speed, for three of the caster's turns. It lands gently when the spell ends.
+upcast: one more creature for each rank.
+flavor: Joy is the hardest one to control. Keep it under them, and keep it even.

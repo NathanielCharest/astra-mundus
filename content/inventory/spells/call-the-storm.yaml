@@ -1,0 +1,11 @@
+name: Call the Storm
+domain: Primal
+rank: 3
+uses:
+  - Damage
+elements:
+  - Channeling
+save: Reaction save, half
+rules: A bolt strikes one creature of the caster's choice in range for 2d6 lightning damage. Another bolt falls at the start of each of the caster's turns while they channel the spell. The later bolts take no action. The storm lasts for up to ten of the caster's turns.
+upcast: +1d6 to each bolt for each rank.
+flavor: Heaven knows your name, sinner. Count with me, from the thunder to the scream.

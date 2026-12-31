@@ -1,0 +1,10 @@
+name: Rebuke
+domain: Force
+rank: 0
+uses:
+  - Damage
+elements:
+  - Incantation
+againstAC: true
+rules: The target takes 1d4 Impact damage.
+flavor: '"You will speak when the court addresses you, and not before." Judge Galbraith'

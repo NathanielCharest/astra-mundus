@@ -1,0 +1,8 @@
+name: Loose Thread
+section: Arcane
+requires: Arcane level 1
+uses:
+  - Control
+when: Once per turn
+rules: Once per turn, when the character damages a caster who is [channeling](/mechanics/magic/), the DC to hold the spell rises by the character's Arcane level. The spell's rank cannot be higher than the character's Arcane level.
+flavor: Every spell has one. Pull it.

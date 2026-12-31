@@ -1,0 +1,10 @@
+name: Forager
+section: Natural
+requires: Natural level 1
+uses:
+  - Healing
+when: Long Rest
+suits:
+  - Concoctors
+rules: During a [Long Rest](/mechanics/long-rest/) in the wild, the character gathers enough herbs to give one Treatment roll advantage.
+flavor: Yarrow for the cut. Willow for the fever.

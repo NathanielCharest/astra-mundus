@@ -1,0 +1,851 @@
+# The forms in Pages CMS (https://app.pagescms.org), for editing this wiki in a browser.
+# src/inventory.ts and src/content.config.ts check the same fields when the site is built.
+settings:
+  content:
+    # Keep anything in a file that its form does not show.
+    merge: true
+
+media:
+  - name: characters
+    label: Portraits
+    input: public/characters
+    output: /characters
+  - name: factions
+    label: Emblems
+    input: public/factions
+    output: /factions
+  - name: lore
+    label: Lore pictures
+    input: public/lore
+    output: /lore
+  - name: maps
+    label: Maps
+    input: public/maps
+    output: /maps
+
+content:
+  - name: inventories
+    label: Inventories
+    type: group
+    items:
+      - name: weapons
+        label: Weapons
+        type: collection
+        path: content/inventory/weapons
+        subfolders: false
+        format: yaml
+        filename:
+          template: "{primary}.yaml"
+          field: false
+        view:
+          primary: name
+          fields: [name, group, damage, rarity]
+          sort: [name, group, damage, rarity]
+          search: [name, group, damage, rarity]
+          default:
+            sort: name
+            order: asc
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: group
+            label: Group
+            type: select
+            required: true
+            options:
+              values: ["One-Handed", "Two-Handed", "Ranged", "Exotic"]
+          - name: twoHanded
+            label: Needs two hands
+            type: boolean
+          - name: damage
+            label: Damage
+            type: string
+            description: "Dice, such as 1d6."
+            required: true
+            pattern: "^[0-9]+d[0-9]+$"
+          - name: type
+            label: Damage type
+            type: select
+            required: true
+            options:
+              values: ["Piercing", "Slashing", "Impact"]
+          - name: range
+            label: Range in feet
+            type: number
+            description: "Only for ranged weapons."
+          - name: criticalOn
+            label: Critical on
+            type: string
+            description: "The rolls that land a critical hit, such as 20 or 19–20."
+            required: true
+          - name: styles
+            label: Weapon Styles
+            type: select
+            required: true
+            options:
+              values: ["Grace", "Poise", "Aggression", "Defense", "Studious"]
+              multiple: true
+          - name: rarity
+            label: Rarity
+            type: select
+            required: true
+            options:
+              values: ["Ubiquitous", "Common", "Uncommon"]
+      - name: firearms
+        label: Firearms
+        type: collection
+        path: content/inventory/firearms
+        subfolders: false
+        format: yaml
+        filename:
+          template: "{primary}.yaml"
+          field: false
+        view:
+          primary: name
+          fields: [name, title, what, rarity]
+          sort: [name, title, what, rarity]
+          search: [name, title, what, rarity]
+          default:
+            sort: name
+            order: asc
+        fields:
+          - name: name
+            label: Model
+            type: string
+            description: "Two capital letters, a dash and a number, such as HW-22. The number is a code; see Elite Weaponry."
+            required: true
+            pattern: "^[A-Z]{2}-[0-9]+$"
+          - name: title
+            label: Title
+            type: string
+            description: "Such as His Word 22."
+            required: true
+          - name: what
+            label: What it is
+            type: string
+            description: "Such as machine pistol."
+            required: true
+          - name: extends
+            label: Extends
+            type: reference
+            description: "The bow it is based on. Its range, Styles and number of hands come from the bow."
+            required: true
+            options:
+              collection: "weapons"
+              value: "{fields.name}"
+              label: "{fields.name}"
+              search: "name"
+          - name: kind
+            label: Kind
+            type: select
+            description: "Power has bigger dice. Burst has 1 more attack."
+            required: true
+            options:
+              values: ["Power", "Burst"]
+          - name: rarity
+            label: Rarity
+            type: select
+            required: true
+            options:
+              values: ["Rare", "Very Rare", "Exquisite", "Legendary"]
+      - name: enchanted-weapons
+        label: Enchanted weapons
+        type: collection
+        path: content/inventory/enchanted-weapons
+        subfolders: false
+        format: yaml
+        filename:
+          template: "{primary}.yaml"
+          field: false
+        view:
+          primary: name
+          fields: [name, weapon, feat, spell]
+          sort: [name, weapon, feat, spell]
+          search: [name, weapon, feat, spell]
+          default:
+            sort: name
+            order: asc
+        fields:
+          - name: name
+            label: Model
+            type: string
+            description: "Two capital letters, a dash and a number, such as HW-22. The number is a code; see Elite Weaponry."
+            required: true
+            pattern: "^[A-Z]{2}-[0-9]+$"
+          - name: weapon
+            label: Weapon
+            type: reference
+            required: true
+            options:
+              collection: "weapons"
+              value: "{fields.name}"
+              label: "{fields.name}"
+              search: "name"
+          - name: feat
+            label: Feat
+            type: reference
+            description: "A weapon has a Feat or a spell, never both."
+            options:
+              collection: "feats"
+              value: "{fields.name}"
+              label: "{fields.name}"
+              search: "name"
+          - name: style
+            label: Style of the Feat
+            type: select
+            description: "Only for a weapon with a Feat."
+            options:
+              values: ["Grace", "Poise", "Aggression", "Defense", "Studious"]
+          - name: spell
+            label: Spell
+            type: reference
+            description: "A ranked spell, no higher than rank 3."
+            options:
+              collection: "spells"
+              value: "{fields.name}"
+              label: "{fields.name}"
+              search: "name"
+          - name: rarity
+            label: Rarity
+            type: select
+            required: true
+            options:
+              values: ["Rare", "Very Rare", "Exquisite", "Legendary"]
+      - name: armor
+        label: Armor
+        type: collection
+        path: content/inventory/armor
+        subfolders: false
+        format: yaml
+        filename:
+          template: "{primary}.yaml"
+          field: false
+        view:
+          primary: name
+          fields: [name, baseAC, strengthRating, rarity]
+          sort: [name, baseAC, strengthRating, rarity]
+          search: [name, baseAC, strengthRating, rarity]
+          default:
+            sort: baseAC
+            order: asc
+        fields:
+          - name: name
+            label: Name
+            type: string
+            description: "Without the word armor, such as Light."
+            required: true
+          - name: baseAC
+            label: Base AC
+            type: number
+            required: true
+          - name: strengthRating
+            label: Strength rating
+            type: number
+            required: true
+          - name: hardening
+            label: Hardening
+            type: string
+            description: "0, or a number and the damage types it works on."
+            default: "0"
+          - name: rarity
+            label: Rarity
+            type: select
+            required: true
+            options:
+              values: ["Ubiquitous", "Common", "Uncommon"]
+      - name: items
+        label: Items
+        type: collection
+        path: content/inventory/items
+        subfolders: false
+        format: yaml
+        filename:
+          template: "{primary}.yaml"
+          field: false
+        view:
+          primary: name
+          fields: [name, kind, rarity]
+          sort: [name, kind, rarity]
+          search: [name, kind, rarity]
+          default:
+            sort: name
+            order: asc
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: kind
+            label: Kind
+            type: string
+            description: "Such as Tool, Worn or Light source."
+          - name: rarity
+            label: Rarity
+            type: select
+            required: true
+            options:
+              values: ["Ubiquitous", "Common", "Uncommon", "Rare", "Very Rare", "Exquisite", "Legendary"]
+          - name: license
+            label: Needs a license
+            type: boolean
+          - name: effect
+            label: What it does
+            type: text
+            required: true
+      - name: ingredients
+        label: Ingredients
+        type: collection
+        path: content/inventory/ingredients
+        subfolders: false
+        format: yaml
+        filename:
+          template: "{primary}.yaml"
+          field: false
+        view:
+          primary: name
+          fields: [name, rarity, core, use]
+          sort: [name, rarity, core, use]
+          search: [name, rarity, core, use]
+          default:
+            sort: name
+            order: asc
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: rarity
+            label: Rarity
+            type: select
+            required: true
+            options:
+              values: ["Ubiquitous", "Common", "Rare", "Very Rare", "Exquisite", "Legendary"]
+          - name: knowledge
+            label: Knowledge Base
+            type: select
+            required: true
+            options:
+              values: ["Natural", "Arcane", "Industrial"]
+          - name: use
+            label: Use
+            type: select
+            description: "What it does as a Reagent."
+            required: true
+            options:
+              values: ["Solvation", "Augmentation", "Attenuation", "Combination"]
+          - name: core
+            label: Core
+            type: select
+            description: "What the potion does when this is the main ingredient."
+            required: true
+            options:
+              values: ["Healing", "Mana", "Antidote", "Strength", "Dexterity", "Constitution", "Abstraction", "Memory", "Willpower", "Swiftness", "Stoneskin", "Quiet", "Climbing", "Flight", "Night Sight", "Water Breathing", "Poison", "Volatile", "Loose Tongue", "Sleep"]
+          - name: biomes
+            label: Biomes
+            type: select
+            required: true
+            options:
+              values: ["City", "Coast", "Desert", "Forest", "Jungle", "Mountains", "Ruins", "Tundra", "Wetland"]
+              multiple: true
+          - name: flavor
+            label: Flavor text
+            type: text
+            description: "One short, concrete line. The brackets are added for you."
+      - name: spells
+        label: Spells
+        type: collection
+        path: content/inventory/spells
+        subfolders: false
+        format: yaml
+        filename:
+          template: "{primary}.yaml"
+          field: false
+        view:
+          primary: name
+          fields: [name, domain, rank, uses]
+          sort: [name, domain, rank, uses]
+          search: [name, domain, rank, uses]
+          default:
+            sort: name
+            order: asc
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: domain
+            label: Domain
+            type: select
+            required: true
+            options:
+              values: ["Force", "Primal", "Divination", "Transformation", "Thermal"]
+          - name: rank
+            label: Rank
+            type: number
+            description: "0 for a cantrip."
+            required: true
+            options:
+              min: 0
+              max: 5
+          - name: uses
+            label: Purpose
+            type: select
+            description: "One or two."
+            required: true
+            options:
+              values: ["Damage", "Healing", "Control", "Protection", "Boost", "Utility"]
+              multiple: true
+          - name: elements
+            label: Casting Elements
+            type: select
+            required: true
+            options:
+              values: ["Incantation", "Sigil", "Material", "Channeling"]
+              multiple: true
+          - name: allElements
+            label: Needs every element
+            type: boolean
+            description: "On: the caster needs all of them, and the spell takes both actions. Off: any one will do."
+          - name: material
+            label: Material
+            type: string
+            description: "Only with the Material element, such as a pinch of grave soil."
+          - name: range
+            label: Range
+            type: string
+            description: "Such as 30 feet, Touch or Self. Empty means 60 feet."
+          - name: target
+            label: Target or area
+            type: string
+            description: "Such as One creature the caster can see."
+          - name: againstAC
+            label: Rolled against AC
+            type: boolean
+          - name: save
+            label: Saving throw
+            type: string
+            description: "Such as Brace save, or Reaction save, half."
+          - name: rules
+            label: Rules
+            type: text
+            description: "Name the dice and the damage type together, such as 2d6 Slashing damage."
+            required: true
+          - name: upcast
+            label: Upcast
+            type: text
+            description: "What each rank above its own adds. The card uses these dice to work out how the spell grows with Master Level."
+          - name: flavor
+            label: Flavor text
+            type: text
+            description: "One short, concrete line. The brackets are added for you."
+      - name: feats
+        label: Feats
+        type: collection
+        path: content/inventory/feats
+        subfolders: false
+        format: yaml
+        filename:
+          template: "{primary}.yaml"
+          field: false
+        view:
+          primary: name
+          fields: [name, section, requires, uses]
+          sort: [name, section, requires, uses]
+          search: [name, section, requires, uses]
+          default:
+            sort: name
+            order: asc
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: section
+            label: Goes under
+            type: select
+            description: "The heading it is listed under. This also decides its chapter."
+            required: true
+            options:
+              values: ["Grace", "Poise", "Aggression", "Defense", "Studious", "More Than One Style", "Force", "Primal", "Divination", "Transformation", "Thermal", "Kinesthetic", "Natural", "Cultural", "Arcane", "Anatomical", "Industrial", "Psychological", "General"]
+          - name: requires
+            label: Requires
+            type: string
+            description: "Such as Grace level 1, Aggression level 1 and Primal level 2, or level 2 in Poise or Defense."
+          - name: worksIn
+            label: Works in
+            type: string
+            description: "Only if this differs from what it requires, such as Studious or Grace."
+          - name: uses
+            label: Good for
+            type: select
+            description: "One or two."
+            required: true
+            options:
+              values: ["Damage", "Accuracy", "Protection", "Healing", "Control", "Movement", "Teamwork", "Utility"]
+              multiple: true
+          - name: when
+            label: When
+            type: string
+            description: "Such as Always on, Once per turn or Reaction."
+          - name: suits
+            label: Suits
+            type: select
+            description: "The example builds it fits. Up to two."
+            options:
+              values: ["Rogues", "Tacticians", "Tanks", "Berserkers", "Snipers", "Tinkerers", "Healers", "Black Mages", "Concoctors", "Bards"]
+              multiple: true
+          - name: rules
+            label: Rules
+            type: text
+            description: "Leave a blank line between paragraphs. Use `**bold**` for a formula, such as `**Save DC = 10 + Stability modifier**`."
+            required: true
+          - name: flavor
+            label: Flavor text
+            type: text
+            description: "One short, concrete line. The brackets are added for you."
+  - name: wiki
+    label: Wiki
+    type: group
+    items:
+      - name: characters
+        label: Characters
+        type: collection
+        path: content/characters
+        subfolders: false
+        filename:
+          template: "{primary}.md"
+          field: create
+        view:
+          primary: title
+          fields: [title, subtitle, faction]
+          sort: [title, subtitle, faction]
+          search: [title, subtitle, faction]
+          default:
+            sort: title
+            order: asc
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: subtitle
+            label: Subtitle
+            type: string
+            required: true
+          - name: faction
+            label: Faction
+            type: string
+            required: true
+          - name: portrait
+            label: Portrait
+            type: image
+            required: true
+            options:
+              media: "characters"
+          - name: affiliations
+            label: Affiliations
+            type: string
+            description: "The file name of another entry, such as rayaume-dore, becomes a link. Anything else shows as plain text."
+            list: true
+          - name: summary
+            label: Summary
+            type: text
+            required: true
+          - name: notes
+            label: Notes
+            type: text
+          - name: body
+            label: Main text
+            type: text
+            description: "Leave a blank line between paragraphs."
+          - name: order
+            label: Order
+            type: number
+            description: "Its place on the index page. Without one, it comes last."
+      - name: locations
+        label: Locations
+        type: collection
+        path: content/locations
+        subfolders: false
+        filename:
+          template: "{primary}.md"
+          field: create
+        view:
+          primary: title
+          fields: [title, subtitle]
+          sort: [title, subtitle]
+          search: [title, subtitle]
+          default:
+            sort: title
+            order: asc
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: subtitle
+            label: Subtitle
+            type: string
+            required: true
+          - name: map
+            label: Map
+            type: object
+            fields:
+              - name: full
+                label: Picture
+                type: image
+                options:
+                  media: "maps"
+          - name: containedBy
+            label: Part of
+            type: string
+            description: "The file name of another entry, such as rayaume-dore, becomes a link. Anything else shows as plain text."
+            list: true
+          - name: contains
+            label: Contains
+            type: string
+            description: "The file name of another entry, such as rayaume-dore, becomes a link. Anything else shows as plain text."
+            list: true
+          - name: notes
+            label: Notes
+            type: text
+          - name: history
+            label: History
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.date}: {fields.title}"
+            fields:
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: date
+                label: Date
+                type: string
+                description: "Such as -275 or -300 to -250."
+                required: true
+              - name: text
+                label: Text
+                type: text
+                required: true
+          - name: body
+            label: Main text
+            type: text
+            description: "Leave a blank line between paragraphs."
+          - name: order
+            label: Order
+            type: number
+            description: "Its place on the index page. Without one, it comes last."
+      - name: factions
+        label: Factions
+        type: collection
+        path: content/factions
+        subfolders: false
+        filename:
+          template: "{primary}.md"
+          field: create
+        view:
+          primary: title
+          fields: [title, subtitle]
+          sort: [title, subtitle]
+          search: [title, subtitle]
+          default:
+            sort: title
+            order: asc
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: subtitle
+            label: Subtitle
+            type: string
+            required: true
+          - name: emblem
+            label: Emblem
+            type: image
+            required: true
+            options:
+              media: "factions"
+          - name: members
+            label: Members
+            type: string
+            description: "The file name of another entry, such as rayaume-dore, becomes a link. Anything else shows as plain text."
+            list: true
+          - name: locations
+            label: Locations
+            type: string
+            description: "The file name of another entry, such as rayaume-dore, becomes a link. Anything else shows as plain text."
+            list: true
+          - name: notes
+            label: Notes
+            type: text
+          - name: history
+            label: History
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.date}: {fields.title}"
+            fields:
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: date
+                label: Date
+                type: string
+                description: "Such as -275 or -300 to -250."
+                required: true
+              - name: text
+                label: Text
+                type: text
+                required: true
+          - name: body
+            label: Main text
+            type: text
+            description: "Leave a blank line between paragraphs."
+          - name: order
+            label: Order
+            type: number
+            description: "Its place on the index page. Without one, it comes last."
+      - name: lore
+        label: Lore
+        type: collection
+        path: content/lore
+        subfolders: false
+        filename:
+          template: "{primary}.md"
+          field: create
+        view:
+          primary: title
+          fields: [title, subtitle]
+          sort: [title, subtitle]
+          search: [title, subtitle]
+          default:
+            sort: title
+            order: asc
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: subtitle
+            label: Subtitle
+            type: string
+            required: true
+          - name: image
+            label: Picture
+            type: image
+            options:
+              media: "lore"
+          - name: caption
+            label: Caption
+            type: string
+          - name: affiliations
+            label: Affiliations
+            type: string
+            description: "The file name of another entry, such as rayaume-dore, becomes a link. Anything else shows as plain text."
+            list: true
+          - name: sections
+            label: Hidden sections
+            type: object
+            description: "Each one shows its DC and stays closed until somebody opens it."
+            list:
+              collapsible:
+                collapsed: true
+                summary: "DC {fields.dc}: {fields.title}"
+            fields:
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: dc
+                label: DC
+                type: number
+                required: true
+              - name: text
+                label: Text
+                type: text
+                required: true
+          - name: body
+            label: Main text
+            type: text
+            description: "Leave a blank line between paragraphs."
+          - name: order
+            label: Order
+            type: number
+            description: "Its place on the index page. Without one, it comes last."
+      - name: world
+        label: Locations page
+        type: file
+        path: content/world.yaml
+        list: true
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+            required: true
+          - name: entries
+            label: Places
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.name}"
+            fields:
+              - name: name
+                label: Name
+                type: string
+                required: true
+              - name: page
+                label: Page
+                type: string
+                description: "The file name of its entry, such as galehaven. Leave it empty for no link."
+              - name: text
+                label: Text
+                type: text
+                required: true
+  - name: rules
+    label: Rules
+    type: group
+    items:
+      - name: chapters
+        label: Chapters
+        type: collection
+        path: content/mechanics
+        subfolders: false
+        filename:
+          template: "{primary}.md"
+          field: create
+        operations:
+          create: false
+          rename: false
+          delete: false
+        view:
+          primary: title
+          fields: [title, subtitle]
+          sort: [title, subtitle]
+          search: [title, subtitle]
+          default:
+            sort: title
+            order: asc
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: subtitle
+            label: Subtitle
+            type: string
+            required: true
+          - name: body
+            label: Text
+            type: code
+            description: "A line such as `{{ weapons: Ranged }}` is replaced by that part of an inventory. Edit those in Inventories."
+            options:
+              format: "markdown"

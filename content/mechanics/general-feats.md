@@ -12,10 +12,4 @@ related:
 
 These Feats have no requirements. Any character can take them.
 
-## Walk It Off
-
-*Protection. Always on.*
-
-The character can roll Insouciance instead of Abstain on [death checks](/mechanics/health/).
-
-*(They have had worse. They have not, but they say so.)*
+{{ feats: General }}

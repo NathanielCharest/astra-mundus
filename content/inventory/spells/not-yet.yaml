@@ -1,0 +1,14 @@
+name: Not Yet
+domain: Primal
+rank: 3
+uses:
+  - Protection
+elements:
+  - Incantation
+  - Material
+allElements: true
+material: a lock of the target's hair
+range: Touch
+rules: The spell lasts for ten of the caster's turns. The next time the target would drop to 0 HP or lower, it drops to 1 HP instead, and the spell ends. A creature can be spared this way only once between Long Rests.
+upcast: when spared, the target also regains 2d4 HP for each rank.
+flavor: Go home, old friend. This one is still loved, and you can wait.

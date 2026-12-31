@@ -1,0 +1,10 @@
+name: Star Iron
+rarity: Exquisite
+knowledge: Industrial
+use: Augmentation
+core: Stoneskin
+biomes:
+  - Desert
+  - Mountains
+  - Tundra
+flavor: It fell from the sky without a dent.

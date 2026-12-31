@@ -67,16 +67,7 @@ These are common examples. The DM can add to them or change them. Firearms and e
 
 ### One-Handed
 
-| Weapon | Damage | Type | Critical on | Styles | Rarity |
-| --- | --- | --- | --- | --- | --- |
-| Dagger | 1d4 | Piercing | 19–20 | Grace, Poise, Studious | Ubiquitous |
-| Hatchet | 1d4 | Slashing | 20 | Grace, Aggression | Ubiquitous |
-| Club | 1d4 | Impact | 20 | Aggression, Defense | Ubiquitous |
-| Shortsword | 1d6 | Piercing | 20 | Grace, Poise | Common |
-| Rapier | 1d6 | Piercing | 19–20 | Grace, Poise, Studious | Uncommon |
-| Mace | 1d6 | Impact | 20 | Aggression, Defense | Common |
-| Spear | 1d6 | Piercing | 20 | Poise, Defense | Common |
-| Longsword | 1d6 | Slashing | 20 | All five | Uncommon |
+{{ weapons: One-Handed }}
 
 The Longsword is the only conventional weapon that allows every Style.
 
@@ -84,26 +75,12 @@ The Longsword is the only conventional weapon that allows every Style.
 
 A two-handed weapon has no off-hand attack, so its full attack combo starts at two attacks.
 
-| Weapon | Damage | Type | Critical on | Styles | Rarity |
-| --- | --- | --- | --- | --- | --- |
-| Quarterstaff | 2d4 | Impact | 20 | Poise, Defense, Studious | Ubiquitous |
-| Halberd | 2d6 | Slashing | 20 | Poise, Defense | Common |
-| Greatsword | 2d6 | Slashing | 20 | Aggression, Defense | Uncommon |
-| Maul | 2d6 | Impact | 20 | Aggression | Common |
-| Greataxe | 1d12 | Slashing | 19–20 | Aggression | Uncommon |
+{{ weapons: Two-Handed }}
 
 ### Ranged
 
-| Weapon | Range | Damage | Type | Critical on | Styles | Rarity |
-| --- | --- | --- | --- | --- | --- | --- |
-| Throwing knife | 20 feet | 1d4 | Piercing | 20 | Grace, Poise | Ubiquitous |
-| Hand crossbow | 60 feet | 1d6 | Piercing | 20 | Poise, Studious | Uncommon |
-| Shortbow (two-handed) | 90 feet | 2d4 | Piercing | 20 | Grace, Poise | Common |
-| Longbow (two-handed) | 150 feet | 2d6 | Piercing | 20 | Poise, Studious | Common |
+{{ weapons: Ranged }}
 
 ### Exotic
 
-| Weapon | Damage | Type | Critical on | Styles | Rarity |
-| --- | --- | --- | --- | --- | --- |
-| War fan | 1d8 | Slashing | 20 | Grace, Defense | Uncommon |
-| Judge's Gavel | 1d8 | Impact | 20 | Aggression, Defense, Studious | Uncommon |
+{{ weapons: Exotic }}

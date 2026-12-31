@@ -3,7 +3,6 @@ title: Galehaven
 subtitle: The City of Storms
 map:
   full: /maps/galehaven-map.jpg
-  thumb: /maps/galehaven-map.jpg
 containedBy:
   - rayaume-dore
 contains:

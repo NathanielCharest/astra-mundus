@@ -1,0 +1,10 @@
+name: Gutter Nettle
+rarity: Ubiquitous
+knowledge: Natural
+use: Augmentation
+core: Poison
+biomes:
+  - City
+  - Forest
+  - Wetland
+flavor: Wear gloves.

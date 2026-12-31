@@ -1,0 +1,9 @@
+name: Shortsword
+group: One-Handed
+damage: 1d6
+type: Piercing
+criticalOn: "20"
+styles:
+  - Grace
+  - Poise
+rarity: Common

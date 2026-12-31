@@ -1,0 +1,12 @@
+name: Living Medicine
+section: Primal
+requires: Primal level 1 and Natural level 1
+uses:
+  - Healing
+  - Teamwork
+when: Long Rest
+suits:
+  - Healers
+  - Concoctors
+rules: During each [Long Rest](/mechanics/long-rest/), without spending an activity, the caster prepares a number of living poultices equal to their Primal level. Anyone can spend an action to press one onto a creature within reach. That creature regains 2d4 HP. Unused poultices wither at the end of the next Long Rest.
+flavor: It is still growing.

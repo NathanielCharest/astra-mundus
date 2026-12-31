@@ -1,0 +1,14 @@
+name: Winter's Breath
+domain: Primal
+rank: 2
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+target: A 15-foot cone in front of the caster
+save: Conditioning save, half
+rules: Every creature in the cone takes 3d6 cold damage.
+upcast: +1d6 for each rank.
+flavor: Repent, and be cold. Do not repent, and be cold.

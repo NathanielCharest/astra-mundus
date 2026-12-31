@@ -1,0 +1,11 @@
+name: Comb Honey
+rarity: Common
+knowledge: Natural
+use: Solvation
+core: Healing
+biomes:
+  - City
+  - Forest
+  - Jungle
+  - Mountains
+flavor: Smoke the hive first.

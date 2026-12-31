@@ -1,0 +1,12 @@
+name: Rot Bloom
+domain: Primal
+rank: 1
+uses:
+  - Damage
+elements:
+  - Material
+material: a pinch of grave soil
+save: Conditioning save
+rules: The target takes 2d4 necrotic damage. It takes another 1d4 at the start of its next turn.
+upcast: +1d4 to the first damage for each rank.
+flavor: Hold still. The roots are hungry, and you are so very warm.

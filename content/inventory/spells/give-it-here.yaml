@@ -1,0 +1,12 @@
+name: Give It Here
+domain: Force
+rank: 2
+uses:
+  - Control
+elements:
+  - Sigil
+range: 30 feet
+save: Brace save
+rules: One object the target is holding flies 10 feet in a direction of the caster's choice. If it reaches the caster, they can catch it in a free hand.
+upcast: 10 feet farther for each rank.
+flavor: '"Contraband is forfeit on sight. No receipt is owed." Imperial Code, on seizure'

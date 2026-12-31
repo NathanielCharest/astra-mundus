@@ -1,0 +1,11 @@
+name: Eyelines
+section: Kinesthetic
+requires: Kinesthetic level 1
+uses:
+  - Movement
+when: One action
+suits:
+  - Rogues
+  - Snipers
+rules: The character tracks their enemies' sight lines in combat. They can enter [stealth](/mechanics/taking-a-turn/) with one action, if they can reasonably claim to be out of sight.
+flavor: People look where they expect to see something.

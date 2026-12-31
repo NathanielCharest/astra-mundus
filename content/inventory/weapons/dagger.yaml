@@ -1,0 +1,10 @@
+name: Dagger
+group: One-Handed
+damage: 1d4
+type: Piercing
+criticalOn: 19–20
+styles:
+  - Grace
+  - Poise
+  - Studious
+rarity: Ubiquitous

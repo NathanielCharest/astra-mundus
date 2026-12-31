@@ -1,0 +1,10 @@
+name: Hearth
+domain: Thermal
+rank: 0
+uses:
+  - Utility
+elements:
+  - Sigil
+range: 30 feet
+rules: The caster lights or puts out a small flame, brings a pot to the boil, chills a drink, or dries a pair of socks. It does no damage.
+flavor: The same fire, on a quiet day. It took years to learn to hold it this gently.

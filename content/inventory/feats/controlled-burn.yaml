@@ -1,0 +1,10 @@
+name: Controlled Burn
+section: Thermal
+requires: Thermal level 1
+uses:
+  - Teamwork
+when: Always on
+suits:
+  - Black Mages
+rules: When the caster's Thermal spell damages every creature in an area or a line, they can choose one creature to exclude. From Thermal level 3, they can choose two. The spell does nothing to them.
+flavor: Any fool can burn a whole room.
