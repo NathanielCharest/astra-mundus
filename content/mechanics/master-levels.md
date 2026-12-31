@@ -29,7 +29,7 @@ Each Master Level also brings one of three other rewards, in a cycle that repeat
 
 The [proficiency bonus](/mechanics/proficiency/) grows with Master Level too, by 1 at levels 5, 9, 13 and 17.
 
-A skill point adds +1 to a single skill. No skill can hold more than 5 of them until Master Level 10, when that limit comes off as well. The same goes for [affinities](/mechanics/magic/), which stop at level 5 until then.
+A skill point adds +1 to a single skill. No skill can hold more than 5 of them, counting any from [character creation](/mechanics/character-creation/), until Master Level 10, when that limit comes off as well. The same goes for [affinities](/mechanics/magic/), which stop at level 5 until then.
 
 ## Expertises
 

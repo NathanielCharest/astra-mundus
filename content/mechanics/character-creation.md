@@ -51,7 +51,7 @@ None of these levels cost any points, and you do not need a good score in the at
 
 ## 3. Spend What Your Attributes Give You
 
-Four attributes come with points to spend, equal to their reserve. A reserve of zero or lower gives none.
+Five attributes come with points to spend, equal to their reserve. A reserve of zero or lower gives none.
 
 | Attribute | What its points buy |
 | --- | --- |
@@ -59,10 +59,13 @@ Four attributes come with points to spend, equal to their reserve. A reserve of 
 | Dexterity | The Grace and Poise Styles |
 | Abstraction | [Magic affinities](/mechanics/magic/) and the Studious Style |
 | Memory | [Knowledge Bases](/mechanics/knowledge-bases/) |
+| Willpower | Skill points |
 
-They all cost the same: 1 point in total for level 1, 3 points for level 2, and 6 points for level 3. No new character can go above level 3 in anything.
+Styles, affinities and Knowledge Bases all cost the same: 1 point in total for level 1, 3 points for level 2, and 6 points for level 3. No new character can go above level 3 in anything.
 
 If your background already gave you a level in something, you can build on it, and pay only for the levels you add. Going from level 1 to level 2 costs 2 points, and from level 2 to level 3 costs 3.
+
+Skill points are simpler. Each one adds +1 to a [skill](/mechanics/attributes-and-skills/) of your choice, under any attribute, and no skill can hold more than 5. They are the mornings you got up and practiced when nobody was making you.
 
 ## 4. Pick Three Proficiencies
 
@@ -100,10 +103,10 @@ The player rolls 14, 13, 12, 11, 9 and 7. They reroll the 7 and get a 10, which 
 | Reserve | −1 | 4 | 2 | 0 | 1 | 3 |
 
 - **Background.** Poor. They went to work on a river ferry at nine years old, and guarded it for eleven years after that. Hauling rope and staying upright gave them Kinesthetic at level 1. Watching passengers fight, and working out why the loser lost, gave them Studious at level 1.
-- **Points.** Dexterity gives 4: three for Grace at level 2, and one for Poise at level 1. Memory gives 1, which buys Cultural at level 1. Strength and Abstraction give nothing.
+- **Points.** Dexterity gives 4: three for Grace at level 2, and one for Poise at level 1. Memory gives 1, which buys Cultural at level 1. Strength and Abstraction give nothing. Willpower gives 3 skill points: two go into Precision, and one into Nimbleness.
 - **Proficiencies.** Grace, Perception and Abstain.
 - **Feats.** Main Gauche, and Light Feet for being Poor.
-- **Numbers.** 3 + 2d4 HP, which is 8 on average. AC 10 with no armor. No mana. A move speed of 30 feet.
-- **Weapons.** A rapier, and a dagger for the other hand. Their attack bonus in Grace is +3: 2 for Precision, and 1 for proficiency.
+- **Numbers.** 3 + 2d4 HP, which is 8 on average. AC 11 with no armor. No mana. A move speed of 35 feet.
+- **Weapons.** A rapier, and a dagger for the other hand. Their attack bonus in Grace is +5: 2 for Dexterity, 2 for the skill points in Precision, and 1 for proficiency.
 
 They are quicker than most people, and it is important that they stay that way.

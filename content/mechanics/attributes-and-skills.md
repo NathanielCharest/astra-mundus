@@ -48,6 +48,8 @@ A new character's scores come from the dice, and [Character Creation](/mechanics
 
 Skills can also be raised by themselves. Each skill point goes into one skill and adds +1 to it, on top of what the attribute gives. A skill can take up to 5 points this way until Master Level 10, when that limit comes off too.
 
+A new character starts with one skill point for each point of Willpower above 10, for the training they have already put themselves through. More come with [Master Levels](/mechanics/master-levels/).
+
 **Skill modifier = attribute modifier + skill points**
 
 A character with a Strength of 14 and 2 skill points in Brace has a Brace modifier of +4, while their Exertion and Stability stay at +2.
@@ -64,7 +66,7 @@ A few things are measured in reserves:
 
 | What | Which reserve |
 | --- | --- |
-| [Starting points](/mechanics/character-creation/) for Styles, affinities and Knowledge Bases | The attribute's |
+| [Starting points](/mechanics/character-creation/) for Styles, affinities and Knowledge Bases, and starting skill points | The attribute's |
 | [HP](/mechanics/health/) dice | Conditioning |
 | [Mana](/mechanics/magic/) | Imagination |
 | Dice for [Study, Practice and Train](/mechanics/long-rest/) | Working Recall, Imagination, or the Style's skill |
