@@ -2,6 +2,7 @@
 title: The Core Roll
 subtitle: One d20, and what you bring to it
 order: 1
+group: Characters
 related:
   - attributes-and-skills
   - knowledge-bases

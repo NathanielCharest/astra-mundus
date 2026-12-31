@@ -1,7 +1,8 @@
 ---
 title: Injury and Trauma
 subtitle: What does not come back with the HP
-order: 9
+order: 12
+group: Health and Rest
 related:
   - health
   - long-rest

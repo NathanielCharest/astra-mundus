@@ -1,7 +1,8 @@
 ---
 title: Taking a Turn
 subtitle: Two actions and a reaction
-order: 11
+order: 6
+group: Combat
 related:
   - attack-rolls
 ---

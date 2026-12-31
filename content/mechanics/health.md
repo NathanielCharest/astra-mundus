@@ -1,7 +1,8 @@
 ---
 title: Health
 subtitle: How much you can take
-order: 8
+order: 11
+group: Health and Rest
 related:
   - attributes-and-skills
   - master-levels

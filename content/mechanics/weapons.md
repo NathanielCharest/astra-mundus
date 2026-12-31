@@ -1,7 +1,8 @@
 ---
 title: Weapons
 subtitle: What it does when it lands
-order: 13
+order: 9
+group: Combat
 related:
   - weapon-styles
   - attack-rolls

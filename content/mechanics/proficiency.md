@@ -2,6 +2,7 @@
 title: Proficiency
 subtitle: What you have practiced
 order: 4
+group: Characters
 related:
   - character-creation
   - attributes-and-skills

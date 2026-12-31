@@ -1,7 +1,8 @@
 ---
 title: Armor
 subtitle: Whether you wear it or it wears you
-order: 7
+order: 10
+group: Combat
 related:
   - attack-rolls
   - attributes-and-skills

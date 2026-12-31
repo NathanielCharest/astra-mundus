@@ -2,6 +2,7 @@
 title: Knowledge Bases
 subtitle: What a life has taught you
 order: 3
+group: Characters
 related:
   - attributes-and-skills
   - master-levels
