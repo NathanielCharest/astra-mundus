@@ -4,6 +4,7 @@ import type { CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import { sorted, type Section } from '../entries';
 import { picture } from '../pictures';
+import { linkNames } from '../links';
 import { mentionedBy, type Link } from '../wiki';
 
 interface Props {
@@ -22,6 +23,10 @@ const entries = await sorted(collection);
 const position = entries.findIndex((other) => other.id === id);
 const previous = entries[position - 1];
 const next = entries[position + 1];
+// Each page links a name the first time it comes up.
+const done = new Set([id]);
+const summary = Astro.slots.has('summary') ? await linkNames(await Astro.slots.render('summary'), done) : '';
+const text = await linkNames(await Astro.slots.render('default'), done);
 const facts = Astro.slots.has('facts') || mentions.length > 0;
 ---
 
@@ -33,7 +38,7 @@ const facts = Astro.slots.has('facts') || mentions.length > 0;
       </nav>
       <h1>{data.title}</h1>
       <p class="lead">{data.subtitle}</p>
-      <slot name="summary" />
+      <Fragment set:html={summary} />
     </div>
     {
       large && (
@@ -68,7 +73,7 @@ const facts = Astro.slots.has('facts') || mentions.length > 0;
         </aside>
       )
     }
-    <article class="prose"><slot /></article>
+    <article class="prose" set:html={text} />
   </div>
   <nav class="chapter-links" aria-label="More entries">
     {previous && <a href={`/${collection}/${previous.id}/`}>← {previous.data.title}</a>}

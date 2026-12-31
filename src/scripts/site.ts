@@ -1,5 +1,5 @@
 // The menu on small screens, the search box, and links to closed sections.
-export {};
+import { fold } from './fold';
 
 interface Item {
   title: string;
@@ -7,6 +7,7 @@ interface Item {
   href: string;
   text: string;
   page?: boolean;
+  image?: string;
 }
 
 const root = document.documentElement;
@@ -37,9 +38,6 @@ menu.addEventListener('click', (event) => {
 });
 showCurrent();
 
-// Curly quotes and capitals should not get in the way of a match.
-const fold = (text: string) => text.toLowerCase().replace(/[\u2018\u2019]/g, "'");
-
 let items: Promise<Item[]> | undefined;
 function load() {
   items ??= fetch('/search.json').then((response) => {
@@ -61,17 +59,40 @@ function score(item: Item, query: string, words: string[]) {
   return (text.includes(query) ? 20 : 10) + words.filter((word) => title.includes(word)).length * 10;
 }
 
+/** Whether two words are one or two letters apart, counting swapped neighbors as one. */
+function near(a: string, b: string) {
+  const most = Math.min(a.length, b.length) > 6 ? 2 : 1;
+  if (Math.abs(a.length - b.length) > most) return false;
+  const rows = [[...Array(b.length + 1).keys()]];
+  for (let i = 1; i <= a.length; i++) {
+    rows.push([i]);
+    for (let j = 1; j <= b.length; j++) {
+      const same = a[i - 1] === b[j - 1];
+      rows[i][j] = Math.min(rows[i - 1][j] + 1, rows[i][j - 1] + 1, rows[i - 1][j - 1] + (same ? 0 : 1));
+      if (!same && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) rows[i][j] = Math.min(rows[i][j], rows[i - 2][j - 2] + 1);
+    }
+  }
+  return rows[a.length][b.length] <= most;
+}
+
+/** For a search that finds nothing: titles that hold a word like each of the ones typed. */
+function similar(item: Item, words: string[]) {
+  const title = fold(item.title).split(/[^\p{L}\p{N}']+/u);
+  return words.every((word) => title.some((other) => other.startsWith(word) || (word.length > 3 && near(word, other))));
+}
+
 /** Text with the searched words marked, built from text nodes only. */
 function marked(tag: string, text: string, words: string[]) {
   const element = document.createElement(tag);
   const pattern = words.map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
-  text.split(new RegExp(`(${pattern})`, 'i')).forEach((part, index) => {
-    if (index % 2) {
-      const mark = document.createElement('mark');
-      mark.textContent = part;
-      element.append(mark);
-    } else element.append(part);
-  });
+  let from = 0;
+  for (const { 0: found, index } of fold(text).matchAll(new RegExp(pattern, 'g'))) {
+    const mark = document.createElement('mark');
+    mark.textContent = text.slice(index, index + found.length);
+    element.append(text.slice(from, index), mark);
+    from = index + found.length;
+  }
+  element.append(text.slice(from));
   return element;
 }
 
@@ -107,33 +128,69 @@ async function search() {
   // A newer search may have started while the list was loading.
   if (query !== fold(input.value).trim().replace(/\s+/g, ' ')) return;
   const words = [...new Set(query.split(' '))];
-  const found = list
+  let found = list
     .map((item) => ({ item, points: score(item, query, words) }))
     .filter(({ points }) => points > 0)
-    // Of two equal matches, the one from this half of the site comes first.
-    .map(({ item, points }) => ({ item, points: points + (item.href.startsWith('/mechanics/') === inRules ? 5 : 0) }))
     .sort((a, b) => b.points - a.points);
+  let note = '';
   if (!found.length) {
-    message(`Nothing here matches “${input.value.trim()}”.`);
-    return;
+    found = list.filter((item) => similar(item, words)).map((item) => ({ item, points: item.page ? 2 : 1 })).sort((a, b) => b.points - a.points);
+    note = `Nothing here matches “${input.value.trim()}”.`;
+    if (!found.length) {
+      message(note);
+      return;
+    }
+    note += ' Did you mean one of these?';
   }
-  const shown = found.slice(0, 12);
-  results.replaceChildren(
-    ...shown.map(({ item }) => {
-      const link = document.createElement('a');
-      link.href = item.href;
-      const where = document.createElement('small');
-      where.textContent = item.where;
-      link.append(marked('strong', item.title, words), where, marked('span', snippet(item.text, words), words));
-      return link;
-    }),
-  );
+  // The lore and the rules each get a list. This half of the site comes first, unless the other has a much better match.
+  const isRule = ({ item }: { item: Item }) => item.href.startsWith('/mechanics/');
+  const halves = [
+    { name: 'Lore', found: found.filter((one) => !isRule(one)), here: !inRules },
+    { name: 'Rules', found: found.filter(isRule), here: inRules },
+  ]
+    .filter((half) => half.found.length)
+    .sort((a, b) => b.found[0].points + (b.here ? 25 : 0) - a.found[0].points - (a.here ? 25 : 0));
+  const most = halves.length > 1 ? 6 : 12;
+  const parts: HTMLElement[] = [];
+  if (note) {
+    const line = document.createElement('p');
+    line.textContent = note;
+    parts.push(line);
+  }
+  for (const { name, found } of halves) {
+    const heading = document.createElement('h2');
+    heading.textContent = name;
+    const many = document.createElement('small');
+    many.textContent = found.length > most ? `first ${most} of ${found.length}` : String(found.length);
+    heading.append(many);
+    parts.push(heading, ...found.slice(0, most).map(({ item }) => result(item, words)));
+    if (name === 'Lore' && !note) {
+      const all = document.createElement('a');
+      all.className = 'browse';
+      all.href = `/explore/?q=${encodeURIComponent(input.value.trim())}`;
+      all.textContent = `Browse the lore for “${input.value.trim()}”`;
+      parts.push(all);
+    }
+  }
+  results.replaceChildren(...parts);
   results.hidden = false;
   results.scrollTop = 0;
-  status.textContent =
-    found.length > shown.length
-      ? `Showing the first ${shown.length} of ${found.length} results.`
-      : `${found.length} ${found.length === 1 ? 'result' : 'results'}.`;
+  status.textContent = `${note} ${halves.map(({ name, found }) => `${name}: ${found.length}`).join('. ')}.`.trim();
+}
+
+function result(item: Item, words: string[]) {
+  const link = document.createElement('a');
+  link.href = item.href;
+  if (item.image) {
+    const image = document.createElement('img');
+    image.src = item.image;
+    image.alt = '';
+    link.append(image);
+  }
+  const where = document.createElement('small');
+  where.textContent = item.where;
+  link.append(marked('strong', item.title, words), where, marked('span', snippet(item.text, words), words));
+  return link;
 }
 
 input.addEventListener('focus', () => {

@@ -1,5 +1,7 @@
 // The filters on the Feat and spell finders.
 // Each entry lists what it is under the name of a field, as data-<name>="one|two".
+import { fold } from './fold';
+
 const form = document.querySelector<HTMLFormElement>('#filters')!;
 let entries = [...document.querySelectorAll<HTMLElement>('[data-entry]')];
 let groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
@@ -11,13 +13,19 @@ const selects = [...form.querySelectorAll('select')];
 const noun = form.dataset.noun!;
 const nouns = form.dataset.nouns ?? `${noun}s`;
 
+const texts = new Map<HTMLElement, string>();
+function textOf(entry: HTMLElement) {
+  if (!texts.has(entry)) texts.set(entry, fold(entry.dataset.text!));
+  return texts.get(entry)!;
+}
+
 function filter() {
-  const words = text.value.toLowerCase().replace(/[\u2018\u2019]/g, "'").split(/\s+/).filter(Boolean);
+  const words = fold(text.value).split(/\s+/).filter(Boolean);
   let shown = 0;
   for (const entry of entries) {
     const data = entry.dataset;
     const match =
-      words.every((word) => data.text!.includes(word)) &&
+      words.every((word) => textOf(entry).includes(word)) &&
       selects.every(({ name, value, dataset }) => {
         if (!value) return true;
         // data-most: the choice is a limit, not an exact match.
@@ -29,7 +37,7 @@ function filter() {
     // Open a folded part when that is where the words were found.
     const more = entry.querySelector('details');
     if (more) {
-      const inside = more.textContent!.toLowerCase();
+      const inside = fold(more.textContent!);
       more.open = words.some((word) => inside.includes(word));
     }
   }
@@ -66,4 +74,3 @@ document.addEventListener('entries', () => {
   groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
   filter();
 });
-export {};
