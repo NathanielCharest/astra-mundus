@@ -17,10 +17,9 @@ interface Name {
 async function readNames(): Promise<Name[]> {
   const names = new Map<string, Name>();
   for (const { id, collection, data } of await allEntries()) {
-    const short = data.title.replace(/^The /, '');
     // The common spelling of a name like Zhǐyuán zhī Jìng is the name of its file.
     const common = !id.includes('-') && id !== fold(data.title) ? [id[0].toUpperCase() + id.slice(1)] : [];
-    for (const name of new Set([short, ...common, ...data.aliases, ...(alsoCalled[id] ?? [])])) {
+    for (const name of new Set([data.title, ...common, ...data.aliases, ...(alsoCalled[id] ?? [])].map((name) => name.replace(/^The /, '')))) {
       const other = names.get(plainName(name));
       if (other) console.warn(`[links] Both ${other.id} and ${id} are called "${name}". It links to ${other.id}.`);
       else names.set(plainName(name), { name, id, href: `/${collection}/${id}/` });
@@ -94,3 +93,6 @@ async function readMentions() {
 let read: ReturnType<typeof readMentions> | undefined;
 /** The entries that each entry names in its open text. */
 export const mentions = () => (import.meta.env.DEV ? readMentions() : (read ??= readMentions()));
+
+/** The entry that goes by this name, if there is one. */
+export const whoIs = async (name: string) => (await ready()).byName.get(plainName(name).replace(/^The /, ''));

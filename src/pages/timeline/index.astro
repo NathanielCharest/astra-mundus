@@ -2,27 +2,42 @@
 // The histories of every place and faction, in one line.
 import Layout from '../../layouts/Layout.astro';
 import { sorted } from '../../entries';
+import { whoIs } from '../../links';
+import { fold } from '../../scripts/fold';
 
 interface Event {
   title: string;
   date: string;
+  /** The page about it, if it has one. */
+  href?: string;
   /** What each page says about it. */
-  tellings: { id: string; source: string; href: string; text: string }[];
+  tellings: { id: string; source: string; href: string; text: string; title: string }[];
 }
 
 const events = new Map<string, Event>();
 const sources: { id: string; title: string }[] = [];
+for (const { id, data } of await sorted('events')) {
+  events.set(id, { title: data.title, date: data.date, href: `/events/${id}/`, tellings: [] });
+}
 for (const section of ['factions', 'locations'] as const) {
   for (const { id, data } of await sorted(section)) {
     if (data.history.length) sources.push({ id, title: data.title });
-    data.history.forEach(({ title, date, text }, index) => {
-      // Two pages that tell of the same event share its place on the line.
-      const key = `${date} ${title}`;
-      if (!events.has(key)) events.set(key, { title, date, tellings: [] });
-      events.get(key)!.tellings.push({ id, source: data.title, href: `/${section}/${id}/#event-${index + 1}`, text });
-    });
+    for (const [index, { title, date, text }] of data.history.entries()) {
+      // Pages that tell of the same event share its place on the line, even when each has its own name for it.
+      const page = events.get((await whoIs(title))?.id ?? '');
+      const event = page?.date === date ? page : (events.get(`${date} ${title}`) ?? { title, date, tellings: [] });
+      if (event !== page) events.set(`${date} ${title}`, event);
+      event.tellings.push({ id, source: data.title, href: `/${section}/${id}/#event-${index + 1}`, text, title });
+    }
   }
 }
+// An event nobody else tells of still has a page to speak for it.
+for (const { id, data } of await sorted('events')) {
+  const event = events.get(id)!;
+  if (!event.tellings.length) event.tellings.push({ id, source: 'Read its page', href: event.href!, text: data.subtitle, title: data.title });
+}
+/** A "The" or a curlier apostrophe does not make it another name. */
+const same = (a: string, b: string) => [a, b].map((name) => fold(name).replace(/^the /, '')).every((name, _, [first]) => name === first);
 /** "-300 to -250" as its first and last year. */
 const years = (date: string) => {
   const [from, to = from] = date.split(' to ').map(Number);
@@ -53,17 +68,17 @@ const line = [...events.values()].sort((a, b) => {
   <p class="none" id="none" hidden>No event matches these filters. Try clearing one.</p>
   <ol class="timeline world-history">
     {
-      line.map(({ title, date, tellings }) => (
+      line.map(({ title, date, href, tellings }) => (
         <li
           data-entry
           data-source={tellings.map(({ id }) => id).join('|')}
-          data-text={[title, date, ...tellings.flatMap(({ source, text }) => [source, text])].join(' ')}
+          data-text={[title, date, ...tellings.flatMap(({ source, text, title: own }) => [source, text, own])].join(' ')}
         >
           <span class="date">{date.replaceAll('-', '−')}</span>
-          <h2>{title}</h2>
-          {tellings.map(({ source, href, text }) => (
+          <h2>{href ? <a href={href}>{title}</a> : title}</h2>
+          {tellings.map(({ source, href, text, title: own }) => (
             <p class="telling">
-              <a href={href}>{source}</a> {text}
+              <a href={href}>{same(own, title) ? source : `${source}: ${own}`}</a> {text}
             </p>
           ))}
         </li>

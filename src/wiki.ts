@@ -16,6 +16,7 @@ export const kinds = [
   { section: 'locations', name: 'Locations', one: 'Location', href: '/world/' },
   { section: 'factions', name: 'Factions', one: 'Faction', href: '/factions/' },
   { section: 'characters', name: 'Characters', one: 'Character', href: '/characters/' },
+  { section: 'events', name: 'Events', one: 'Event', href: '/events/' },
   { section: 'lore', name: 'Lore', one: 'Lore', href: '/lore/' },
 ] as const;
 export type WikiSection = (typeof kinds)[number]['section'];
@@ -73,8 +74,19 @@ export async function locationTrail(place: Place): Promise<Link[]> {
   return trail;
 }
 
-/** A section of more entries than this is split into groups that open and close. */
+/** Characters are listed by faction once there are more than this. */
 const most = 14;
+/** Events are a list in order, which stays easy to follow for longer. Past this, they are listed by century. */
+const mostEvents = 24;
+
+function groupOf({ data }: WikiEntry, count: number) {
+  if ('faction' in data && count > most) return data.faction;
+  if ('date' in data && count > mostEvents) {
+    const century = Math.floor(-parseInt(data.date) / 100) * 100;
+    return century > 0 ? `${century} years ago` : 'The last 100 years';
+  }
+  return '';
+}
 
 export interface Group {
   /** Empty for a section short enough to be one list. */
@@ -92,7 +104,7 @@ export async function wikiMenu() {
     if (section === 'locations') groups.set('', await locationTree());
     else {
       for (const entry of entries) {
-        const group = entries.length > most && 'faction' in entry.data ? entry.data.faction : '';
+        const group = groupOf(entry, entries.length);
         groups.set(group, [...(groups.get(group) ?? []), branch(entry)]);
       }
     }

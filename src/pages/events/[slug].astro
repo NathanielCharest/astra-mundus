@@ -1,0 +1,31 @@
+---
+import { render } from 'astro:content';
+import EntryPage from '../../components/EntryPage.astro';
+import Facts from '../../components/Facts.astro';
+import { entryPaths } from '../../entries';
+
+export const getStaticPaths = () => entryPaths('events');
+
+const { entry } = Astro.props;
+const { data } = entry;
+const { Content } = await render(entry);
+---
+
+<EntryPage entry={entry} trail={[{ title: 'Events', href: '/events/' }]}>
+  <Fragment slot="facts">
+    <section>
+      <h2>Date</h2>
+      <p>{data.date.replaceAll('-', '−')}</p>
+    </section>
+    {
+      data.mark && (
+        <section>
+          <h2>Outcome</h2>
+          <p>{data.mark} of Mankind</p>
+        </section>
+      )
+    }
+    <Facts heading="People and places" names={data.affiliations} />
+  </Fragment>
+  <Content />
+</EntryPage>

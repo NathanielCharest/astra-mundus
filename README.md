@@ -10,7 +10,7 @@ The source of the Astra Mundus wiki. The writing lives in `content/`, and [Astro
 
 | To change | Edit |
 | --- | --- |
-| A character, location, faction, lore or game mechanics entry | its file in `content/characters`, `content/locations`, `content/factions`, `content/lore` or `content/mechanics` |
+| A character, location, faction, lore, event or game mechanics entry | its file in `content/characters`, `content/locations`, `content/factions`, `content/lore`, `content/events` or `content/mechanics` |
 | A weapon, firearm, enchanted weapon, suit of armor, item, ingredient, spell, Feat or enemy | its file in `content/inventory` |
 | The Locations overview page | `content/world.yaml` |
 | The top menu, site name, front page line or footer | `src/site.ts` |
@@ -29,6 +29,10 @@ The details go between the `---` lines, and the main text goes below them, with 
 - **Pictures:** put the file in `public/characters`, for example, and refer to it as `/characters/name.png`. Full-size pictures are fine: the build makes smaller copies for the pages. Until the file is there, the page leaves the picture out.
 - **Lore sections:** each one shows its DC and stays closed until somebody opens it. The search finds its heading, but never shows its text.
 - **The Grand Timeline:** `content/lore/grand-timeline.md` holds the great movements under `eras`, each with its `moments`. An optional `mark`, such as `The Third Kingdom`, shows as a label. The Every Recorded Event page fills itself from the `history` of locations and factions, so keep the dates in both the same.
+- **Events:** each file in `content/events` is one event, with a `date` written like the histories: `-104`, or `-300 to -250`. They are listed in the order they happened. An event does not add itself to the Grand Timeline; there, a moment links to its page with `page: file-name`.
+- **Placeholders:** `stub: true` marks a page as unfinished, and `unwritten` lists what it still needs. The page shows both. When you have written it, delete the two of them.
+- **Other names:** `aliases` lists other names the text uses, such as `King Luc`, so that those become links too.
+- **Portraits** are optional.
 - **Order:** `order` sets the position on index pages. Entries without it come last, alphabetically.
 - **Long text:** after `>-`, keep the text on the next line, indented as in the existing files.
 

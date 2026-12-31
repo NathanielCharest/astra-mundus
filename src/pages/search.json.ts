@@ -34,7 +34,7 @@ export async function GET() {
       ];
       items.push({
         title: data.title,
-        where: one,
+        where: 'date' in data ? `${one}, ${data.date.replaceAll('-', '−')}` : one,
         href,
         text: text.filter(Boolean).join(' '),
         page: true,
@@ -89,7 +89,7 @@ export async function GET() {
     items.push({ title, where: 'The Apothecary', href: `/mechanics/apothecary/#${id}`, text: plain(`${effect}. Brewed on ${from}.`) });
   }
   items.push(
-    { title: 'Browse all the lore', where: 'Wiki', href: '/explore/', text: 'Every place, faction, person and piece of lore, with filters.', page: true },
+    { title: 'Browse all the lore', where: 'Wiki', href: '/explore/', text: 'Every place, faction, person, event and piece of lore, with filters.', page: true },
     { title: 'Every Recorded Event', where: 'Wiki', href: '/timeline/', text: 'A timeline of all the dated events in the wiki, with filters.', page: true },
   );
   // The Bestiary is locked, so the search only knows that it exists.

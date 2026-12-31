@@ -270,6 +270,16 @@
   margin-top: 2.5rem;
 }
 
+/* The note at the end of a placeholder */
+.stub {
+  margin-top: 2.5rem;
+  padding: 0.25rem 1.25rem 0.5rem;
+  border: 1px dashed var(--line);
+}
+.stub h2 {
+  margin-top: 0.75rem;
+}
+
 /* Sections that ask for a DC */
 .dc-help {
   color: var(--muted);
