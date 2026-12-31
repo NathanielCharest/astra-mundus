@@ -59,7 +59,7 @@ export interface Spell {
   href: string;
   html: string;
   upcast: string;
-  /** How a cantrip's damage dice grow with Master Level. */
+  /** How the spell's own dice grow with Master Level. */
   growth: string;
   flavor: string;
 }
@@ -67,8 +67,9 @@ export interface Spell {
 export const uses = ['Damage', 'Healing', 'Control', 'Protection', 'Boost', 'Utility'];
 export const elements = ['Incantation', 'Sigil', 'Material', 'Channeling'];
 const manaCosts = [0, 1, 3, 6, 10, 15];
-// The Master Levels at which a cantrip gains another of its damage dice.
-const cantripLevels = [5, 9, 13, 17];
+// The Master Levels at which spells gain dice. Channeled spells roll every turn, so they gain fewer.
+const growthLevels = [5, 9, 13, 17];
+const channeledLevels = [9, 17];
 
 const entities: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", '#x27': "'" };
 
@@ -208,9 +209,35 @@ function readSpell(section: RuleSection, domain: string): Spell {
     if (!dice.length) throw problem('is for Damage, but names no damage dice');
   }
   const die = spell.rank === 0 && words.match(/\b1(d\d+)\b.*\bdamage\b/)?.[1];
-  if (die) spell.growth = cantripLevels.map((level, index) => `${index + 2}${die} at ${level}`).join(', ');
+  if (die) spell.growth = growthLevels.map((level, index) => `${index + 2}${die} at ${level}`).join(', ');
   if (spell.uses.includes('Healing')) spell.healing = words.match(/(\d+d\d+) HP/)?.[0] ?? '';
+  if (spell.rank > 0 && /\d+d\d+/.test(words)) spell.growth = rankedGrowth(spell);
   return spell;
+}
+
+/** A ranked spell gains the dice of one upcast at each of its levels. */
+function rankedGrowth(spell: Spell) {
+  const dice = (text: string) =>
+    [...text.matchAll(/(\d+)(d\d+)( (?!for\b|to\b|each\b|damage\b|at\b)\w+)?/g)].map(([, count, die, type = '']) => ({
+      count: Number(count),
+      die,
+      type,
+    }));
+  const added = dice(plain(spell.upcast));
+  if (!added.length) throw new Error(`The spell "${spell.title}" rolls dice, but its Upcast adds none.`);
+  const [first, later] = (spell.damage || spell.healing).split(', then ');
+  const own = dice(first);
+  // Show the new totals, or what is added when the dice do not match.
+  const total = own.length === added.length && own.every(({ die }, index) => die === added[index].die);
+  const levels = spell.elements.includes('Channeling') ? channeledLevels : growthLevels;
+  const steps = levels.map((level, step) => {
+    const now = added.map(({ count, die }, index) => {
+      const more = count * (step + 1);
+      return total ? `${own[index].count + more}${die}${added.length > 1 ? own[index].type : ''}` : `+${more}${die}`;
+    });
+    return `${now.join(' and ')} at ${level}`;
+  });
+  return (later ? 'the first damage is ' : '') + steps.join(added.length > 1 ? '; ' : ', ') + (first ? '' : ', to the damage');
 }
 
 /** A chapter's sections, with each spell read into a card. */

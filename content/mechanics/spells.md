@@ -53,6 +53,21 @@ A spell can be cast at a higher rank than its own. The caster pays the mana cost
 
 A Spike of Will is rank 1 and deals 2d6. Cast at rank 3, it costs 6 mana and deals 4d6.
 
+## Growing with the Caster
+
+Ranked spells grow too, so that the first ones a mage learns are still worth casting years later. At Master Levels 5, 9, 13 and 17, a ranked spell that rolls damage or healing dice gains the extra dice that one rank of upcasting would give it. This costs no mana, and it adds to any upcasting the caster does pay for. Only the dice grow; pushes, ranges and numbers of targets do not.
+
+A channeled spell rolls its dice again and again, so it grows only at Master Levels 9 and 17.
+
+| Master Level | Most ranked spells | Channeled spells |
+| --- | --- | --- |
+| 5 | +1 rank's dice | |
+| 9 | +2 ranks' dice | +1 rank's dice |
+| 13 | +3 ranks' dice | +1 rank's dice |
+| 17 | +4 ranks' dice | +2 ranks' dice |
+
+At Master Level 9, a Spike of Will still costs 1 mana and deals 4d6. Cast at rank 3 by the same mage, it costs 6 mana and deals 6d6. Each spell's card lists its own dice.
+
 ## Force
 
 *Piercing, Slashing, Impact*
