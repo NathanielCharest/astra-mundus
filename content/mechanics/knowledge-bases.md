@@ -2,6 +2,10 @@
 title: Knowledge Bases
 subtitle: What a life has taught you
 order: 3
+related:
+  - attributes-and-skills
+  - master-levels
+  - weapons
 ---
 
 Attributes and skills describe what a character is capable of. Knowledge Bases describe what they have learned. They are chosen when the character is created, and they can be leveled through play.
@@ -11,14 +15,18 @@ There are seven.
 | Knowledge Base | What it covers |
 | --- | --- |
 | Kinesthetic | The body in motion: fighting, dancing, riding, sleight of hand |
-| Natural | Beasts, plants, weather, terrain, and how to live among them |
+| Natural | Animals: their kinds, how they are built, how they behave, and what they are likely to do next |
 | Cultural | Peoples and their customs, laws, faiths, histories and manners |
 | Arcane | Magic, the Weave, and the things that have been done with them |
 | Anatomical | Bodies: how they work, how they fail, how they are mended |
-| Industrial | Tools, trades, machines, and how things are made |
+| Industrial | Tools, trades, machines, shelter, and how things are made |
 | Psychological | Minds: what people want, what they fear, what they are hiding |
 
-## On a Roll
+## Knowledge Checks
+
+Most of the time, a Knowledge Base is there to answer a question. Do I recognize these sigils? Can I tell what is wrong with her? Is that animal frightened, or is it hungry?
+
+These questions mostly come up when nobody is swinging anything. That is a rule of thumb and not a law; if knowing something would help in the middle of a fight, it helps.
 
 The skill says how a character goes about something, and the Knowledge Base says what they understand about it. When a Knowledge Base applies to the attempt, its level is added to the skill modifier.
 
@@ -26,15 +34,27 @@ The skill says how a character goes about something, and the Knowledge Base says
 
 [Proficiency](/mechanics/proficiency/) has its own chapter, and only counts for a character who has it.
 
-The same skill turns to different work depending on what stands behind it. Deconstruction with Industrial opens a lock; with Arcane, it unpicks a spell; with Psychological, it finds the crack in somebody's story.
+The same skill turns to different work depending on what stands behind it. Deconstruction with Industrial opens a lock; with Arcane, it unpicks a spell; with Psychological, it finds the crack in somebody's story. Finding a dry place to sleep, or building one, is Imagination with Industrial.
 
 Say the lock has a DC of 15. A character with a Deconstruction modifier of +4 and Industrial at level 3 adds 4 and 3, and opens it 65% of the time. Without Industrial, the same character opens it half the time.
 
 A character who has no Knowledge Base for the attempt rolls on the skill alone.
 
+## What Each Level Means
+
+Each level adds +1, or 5%, to the rolls the Knowledge Base applies to. It also says how well you know the subject, and what you can do with it. Everything a lower level gives, a higher level keeps.
+
+| Level | What you know | What it unlocks |
+| --- | --- | --- |
+| 1 | You identify the basic concepts of the subject automatically, with no roll | |
+| 2 | You speak its language well enough to be recognized as an adept | Research |
+| 3 | You know enough to add something of your own | Lesser Invention |
+| 4 | You are fluent enough to be called a master, and recognize most concepts that are not cutting edge | |
+| 5 | You are one of the leading minds in the Empire | Greater Invention |
+
 ## Choosing Them
 
-At character creation, you have points to spend on Knowledge Bases equal to your Memory modifier. If the modifier is zero or lower, Memory gives you none.
+At [character creation](/mechanics/character-creation/), you have points to spend on Knowledge Bases equal to your Memory modifier. If the modifier is zero or lower, Memory gives you none. Your background adds one level on top.
 
 Each level costs its own number: one point for level 1, two more for level 2, three more for level 3. Level 3 is as high as a new character can go.
 
@@ -48,4 +68,51 @@ A character with a Memory of 17 has seven points. They may have given their whol
 
 ## Leveling Them
 
-A Knowledge Base goes up to level 5, and each level adds +1, or 5%, to the rolls it applies to. Each one has an experience bar, which fills in two ways: by using the Knowledge Base, and by studying it during a rest. An [expertise](/mechanics/master-levels/) can also add a level.
+A Knowledge Base goes up to level 5. Each one has an experience bar, and when the bar is full, the level goes up and a new bar begins.
+
+| To reach level | Experience needed |
+| --- | --- |
+| 1 | 25 |
+| 2 | 50 |
+| 3 | 75 |
+| 4 | 100 |
+| 5 | 125 |
+
+The bar fills by using the Knowledge Base, and by Study or Research. An [expertise](/mechanics/master-levels/) can also add a level.
+
+## Study
+
+Study needs something to learn from: a book, a teacher, a body on a table. Once per Long Rest, a character with learning materials at hand can roll a number of d4s equal to their Working Recall modifier, and at least one. The total goes onto the experience bar of one Knowledge Base.
+
+**Experience gained = Working Recall modifier × d4**
+
+## Research
+
+*Knowledge Base level 2*
+
+From level 2, Research takes the place of Study in that Knowledge Base. The roll is the same, and it now counts twice: the full total goes onto the experience bar, and the full total also goes toward a Long Term Problem in the same subject.
+
+## Long Term Problems
+
+A Long Term Problem is a question that will not be settled in an evening. The DM decides how much work it needs, and Research wears it down. When the work is done, the Problem is solved.
+
+| Problem | Work needed |
+| --- | --- |
+| A better lockpick | 20 |
+| A masterwork bonus of +1 on a weapon | 50 |
+| A masterwork bonus of +2 | 100 |
+| A masterwork bonus of +3 | 200 |
+
+A character with a Working Recall modifier of +6 rolls 6d4, which is 15 on average. The lockpick takes them two Long Rests, and the first masterwork bonus takes about four.
+
+## Lesser Invention
+
+*Knowledge Base level 3. A Long Rest action.*
+
+Anybody can work on a problem somebody else has noticed. From level 3, a character can set their own. Together with the DM, the player defines a new Long Term Problem: an idea, a principle, or a new use for something already known. It might be a better lockpick, an enchantment, or a masterwork bonus for a [weapon](/mechanics/weapons/). Research then does the work.
+
+## Greater Invention
+
+*Knowledge Base level 5. A Long Rest action.*
+
+Greater Invention does the same thing, with a wider idea of what counts as a reasonable question. At this level there is nobody left to say that it cannot be done, or at least nobody better qualified.

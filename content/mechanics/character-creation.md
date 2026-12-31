@@ -86,7 +86,7 @@ The player rolls 14, 13, 12, 11, 9 and 7. They reroll the 7 and get a 10, which 
 | −1 | +4 | +2 | +0 | +1 | +3 |
 
 - **Points.** Dexterity gives 4: three for Grace at level 2, and one for Poise at level 1. Memory gives 1, which buys Cultural at level 1. Strength and Abstraction give nothing.
-- **Background.** They guarded a river ferry for eleven years. They take Natural at level 1 and a proficiency in Perception.
+- **Background.** They guarded a river ferry for eleven years. They take Kinesthetic at level 1 and a proficiency in Perception.
 - **Proficiencies.** Grace, Poise and Abstain.
 - **Feat.** Main Gauche.
 - **Numbers.** 3 + 2d4 HP, which is 8 on average. AC 12 with no armor. No mana. A move speed of 40 feet.
