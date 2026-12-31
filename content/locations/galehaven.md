@@ -33,7 +33,7 @@ history:
   - title: Imperial Annexation and Democratic Reforms
     date: -103
     text: >-
-      When Royaume Doré was conquered, Galehaven went with it into the Rising Empire. Democratic reforms were mandated. Galehaven held its elections and, for many decades, went on favoring the Lightbringer family. It took the growing interest of the Arcanist Trade Union to eventually shift the city’s politics.
+      When Rayaume Doré was conquered, Galehaven went with it into the Rising Empire. Democratic reforms were mandated. Galehaven held its elections and, for many decades, went on favoring the Lightbringer family. It took the growing interest of the Arcanist Trade Union to eventually shift the city’s politics.
   - title: The Modern Galehaven
     date: 0
     text: >-

@@ -12,7 +12,7 @@ affiliations:
 summary: >-
   A castaway orphan who became the youngest Judge in imperial history. Justice Brandt of Mont-Blada read the Edict that leveled Neomonde, and his voice guaranteed the submission of the Seventh Kingdom. The Empire sees in him the flames of righteous absolution.
 notes: >-
-  Justice Brandt is respected across the empire for his dignity, his restraint, and his terrifying power. Lizardkin call him 'The Emberborn'. In legal matters within the Royaume Doré, only the Emperor outranks him.
+  Justice Brandt is respected across the empire for his dignity, his restraint, and his terrifying power. Lizardkin call him 'The Emberborn'. In legal matters within the Rayaume Doré, only the Emperor outranks him.
 ---
 
 Alastair Brandt was born a pure-blooded human in Mont-Blada, a small mountain village in the sun-scorched steppes of Serraquema. Illness took his parents. The villagers were afraid of catching it, and so they drove the boy out.

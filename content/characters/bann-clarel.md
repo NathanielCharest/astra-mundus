@@ -2,7 +2,7 @@
 title: Bann Clarel
 subtitle: Holy Maiden of Champs du Goût
 order: 4
-faction: Royaume Doré
+faction: Rayaume Doré
 portrait: /characters/clarel.png
 affiliations:
   - royaume-dore

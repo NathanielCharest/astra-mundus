@@ -18,7 +18,7 @@
         The smallest continent, home to the fae-tribes. Satyrs, gnomes, halflings, and giants all come from here. Rumor has it that Ajolè formed when Astra Faewyld briefly contacted Astra Mundus during a cosmic syzygy, many millennia ago.
 - heading: Kingdoms of the Rising Empire
   entries:
-    - name: Royaume Doré, the Seventh Kingdom
+    - name: Rayaume Doré, the Seventh Kingdom
       page: rayaume-dore
       text: >-
         The most recent conquest of the Rising Empire, known for its thick jungles, lush farmlands, and cosmopolitan culture. It is agrarian and elegant, and its noble class has taken to imperial bureaucracy with surprising grace.
@@ -46,7 +46,7 @@
       page: unkai-mikuni
       text: >-
         A mountainous kingdom of rocky steppes, thick forests, and cold-forged tribes of men, with a deep connection to the Weave of the World. The Emperor was born here, and the Rising Empire was made here.
-- heading: Cities of Royaume Doré
+- heading: Cities of Rayaume Doré
   entries:
     - name: Galehaven
       page: galehaven

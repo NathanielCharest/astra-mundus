@@ -2,7 +2,7 @@
 title: Lady Babette du Blé
 subtitle: Marquise of Champs du Goût
 order: 2
-faction: Royaume Doré
+faction: Rayaume Doré
 portrait: /characters/babette-du-ble.png
 affiliations:
   - royaume-dore

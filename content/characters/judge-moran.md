@@ -17,7 +17,7 @@ notes: >-
   Judge Moran wears granite-studded steel plate and wields an oversized gavel as a two-handed warhammer. It is carved with ancient Dwarven glyphs for silence, pressure, and remembrance. Her voice is low and spare, and the floor often trembles, subtly, when she is near. She rarely travels with attendants, and she prefers her courtrooms underground.
 ---
 
-Moran was born in the Dwarven kingdom of Volnyr and exiled from it in her youth. She had refused to conform to Dwarven cultural expectations, its rigid gender roles in particular. She traveled south to Royaume Doré and made a life as a village stoneworker. Nobody had formally trained her, but she discovered that she could shape stone as though it were clay. She needed no tools for it, only an intuitive bond with the Weave.
+Moran was born in the Dwarven kingdom of Volnyr and exiled from it in her youth. She had refused to conform to Dwarven cultural expectations, its rigid gender roles in particular. She traveled south to Rayaume Doré and made a life as a village stoneworker. Nobody had formally trained her, but she discovered that she could shape stone as though it were clay. She needed no tools for it, only an intuitive bond with the Weave.
 
 A passing Bailiff recognized what she was, and she was sent to the Judicial Academy in Amarantine. There, for the first time, she found a place that honored precision, will, and structure over bloodline or tradition. She excelled. She was assigned to a notorious province in Tortagrand, and she made her name there dismantling human trafficking rings and crushing criminal cabals. At times the crushing was literal.
 

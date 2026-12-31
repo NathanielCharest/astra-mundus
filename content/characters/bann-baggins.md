@@ -2,7 +2,7 @@
 title: Bann Baggins
 subtitle: Halfling Patriarch of Clan Baggins
 order: 5
-faction: Royaume Doré
+faction: Rayaume Doré
 portrait: /characters/baggins.png
 affiliations:
   - royaume-dore
