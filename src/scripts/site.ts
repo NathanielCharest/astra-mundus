@@ -56,17 +56,18 @@ const starts = (text: string, word: string) => {
 };
 
 function score(item: Item, query: string, words: string[]) {
-  const names = [item.title, ...(item.also ?? [])].map((name) => fold(name).replace(/^the /, ''));
+  const titles = [item.title, ...(item.also ?? [])].map(fold);
+  const names = titles.map((name) => name.replace(/^the /, ''));
   const wanted = query.replace(/^the (?=.)/, '');
   const text = `${fold(item.where)} ${fold(item.text)}`;
-  const all = `${names.join(' ')} ${text}`;
+  const all = `${titles.join(' ')} ${text}`;
   if (!words.every((word) => all.includes(word))) return 0;
   const page = item.page ? 10 : 0;
   if (names.includes(wanted)) return 100 + page;
   if (names.some((name) => name.startsWith(wanted))) return 75 + page;
-  if (names.some((name) => words.every((word) => starts(name, word)))) return 60 + page;
+  if (titles.some((name) => words.every((word) => starts(name, word)))) return 60 + page;
   const whole = words.every((word) => starts(all, word));
-  return (whole ? 20 : 5) + (text.includes(query) ? 10 : 0) + words.filter((word) => names.some((name) => starts(name, word))).length * 8;
+  return (whole ? 20 : 5) + (text.includes(query) ? 10 : 0) + words.filter((word) => titles.some((name) => starts(name, word))).length * 8;
 }
 
 /** Holds back a third result from the same page while other pages still have something to show. */
