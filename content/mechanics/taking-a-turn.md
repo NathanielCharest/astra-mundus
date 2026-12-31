@@ -33,15 +33,15 @@ A reaction happens outside your own turn. There are two ways to use one.
 
 ## Spotting
 
-Entering spotting means giving up an action to watch for what is coming. While you are in it, roll Perception whenever someone attacks you. If you meet or beat their attack roll, the attack is **spotted**.
+Entering spotting means giving up an action to watch for what is coming. While you are in it, roll Perception whenever someone attacks you. If you meet or beat their attack roll, the attack is **spotted**. Your proficiency bonus does not normally apply to this roll.
+
+**d20 + Perception ≥ attack roll**
 
 You can do this as many times as you are attacked, but only against the first attack each enemy makes in a round.
 
 ## Parry
 
-A parry is performed with a melee weapon. Roll your Stability plus your proficiency bonus against the attack roll. If you meet it or beat it, the attack is blocked and you get a free attack in return. The free attack is a reactive one, so it uses Perception.
-
-**d20 + Stability + proficiency bonus ≥ attack roll**
+A parry answers a spotted attack, and it is performed with a melee weapon. There is no second roll: the attack is blocked, and you get a free attack in return. The free attack is a reactive one, so it uses Perception.
 
 ## Dodge
 
