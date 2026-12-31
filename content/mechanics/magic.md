@@ -54,6 +54,8 @@ Spells come in five ranks. To cast a spell, you need an affinity level in its do
 | 4 | 4 | 10 |
 | 5 | 5 | 15 |
 
+Some Feats lower what a spell costs. No discount can take a spell below 1 mana.
+
 ## Casting Elements
 
 Every spell lists the Casting Elements it is made of. There are four kinds.

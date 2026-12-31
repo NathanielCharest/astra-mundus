@@ -208,7 +208,7 @@ Once per combat round, when the caster damages an enemy with cold, they may use 
 
 ### Thermal Level 3
 
-Whenever the caster casts a spell, they may use a reaction to cast a Thermal spell immediately after it. The Thermal spell's mana cost has to be equal to or less than the first spell's.
+Whenever the caster casts a spell, they may use a reaction to cast a Thermal spell immediately after it. The Thermal spell's mana cost has to be equal to or less than the first spell's, and it is paid as normal.
 
 Heat and cold also begin to answer each other. When the caster deals damage of one kind to a single target within 10 feet, they may use a reaction to deal half as much again of the other. The caster takes the extra damage too.
 
