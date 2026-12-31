@@ -9,7 +9,7 @@ related:
   - attributes-and-skills
 ---
 
-Every enemy has a card in the [Bestiary](/bestiary/). An enemy follows the same rules as a character. It has a Master Level, attributes, skills, Feats and gear, and its numbers are worked out the same way. This chapter is for the DM.
+Every enemy has a card in the [Bestiary](/bestiary/). The cards are locked with a password. An enemy follows the same rules as a character. It has a Master Level, attributes, skills, Feats and gear, and its numbers are worked out the same way. This chapter is for the DM.
 
 ## Reading a Card
 
@@ -37,9 +37,9 @@ These numbers are for enemies of the same Master Level as the party.
 | As many as the party | Very dangerous. The party can lose |
 | More than the party | The party probably loses |
 
-These come from simulated fights between the four enemies in the Bestiary and four characters built like the [Berserker](/mechanics/berserker/), [Black Mage](/mechanics/black-mage/), [Fighter](/mechanics/fighter/) and [Rogue](/mechanics/rogue/) guides. The simulation is simple. It ignores distance, cover and healing by the party. A clever party does better.
+These come from simulated fights between the first four enemies in the Bestiary and four characters built like the [Berserker](/mechanics/berserker/), [Black Mage](/mechanics/black-mage/), [Fighter](/mechanics/fighter/) and [Rogue](/mechanics/rogue/) guides. The simulation is simple. It ignores distance, cover and healing by the party. A clever party does better.
 
 Two things change the result:
 
-- **Master Level.** A few levels matter more than numbers. Six Recruits are a deadly fight at Master Level 1 and a manageable one at Master Level 3.
+- **Master Level.** A few levels matter more than numbers. Six enemies of Master Level 1 are a deadly fight for a party of the same level, and a manageable one for a party at Master Level 3.
 - **Who goes first.** Fights at Master Level 1 last about two rounds. An ambush can decide one.

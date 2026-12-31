@@ -3,7 +3,7 @@ import { alchemy, fill, potions } from './alchemy';
 import { readBook } from './book';
 import { attributes, blank, castingRolls, featSlots, skills, skillsOf, work, type Attribute } from './character';
 import { sorted } from './entries';
-import { allGear, slug } from './gear';
+import { allGearAndSecrets, slug } from './gear';
 import { inventory } from './inventory';
 import { allFeats, allSpells, plain } from './rules';
 
@@ -40,7 +40,7 @@ const signed = (value: number) => (value < 0 ? `−${-value}` : `+${value}`);
 const manaNames = (rank: number, mana: number) => (rank ? `rank ${rank}, ${mana} mana` : 'cantrip');
 
 export async function allEnemies(): Promise<Enemy[]> {
-  const [book, feats, spells, gear, data] = await Promise.all([readBook(), allFeats(), allSpells(), allGear(), alchemy()]);
+  const [book, feats, spells, gear, data] = await Promise.all([readBook(), allFeats(), allSpells(), allGearAndSecrets(), alchemy()]);
   const brews = potions(data);
   const pages = [
     ...(await sorted('factions')).map(({ id, data }) => ({ title: data.title, href: `/factions/${id}/` })),
@@ -129,7 +129,10 @@ export async function allEnemies(): Promise<Enemy[]> {
         sheet.attacks.filter((attack) => attack.weapon === weapon).reduce((best, next) => (next.combo * 100 + next.bonus > best.combo * 100 + best.bonus ? next : best)),
       );
       const item = (title: string) => gear.find((other) => other.title === title);
-      const hrefOf = (title: string) => item(title) && `/mechanics/armory/#${item(title)!.id}`;
+      const hrefOf = (title: string) => {
+        const found = item(title);
+        return found && !found.secret ? `/mechanics/armory/#${found.id}` : undefined;
+      };
       const main = attacks.find(({ weapon }) => weapon.title === enemy.main);
       const off = !main?.weapon.twoHanded && attacks.find(({ weapon }) => weapon.title === enemy.off);
       const combo = !main ? '' : off ? `${main.combo - 1} with the ${main.weapon.title}, then 1 with the ${off.weapon.title}` : `${main.combo} with the ${main.weapon.title}`;

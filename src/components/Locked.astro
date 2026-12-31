@@ -1,0 +1,15 @@
+---
+// Whatever is inside, scrambled. It is never on the page as plain text.
+import type { locksmith } from '../locks';
+
+interface Props {
+  smith: ReturnType<typeof locksmith>;
+  /** Whose password opens it, besides the DM's. */
+  name: string;
+}
+const { smith, name } = Astro.props;
+// Without passwords, nothing can open it, so it is left out.
+const lock = smith.ready ? smith.lock(name, await Astro.slots.render('default')) : undefined;
+---
+
+{lock && <div data-lock={JSON.stringify(lock)} hidden />}

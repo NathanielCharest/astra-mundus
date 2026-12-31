@@ -22,6 +22,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+        env:
+          WIKI_PASSWORDS: ${{ secrets.WIKI_PASSWORDS }}
       - uses: bcomnes/deploy-to-neocities@3aacf5fffcde566990d808cf1015d906aca43ae0 # v3.0.7
         with:
           api_key: ${{ secrets.NEOCITIES_API_TOKEN }}

@@ -61,6 +61,8 @@ const schemas = {
     kind: some,
     rarity: z.enum(rarities),
     license: z.boolean().default(false),
+    /** Left out of the Armory and the search. Only the enemies that carry it show it. */
+    secret: z.boolean().default(false),
     effect: words,
   }),
   ingredients: named.extend({

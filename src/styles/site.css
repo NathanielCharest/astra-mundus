@@ -616,6 +616,32 @@ footer {
 }
 
 /* The Bestiary */
+.unlock {
+  padding: 1rem;
+  background: var(--soft);
+  border-radius: 8px;
+}
+.unlock label {
+  font-weight: 600;
+}
+.unlock div {
+  display: flex;
+  gap: 0.6rem;
+  max-width: 28rem;
+  margin-top: 0.5rem;
+}
+.unlock input {
+  flex: 1;
+  min-width: 0;
+}
+.unlock button {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+#unlock-said:empty {
+  display: none;
+}
 .cards.enemies {
   grid-template-columns: minmax(0, 1fr);
 }

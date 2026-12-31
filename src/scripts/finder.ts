@@ -1,8 +1,8 @@
 // The filters on the Feat and spell finders.
 // Each entry lists what it is under the name of a field, as data-<name>="one|two".
 const form = document.querySelector<HTMLFormElement>('#filters')!;
-const entries = [...document.querySelectorAll<HTMLElement>('[data-entry]')];
-const groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
+let entries = [...document.querySelectorAll<HTMLElement>('[data-entry]')];
+let groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
 const count = document.querySelector<HTMLElement>('#count')!;
 const none = document.querySelector<HTMLElement>('#none')!;
 const clear = form.querySelector('button')!;
@@ -49,11 +49,21 @@ function filter() {
 }
 
 const params = new URLSearchParams(location.search);
-for (const field of [text, ...selects]) field.value = params.get(field.name) ?? '';
-// A choice that does not exist leaves a menu blank, so go back to showing everything.
-for (const select of selects) if (select.selectedIndex < 0) select.value = '';
+function fromAddress() {
+  for (const field of [text, ...selects]) field.value = params.get(field.name) ?? '';
+  // A choice that does not exist leaves a menu blank, so go back to showing everything.
+  for (const select of selects) if (select.selectedIndex < 0) select.value = '';
+}
+fromAddress();
 form.addEventListener('input', filter);
 form.addEventListener('submit', (event) => event.preventDefault());
 form.addEventListener('reset', () => setTimeout(filter));
-filter();
+// A locked page has nothing to filter until it is opened, and then says so.
+if (entries.length) filter();
+document.addEventListener('entries', () => {
+  if (!entries.length) fromAddress();
+  entries = [...document.querySelectorAll<HTMLElement>('[data-entry]')];
+  groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
+  filter();
+});
 export {};
