@@ -109,7 +109,7 @@ A diviner who takes Foresight develops an Overmind. It is a summoned creature th
 
 The caster may spend both actions and 1 mana to order the Overmind to strike a creature. The creature makes a Focus saving throw or takes psychic damage.
 
-**Overmind strike = Divination level × d6 psychic damage**
+**Overmind strike = Divination level × d4 psychic damage**
 
 **Save DC = 10 + the caster's Focus modifier**
 
@@ -129,7 +129,7 @@ Ordering the Overmind to strike now takes one action instead of both.
 
 Once per Long Rest, the caster may use a reaction to force a reroll of any die or set of dice.
 
-The caster may also spend both actions, as they would on a full attack combo, to have the Overmind attack every enemy in a 30-foot cone in front of them. Damage is rolled once, and every target makes its own saving throw. The caster also suffers the psychic damage from this attack. A diviner has to be cautious with what they let loose.
+The caster may also spend both actions, as they would on a full attack combo, to have the Overmind attack every enemy in a 30-foot cone in front of them. It deals the same damage as a strike, rolled once, and every target makes its own saving throw. The caster also suffers the psychic damage from this attack. A diviner has to be cautious with what they let loose.
 
 ### Divination Level 5
 
