@@ -1,0 +1,40 @@
+name: Unversed
+faction: Cult of Apep
+rank: 1
+level: 1
+role: Skirmisher
+description: The lowest rank of the Cult of Apep. They have not been taught any of the cult's magic. They have been given two blades, some venom, and a glass ampoule set between the ribs. They expect to use it.
+scores:
+  strength: 9
+  dexterity: 14
+  constitution: 13
+  abstraction: 8
+  memory: 10
+  willpower: 12
+skills:
+  - Precision 1
+  - Nimbleness 1
+training:
+  - Grace 1
+  - Natural 1
+proficient:
+  - Grace
+  - Nimbleness
+  - Insouciance
+armor: Light
+main: Sickle
+off: Dagger
+feats:
+  - One More Breath
+  - Quick Dose
+carries:
+  - name: Coil Venom
+    count: 2
+  - name: Rib Ampoule
+  - name: Potion of Stoneskin
+    strength: Common
+tactics:
+  - Drinks the Potion of Stoneskin before the fight, if there is time.
+  - Puts Coil Venom on the sickle with Quick Dose, then makes a full attack combo. A slowed target cannot get clear of the ampoule.
+  - At 4 HP or less, or after One More Breath, it moves next to as many enemies as it can and breaks the Rib Ampoule. This takes its whole turn.
+  - Never surrenders. It can be stopped by dropping it to 0 HP before its turn comes, or by staying more than 10 feet away.

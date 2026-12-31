@@ -7,6 +7,7 @@ export const site = {
     { label: 'Factions', href: '/factions/' },
     { label: 'Characters', href: '/characters/' },
     { label: 'Lore', href: '/lore/' },
+    { label: 'Bestiary', href: '/bestiary/' },
     { label: 'Game Mechanics', href: '/mechanics/' },
   ],
   footer: 'Thanks Sable!',

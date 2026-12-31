@@ -11,7 +11,7 @@ The source of the Astra Mundus wiki. The writing lives in `content/`, and [Astro
 | To change | Edit |
 | --- | --- |
 | A character, location, faction, lore or game mechanics entry | its file in `content/characters`, `content/locations`, `content/factions`, `content/lore` or `content/mechanics` |
-| A weapon, firearm, enchanted weapon, suit of armor, item, ingredient, spell or Feat | its file in `content/inventory` |
+| A weapon, firearm, enchanted weapon, suit of armor, item, ingredient, spell, Feat or enemy | its file in `content/inventory` |
 | The Locations overview page | `content/world.yaml` |
 | The top menu, site name, front page line or footer | `src/site.ts` |
 | Colors, fonts and spacing | `src/styles/site.css` for the frame and the rules, `src/styles/wiki.css` for the entries and the front page |
@@ -73,11 +73,13 @@ The build checks every file. If something is wrong, it stops, says which file an
 - **Spells:** `rank` is 0 for a cantrip. With `allElements`, the caster needs every element; without it, any one. The card works out the mana, the Spontaneous DC and how the dice grow, so a damage spell has to name its dice and damage type together (`2d6 Slashing`), and a ranked spell with dice needs dice in its `upcast`.
 - **Feats** go under the heading in `section`, which also decides their chapter. `requires` is written like `Grace level 1`, `Aggression level 1 and Primal level 2` or `level 2 in Poise or Defense`. A line such as `**Save DC = 10 + Stability modifier**` in the rules moves up into the card's details.
 
+- **Enemies** are the cards in the Bestiary. Write only the scores, skill points, training, gear, Feats and spells; the card works out the rest with the same math as the character maker. `skills` and `training` are lines such as `Precision 1` or `Grace 2`. `feats`, `spells` and `carries` use names from the other inventories. A potion in `carries` uses its name in the Apothecary, such as `Potion of Healing`, and needs a `strength`. `rank` is the enemy's place in its faction, from 1.
+
 Links to a spell or a Feat use its name, so renaming one breaks the links that chapters have to it.
 
 **Domain Feats** are too long for a card, so they stay in `content/mechanics/domain-feats.md`. `featHeading` in the chapter's settings says which heading level starts a Feat.
 
-**The character maker.** `/mechanics/character-sheet/` reads its Feats, spells, weapons and armor from the inventories. The rules it adds up (costs, HP, mana, AC, attack rolls, what each level gives) are written out in `src/character.ts`. If one of those rules changes in a chapter, change it there too. Characters are kept in the player's own browser, and never on the site.
+**The character maker.** `/mechanics/character-sheet/` and the Bestiary read their Feats, spells, weapons and armor from the inventories. The rules behind them (costs, HP, mana, AC, attack rolls, what each level gives) are written out in `src/character.ts`. If one of those rules changes in a chapter, change it there too. Characters are kept in the player's own browser, and never on the site.
 
 ## Building
 

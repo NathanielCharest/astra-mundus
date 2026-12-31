@@ -1,0 +1,40 @@
+name: Recruit
+faction: Imperium Militaris
+rank: 1
+level: 1
+role: Defender
+description: A soldier in the first year of service, with a spear, a shield and a place in the line. Alone, a Recruit is a farmhand in armor. Four of them are a wall.
+scores:
+  strength: 14
+  dexterity: 10
+  constitution: 13
+  abstraction: 8
+  memory: 9
+  willpower: 12
+skills:
+  - Stability 1
+  - Perception 1
+training:
+  - Defense 2
+  - Kinesthetic 1
+proficient:
+  - Defense
+  - Brace
+  - Conditioning
+armor: Medium
+main: Spear
+off: Shield
+spare: Javelin
+feats:
+  - Close Ranks
+  - Take It on the Shield
+carries:
+  - name: Javelin
+    count: 2
+  - name: Potion of Healing
+    strength: Common
+tactics:
+  - Throws a javelin while the enemy closes in, then holds the line within 5 feet of another Recruit.
+  - Makes a full attack combo each turn. Defense at level 2 then gives one spotting check with advantage, and a spotted melee attack can be parried for a free attack.
+  - Saves its reaction for Take It on the Shield when an ally beside it is badly hurt.
+  - Drinks the Potion of Healing at half HP. Falls back in order when half the squad is down, and surrenders if it is cut off.

@@ -1,0 +1,13 @@
+name: Fan the Flames
+domain: Thermal
+rank: 2
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+target: A cone 15 feet long, starting at the caster
+save: Reaction save, half
+rules: Every creature in the cone takes 2d6 heat damage.
+upcast: +1d6 for each rank.
+flavor: Somebody else lit the fire. I only told it where to go.

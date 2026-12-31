@@ -1,0 +1,89 @@
+---
+// Every enemy as a card, with filters.
+import Layout from '../../layouts/Layout.astro';
+import EnemyCard from '../../components/EnemyCard.astro';
+import { allEnemies } from '../../enemies';
+import { plain } from '../../rules';
+
+const enemies = await allEnemies();
+const factions = [...new Set(enemies.map(({ faction }) => faction))].map((name) => ({
+  name,
+  id: `faction-${name.toLowerCase().replaceAll(' ', '-')}`,
+  enemies: enemies.filter(({ faction }) => faction === name),
+}));
+const levels = [...new Set(enemies.map(({ level }) => level))].sort((a, b) => a - b);
+const roles = [...new Set(enemies.map(({ role }) => role))].sort();
+---
+
+<Layout title="The Bestiary" path="/bestiary/">
+  <h1>The Bestiary</h1>
+  <p class="lead">Every enemy, one card each.</p>
+  <form class="filters four" id="filters" data-noun="enemy" data-nouns="enemies">
+    <label>
+      Name, Feat or gear
+      <input type="search" name="q" placeholder="shield, venom, Barrier" autocomplete="off" />
+    </label>
+    <label>
+      Faction
+      <select name="faction">
+        <option value="">Any faction</option>
+        {factions.map(({ name }) => <option>{name}</option>)}
+      </select>
+    </label>
+    <label>
+      Role
+      <select name="role">
+        <option value="">Any role</option>
+        {roles.map((role) => <option>{role}</option>)}
+      </select>
+    </label>
+    <label>
+      Master Level
+      <select name="level" data-most>
+        <option value="">Any level</option>
+        {levels.map((level) => <option value={level}>{level === 1 ? '1' : `${level} or lower`}</option>)}
+      </select>
+    </label>
+    <p class="count"><span id="count" aria-live="polite">{enemies.length} enemies</span> <button type="reset" hidden>Clear filters</button></p>
+  </form>
+  <p class="none" id="none" hidden>No enemy matches these filters. Try clearing one.</p>
+  <nav class="jumps" aria-label="Jump to">
+    {factions.map(({ name, id }) => <a href={`#${id}`}>{name}</a>)}
+  </nav>
+  <p class="tip">
+    These cards are for the DM. <a href="/mechanics/enemies/">Enemies</a> explains how to read one and how many to use.
+  </p>
+  {
+    factions.map(({ name, id, enemies }) => (
+      <section data-group>
+        <h2 id={id}>{name}</h2>
+        <div class="cards enemies">
+          {enemies.map((enemy) => (
+            <article
+              data-entry
+              data-faction={enemy.faction}
+              data-role={enemy.role}
+              data-level={enemy.level}
+              data-text={[
+                enemy.title,
+                enemy.faction,
+                enemy.role,
+                enemy.description,
+                ...enemy.facts.flat(),
+                ...enemy.attacks.flatMap(({ title, damage, style }) => [title, damage, style]),
+                ...enemy.tactics,
+                ...[...enemy.feats, ...enemy.spells, ...enemy.gear].map(({ title, note, html }) => `${title} ${note} ${plain(html)}`),
+              ]
+                .join(' ')
+                .toLowerCase()}
+            >
+              <EnemyCard enemy={enemy} />
+            </article>
+          ))}
+        </div>
+      </section>
+    ))
+  }
+</Layout>
+
+<script src="../../scripts/finder.ts"></script>

@@ -1,0 +1,46 @@
+name: Bailiff
+faction: Imperial Judiciary
+rank: 2
+level: 4
+role: Defender
+description: A mobile enforcer for the Judiciary, below the Magistrates. Bailiffs serve warrants and bring people in. They prefer an arrest to a body, because a body cannot testify.
+scores:
+  strength: 16
+  dexterity: 10
+  constitution: 13
+  abstraction: 14
+  memory: 10
+  willpower: 13
+skills:
+  - Stability 2
+  - Imagination 2
+  - Brace 1
+training:
+  - Defense 2
+  - Force 3
+  - Cultural 1
+proficient:
+  - Defense
+  - Casting rolls
+  - Brace
+  - Focus
+  - Perception
+  - Insouciance
+armor: Heavy
+main: CG-21
+feats:
+  - Barrier
+  - Contempt of Court
+spells:
+  - Garnish
+  - Stay
+  - Clear the Court
+  - Give It Here
+carries:
+  - name: Judicial Manacles
+tactics:
+  - States the charge and offers a chance to surrender.
+  - Opens with Stay on whoever looks ready to run. Uses Give It Here to disarm the most dangerous weapon.
+  - Up close, releases Hollow Bullet from the CG-21 on the first hit each turn, along with Contempt of Court. Casts Clear the Court when three or more enemies are near.
+  - Uses its reaction to extend the Barrier to an ally within 15 feet. When the Barrier is low, spends an action and 3 mana to restore 15 HP of it.
+  - Takes prisoners. Once the Barrier and the mana are gone, it withdraws and comes back with a Magistrate.

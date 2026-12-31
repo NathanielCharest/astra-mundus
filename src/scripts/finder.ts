@@ -9,6 +9,7 @@ const clear = form.querySelector('button')!;
 const text = form.querySelector('input')!;
 const selects = [...form.querySelectorAll('select')];
 const noun = form.dataset.noun!;
+const nouns = form.dataset.nouns ?? `${noun}s`;
 
 function filter() {
   const words = text.value.toLowerCase().replace(/[\u2018\u2019]/g, "'").split(/\s+/).filter(Boolean);
@@ -38,7 +39,7 @@ function filter() {
     const link = document.querySelector<HTMLElement>(`.jumps a[href="#${group.querySelector('h2')!.id}"]`);
     if (link) link.hidden = group.hidden;
   }
-  count.textContent = `${shown} ${noun}${shown === 1 ? '' : 's'}`;
+  count.textContent = `${shown} ${shown === 1 ? noun : nouns}`;
   none.hidden = shown > 0;
   // Keep the filters in the address, so a list can be shared or returned to.
   const params = new URLSearchParams();

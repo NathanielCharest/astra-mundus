@@ -505,6 +505,161 @@ content:
             label: Flavor text
             type: text
             description: "One short, concrete line. The brackets are added for you."
+      - name: enemies
+        label: Enemies
+        type: collection
+        path: content/inventory/enemies
+        subfolders: false
+        format: yaml
+        filename:
+          template: "{primary}.yaml"
+          field: false
+        view:
+          primary: name
+          fields: [name, faction, level, role]
+          sort: [name, faction, level, role]
+          search: [name, faction, role]
+          default:
+            sort: name
+            order: asc
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: faction
+            label: Faction
+            type: string
+            description: "Such as Cult of Apep. Enemies with the same faction go together."
+            required: true
+          - name: rank
+            label: Place in the faction
+            type: number
+            description: "1 for the lowest."
+          - name: level
+            label: Master Level
+            type: number
+            required: true
+            options:
+              min: 1
+              max: 20
+          - name: role
+            label: Role
+            type: string
+            description: "Such as Defender or Skirmisher."
+            required: true
+          - name: description
+            label: Description
+            type: text
+            required: true
+          - name: scores
+            label: Scores
+            type: object
+            required: true
+            fields:
+              - name: strength
+                label: Strength
+                type: number
+                required: true
+              - name: dexterity
+                label: Dexterity
+                type: number
+                required: true
+              - name: constitution
+                label: Constitution
+                type: number
+                required: true
+              - name: abstraction
+                label: Abstraction
+                type: number
+                required: true
+              - name: memory
+                label: Memory
+                type: number
+                required: true
+              - name: willpower
+                label: Willpower
+                type: number
+                required: true
+          - name: skills
+            label: Skill points
+            type: string
+            description: "A skill and its points, such as Precision 1."
+            list: true
+          - name: training
+            label: Training
+            type: string
+            description: "A Style, a domain or a Knowledge Base with its level, such as Grace 2."
+            list: true
+          - name: proficient
+            label: Proficient in
+            type: string
+            description: "Styles, skills or Casting rolls."
+            list: true
+          - name: armor
+            label: Armor
+            type: select
+            options:
+              values: ["Light", "Medium", "Heavy"]
+          - name: main
+            label: Main weapon
+            type: string
+            description: "The name or model of a weapon."
+          - name: off
+            label: Off hand
+            type: string
+            description: "The name or model of a weapon, or Shield."
+          - name: spare
+            label: Another weapon
+            type: string
+            description: "The name or model of a weapon."
+          - name: feats
+            label: Feats
+            type: reference
+            description: "It needs the levels they require."
+            options:
+              collection: "feats"
+              value: "{fields.name}"
+              label: "{fields.name}"
+              search: "name"
+              multiple: true
+          - name: spells
+            label: Spells
+            type: reference
+            description: "It needs the affinity levels."
+            options:
+              collection: "spells"
+              value: "{fields.name}"
+              label: "{fields.name}"
+              search: "name"
+              multiple: true
+          - name: carries
+            label: Carries
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.name}"
+            fields:
+              - name: name
+                label: Name
+                type: string
+                description: "An item, or a potion such as Potion of Healing."
+                required: true
+              - name: strength
+                label: Strength
+                type: select
+                description: "Only for a potion."
+                options:
+                  values: ["Ubiquitous", "Common", "Rare", "Very Rare", "Exquisite", "Legendary"]
+              - name: count
+                label: How many
+                type: number
+          - name: tactics
+            label: How it fights
+            type: string
+            description: "One line for each habit."
+            list: true
   - name: wiki
     label: Wiki
     type: group

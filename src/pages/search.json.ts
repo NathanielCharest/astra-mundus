@@ -1,5 +1,6 @@
 // Everything the search looks through: one item for each wiki entry, and one for each heading.
 import { alchemy, potions } from '../alchemy';
+import { allEnemies } from '../enemies';
 import { sorted } from '../entries';
 import { allGear } from '../gear';
 import { plain, sectionsOf } from '../rules';
@@ -63,6 +64,10 @@ export async function GET() {
   for (const { id, title, effect, brews } of potions(await alchemy())) {
     const from = brews.flatMap(({ from }) => from.map(({ title }) => title)).join(', ');
     items.push({ title, where: 'The Apothecary', href: `/mechanics/apothecary/#${id}`, text: plain(`${effect}. Brewed on ${from}.`) });
+  }
+  for (const { id, title, faction, role, level, description, names } of await allEnemies()) {
+    const text = `${faction}. ${role}, Master Level ${level}. ${description} ${names.join(', ')}.`;
+    items.push({ title, where: 'The Bestiary', href: `/bestiary/#${id}`, text });
   }
   return new Response(JSON.stringify(items), { headers: { 'Content-Type': 'application/json' } });
 }

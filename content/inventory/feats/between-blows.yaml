@@ -1,0 +1,11 @@
+name: Between Blows
+section: Grace
+requires: Grace level 1
+uses:
+  - Utility
+when: Once per combo
+suits:
+  - Rogues
+  - Concoctors
+rules: The fighter can replace one attack of a full attack combo with throwing an item or a [potion](/mechanics/potions/) that is made to be thrown. They need a free hand.
+flavor: Cut, cut, throw, duck.

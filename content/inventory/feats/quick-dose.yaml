@@ -1,0 +1,11 @@
+name: Quick Dose
+section: Natural
+requires: Natural level 1
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Rogues
+  - Concoctors
+rules: Once per turn, the character can put one dose of [poison](/mechanics/potions/#using-one) on a weapon they are holding without spending an action.
+flavor: The vial is sewn into the sleeve.
