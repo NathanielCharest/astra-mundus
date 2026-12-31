@@ -10,7 +10,7 @@ sections:
   - title: When a Judge Reads the Law
     dc: 8
     text: >-
-      Most citizens will hear an Edict read once or twice in their lives, and it will usually be about something dull: grain, or fire, or a road that is closed. A Judge stands in the square and reads one law aloud, and from then on it holds. Nobody has to be watching. An ordinary law can be broken by anyone who is willing to pay for it later; an Edict does not wait for later. His judgement finds the violator and punishes them on the spot. People in the Seven Kingdoms learn young to stop talking when a Judge unrolls a page.
+      Most citizens will hear an Edict read once or twice in their lives, and it will usually be about something dull: grain, or fire, or a road that is closed. A Judge stands in the square and reads one law aloud, and while it stands it holds for the square and the streets around it. Nobody has to be watching. An ordinary law can be broken by anyone who is willing to pay for it later; an Edict does not wait for later. His judgement finds the violator and punishes them on the spot. People in the Seven Kingdoms learn young to stop talking when a Judge unrolls a page.
   - title: The First Speaker
     dc: 10
     text: >-
@@ -38,9 +38,9 @@ sections:
   - title: Borrowed Authority
     dc: 16
     text: >-
-      Force Magic can be taught. An Edict can only be lent. A Judge may draft one for their own province, but they read it in His name, and the judgement that enforces it is His and not theirs. It binds everyone within its reach, the Judge included. It can only forbid, and only something that a person is able not to do.
+      Force Magic can be taught. An Edict can only be lent. A Judge or a Justice may write one of their own, but they borrow a shred of His power to enact it, and the judgement that enforces it is His and not theirs. A shred does not go far: the ground around the reader, and for a short while. It binds everyone within that reach, the reader included. It can only forbid, and only something that a person is able not to do.
 
-      The four great Edicts were under no such limit. They did not forbid; they commanded, and they are all His own words. Of the four that every child can name, He is known to have trusted only one to another voice.
+      Only an Edict written by the Emperor can cover an entire region. The four great ones were under none of these limits. They did not forbid; they commanded, and they are all His own words. Of the four that every child can name, He is known to have trusted only one to another voice.
 
       There is one further requirement, and it is the reason so few Judges are made. An Edict needs no components and no incantation, but the reader has to believe that the law is absolute while they are reading it. A doubtful reader is only a person talking in a square. The Judicial Academies examine for this, and clever candidates do badly.
   - title: The Children of Sulin

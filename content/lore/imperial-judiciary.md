@@ -17,7 +17,7 @@ sections:
   - title: Force Magic
     dc: 14
     text: >-
-      Every judicial agent is trained in Force Magic, a brutal art of commanding the Weave itself to exert physical law. Through spoken Edicts, Judges and Justices can magically enforce new laws on their jurisdiction, and His judgement detects and punishes violators immediately. No other body in the Empire has an authority to impose order that rivals it.
+      Every judicial agent is trained in Force Magic, a brutal art of commanding the Weave itself to exert physical law. Through spoken Edicts, Judges and Justices borrow a shred of the Emperor's power and magically enforce new laws on the ground around them, and His judgement detects and punishes violators immediately. No other body in the Empire has an authority to impose order that rivals it.
   - title: The Emperor's Shadows
     dc: 18
     text: >-
