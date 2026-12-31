@@ -1,0 +1,14 @@
+name: Shared Nightmare
+domain: Divination
+rank: 2
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+target: Every creature within 10 feet of a point the caster can see
+save: Focus save, half
+rules: Each creature takes 3d6 psychic damage.
+upcast: +1d6 for each rank.
+flavor: You will all wake up. Something in the dream will wake up with you.

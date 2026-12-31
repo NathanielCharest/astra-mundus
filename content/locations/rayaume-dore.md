@@ -3,7 +3,6 @@ title: Rayaume Doré
 subtitle: The Seventh Kingdom of Mankind, Amaranth, The Golden Crown
 map:
   full: /maps/rayaume-dore-full.jpg
-  thumb: /maps/rayaume-dore-thumb.jpg
 containedBy:
   - sarushima-ko
 contains:

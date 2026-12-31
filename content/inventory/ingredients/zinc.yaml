@@ -1,0 +1,10 @@
+name: Zinc
+rarity: Common
+knowledge: Industrial
+use: Attenuation
+core: Stoneskin
+biomes:
+  - Desert
+  - Mountains
+  - Ruins
+flavor: It corrodes first and protects the metal under it.

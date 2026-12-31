@@ -1,0 +1,10 @@
+name: Never Play Fair
+section: More Than One Style
+requires: level 2 in Poise or Defense
+uses:
+  - Accuracy
+when: After a parry
+suits:
+  - Tanks
+rules: When the fighter parries in Poise or Defense, the free attack they get from it has advantage.
+flavor: The pommel, the boot, a handful of sand.

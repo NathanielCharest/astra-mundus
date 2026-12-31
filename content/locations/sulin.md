@@ -3,7 +3,6 @@ title: Xún Lín zhī Suǒ
 subtitle: Sulin, The Fourth Kingdom, The Wood Where Many Find Themselves
 map:
   full: /maps/sulin-full.jpg
-  thumb: /maps/sulin-thumb.jpg
 contains:
   - The Great Oak
 notes: >-

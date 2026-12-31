@@ -1,0 +1,11 @@
+name: The Quiet Room
+domain: Divination
+rank: 3
+uses:
+  - Protection
+elements:
+  - Channeling
+range: Within 10 feet of the caster
+rules: The caster and their allies within range have advantage on saving throws while the spell is channeled, for up to ten of the caster's turns.
+upcast: 5 feet more range for each rank.
+flavor: Nothing can hurt you in this room. It does not like to share.

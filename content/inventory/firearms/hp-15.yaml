@@ -1,0 +1,6 @@
+name: HP-15
+title: His Patience 15
+what: carbine
+extends: Shortbow
+kind: Power
+rarity: Rare

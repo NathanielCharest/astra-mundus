@@ -1,0 +1,10 @@
+name: Field Dressing
+section: Anatomical
+requires: Anatomical level 1
+uses:
+  - Healing
+when: One action
+suits:
+  - Healers
+rules: The character spends an action to stop an ally within reach from [bleeding out](/mechanics/health/). This needs no roll. The ally stays unconscious and regains no HP.
+flavor: A clean cloth and steady pressure.

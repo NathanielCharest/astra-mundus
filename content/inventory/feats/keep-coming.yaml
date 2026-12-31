@@ -1,0 +1,10 @@
+name: Keep Coming
+section: Aggression
+requires: Aggression level 1
+uses:
+  - Movement
+when: Once per round
+suits:
+  - Berserkers
+rules: Once per round, when an enemy damages the berserker, the berserker can move up to half their base move speed toward it. This does not take an action or a reaction.
+flavor: The arrow is still in their arm. They are still walking.

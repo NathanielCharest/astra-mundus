@@ -1,0 +1,14 @@
+name: Flashfire
+domain: Thermal
+rank: 2
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+target: Every creature within 10 feet of a point the caster can see
+save: Reaction save, half
+rules: Each creature takes 3d6 heat damage.
+upcast: +1d6 for each rank.
+flavor: Everything I have been holding in, all at once, and exactly there.

@@ -1,0 +1,10 @@
+name: A Long Way Off
+section: Poise
+requires: Poise level 1
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Snipers
+rules: Once per turn, when a ranged weapon attack hits a creature at least 60 feet away, it deals an extra 1d6 damage.
+flavor: The arrow arrives before the sound.

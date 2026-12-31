@@ -1,0 +1,10 @@
+name: The Right Word
+section: Cultural
+requires: Cultural level 1
+uses:
+  - Utility
+when: Once per scene
+suits:
+  - Bards
+rules: Once per scene, the character can reroll a failed roll when dealing with someone whose customs they know.
+flavor: There is a proper way to ask.

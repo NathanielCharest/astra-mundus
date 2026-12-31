@@ -1,0 +1,11 @@
+name: Stay
+domain: Force
+rank: 1
+uses:
+  - Control
+elements:
+  - Incantation
+save: Brace save
+rules: The target's move speed is 0 until the end of its next turn.
+upcast: one more target for each rank.
+flavor: '"The accused will remain." Judge Moran'

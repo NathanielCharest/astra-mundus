@@ -1,0 +1,12 @@
+name: Poultice
+domain: Primal
+rank: 1
+uses:
+  - Healing
+elements:
+  - Material
+material: a handful of fresh herbs
+range: Touch
+rules: The target regains 2d4 HP.
+upcast: +1d4 for each rank.
+flavor: The moss knows how to mend. Breathe, little one, and let it.

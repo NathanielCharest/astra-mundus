@@ -1,0 +1,10 @@
+name: Field Notes
+section: Studious
+requires: Studious level 1
+uses:
+  - Utility
+when: Once per turn
+suits:
+  - Tacticians
+rules: Once per turn, when an attack hits, the fighter learns one thing about the target. This can be its AC, its hardening, its remaining HP, or its modifier in one skill of their choice.
+flavor: Plate over chain. Weak left knee.

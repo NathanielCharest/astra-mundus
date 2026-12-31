@@ -1,0 +1,11 @@
+name: Eyes in the Back
+domain: Divination
+rank: 2
+uses:
+  - Protection
+elements:
+  - Channeling
+range: 30 feet
+rules: Up to two creatures of the caster's choice, which can include the caster, can make spotting checks without entering spotting. The usual limit of one check per enemy each round still applies. This lasts while the spell is channeled, for up to ten of the caster's turns.
+upcast: one more creature for each rank.
+flavor: They open one at a time. Try not to blink them all at once.

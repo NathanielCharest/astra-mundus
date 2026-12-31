@@ -1,0 +1,11 @@
+name: Draw the Heat
+domain: Thermal
+rank: 0
+uses:
+  - Control
+elements:
+  - Sigil
+range: 30 feet
+save: Conditioning save
+rules: The target's attack rolls are 2 lower until the start of the caster's next turn.
+flavor: Breathe in. Pull the warmth out of their hands, and do not let yourself shake.

@@ -1,0 +1,11 @@
+name: Iron Filings
+rarity: Ubiquitous
+knowledge: Industrial
+use: Combination
+core: Stoneskin
+biomes:
+  - City
+  - Coast
+  - Mountains
+  - Ruins
+flavor: Swept off the smithy floor.

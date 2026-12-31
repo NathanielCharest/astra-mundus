@@ -1,0 +1,9 @@
+name: Known Habits
+section: Natural
+requires: Natural level 1
+uses:
+  - Protection
+  - Teamwork
+when: One action
+rules: The character spends an action to study a beast they recognize. Until the start of their next turn, its attacks have -2 against them and any ally who can hear them.
+flavor: It drops the left shoulder before it charges.

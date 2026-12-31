@@ -1,0 +1,10 @@
+name: Flicker
+domain: Thermal
+rank: 0
+uses:
+  - Damage
+elements:
+  - Incantation
+againstAC: true
+rules: The target takes 1d4 cold or 1d4 heat damage. The caster chooses which.
+flavor: A flash of temper, no bigger than a fingertip. Aim it.

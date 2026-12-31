@@ -1,0 +1,9 @@
+name: Greatsword
+group: Two-Handed
+damage: 2d6
+type: Slashing
+criticalOn: "20"
+styles:
+  - Aggression
+  - Defense
+rarity: Uncommon

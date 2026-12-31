@@ -1,0 +1,6 @@
+name: HW-22
+title: His Word 22
+what: machine pistol
+extends: Hand crossbow
+kind: Burst
+rarity: Rare

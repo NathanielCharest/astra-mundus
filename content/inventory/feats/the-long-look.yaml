@@ -1,0 +1,8 @@
+name: The Long Look
+section: Poise
+requires: Poise level 1
+uses:
+  - Movement
+when: One action
+rules: When the fighter enters spotting, they can also move up to half their base move speed as part of the same action.
+flavor: Circle left. Keep your eyes on the hands.

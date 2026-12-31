@@ -1,0 +1,11 @@
+name: Small Warnings
+domain: Divination
+rank: 1
+uses:
+  - Protection
+elements:
+  - Channeling
+range: 30 feet
+rules: One creature of the caster's choice, or the caster, has +2 AC while the spell is channeled, for up to ten of the caster's turns.
+upcast: one more creature for each rank.
+flavor: Something behind your eyes says duck. Do not ask how it got there.

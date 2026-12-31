@@ -1,0 +1,10 @@
+name: Willow Bark
+rarity: Common
+knowledge: Natural
+use: Attenuation
+core: Healing
+biomes:
+  - City
+  - Forest
+  - Wetland
+flavor: Bitter. Chew it anyway.

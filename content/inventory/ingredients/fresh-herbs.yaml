@@ -1,0 +1,11 @@
+name: Fresh Herbs
+rarity: Ubiquitous
+knowledge: Natural
+use: Combination
+core: Healing
+biomes:
+  - Forest
+  - Jungle
+  - Mountains
+  - Wetland
+flavor: Mint, sage, or whatever grows by the door.

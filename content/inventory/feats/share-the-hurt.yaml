@@ -1,0 +1,11 @@
+name: Share the Hurt
+section: Primal
+requires: Primal level 1
+uses:
+  - Protection
+  - Teamwork
+when: Reaction
+suits:
+  - Healers
+rules: When an ally within 30 feet takes damage, the caster can use a reaction to take half of it in their place.
+flavor: Give me half.

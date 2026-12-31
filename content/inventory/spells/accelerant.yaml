@@ -1,0 +1,14 @@
+name: Accelerant
+domain: Transformation
+rank: 3
+uses:
+  - Boost
+elements:
+  - Incantation
+  - Material
+allElements: true
+material: a vial of something bitter
+range: Touch
+rules: On each of the target's next two turns, a full attack combo it makes has 1 more attack. On the turn after that, the target has one action instead of two. It cannot take another dose until that turn is over.
+upcast: it lasts one more turn for each rank.
+flavor: Output rises for two turns, then drops below baseline. Inform the subject beforehand.

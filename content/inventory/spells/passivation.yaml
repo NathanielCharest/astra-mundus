@@ -1,0 +1,12 @@
+name: Passivation
+domain: Transformation
+rank: 2
+uses:
+  - Protection
+elements:
+  - Material
+material: a pinch of zinc
+range: Touch
+rules: For ten of the caster's turns, a suit of armor or a set of clothes has a hardening of 2 against one damage type of the caster's choice. If it already has hardening against that type, use the higher value.
+upcast: +1 hardening for each rank.
+flavor: Oxide layer thinner than a hair. Coverage must be complete; inspect every seam twice.

@@ -1,0 +1,10 @@
+name: Breathe Out
+section: Poise
+requires: Poise level 1
+uses:
+  - Accuracy
+when: One action
+suits:
+  - Snipers
+rules: The fighter spends an action to take aim at one creature they can see. Their next ranged attack against it, before the end of their next turn, has advantage. They lose the aim if they move first.
+flavor: Breathe out. Wait. Now.

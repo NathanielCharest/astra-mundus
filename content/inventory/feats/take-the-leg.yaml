@@ -1,0 +1,13 @@
+name: Take the Leg
+section: Studious
+requires: Studious level 1
+uses:
+  - Control
+when: Once per turn
+suits:
+  - Tacticians
+rules: |-
+  Once per turn, when a melee attack hits, the fighter can choose to deal no damage. The target makes a Brace saving throw instead. On a failure, its move speed is 0 until the end of its next turn. Another exploit cannot use the same hit.
+
+  **Save DC = 10 + Deconstruction modifier**
+flavor: The knee only bends one way.

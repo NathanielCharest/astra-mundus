@@ -1,0 +1,10 @@
+name: Whisper of Doubt
+domain: Divination
+rank: 0
+uses:
+  - Damage
+elements:
+  - Incantation
+save: Focus save
+rules: The target takes 1d4 psychic damage.
+flavor: It is using your mother's voice. It has been practicing.

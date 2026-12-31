@@ -1,0 +1,8 @@
+name: After You
+section: Poise
+requires: Poise level 1
+uses:
+  - Damage
+when: Reaction
+rules: While the fighter is in spotting, they can use a reaction to attack an enemy that moves within reach of their melee weapon. This is a single reactive attack, so it uses Perception.
+flavor: Let them come to you.

@@ -1,0 +1,9 @@
+name: War fan
+group: Exotic
+damage: 1d8
+type: Slashing
+criticalOn: "20"
+styles:
+  - Grace
+  - Defense
+rarity: Uncommon

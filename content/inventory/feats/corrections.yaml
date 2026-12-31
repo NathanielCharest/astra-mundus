@@ -1,0 +1,8 @@
+name: Corrections
+section: Studious
+requires: Studious level 1
+uses:
+  - Accuracy
+when: Always on
+rules: When one of the fighter's attacks misses, their next attack against the same creature, before the end of their next turn, has +2 to the roll.
+flavor: Two inches lower.

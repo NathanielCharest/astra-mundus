@@ -1,0 +1,11 @@
+name: Shoulder First
+section: Aggression
+requires: Aggression level 1
+uses:
+  - Control
+when: Once per turn
+rules: |-
+  Once per turn, when a melee attack hits, the target makes a Brace saving throw or is pushed back 10 feet. The fighter can follow it without spending an action, and can continue a combo.
+
+  **Save DC = 10 + Stability modifier**
+flavor: The shoulder goes in first.

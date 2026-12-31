@@ -1,0 +1,10 @@
+name: The Bite
+section: Aggression
+requires: Aggression level 1 and Primal level 2
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Berserkers
+rules: Once per turn, when the berserker hits with a melee attack, they can spend 1 mana to deal an extra 1d6 cold, lightning or necrotic damage, or 2d6 from Primal level 3.
+flavor: The weapon was in the way.

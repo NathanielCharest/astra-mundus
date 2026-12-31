@@ -1,0 +1,12 @@
+name: Thin Ice
+domain: Thermal
+rank: 1
+uses:
+  - Utility
+  - Control
+elements:
+  - Incantation
+  - Sigil
+rules: The caster freezes the surface of an area of water up to 20 feet square for an hour. The ice is thick enough to walk on. On dry ground, it leaves a slick instead; every foot of movement across it costs two.
+upcast: 10 feet more on each side for each rank.
+flavor: Go cold. Go still. Spread it flat, and feel for the cracks.

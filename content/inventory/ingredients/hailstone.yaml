@@ -1,0 +1,10 @@
+name: Hailstone
+rarity: Common
+knowledge: Arcane
+use: Augmentation
+core: Swiftness
+biomes:
+  - Coast
+  - Mountains
+  - Tundra
+flavor: Catch it before it lands.

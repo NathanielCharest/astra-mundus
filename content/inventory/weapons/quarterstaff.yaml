@@ -1,0 +1,10 @@
+name: Quarterstaff
+group: Two-Handed
+damage: 2d4
+type: Impact
+criticalOn: "20"
+styles:
+  - Poise
+  - Defense
+  - Studious
+rarity: Ubiquitous

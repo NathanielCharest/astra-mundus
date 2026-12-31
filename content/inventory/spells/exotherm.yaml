@@ -1,0 +1,10 @@
+name: Exotherm
+domain: Transformation
+rank: 0
+uses:
+  - Damage
+elements:
+  - Sigil
+againstAC: true
+rules: The target takes 1d4 heat damage.
+flavor: Reaction self-sustaining. Net heat positive. Subject confirms.

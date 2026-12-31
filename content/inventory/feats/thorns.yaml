@@ -1,0 +1,11 @@
+name: Thorns
+section: Primal
+requires: Primal level 2
+uses:
+  - Damage
+  - Teamwork
+when: Once per round
+suits:
+  - Healers
+rules: Once per round, when an enemy hits a creature that one of the caster's spells has healed since the start of the caster's last turn, that enemy takes 1d6 necrotic damage. The caster must be within 60 feet of it.
+flavor: Let it bleed for that.

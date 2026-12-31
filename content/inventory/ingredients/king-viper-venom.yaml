@@ -1,0 +1,9 @@
+name: King Viper Venom
+rarity: Very Rare
+knowledge: Natural
+use: Augmentation
+core: Poison
+biomes:
+  - Desert
+  - Jungle
+flavor: One bite kills an ox.

@@ -1,0 +1,14 @@
+name: The Flat of It
+section: Defense
+requires: Defense level 1 and a shield
+uses:
+  - Damage
+  - Control
+when: Once per combo
+suits:
+  - Tanks
+rules: |-
+  The fighter's full attack combo gains one off-hand attack with the shield, which deals 1d4 Impact damage. If it hits, the target makes a Brace saving throw or is pushed back 5 feet.
+
+  **Save DC = 10 + Stability modifier**
+flavor: A shield is a large piece of wood with a handle. Hit them with it.

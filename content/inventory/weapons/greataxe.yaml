@@ -1,0 +1,8 @@
+name: Greataxe
+group: Two-Handed
+damage: 1d12
+type: Slashing
+criticalOn: 19–20
+styles:
+  - Aggression
+rarity: Uncommon

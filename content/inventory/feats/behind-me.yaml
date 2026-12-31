@@ -1,0 +1,11 @@
+name: Behind Me
+section: Defense
+requires: Defense level 1
+uses:
+  - Protection
+  - Teamwork
+when: While spotting
+suits:
+  - Tanks
+rules: While the fighter is in spotting, they can make spotting checks against attacks on any ally within 5 feet. If they spot a melee attack, they can parry it as if it had been aimed at them.
+flavor: There is no time to say anything else.

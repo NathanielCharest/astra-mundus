@@ -1,0 +1,12 @@
+name: Thus Far
+domain: Force
+rank: 2
+uses:
+  - Protection
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+rules: A clear wall appears, up to 30 feet long and 10 feet high, in a straight line that does not pass through any creature. Nothing solid can cross it from either side. It has 15 HP, and attacks against it always hit. It lasts for ten of the caster's turns or until it breaks.
+upcast: +10 HP for each rank.
+flavor: '"The law is a border. You are standing at it." Judge Celeste'

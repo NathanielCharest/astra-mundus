@@ -1,0 +1,13 @@
+name: Letter of the Law
+section: Cultural
+requires: Cultural level 1
+uses:
+  - Control
+when: Once per scene
+suits:
+  - Bards
+rules: |-
+  Once per scene, the character names a real law or custom to an official who can hear them. The official makes a Focus saving throw. On a failure, they hesitate. They take no action against the character or their party until the end of their next turn.
+
+  **Save DC = 10 + Long Recall modifier**
+flavor: It has not been enforced in sixty years. It is still the law.

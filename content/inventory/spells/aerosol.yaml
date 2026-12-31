@@ -1,0 +1,15 @@
+name: Aerosol
+domain: Transformation
+rank: 2
+uses:
+  - Boost
+  - Control
+elements:
+  - Incantation
+  - Material
+allElements: true
+material: one dose of a potion
+range: 30 feet
+rules: The potion becomes a mist that fills 10 feet around a point the caster can see, then disappears. Every creature in it, friend or enemy, is affected as if it had drunk the potion at one strength lower. A Ubiquitous potion is too weak to use. A Core of Mana does nothing.
+upcast: 5 feet more in every direction for each rank.
+flavor: Droplets finer than flour. Wind direction noted. Wind direction noted again.

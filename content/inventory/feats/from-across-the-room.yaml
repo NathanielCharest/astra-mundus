@@ -1,0 +1,10 @@
+name: From Across the Room
+section: Primal
+requires: Primal level 1
+uses:
+  - Healing
+when: Always on
+suits:
+  - Healers
+rules: When the caster's healing spells have a range of Touch, they reach 30 feet instead.
+flavor: The patient does not have to come to you.

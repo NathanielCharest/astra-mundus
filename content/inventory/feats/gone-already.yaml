@@ -1,0 +1,10 @@
+name: Gone Already
+section: Grace
+requires: Grace level 1
+uses:
+  - Movement
+when: Once per turn
+suits:
+  - Rogues
+rules: Once per turn, when the rogue makes a melee attack with advantage and hits, they can move up to 10 feet without spending an action. They can do this at once or at the end of their combo. The target cannot use reactions against them until the start of their next turn.
+flavor: One cut, then the alley.

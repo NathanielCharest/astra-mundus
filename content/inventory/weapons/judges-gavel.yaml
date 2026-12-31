@@ -1,0 +1,10 @@
+name: Judge's Gavel
+group: Exotic
+damage: 1d8
+type: Impact
+criticalOn: "20"
+styles:
+  - Aggression
+  - Defense
+  - Studious
+rarity: Uncommon

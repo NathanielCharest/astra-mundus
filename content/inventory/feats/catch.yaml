@@ -1,0 +1,10 @@
+name: Catch
+section: Transformation
+requires: Transformation level 1
+uses:
+  - Teamwork
+when: One action
+suits:
+  - Concoctors
+rules: The caster spends an action to throw a potion to an ally within 30 feet. It takes effect at once. The ally does not spend an action to drink it. This also works on an unconscious ally.
+flavor: Dosage by trajectory. Results within acceptable limits.

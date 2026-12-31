@@ -1,0 +1,11 @@
+name: Loose and Gone
+section: Poise
+requires: Poise level 1
+uses:
+  - Movement
+when: Once per turn
+suits:
+  - Rogues
+  - Snipers
+rules: Once per turn, after making a ranged attack, the rogue can move up to half their base move speed without spending an action.
+flavor: They look up. The window is empty.

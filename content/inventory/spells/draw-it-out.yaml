@@ -1,0 +1,12 @@
+name: Draw It Out
+domain: Primal
+rank: 2
+uses:
+  - Healing
+elements:
+  - Incantation
+  - Sigil
+range: Touch
+rules: The spell ends one poison, one disease, or one harmful spell effect of this spell's rank or lower on the target. The target also regains 1d4 HP.
+upcast: +1d4 for each rank, and it can end a spell effect of the higher rank.
+flavor: Come out, poor lost thing. You are frightened too, and this is not your home.

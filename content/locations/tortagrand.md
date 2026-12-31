@@ -3,7 +3,6 @@ title: Tortagrand
 subtitle: The Sixth Kingdom of Mankind, The Golden Crescent, Jewel of the Dunes
 map:
   full: /maps/tortagrand-full.jpg
-  thumb: /maps/tortagrand-thumb.jpg
 containedBy:
   - sarushima-ko
 contains:

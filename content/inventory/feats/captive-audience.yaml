@@ -1,0 +1,15 @@
+name: Captive Audience
+section: Psychological
+requires: Psychological level 1 and Cultural level 1
+uses:
+  - Control
+when: Both actions, once per scene
+suits:
+  - Bards
+rules: |-
+  Once per scene, the character spends both actions and begins to speak. Each creature of their choice within 30 feet that can hear and understand them makes a Focus saving throw. On a failure, it stops to listen. It cannot use reactions or enter spotting, and it has disadvantage on Perception rolls to notice anyone but the character.
+
+  This lasts until the start of the character's next turn. They can spend an action on each later turn to extend it by one more turn. A creature stops listening as soon as it takes damage.
+
+  **Save DC = 10 + Long Recall modifier**
+flavor: The guards remember the story. They do not remember who walked past.

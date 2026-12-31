@@ -1,0 +1,12 @@
+name: Carbide Edge
+domain: Transformation
+rank: 1
+uses:
+  - Boost
+elements:
+  - Material
+material: a stick of charcoal
+range: Touch
+rules: For ten of the caster's turns, a weapon deals +1 damage on every hit.
+upcast: the bonus is +2 at rank 3 and +3 at rank 5.
+flavor: Add carbon until the edge scratches glass. Record the hardness. Then begin.

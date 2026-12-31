@@ -1,0 +1,9 @@
+name: Drift Glass
+rarity: Ubiquitous
+knowledge: Arcane
+use: Attenuation
+core: Night Sight
+biomes:
+  - Coast
+  - Desert
+flavor: It glows faintly for an hour after sunset.

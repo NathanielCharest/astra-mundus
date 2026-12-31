@@ -1,0 +1,14 @@
+name: Hollow Bullet
+domain: Force
+rank: 1
+uses:
+  - Damage
+  - Control
+elements:
+  - Incantation
+  - Sigil
+againstAC: true
+save: Brace save against the push
+rules: The target takes 1d10 Impact damage and makes a Brace save. On a failure, it is pushed 10 feet away from the caster.
+upcast: +1d6 damage, and 5 feet farther, for each rank.
+flavor: '"You say you saw nothing. There was nothing to see. You were struck all the same." Judge Galbraith'

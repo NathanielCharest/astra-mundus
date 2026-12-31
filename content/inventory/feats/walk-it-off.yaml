@@ -1,0 +1,7 @@
+name: Walk It Off
+section: General
+uses:
+  - Protection
+when: Always on
+rules: The character can roll Insouciance instead of Abstain on [death checks](/mechanics/health/).
+flavor: They have had worse. They have not, but they say so.

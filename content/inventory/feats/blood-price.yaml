@@ -1,0 +1,10 @@
+name: Blood Price
+section: Primal
+requires: Primal level 1
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Black Mages
+rules: Once per turn, when one of the caster's ranked Primal spells damages a creature, they can lose 1d4 HP to deal an extra 2d4 necrotic damage to it. Nothing can reduce this loss, and temporary HP cannot pay for it. It can drop the caster to 0 HP.
+flavor: The old spells were never free.

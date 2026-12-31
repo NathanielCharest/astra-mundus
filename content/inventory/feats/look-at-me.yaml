@@ -1,0 +1,14 @@
+name: Look at Me
+section: Aggression
+requires: Aggression level 1
+uses:
+  - Control
+  - Teamwork
+when: One action
+suits:
+  - Tanks
+rules: |-
+  The fighter spends an action to shout. Every enemy within 30 feet that can hear them makes a Focus saving throw. Those who fail have -2 on attack rolls against anyone else until the start of the fighter's next turn.
+
+  **Save DC = 10 + Exertion modifier**
+flavor: '"Over here, you cowards!"'

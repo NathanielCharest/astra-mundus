@@ -1,0 +1,14 @@
+name: Heat Sink
+section: Thermal
+requires: Thermal level 3
+uses:
+  - Protection
+  - Damage
+when: Reaction
+suits:
+  - Black Mages
+rules: |-
+  When the caster takes cold, heat or lightning damage, they can use a reaction to halve it. The next Thermal spell they cast before the end of their next turn deals an extra 1d6 damage of the same type.
+
+  This also works on damage the caster deals to themselves, including a backfire.
+flavor: It hurts. Hold it. Now send it back.

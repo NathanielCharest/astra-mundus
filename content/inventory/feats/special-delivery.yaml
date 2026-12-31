@@ -1,0 +1,20 @@
+name: Special Delivery
+section: Studious
+requires: Studious level 1 and Transformation level 1
+uses:
+  - Damage
+  - Control
+when: Once per turn
+suits:
+  - Tinkerers
+rules: |-
+  Once per turn, when a ranged weapon attack hits, the fighter can spend 1 mana to release something stored in the tip. They choose one of these:
+
+  | Delivery | What it does |
+  | --- | --- |
+  | Fire | An extra 1d4 heat damage, or 2d4 from Transformation level 3 |
+  | Glue | The target makes a Brace saving throw. On a failure, its move speed is halved until the end of its next turn |
+  | Flash | The target makes a Reaction saving throw. On a failure, it has -2 on attack rolls until the end of its next turn |
+
+  **Save DC = 10 + Deconstruction modifier**
+flavor: Check the label first.

@@ -1,0 +1,13 @@
+name: Wrong Enemy
+domain: Divination
+rank: 3
+uses:
+  - Control
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+save: Focus save
+rules: The caster chooses another creature that the target can see. On a failed save, the target believes that this creature is its enemy until the end of its next turn. It spends that turn attacking it, and moves toward it if necessary.
+upcast: one more target for each rank, with the same creature to attack.
+flavor: It has been wearing your friend all day. You are the only one who noticed.

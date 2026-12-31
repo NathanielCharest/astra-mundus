@@ -1,0 +1,11 @@
+name: Thermite
+domain: Transformation
+rank: 0
+uses:
+  - Boost
+elements:
+  - Material
+material: a pinch of iron filings
+range: Touch
+rules: The caster rubs the filings along a weapon. The next hit made with it before the caster's next turn deals an extra 1d4 heat damage.
+flavor: Apply filings evenly along the edge. Ignites on impact. Do not test indoors again.

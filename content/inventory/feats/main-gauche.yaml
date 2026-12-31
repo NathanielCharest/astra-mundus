@@ -1,0 +1,8 @@
+name: Main Gauche
+section: Grace
+requires: Grace level 1
+uses:
+  - Protection
+when: After a full attack combo
+rules: After a full attack combo with a melee weapon in each hand, the fighter has +2 AC until the start of their next turn.
+flavor: The off-hand blade stays up.

@@ -3,7 +3,6 @@ title: Zhǐyuán zhī Jìng
 subtitle: Zhiyuanjing, Jiren, The Second Kingdom
 map:
   full: /maps/zhiyuanjing-full.jpg
-  thumb: /maps/zhiyuanjing-thumb.jpg
 containedBy:
   - sarushima-dai
 contains:

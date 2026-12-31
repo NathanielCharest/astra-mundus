@@ -31,14 +31,7 @@ Every firearm extends a bow. It has the same [Styles](/mechanics/weapon-styles/)
 
 The ranks of dice go d4, d6, d8, d10, d12.
 
-| Model | Title | Extends | Kind | Damage | Range | Styles | Rarity |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| HM-9 | His Mercy 9, pistol | Hand crossbow | Power | 1d8 | 60 feet | Poise, Studious | Rare |
-| HW-22 | His Word 22, machine pistol | Hand crossbow | Burst | 1d6 | 60 feet | Poise, Studious | Rare |
-| HP-15 | His Patience 15, carbine | Shortbow | Power | 2d6 | 90 feet | Grace, Poise | Rare |
-| HH-68 | His Holiness 68, assault rifle | Shortbow | Burst | 2d4 | 90 feet | Grace, Poise | Rare |
-| HR-17 | His Reach 17, long arm rifle | Longbow | Power | 2d8 | 150 feet | Poise, Studious | Very Rare |
-| HS-54 | His Sermon 54, machine gun | Longbow | Burst | 2d6 | 150 feet | Poise, Studious | Very Rare |
+{{ firearms }}
 
 All of them deal Piercing damage and land a [critical hit](/mechanics/attack-rolls/#critical-hits) on a natural 20. The HM-9 and the HW-22 are one-handed; the rest are two-handed. A character with an HW-22 in each hand still gets only 1 more attack.
 
@@ -77,12 +70,7 @@ The full nomenclature lists the weapon first and the enchantment second, as in *
 
 These are called drilled weapons. A character has the Feat while they fight with the weapon in a Style that the Feat works in. They do not need the level it usually requires. A character who already has the Feat gains nothing extra.
 
-| Model | Nomenclature | Feat | Style | Rarity |
-| --- | --- | --- | --- | --- |
-| DH-14 | Halberd, Drilled, Model 14 | [Hold the Door](/mechanics/fighter-feats/#hold-the-door) | Defense | Rare |
-| DG-23 | Greataxe, Drilled, Model 23 | [Blood in the Water](/mechanics/fighter-feats/#blood-in-the-water) | Aggression | Rare |
-| DR-30 | Rapier, Drilled, Model 30 | [Second Reading](/mechanics/fighter-feats/#second-reading) | Studious | Rare |
-| DK-41 | Dagger, Drilled, Model 41 | [Last Word](/mechanics/fighter-feats/#last-word) | Grace | Rare |
+{{ enchanted-weapons: Drilled }}
 
 ### Weapons With a Spell Capacitor
 
@@ -105,12 +93,7 @@ No registered capacitor holds a spell above rank 3.
 
 Each use spends a charge. You can restore charges during a [Long Rest](/mechanics/long-rest/) without spending an activity. Each charge costs the spell's normal mana, paid from the mana you have left before the rest restores it. You do not need to know the spell. A character without mana can pay a Trade Union workshop to do it.
 
-| Model | Nomenclature | Spell | Charges | Rarity |
-| --- | --- | --- | --- | --- |
-| CG-21 | Judge's Gavel, Capacitor, Model 21 | [Hollow Bullet](/mechanics/spells/#hollow-bullet), rank 1 | 3 | Rare |
-| CL-33 | Longsword, Capacitor, Model 33 | [Arc](/mechanics/spells/#arc), rank 1 | 3 | Rare |
-| CM-45 | Mace, Capacitor, Model 45 | [Poultice](/mechanics/spells/#poultice), rank 1 | 3 | Rare |
-| CS-14 | Spear, Capacitor, Model 14 | [Winter's Breath](/mechanics/spells/#winters-breath), rank 2 | 2 | Very Rare |
+{{ enchanted-weapons: Capacitor }}
 
 The CM-45 is for field surgeons. They spend an action to cast Poultice on an ally, without hitting them.
 

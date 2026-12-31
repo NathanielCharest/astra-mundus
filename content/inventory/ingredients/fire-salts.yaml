@@ -1,0 +1,9 @@
+name: Fire Salts
+rarity: Rare
+knowledge: Industrial
+use: Augmentation
+core: Volatile
+biomes:
+  - Desert
+  - Mountains
+flavor: Keep them dry. Keep them cold.

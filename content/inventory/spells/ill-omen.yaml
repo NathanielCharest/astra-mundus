@@ -1,0 +1,12 @@
+name: Ill Omen
+domain: Divination
+rank: 1
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+save: Focus save
+rules: The target takes 2d6 psychic damage.
+upcast: +1d6 for each rank.
+flavor: I have seen the room you die in. You are standing in it.

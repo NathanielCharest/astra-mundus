@@ -1,0 +1,9 @@
+name: Hatchet
+group: One-Handed
+damage: 1d4
+type: Slashing
+criticalOn: "20"
+styles:
+  - Grace
+  - Aggression
+rarity: Ubiquitous

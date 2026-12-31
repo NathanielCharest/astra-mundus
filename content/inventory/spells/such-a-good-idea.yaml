@@ -1,0 +1,11 @@
+name: Such a Good Idea
+domain: Divination
+rank: 1
+uses:
+  - Control
+elements:
+  - Incantation
+save: Focus save
+rules: The caster makes one suggestion to a creature that can hear and understand them. The creature must be able to do it with one action. It cannot be an attack or anything that would clearly hurt the creature. On a failed save, the creature spends the first action of its next turn doing it. It believes the idea was its own.
+upcast: one more target for each rank, with the same suggestion.
+flavor: You were already thinking it. I only said it first. I always say it first.

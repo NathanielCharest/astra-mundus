@@ -1,0 +1,8 @@
+name: Maul
+group: Two-Handed
+damage: 2d6
+type: Impact
+criticalOn: "20"
+styles:
+  - Aggression
+rarity: Common

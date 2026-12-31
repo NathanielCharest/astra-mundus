@@ -1,0 +1,10 @@
+name: Thermal Shock
+section: Thermal
+requires: Thermal level 2
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Black Mages
+rules: Once per turn, when one of the caster's spells deals cold damage to a creature that an earlier spell of theirs dealt heat damage to since the start of their last turn, it deals an extra 1d6 cold damage. It also works in reverse; the extra damage is then heat.
+flavor: Heat the glass. Then the snow.

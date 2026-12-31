@@ -1,0 +1,8 @@
+name: Second Reading
+section: Studious
+requires: Studious level 1
+uses:
+  - Damage
+when: Once per turn
+rules: Once per turn, when the fighter hits a creature they already hit on an earlier turn, the attack deals an extra 1d6 damage.
+flavor: The same guard as last time.

@@ -1,0 +1,11 @@
+name: Measured Strike
+section: Poise
+requires: Poise level 1
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Rogues
+  - Snipers
+rules: Once per turn, on a turn when the fighter does not make a full attack combo, a single attack that hits deals an extra 2d6 damage.
+flavor: One good hit is enough.

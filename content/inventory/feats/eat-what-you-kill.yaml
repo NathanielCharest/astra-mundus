@@ -1,0 +1,15 @@
+name: Eat What You Kill
+section: Aggression
+requires: Aggression level 1 and Primal level 2
+uses:
+  - Healing
+when: Once per turn
+suits:
+  - Berserkers
+rules: |-
+  Once per turn, when the berserker's melee attack drops a creature to 0 HP, they can spend 1 mana to regain HP.
+
+  **HP regained = Primal level × d4**
+
+  It can never restore more HP than the creature had at full health.
+flavor: It is mostly a figure of speech.

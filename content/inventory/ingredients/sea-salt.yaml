@@ -1,0 +1,9 @@
+name: Sea Salt
+rarity: Ubiquitous
+knowledge: Natural
+use: Solvation
+core: Antidote
+biomes:
+  - Coast
+  - Desert
+flavor: It keeps fish and cleans wounds.

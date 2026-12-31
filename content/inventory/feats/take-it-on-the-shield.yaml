@@ -1,0 +1,11 @@
+name: Take It on the Shield
+section: Defense
+requires: Defense level 2 and a shield
+uses:
+  - Protection
+  - Teamwork
+when: Reaction
+suits:
+  - Tanks
+rules: When an attack hits the fighter, or an ally within 5 feet, the fighter can use a reaction to reduce the damage by 1d6 + their Defense level.
+flavor: The shield cracks. The arm holds.

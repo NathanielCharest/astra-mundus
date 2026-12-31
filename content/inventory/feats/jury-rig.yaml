@@ -1,0 +1,11 @@
+name: Jury-Rig
+section: Industrial
+requires: Industrial level 1
+uses:
+  - Utility
+when: One action
+rules: |-
+  The character spends an action and makes an Industrial check at DC 14. On a success, one broken, nonmagical item that they can carry works again for ten of their turns.
+
+  A weapon mended this way has -2 to attack and loses any masterwork bonus. The character can keep only one item going at a time. When the time is up, the item needs a proper repair before it can be used or jury-rigged again.
+flavor: Wire, tar and a prayer.

@@ -1,0 +1,8 @@
+name: Last Word
+section: Grace
+requires: Grace level 1
+uses:
+  - Damage
+when: Once per combo
+rules: If the final attack of a full attack combo hits, it deals an extra 1d6 damage.
+flavor: Save the best cut for last.

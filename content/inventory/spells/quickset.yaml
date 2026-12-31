@@ -1,0 +1,14 @@
+name: Quickset
+domain: Transformation
+rank: 1
+uses:
+  - Control
+elements:
+  - Sigil
+  - Material
+material: a handful of quicklime
+target: Every creature on a patch of ground 10 feet square
+save: Reaction save
+rules: The ground turns to mud, then to stone. A creature that fails the save is stuck. Its move speed is 0 until it spends an action to break free. The patch stays rough for an hour; every foot of movement across it costs two.
+upcast: 5 feet more on each side for each rank.
+flavor: Initial set, four seconds. Full cure, eleven. Do not be standing in it for either.

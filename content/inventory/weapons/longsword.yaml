@@ -1,0 +1,12 @@
+name: Longsword
+group: One-Handed
+damage: 1d6
+type: Slashing
+criticalOn: "20"
+styles:
+  - Grace
+  - Poise
+  - Aggression
+  - Defense
+  - Studious
+rarity: Uncommon

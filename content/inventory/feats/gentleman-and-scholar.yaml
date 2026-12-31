@@ -1,0 +1,8 @@
+name: Gentleman and Scholar
+section: Studious
+worksIn: Studious
+uses:
+  - Utility
+when: Once per combo
+rules: When the fighter makes a full attack combo in Studious, they may replace one of its attacks with a [spell](/mechanics/spells/) that takes a single action. The rest of the combo is unchanged. The spell costs its normal mana.
+flavor: One hand for the blade, one for the spell.

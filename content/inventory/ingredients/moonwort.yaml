@@ -1,0 +1,10 @@
+name: Moonwort
+rarity: Rare
+knowledge: Natural
+use: Augmentation
+core: Healing
+biomes:
+  - Forest
+  - Mountains
+  - Tundra
+flavor: It opens for one hour a night.

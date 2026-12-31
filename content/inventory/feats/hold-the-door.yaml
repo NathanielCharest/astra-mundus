@@ -1,0 +1,13 @@
+name: Hold the Door
+section: Defense
+requires: Defense level 1
+uses:
+  - Control
+when: Once per round
+suits:
+  - Tanks
+rules: |-
+  Once per round, when an enemy within 5 feet of the fighter tries to move away or past, it makes a Brace saving throw. On a failure, it stops and its move ends.
+
+  **Save DC = 10 + Stability modifier**
+flavor: Nobody gets past.

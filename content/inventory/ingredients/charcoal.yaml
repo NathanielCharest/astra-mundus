@@ -1,0 +1,11 @@
+name: Charcoal
+rarity: Ubiquitous
+knowledge: Industrial
+use: Attenuation
+core: Antidote
+biomes:
+  - City
+  - Forest
+  - Mountains
+  - Tundra
+flavor: Grind it fine. It soaks up almost anything.

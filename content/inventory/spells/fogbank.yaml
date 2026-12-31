@@ -1,0 +1,12 @@
+name: Fogbank
+domain: Thermal
+rank: 2
+uses:
+  - Control
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+rules: Fog fills a space 15 feet around a point the caster can see. It lasts for ten of their turns. Attack rolls made into it, out of it or through it have -4. So do casting rolls against AC.
+upcast: 5 feet more in every direction for each rank.
+flavor: Grief and fury in the same breath. Keep them level, and the whole world blurs.

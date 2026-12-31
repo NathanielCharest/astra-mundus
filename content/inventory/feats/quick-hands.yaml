@@ -1,0 +1,8 @@
+name: Quick Hands
+section: Grace
+requires: Grace level 1
+uses:
+  - Utility
+when: Always on
+rules: The fighter can put away one weapon and draw another without spending an action, even between two attacks of a combo. The new weapon has to allow Grace.
+flavor: The rapier drops. The dagger is already out.

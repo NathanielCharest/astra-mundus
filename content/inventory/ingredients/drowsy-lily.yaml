@@ -1,0 +1,9 @@
+name: Drowsy Lily
+rarity: Common
+knowledge: Natural
+use: Combination
+core: Sleep
+biomes:
+  - Jungle
+  - Wetland
+flavor: The frogs beneath it are always asleep.

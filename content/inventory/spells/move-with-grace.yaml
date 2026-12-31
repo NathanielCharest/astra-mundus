@@ -1,0 +1,12 @@
+name: Move With Grace
+domain: Divination
+rank: 2
+uses:
+  - Boost
+  - Protection
+elements:
+  - Channeling
+range: Self
+rules: The caster has +2 AC and +1 to attack rolls while they use the Grace [Style](/mechanics/weapon-styles/). This lasts while they channel the spell, for up to ten of their turns.
+upcast: at rank 4 or higher, the bonuses are +3 AC and +2 to attack rolls.
+flavor: Your shadow already knows the steps. Follow it, and do not let it get ahead.

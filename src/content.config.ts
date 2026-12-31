@@ -1,11 +1,15 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { chapters, filled } from './inventory';
 
 const entries = (name: string) => glob({ pattern: '*.md', base: `./content/${name}` });
 
 // Names of other entries, or plain text for things without a page yet.
 const refs = z.array(z.string()).default([]);
+
+// A form saves an empty field as an empty value, which counts as leaving it out.
+const tidy = <T extends z.ZodType>(schema: T) => z.preprocess(filled, schema);
 
 const base = z.object({
   title: z.string(),
@@ -21,57 +25,67 @@ const history = z
 export const collections = {
   characters: defineCollection({
     loader: entries('characters'),
-    schema: base.extend({
-      faction: z.string(),
-      portrait: z.string(),
-      affiliations: refs,
-      summary: z.string(),
-      notes: z.string().optional(),
-    }),
+    schema: tidy(
+      base.extend({
+        faction: z.string(),
+        portrait: z.string(),
+        affiliations: refs,
+        summary: z.string(),
+        notes: z.string().optional(),
+      }),
+    ),
   }),
   locations: defineCollection({
     loader: entries('locations'),
-    schema: base.extend({
-      map: z.object({ full: z.string(), thumb: z.string() }).optional(),
-      containedBy: refs,
-      contains: refs,
-      notes: z.string().optional(),
-      history,
-    }),
+    schema: tidy(
+      base.extend({
+        map: z.object({ full: z.string() }).optional(),
+        containedBy: refs,
+        contains: refs,
+        notes: z.string().optional(),
+        history,
+      }),
+    ),
   }),
   factions: defineCollection({
     loader: entries('factions'),
-    schema: base.extend({
-      emblem: z.string(),
-      members: refs,
-      locations: refs,
-      notes: z.string().optional(),
-      history,
-    }),
+    schema: tidy(
+      base.extend({
+        emblem: z.string(),
+        members: refs,
+        locations: refs,
+        notes: z.string().optional(),
+        history,
+      }),
+    ),
   }),
   lore: defineCollection({
     loader: entries('lore'),
-    schema: base.extend({
-      image: z.string().optional(),
-      caption: z.string().optional(),
-      affiliations: refs,
-      sections: z
-        .array(z.object({ title: z.string(), dc: z.number(), text: z.string() }))
-        .default([]),
-    }),
+    schema: tidy(
+      base.extend({
+        image: z.string().optional(),
+        caption: z.string().optional(),
+        affiliations: refs,
+        sections: z
+          .array(z.object({ title: z.string(), dc: z.number(), text: z.string() }))
+          .default([]),
+      }),
+    ),
   }),
   mechanics: defineCollection({
-    loader: entries('mechanics'),
-    schema: base.extend({
-      // The heading this chapter sits under in the rules menu.
-      group: z.enum(['Characters', 'Combat', 'Health and Rest', 'Magic', 'Crafting', 'Feats', 'Example Builds']),
-      // For chapters of Feats: the heading level (2 or 3) that starts each Feat.
-      featHeading: z.number().optional(),
-      // For chapters of spells: the heading level that starts each spell.
-      spellHeading: z.number().optional(),
-      // For the chapter of ingredients: the heading level that starts each ingredient.
-      ingredientHeading: z.number().optional(),
-      related: refs,
-    }),
+    loader: chapters(),
+    schema: tidy(
+      base.extend({
+        // The heading this chapter sits under in the rules menu.
+        group: z.enum(['Characters', 'Combat', 'Health and Rest', 'Magic', 'Crafting', 'Feats', 'Example Builds']),
+        // For chapters of Feats: the heading level (2 or 3) that starts each Feat.
+        featHeading: z.number().optional(),
+        // For chapters of spells: the heading level that starts each spell.
+        spellHeading: z.number().optional(),
+        // For the chapter of ingredients: the heading level that starts each ingredient.
+        ingredientHeading: z.number().optional(),
+        related: refs,
+      }),
+    ),
   }),
 };
