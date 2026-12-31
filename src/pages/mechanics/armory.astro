@@ -1,7 +1,7 @@
 ---
 // Every weapon, suit of armor and spell material as a card, with filters.
 import Layout from '../../layouts/Layout.astro';
-import { allGear, gearGroups } from '../../gear';
+import { allGear, gearGroups, gearRarities } from '../../gear';
 import { plain, styles } from '../../rules';
 
 const gear = await allGear();
@@ -15,6 +15,7 @@ const filters = [
   { label: 'Kind', name: 'kind', any: 'Anything', options: gearGroups },
   { label: 'Style', name: 'style', any: 'Any Style', options: styles },
   { label: 'Damage type', name: 'type', any: 'Any type', options: types },
+  { label: 'Rarity', name: 'rarity', any: 'Any rarity', options: gearRarities.filter((name) => gear.some(({ rarity }) => rarity === name)) },
   { label: 'License', name: 'license', any: 'Either way', options: ['Not needed', 'Required'] },
 ];
 ---
@@ -22,9 +23,9 @@ const filters = [
 <Layout title="The Armory" path="/mechanics/armory/">
   <h1>The Armory</h1>
   <p class="lead">Every weapon, suit of armor and spell material, one card each.</p>
-  <form class="filters four" id="filters" data-noun="item">
-    <label class="wide">
-      Name, effect or model number
+  <form class="filters" id="filters" data-noun="item">
+    <label>
+      Name, effect or model
       <input type="search" name="q" placeholder="rapier, push, HR-17" autocomplete="off" />
     </label>
     {
@@ -71,18 +72,19 @@ const filters = [
               data-kind={item.group}
               data-style={item.styles.join('|')}
               data-type={item.type}
+              data-rarity={item.rarity}
               data-license={item.licensed ? 'Required' : 'Not needed'}
               data-text={plain(
-                `${item.title} ${item.group} ${item.line} ${item.type} ${item.styles.join(' ')} ${item.facts.flat().join(' ')} ${item.effect ?? ''}`,
+                `${item.title} ${item.group} ${item.rarity ?? ''} ${item.line} ${item.type} ${item.styles.join(' ')} ${item.facts.flat().join(' ')} ${item.effect ?? ''}`,
               ).toLowerCase()}
               data-base={item.armor?.base}
               data-rating={item.armor?.rating}
             >
-              <div class:list={['card', { elite: item.licensed }]}>
+              <div class:list={['card', item.rarity?.toLowerCase().replace(' ', '-')]}>
                 <h3 id={item.id}>
                   <a href={item.href}>{item.title}</a>
                 </h3>
-                <p class="card-line">{item.line}</p>
+                <p class="card-line">{[item.rarity, item.line].filter(Boolean).join(' · ')}</p>
                 <dl>
                   {item.facts
                     .filter(([, value]) => value)

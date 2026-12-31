@@ -8,14 +8,14 @@ related:
   - attributes-and-skills
 ---
 
-Every suit of armor has a Base AC, a strength rating and a hardening value.
+Every suit of armor has a Base AC, a strength rating, a hardening value and a [rarity](/mechanics/weapons/#rarity).
 
-| Armor | Base AC | Strength rating | Hardening |
-| --- | --- | --- | --- |
-| None | 8 | None | 0 |
-| Light | 10 | 8 | 0 |
-| Medium | 12 | 12 | 0 |
-| Heavy | 15 | 16 | 0 |
+| Armor | Base AC | Strength rating | Hardening | Rarity |
+| --- | --- | --- | --- | --- |
+| None | 8 | None | 0 | None |
+| Light | 10 | 8 | 0 | Common |
+| Medium | 12 | 12 | 0 | Common |
+| Heavy | 15 | 16 | 0 | Uncommon |
 
 ## Base AC
 
@@ -39,9 +39,9 @@ Take a suit of medium armor, with a strength rating of 12. A character with a St
 
 A shield is carried in the off hand, and adds **+2 to AC**. It works with any armor or with none. It has no strength rating, and the bonus does not depend on Nimbleness.
 
-| Shield | AC | Strength rating |
-| --- | --- | --- |
-| Shield | +2 | None |
+| Shield | AC | Strength rating | Rarity |
+| --- | --- | --- | --- |
+| Shield | +2 | None | Common |
 
 **AC with a shield = AC + 2**
 
