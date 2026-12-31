@@ -71,6 +71,9 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
           inRules && (
             <>
               <a class="overview-link" href="/mechanics/" aria-current={current('/mechanics/')}>All chapters</a>
+              <a class="finder-link" href="/mechanics/character-sheet/" aria-current={current('/mechanics/character-sheet/')}>
+                Make a Character
+              </a>
               <a class="finder-link" href="/mechanics/feats/" aria-current={current('/mechanics/feats/')}>Find a Feat</a>
               <a class="finder-link" href="/mechanics/find-a-spell/" aria-current={current('/mechanics/find-a-spell/')}>
                 Find a Spell
@@ -130,6 +133,7 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
                 ? site.menu.filter((item) => item.href !== '/mechanics/')
                 : [
                     { label: 'Character Creation', href: '/mechanics/character-creation/' },
+                    { label: 'Make a Character', href: '/mechanics/character-sheet/' },
                     { label: 'Find a Feat', href: '/mechanics/feats/' },
                     { label: 'Find a Spell', href: '/mechanics/find-a-spell/' },
                     { label: 'The Armory', href: '/mechanics/armory/' },

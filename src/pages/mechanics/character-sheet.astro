@@ -1,0 +1,45 @@
+---
+// Makes a character and fills in the sheet. The Feats, spells and gear are read from the chapters;
+// the rules that tie them together are in src/character.ts.
+import Layout from '../../layouts/Layout.astro';
+import type { Book } from '../../character';
+import { allGear } from '../../gear';
+import { allFeats, allSpells, domains, knowledge, styles } from '../../rules';
+
+const gear = await allGear();
+const book: Book = {
+  styles,
+  domains,
+  knowledge,
+  feats: (await allFeats()).map(({ title, group, label, when, save, requires, growsWith, href, html }) => {
+    const either = requires.match(/^level (\d) in (.*)$/);
+    const needs = either
+      ? [{ any: either[2].split(' or '), level: Number(either[1]) }]
+      : [...requires.matchAll(/(\w+) level (\d)/g)].map(([, name, level]) => ({ any: [name], level: Number(level) }));
+    // A Domain Feat grows with its affinity, so it takes at least one level to have any of it.
+    if (growsWith) needs.push({ any: [growsWith], level: 1 });
+    return { title, group, label, when, save, needs, href, html };
+  }),
+  spells: (await allSpells()).map(({ title, domain, rank, mana, casting, range, save, attack, href }) => {
+    return { title, domain, rank, mana, casting, range, save, attack, href };
+  }),
+  weapons: gear.flatMap(({ title, group, styles, type, weapon }) => (weapon ? { title, group, styles, type, ...weapon } : [])),
+  armor: gear.flatMap(({ title, armor }) => (armor ? { title, ...armor } : [])),
+};
+---
+
+<Layout title="Make a Character" path="/mechanics/character-sheet/">
+  <div class="maker" id="maker">
+    <h1>Make a Character</h1>
+    <p class="lead">Make the choices, and the sheet does the arithmetic.</p>
+    <noscript><p>This page needs JavaScript. <a href="/mechanics/character-creation/">Character Creation</a> works just as well with a pencil.</p></noscript>
+    <div id="shelf" class="shelf"></div>
+    <p id="said" class="said" role="status"></p>
+    <div class="views" id="views" role="group" aria-label="What to show"></div>
+    <div id="form"></div>
+    <div id="sheet" class="sheet"></div>
+  </div>
+  <script is:inline type="application/json" id="book" set:html={JSON.stringify(book).replaceAll('</', '<\\/')} />
+</Layout>
+
+<script src="../../scripts/character.ts"></script>
