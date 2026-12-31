@@ -27,7 +27,9 @@ const next = entries[position + 1];
 const done = new Set([id]);
 const summary = Astro.slots.has('summary') ? await linkNames(await Astro.slots.render('summary'), done) : '';
 const text = await linkNames(await Astro.slots.render('default'), done);
-const facts = Astro.slots.has('facts') || mentions.length > 0;
+// The slot can be there with every list in it empty.
+const listed = Astro.slots.has('facts') && (await Astro.slots.render('facts')).trim() !== '';
+const facts = listed || mentions.length > 0;
 ---
 
 <Layout title={data.title} path={path} description={data.subtitle}>

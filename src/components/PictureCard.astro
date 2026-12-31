@@ -13,7 +13,7 @@ const src = picture(image, 480);
 ---
 
 <a class="picture-card" href={href}>
-  {src ? <img src={src} alt="" loading="lazy" /> : <span class="no-image" aria-hidden="true">{title[0]}</span>}
+  {src ? <img src={src} alt="" loading="lazy" /> : <span class="no-image" aria-hidden="true">{title.replace(/^The /, '')[0]}</span>}
   <strong>{title}</strong>
   <span>{subtitle}</span>
 </a>
