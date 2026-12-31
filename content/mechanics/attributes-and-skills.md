@@ -38,6 +38,16 @@ The modifier is the score minus 10, and it applies to every skill the attribute 
 
 Odd scores work the same way: a 13 gives +3, and succeeds 65% of the time at DC 11.
 
+Attributes cap at 20 until Master Level 10, when the limit comes off.
+
+## Skill Points
+
+Skills can also be raised by themselves. Each skill point goes into one skill and adds +1 to it, on top of what the attribute gives. A skill can take up to 5 points this way until Master Level 10, when that limit comes off too.
+
+**Skill modifier = attribute modifier + skill points**
+
+A character with a Strength of 14 and 2 skill points in Brace has a Brace modifier of +6, while their Force and Stability stay at +4.
+
 ## Strength
 
 **Force** is strength going out: lifting, shoving, breaking down the door.

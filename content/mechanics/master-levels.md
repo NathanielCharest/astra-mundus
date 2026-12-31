@@ -13,6 +13,8 @@ A character's Master Level goes up over time. There are different approaches to 
 
 Each Master Level increases your HP and gives you one attribute point to allocate.
 
+No [attribute](/mechanics/attributes-and-skills/) can go above 20 until Master Level 10, when the limit comes off.
+
 ## What Rotates
 
 Each Master Level also brings one of three other rewards, in a cycle that repeats every four levels.
@@ -24,3 +26,5 @@ Each Master Level also brings one of three other rewards, in a cycle that repeat
 | 4, 8, 12 and so on | Gain an expertise |
 
 The proficiency bonus grows with Master Level too, by 1 every four levels.
+
+A skill point adds +1 to a single skill. No skill can hold more than 5 of them until Master Level 10, when that limit comes off as well.

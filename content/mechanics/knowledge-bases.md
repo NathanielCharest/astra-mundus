@@ -20,17 +20,17 @@ There are seven.
 
 ## On a Roll
 
-The skill says how a character goes about something, and the Knowledge Base says what they understand about it. When a Knowledge Base applies to the attempt, its level is added to the attribute modifier.
+The skill says how a character goes about something, and the Knowledge Base says what they understand about it. When a Knowledge Base applies to the attempt, its level is added to the skill modifier.
 
-**d20 + attribute modifier + Knowledge Base level + proficiency bonus ≥ DC**
+**d20 + skill modifier + Knowledge Base level + proficiency bonus ≥ DC**
 
 [Proficiency](/mechanics/proficiency/) has its own chapter, and only counts for a character who has it.
 
 The same skill turns to different work depending on what stands behind it. Deconstruction with Industrial opens a lock; with Arcane, it unpicks a spell; with Psychological, it finds the crack in somebody's story.
 
-Say the lock has a DC of 15. A character with an Abstraction of 14 and Industrial at level 3 adds 4 and 3, and opens it 65% of the time. Without Industrial, the same character opens it half the time.
+Say the lock has a DC of 15. A character with a Deconstruction modifier of +4 and Industrial at level 3 adds 4 and 3, and opens it 65% of the time. Without Industrial, the same character opens it half the time.
 
-A character who has no Knowledge Base for the attempt rolls on the attribute alone.
+A character who has no Knowledge Base for the attempt rolls on the skill alone.
 
 ## Choosing Them
 
