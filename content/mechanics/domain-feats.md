@@ -103,9 +103,11 @@ A diviner who takes Foresight develops an Overmind. It is a summoned creature th
 - If it dies, it revives by itself at the next Long Rest.
 - It has a reaction of its own, which can be used in place of the caster's for any of Foresight's abilities.
 
-As an action, the caster may order the Overmind to strike a creature. The creature makes a Focus saving throw or takes psychic damage.
+The caster may spend both actions and 1 mana to order the Overmind to strike a creature. The creature makes a Focus saving throw or takes psychic damage.
 
 **Overmind strike = Divination level × d6 psychic damage**
+
+**Save DC = 10 + the caster's Focus modifier**
 
 ### Divination Level 2
 
@@ -113,11 +115,13 @@ At each Long Rest, the caster rolls a number of d20s, up to their Divination lev
 
 ### Divination Level 3
 
-The Overmind may channel a spell in place of the caster. If the caster takes damage, the Overmind has to make a Focus saving throw, using the caster's Focus.
+The Overmind may channel a spell in place of the caster, which leaves the caster free to channel another. If the caster takes damage, the Overmind has to make a Focus saving throw, using the caster's Focus.
 
 While the Overmind is alive, the caster may speak telepathically with any creature within 30 feet that understands a language.
 
 ### Divination Level 4
+
+Ordering the Overmind to strike now takes one action instead of both.
 
 Once per Long Rest, the caster may use a reaction to force a reroll of any die or set of dice.
 

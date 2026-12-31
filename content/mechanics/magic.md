@@ -100,6 +100,6 @@ At base, mana comes back with a Long Rest.
 
 ## Channeling
 
-A caster can have only one channeled spell at a time.
+A caster can have only one channeled spell at a time. An expert diviner can go further: their [Overmind](/mechanics/domain-feats/) can channel a second.
 
 Damage can interrupt a channeled spell, and so can certain special actions and spells. In general, the caster defends against the interruption with a Focus or an Insouciance roll. When the interruption is damage, the DC is 10 plus the damage taken.

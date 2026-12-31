@@ -24,6 +24,10 @@ If there is no doubt, there is no roll.
 
 A saving throw is a roll to resist something being done to you. It names the skill you roll, such as a Brace saving throw, and the DC you roll against.
 
+## Advantage
+
+When you have advantage on a roll, roll two d20s and take the higher.
+
 ## The Smaller Dice
 
 The d20 decides whether a thing happens. The smaller dice (d4, d6, d8, d10 and d12) decide how much of it happens: the damage a blow deals, or the size of some other effect.
