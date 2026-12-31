@@ -267,3 +267,6 @@ function openSection() {
 }
 addEventListener('hashchange', openSection);
 openSection();
+
+// Keeps browsers from showing old copies of pages; see public/sw.js.
+if (import.meta.env.PROD) navigator.serviceWorker?.register('/sw.js').catch(() => {});
