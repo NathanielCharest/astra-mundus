@@ -77,6 +77,8 @@ Every creature in the line takes 3d6 Slashing damage.
 
 The line under the name holds the details, with a period after each. It needs a rank (or `Cantrip`), what the spell is for (`Damage`, `Healing`, `Control`, `Protection`, `Boost`, `Utility`, or two joined with "and") and its Casting Elements. The range, target, `Against AC` and saving throw are there when they apply; without a range, the card says 60 feet. The build stops and names the spell if something is missing. The last line, in brackets, is the flavor text. The cards work out by themselves the Spontaneous DC, from the rank (cantrips have none), and how the dice grow with Master Level, from the spell's own dice and its `**Upcast:**` line.
 
+**Weapons, armor and items.** The Armory at `/mechanics/armory/` is built from the tables in the Weapons, Armor and Elite Weaponry chapters, and from the materials in the Spells chapter. Add a row to one of those tables, and it gets a card. A firearm's `Extends` and an enchanted weapon's `Made from` have to name a weapon in the Weapons chapter; the build stops and says so if they do not.
+
 ## Building
 
 With [Node.js](https://nodejs.org) 22.23.4 or later:

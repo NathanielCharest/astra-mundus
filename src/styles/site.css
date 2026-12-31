@@ -478,6 +478,34 @@ footer {
 .card.knowledge {
   --domain: #8a3d72;
 }
+.card.elite {
+  --domain: #8a6a00;
+}
+.card.decoded {
+  margin-top: 1rem;
+  border-style: dashed;
+}
+.card.decoded .rules-text {
+  margin: 0;
+}
+.card dl:last-child {
+  margin: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.fitting p {
+  margin: 0;
+}
+.fitting .count:empty {
+  display: none;
+}
+.on-you {
+  margin: 0;
+  font-size: 0.95rem;
+}
+.on-you.best {
+  font-weight: 700;
+}
 .cards .whole {
   grid-column: 1 / -1;
 }
