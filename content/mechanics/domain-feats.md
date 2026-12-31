@@ -147,7 +147,7 @@ During each Long Rest, the caster chooses spells to crystalize, using the mana t
 
 **Cost to crystalize = 1 + the spell's rank, in mana**
 
-A crystalized spell works as a spell scroll of that spell. It disintegrates one lunar day after it is made.
+A crystalized spell works as a spell scroll of that spell, and anyone can use it, magic or no magic. It disintegrates one lunar day after it is made.
 
 ### Transformation Level 2
 
@@ -176,7 +176,7 @@ The caster can spend mana to turn any material into another.
 | Alchemic gold | 10 grams |
 | Another material of comparable or lesser value | 1 gram |
 
-The DM sets what a given trader will pay for the gold.
+The DM sets what a given trader will pay for the gold. A caster who floods the market with it can change the economy, and not always in their own favor.
 
 The caster may also cast any spell that requires only a Material element as a reaction.
 
