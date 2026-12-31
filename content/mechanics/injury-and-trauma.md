@@ -23,7 +23,7 @@ Failing certain saving throws can leave a character with an Injury or a Trauma. 
 | Treatment gauge | How much treatment it needs | The same |
 | Sometimes | A **Compensation** | A **Quirk** |
 
-A discipline is a Weapon Style, a magic affinity or a Knowledge Base. The penalty applies to every roll that uses it, and to anything worked out from it. A character with -2 to Nimbleness loses 2 AC, and 10 feet of move speed along with it.
+A discipline is a Weapon Style, a magic affinity or a Knowledge Base. The penalty applies to every roll that uses it, and to anything worked out from it. A character with -2 to Nimbleness loses 2 AC, and up to 10 feet of move speed along with it.
 
 ## How Bad It Is
 

@@ -70,7 +70,7 @@ Master Level 1 comes with a Feat. The attribute points and the extra HP begin at
 | [HP](/mechanics/health/) | 3 + Xd4, where X is your Conditioning modifier, and at least 1 |
 | [AC](/mechanics/armor/) | 8 + Nimbleness modifier, or your armor's Base AC and as much of the bonus as it lets you keep |
 | [Mana](/mechanics/magic/) | Master Level × Imagination modifier |
-| [Move speed](/mechanics/taking-a-turn/) | 20 feet + 5 feet for each point of your Nimbleness modifier |
+| [Move speed](/mechanics/taking-a-turn/) | 20 feet + 5 feet for each point of your Nimbleness modifier, and never less than 20 |
 
 ## 7. Find Something to Hold
 

@@ -25,7 +25,7 @@ These are the basics. A character may learn to do more.
 
 ## Move Speed
 
-Your base move speed is 20 feet, plus 5 feet for each point of your Nimbleness modifier.
+Your base move speed is 20 feet, plus 5 feet for each point of your Nimbleness modifier. It never goes below 20: a negative modifier takes nothing away.
 
 **Move speed = 20 + 5 × Nimbleness modifier**
 
