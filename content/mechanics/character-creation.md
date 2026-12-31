@@ -27,11 +27,11 @@ Then decide which total goes to which [attribute](/mechanics/attributes-and-skil
 | Memory (MEM) | Know things |
 | Willpower (WIL) | Notice, concentrate, and refuse to die |
 
-Each modifier is the score minus 10, and it applies to every skill under the attribute.
+Each attribute gives you two numbers. The **modifier** is half of the score minus 10, rounded down, and it goes on your rolls. The **reserve** is the score minus 10, and it sets how much you start with. [Attributes and Skills](/mechanics/attributes-and-skills/) has the table.
 
 ## 2. Spend What Your Attributes Give You
 
-Four attributes come with points to spend, equal to their modifier. A modifier of zero or lower gives none.
+Four attributes come with points to spend, equal to their reserve. A reserve of zero or lower gives none.
 
 | Attribute | What its points buy |
 | --- | --- |
@@ -67,9 +67,9 @@ Master Level 1 comes with a Feat. The attribute points and the extra HP begin at
 
 | Number | How to get it |
 | --- | --- |
-| [HP](/mechanics/health/) | 3 + Xd4, where X is your Conditioning modifier, and at least 1 |
+| [HP](/mechanics/health/) | 3 + Xd4, where X is your Conditioning reserve, and at least 1 |
 | [AC](/mechanics/armor/) | 8 + Nimbleness modifier, or your armor's Base AC and as much of the bonus as it lets you keep |
-| [Mana](/mechanics/magic/) | Master Level × Imagination modifier |
+| [Mana](/mechanics/magic/) | Master Level × Imagination reserve |
 | [Move speed](/mechanics/taking-a-turn/) | 20 feet + 5 feet for each point of your Nimbleness modifier, and never less than 20 |
 
 ## 7. Find Something to Hold
@@ -80,16 +80,17 @@ Choose [weapons](/mechanics/weapons/) that allow the Styles you have. What a new
 
 The player rolls 14, 13, 12, 11, 9 and 7. They reroll the 7 and get a 10, which is a relief.
 
-| STR | DEX | CON | ABS | MEM | WIL |
-| --- | --- | --- | --- | --- | --- |
-| 9 | 14 | 12 | 10 | 11 | 13 |
-| −1 | +4 | +2 | +0 | +1 | +3 |
+| | STR | DEX | CON | ABS | MEM | WIL |
+| --- | --- | --- | --- | --- | --- | --- |
+| Score | 9 | 14 | 12 | 10 | 11 | 13 |
+| Modifier | −1 | +2 | +1 | +0 | +0 | +1 |
+| Reserve | −1 | 4 | 2 | 0 | 1 | 3 |
 
 - **Points.** Dexterity gives 4: three for Grace at level 2, and one for Poise at level 1. Memory gives 1, which buys Cultural at level 1. Strength and Abstraction give nothing.
 - **Background.** They guarded a river ferry for eleven years. They take Kinesthetic at level 1 and a proficiency in Perception.
 - **Proficiencies.** Grace, Poise and Abstain.
 - **Feat.** Main Gauche.
-- **Numbers.** 3 + 2d4 HP, which is 8 on average. AC 12 with no armor. No mana. A move speed of 40 feet.
-- **Weapons.** A rapier, and a dagger for the other hand. Their attack bonus in Grace is +5: 4 for Precision, and 1 for proficiency.
+- **Numbers.** 3 + 2d4 HP, which is 8 on average. AC 10 with no armor. No mana. A move speed of 30 feet.
+- **Weapons.** A rapier, and a dagger for the other hand. Their attack bonus in Grace is +3: 2 for Precision, and 1 for proficiency.
 
-They will be very hard to catch, and it is important that they are not caught.
+They are quicker than most people, and it is important that they stay that way.

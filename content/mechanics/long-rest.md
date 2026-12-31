@@ -33,13 +33,13 @@ There is time for **two activities** in a Long Rest.
 
 ## Study, Practice and Train
 
-These three work the same way. Each can be done once per Long Rest. The character rolls a number of d4s equal to a skill modifier, and at least one, and the total goes onto one experience bar.
+These three work the same way. Each can be done once per Long Rest. The character rolls a number of d4s equal to a skill's [reserve](/mechanics/attributes-and-skills/), and at least one, and the total goes onto one experience bar.
 
 | Activity | Roll | Goes toward |
 | --- | --- | --- |
-| Study or Research | Working Recall modifier × d4 | One Knowledge Base |
-| Practice | Imagination modifier × d4 | One affinity |
-| Train | The Style's skill modifier × d4 | One Weapon Style |
+| Study or Research | Working Recall reserve × d4 | One Knowledge Base |
+| Practice | Imagination reserve × d4 | One affinity |
+| Train | The Style's skill reserve × d4 | One Weapon Style |
 
 The Style's skill is the one it attacks with in melee: Precision for Grace and Poise, Stability for Aggression and Defense, and Deconstruction for Studious.
 

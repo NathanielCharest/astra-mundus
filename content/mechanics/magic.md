@@ -33,7 +33,7 @@ Magic has five domains, and a character can have an affinity for any of them. An
 
 ## Affinity Levels
 
-Affinities follow the same rules as [Knowledge Bases](/mechanics/knowledge-bases/), with Abstraction in the place of Memory. At character creation, you have points to spend on affinities equal to your Abstraction modifier. If the modifier is zero or lower, Abstraction gives you none. The same points also pay for the Studious [Weapon Style](/mechanics/weapon-styles/).
+Affinities follow the same rules as [Knowledge Bases](/mechanics/knowledge-bases/), with Abstraction in the place of Memory. At character creation, you have points to spend on affinities equal to your Abstraction [reserve](/mechanics/attributes-and-skills/). If the reserve is zero or lower, Abstraction gives you none. The same points also pay for the Studious [Weapon Style](/mechanics/weapon-styles/).
 
 | Starting level | Total cost |
 | --- | --- |
@@ -95,11 +95,11 @@ The affinity is the one for the spell's domain. The proficiency bonus applies if
 
 ## Mana
 
-Every character has a pool of mana. At base, it is their Master Level multiplied by their Imagination modifier.
+Every character has a pool of mana. At base, it is their Master Level multiplied by their Imagination reserve.
 
-**Mana = Master Level × Imagination modifier**
+**Mana = Master Level × Imagination reserve**
 
-A character at Master Level 3 with an Imagination modifier of +4 has 12 mana. The pool can be empty: an Imagination modifier of zero or lower gives no mana at any level. Some people really are hopeless at it.
+A character at Master Level 3 with an Imagination reserve of 4 has 12 mana. The pool can be empty: an Imagination reserve of zero or lower gives no mana at any level. Some people really are hopeless at it.
 
 All of it comes back with a [Long Rest](/mechanics/long-rest/).
 

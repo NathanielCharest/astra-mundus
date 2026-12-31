@@ -24,7 +24,7 @@ At the start of your turn, you can change the Style you are using, if your weapo
 
 ## Starting Styles
 
-Style levels can be bought at character creation, the same way [Knowledge Bases](/mechanics/knowledge-bases/) are. The points come from the modifier of the Style's own attribute, and a modifier of zero or lower gives none. Strength pays for Aggression and Defense, and Dexterity pays for Grace and Poise. Abstraction pays for Studious out of the same points that buy [magic affinities](/mechanics/magic/), so a scholar has to choose.
+Style levels can be bought at character creation, the same way [Knowledge Bases](/mechanics/knowledge-bases/) are. The points come from the [reserve](/mechanics/attributes-and-skills/) of the Style's own attribute, and a reserve of zero or lower gives none. Strength pays for Aggression and Defense, and Dexterity pays for Grace and Poise. Abstraction pays for Studious out of the same points that buy [magic affinities](/mechanics/magic/), so a scholar has to choose.
 
 | Starting level | Total cost |
 | --- | --- |

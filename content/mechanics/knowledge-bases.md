@@ -36,7 +36,7 @@ The skill says how a character goes about something, and the Knowledge Base says
 
 The same skill turns to different work depending on what stands behind it. Deconstruction with Industrial opens a lock; with Arcane, it unpicks a spell; with Psychological, it finds the crack in somebody's story. Finding a dry place to sleep, or building one, is Imagination with Industrial.
 
-Say the lock has a DC of 15. A character with a Deconstruction modifier of +4 and Industrial at level 3 adds 4 and 3, and opens it 65% of the time. Without Industrial, the same character opens it half the time.
+Say the lock has a DC of 15. A character with a Deconstruction modifier of +2 and Industrial at level 3 adds 2 and 3, and opens it 55% of the time. Without Industrial, the same character opens it 40% of the time.
 
 A character who has no Knowledge Base for the attempt rolls on the skill alone.
 
@@ -54,7 +54,7 @@ Each level adds +1, or 5%, to the rolls the Knowledge Base applies to. It also s
 
 ## Choosing Them
 
-At [character creation](/mechanics/character-creation/), you have points to spend on Knowledge Bases equal to your Memory modifier. If the modifier is zero or lower, Memory gives you none. Your background adds one level on top.
+At [character creation](/mechanics/character-creation/), you have points to spend on Knowledge Bases equal to your Memory [reserve](/mechanics/attributes-and-skills/). If the reserve is zero or lower, Memory gives you none. Your background adds one level on top.
 
 Each level costs its own number: one point for level 1, two more for level 2, three more for level 3. Level 3 is as high as a new character can go.
 
@@ -98,9 +98,9 @@ The first number sets how quickly a beginner gets anywhere. The ratio sets how f
 
 ## Study
 
-Study needs something to learn from: a book, a teacher, a body on a table. Once per [Long Rest](/mechanics/long-rest/), as one of their activities, a character with learning materials at hand can roll a number of d4s equal to their Working Recall modifier, and at least one. The total goes onto the experience bar of one Knowledge Base.
+Study needs something to learn from: a book, a teacher, a body on a table. Once per [Long Rest](/mechanics/long-rest/), as one of their activities, a character with learning materials at hand can roll a number of d4s equal to their Working Recall reserve, and at least one. The total goes onto the experience bar of one Knowledge Base.
 
-**Experience gained = Working Recall modifier × d4**
+**Experience gained = Working Recall reserve × d4**
 
 ## Research
 
@@ -119,7 +119,7 @@ A Long Term Project is anything that will not be finished in an evening. The DM 
 | A masterwork bonus of +2 | 200 |
 | A masterwork bonus of +3 | 400 |
 
-A character with a Working Recall modifier of +6 rolls 6d4, which is 15 on average. The lockpick takes them two Long Rests, and the first masterwork bonus takes about seven.
+A character with a Working Recall reserve of 6 rolls 6d4, which is 15 on average. The lockpick takes them two Long Rests, and the first masterwork bonus takes about seven.
 
 ## Lesser Invention
 

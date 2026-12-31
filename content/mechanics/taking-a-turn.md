@@ -29,7 +29,7 @@ Your base move speed is 20 feet, plus 5 feet for each point of your Nimbleness m
 
 **Move speed = 20 + 5 × Nimbleness modifier**
 
-A character with a Nimbleness modifier of +4 moves up to 40 feet for each action they spend on it.
+A character with a Nimbleness modifier of +2 moves up to 30 feet for each action they spend on it.
 
 ## Reactions
 
