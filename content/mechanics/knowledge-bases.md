@@ -15,7 +15,7 @@ There are seven.
 | Knowledge Base | What it covers |
 | --- | --- |
 | Kinesthetic | The body in motion: fighting, dancing, riding, sleight of hand |
-| Natural | Animals: their kinds, how they are built, how they behave, and what they are likely to do next |
+| Natural | The natural world around you: recognizing its species, plants included, their applications, and how it all connects |
 | Cultural | Peoples and their customs, laws, faiths, histories and manners |
 | Arcane | Magic, the Weave, and the things that have been done with them |
 | Anatomical | Bodies: how they work, how they fail, how they are mended |
@@ -72,11 +72,13 @@ A Knowledge Base goes up to level 5. Each one has an experience bar, and when th
 
 | To reach level | Experience needed |
 | --- | --- |
-| 1 | 25 |
-| 2 | 50 |
-| 3 | 75 |
-| 4 | 100 |
-| 5 | 125 |
+| 1 | 100 |
+| 2 | 200 |
+| 3 | 400 |
+| 4 | 800 |
+| 5 | 1,600 |
+
+Every level takes twice the work of the one before it. The beginnings of a subject can be picked up in a season or two; the far end of it takes most people a career.
 
 The bar fills by using the Knowledge Base, and by Study or Research. An [expertise](/mechanics/master-levels/) can also add a level.
 
@@ -99,11 +101,11 @@ A Long Term Problem is a question that will not be settled in an evening. The DM
 | Problem | Work needed |
 | --- | --- |
 | A better lockpick | 20 |
-| A masterwork bonus of +1 on a weapon | 50 |
-| A masterwork bonus of +2 | 100 |
-| A masterwork bonus of +3 | 200 |
+| A masterwork bonus of +1 on a weapon | 100 |
+| A masterwork bonus of +2 | 200 |
+| A masterwork bonus of +3 | 400 |
 
-A character with a Working Recall modifier of +6 rolls 6d4, which is 15 on average. The lockpick takes them two Long Rests, and the first masterwork bonus takes about four.
+A character with a Working Recall modifier of +6 rolls 6d4, which is 15 on average. The lockpick takes them two Long Rests, and the first masterwork bonus takes about seven.
 
 ## Lesser Invention
 
