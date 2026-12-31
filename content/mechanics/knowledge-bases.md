@@ -106,13 +106,13 @@ Study needs something to learn from: a book, a teacher, a body on a table. Once 
 
 *Knowledge Base level 2*
 
-From level 2, Research takes the place of Study in that Knowledge Base. The roll is the same, and it now counts twice: the full total goes onto the experience bar, and the full total also goes toward a Long Term Problem in the same subject.
+From level 2, Research takes the place of Study in that Knowledge Base. The roll is the same, and it now counts twice: the full total goes onto the experience bar, and the full total also goes toward a Long Term Project in the same subject.
 
-## Long Term Problems
+## Long Term Projects
 
-A Long Term Problem is a question that will not be settled in an evening. The DM decides how much work it needs, and Research wears it down. When the work is done, the Problem is solved. Other members of the party can [Assist](/mechanics/long-rest/).
+A Long Term Project is anything that will not be finished in an evening. The DM decides how much work it needs, and Research puts the work in. Other members of the party can [Assist](/mechanics/long-rest/).
 
-| Problem | Work needed |
+| Project | Work needed |
 | --- | --- |
 | A better lockpick | 20 |
 | A masterwork bonus of +1 on a weapon | 100 |
@@ -125,10 +125,10 @@ A character with a Working Recall modifier of +6 rolls 6d4, which is 15 on avera
 
 *Knowledge Base level 3. A Long Rest activity.*
 
-Anybody can work on a problem somebody else has noticed. From level 3, a character can set their own. Together with the DM, the player defines a new Long Term Problem: an idea, a principle, or a new use for something already known. It might be a better lockpick, an enchantment, or a masterwork bonus for a [weapon](/mechanics/weapons/). Research then does the work.
+Anybody can work on a Project somebody else has set. From level 3, a character can set their own. Together with the DM, the player defines a new Long Term Project: an idea, a principle, or a new use for something already known. It might be a better lockpick, an enchantment, or a masterwork bonus for a [weapon](/mechanics/weapons/). Research then does the work.
 
 ## Greater Invention
 
 *Knowledge Base level 5. A Long Rest activity.*
 
-Greater Invention does the same thing, with a wider idea of what counts as a reasonable question. At this level there is nobody left to say that it cannot be done, or at least nobody better qualified.
+Greater Invention does the same thing, with a wider idea of what counts as a reasonable Project. At this level there is nobody left to say that it cannot be done, or at least nobody better qualified.

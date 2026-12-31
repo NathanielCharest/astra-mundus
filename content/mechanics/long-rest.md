@@ -28,8 +28,8 @@ There is time for **two activities** in a Long Rest.
 | Train | Adds experience to a [Weapon Style](/mechanics/weapon-styles/) |
 | Treatment | Two more attempts to treat an Injury or Trauma, the character's own or another's |
 | Crafting | Potion synthesis or smithing |
-| Assist | Helps with a party member's Long Term Problem |
-| Invention | Sets a new [Long Term Problem](/mechanics/knowledge-bases/), from Knowledge Base level 3 |
+| Assist | Helps with a party member's Long Term Project |
+| Invention | Sets a new [Long Term Project](/mechanics/knowledge-bases/), from Knowledge Base level 3 |
 
 ## Study, Practice and Train
 
@@ -58,10 +58,10 @@ Knowledge Bases stop at level 5. An affinity can only reach level 6 from Master 
 
 ## Crafting
 
-Crafting makes things the character already knows how to make, in one of two ways: **potion synthesis** or **smithing**. Something nobody in the party knows how to make is a Long Term Problem first.
+Crafting makes things the character already knows how to make, in one of two ways: **potion synthesis** or **smithing**. Something nobody in the party knows how to make is a Long Term Project first.
 
 For a mage with the [Alchemy](/mechanics/domain-feats/) Feat, putting spells into crystals, weapons or armor is Crafting too. One activity covers everything they are able to crystalize that night. It is paid for with the mana they have left, before the rest gives it back.
 
 ## Assist
 
-The character sits down beside somebody else's Long Term Problem and makes themselves useful. They need at least level 1 in the Knowledge Base it belongs to. They roll the same dice they would for Study, and the total goes toward the Problem. None of it goes onto their own experience bar; it was not their Problem.
+The character sits down beside somebody else's Long Term Project and makes themselves useful. They need at least level 1 in the Knowledge Base it belongs to. They roll the same dice they would for Study, and the total goes toward the Project. None of it goes onto their own experience bar; it was not their Project.

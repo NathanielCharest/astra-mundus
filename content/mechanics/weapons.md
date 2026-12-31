@@ -36,7 +36,7 @@ Some Styles also widen the critical range. In general the two do not add togethe
 
 A weapon can have a masterwork bonus, depending on its rarity and quality. The bonus is added to its attack rolls and to its damage. A fine weapon can have up to +3. A bonus of +4 or +5 is legendary.
 
-A character who knows enough can also work one into a weapon themselves, as a [Long Term Problem](/mechanics/knowledge-bases/).
+A character who knows enough can also work one into a weapon themselves, as a [Long Term Project](/mechanics/knowledge-bases/).
 
 ## Example Weapons
 

@@ -33,7 +33,7 @@ A discipline is a Weapon Style, a magic affinity or a Knowledge Base. The penalt
 | Serious | -2 | 14 | 4 |
 | Grave | -4 | 17 | 6 |
 
-A Grave one can ask for more than patience. The DM can set a condition that has to be met before treatment does any good: a special facility, a [Long Term Problem](/mechanics/knowledge-bases/) that has to be solved first, or something else that suits the harm.
+A Grave one can ask for more than patience. The DM can set a condition that has to be met before treatment does any good: a special facility, a [Long Term Project](/mechanics/knowledge-bases/) that has to be finished first, or something else that suits the harm.
 
 ## Quirks and Compensations
 
