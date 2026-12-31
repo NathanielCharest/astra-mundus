@@ -1,7 +1,9 @@
 ---
 title: General Feats
 subtitle: For anybody at all
-order: 14
+order: 16
+group: Feats
+featHeading: 2
 related:
   - master-levels
   - health

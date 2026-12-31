@@ -1,0 +1,129 @@
+---
+// Every Feat in one list, gathered from the Feat chapters, with filters.
+import RulesLayout from '../../layouts/RulesLayout.astro';
+import { allFeats, domains, knowledge, plain, styles } from '../../rules';
+
+const feats = (await allFeats()).sort((a, b) => a.title.localeCompare(b.title));
+const kinds = [...new Set(feats.map((feat) => feat.kind))].sort();
+const levels = [...new Set(feats.map((feat) => feat.level))].filter(Boolean).sort();
+const choices = [
+  { label: 'Weapon Styles', tags: styles },
+  { label: 'Magic domains', tags: domains },
+  { label: 'Knowledge Bases', tags: knowledge },
+];
+---
+
+<RulesLayout title="Find a Feat" path="/mechanics/feats/">
+  <h1>Find a Feat</h1>
+  <p class="lead">Every Feat in the rules, in one place.</p>
+  <form class="filters" id="filters">
+    <label class="wide">
+      Name or effect
+      <input type="search" name="q" placeholder="dodge, extra damage, Barrier" autocomplete="off" />
+    </label>
+    <label>
+      Kind
+      <select name="kind">
+        <option value="">Any kind</option>
+        {kinds.map((kind) => <option>{kind}</option>)}
+      </select>
+    </label>
+    <label>
+      Belongs to
+      <select name="for">
+        <option value="">Anything</option>
+        {
+          choices.map(({ label, tags }) => (
+            <optgroup label={label}>
+              {tags.map((tag) => (
+                <option>{tag}</option>
+              ))}
+            </optgroup>
+          ))
+        }
+      </select>
+    </label>
+    <label>
+      Level needed
+      <select name="level">
+        <option value="">Any level</option>
+        {levels.map((level) => <option value={level}>{level === 1 ? '1' : `${level} or lower`}</option>)}
+      </select>
+    </label>
+    <p class="count"><span id="count" aria-live="polite">{feats.length} Feats</span> <button type="reset" hidden>Clear filters</button></p>
+  </form>
+  <p class="none" id="none" hidden>No Feat matches all of that. Try clearing a filter.</p>
+  <div class="feats">
+    {
+      feats.map((feat) => (
+        <article
+          class="feat"
+          data-kind={feat.kind}
+          data-tags={feat.tags.join(' ')}
+          data-level={feat.level}
+          data-text={plain(`${feat.title} ${feat.requirement} ${feat.html} ${feat.more}`).toLowerCase()}
+        >
+          <h2>
+            <a href={feat.href}>{feat.title}</a>
+          </h2>
+          <p class="needs">
+            <span class="kind">{feat.kind}</span> {feat.requirement || 'No requirement'}
+          </p>
+          <div class="rules-text" set:html={feat.html} />
+          {feat.more && (
+            <details>
+              <summary>Higher levels</summary>
+              <div class="rules-text" set:html={feat.more} />
+            </details>
+          )}
+        </article>
+      ))
+    }
+  </div>
+</RulesLayout>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#filters')!;
+  const cards = [...document.querySelectorAll<HTMLElement>('.feat')];
+  const count = document.querySelector<HTMLElement>('#count')!;
+  const none = document.querySelector<HTMLElement>('#none')!;
+  const clear = form.querySelector('button')!;
+  const names = ['q', 'kind', 'for', 'level'];
+  const field = (name: string) => form.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
+
+  function filter() {
+    const [q, kind, tag, level] = names.map((name) => field(name).value.trim());
+    const words = q.toLowerCase().replace(/[\u2018\u2019]/g, "'").split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const card of cards) {
+      const data = card.dataset;
+      const match =
+        words.every((word) => data.text!.includes(word)) &&
+        (!kind || data.kind === kind) &&
+        (!tag || data.tags!.split(' ').includes(tag)) &&
+        (!level || Number(data.level) <= Number(level));
+      card.hidden = !match;
+      if (match) shown++;
+      // Open the higher levels when that is where the words were found.
+      const more = card.querySelector('details');
+      if (more) {
+        const text = more.textContent!.toLowerCase();
+        more.open = words.length > 0 && words.some((word) => text.includes(word));
+      }
+    }
+    count.textContent = `${shown} ${shown === 1 ? 'Feat' : 'Feats'}`;
+    none.hidden = shown > 0;
+    clear.hidden = !(q || kind || tag || level);
+    // Keep the filters in the address, so a list can be shared or returned to.
+    const params = new URLSearchParams();
+    for (const name of names) if (field(name).value.trim()) params.set(name, field(name).value.trim());
+    history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
+  }
+
+  const params = new URLSearchParams(location.search);
+  for (const name of names) if (params.has(name)) field(name).value = params.get(name)!;
+  form.addEventListener('input', filter);
+  form.addEventListener('submit', (event) => event.preventDefault());
+  form.addEventListener('reset', () => setTimeout(filter));
+  filter();
+</script>

@@ -1,7 +1,8 @@
 ---
 title: Long Rest
 subtitle: What gets done when nobody is chasing you
-order: 10
+order: 13
+group: Health and Rest
 related:
   - health
   - injury-and-trauma

@@ -1,7 +1,8 @@
 ---
 title: Spells
 subtitle: Something to throw
-order: 20
+order: 15
+group: Magic
 related:
   - magic
   - domain-feats

@@ -1,13 +1,33 @@
 ---
-import Layout from '../../layouts/Layout.astro';
-import PageTitle from '../../components/PageTitle.astro';
-import EntryList from '../../components/EntryList.astro';
+import RulesLayout from '../../layouts/RulesLayout.astro';
+import { allFeats, chapterGroups } from '../../rules';
+
+const groups = await chapterGroups();
+const feats = await allFeats();
 ---
 
-<Layout title="Game Mechanics">
-  <PageTitle
-    title="Game Mechanics"
-    tagline="The rules of play in Astra Mundus."
-  />
-  <EntryList section="mechanics" />
-</Layout>
+<RulesLayout title="Game Mechanics" path="/mechanics/">
+  <h1>Game Mechanics</h1>
+  <p class="lead">The rules of play in Astra Mundus.</p>
+  <p class="tip">
+    New here? Start with <a href="/mechanics/character-creation/">Character Creation</a>. Choosing a Feat?{' '}
+    <a href="/mechanics/feats/">Find a Feat</a> has all {feats.length}, with filters.
+  </p>
+  <div class="overview">
+    {
+      groups.map(({ name, chapters }) => (
+        <section>
+          <h2>{name}</h2>
+          <ul>
+            {chapters.map(({ id, data }) => (
+              <li>
+                <a href={`/mechanics/${id}/`}>{data.title}</a>
+                <span>{data.subtitle}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+</RulesLayout>

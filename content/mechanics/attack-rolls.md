@@ -1,7 +1,8 @@
 ---
 title: Attack Rolls
 subtitle: Which skill does the hitting
-order: 6
+order: 7
+group: Combat
 related:
   - attributes-and-skills
   - proficiency

@@ -2,6 +2,7 @@
 title: Character Creation
 subtitle: Somebody, from scratch
 order: 0
+group: Characters
 related:
   - attributes-and-skills
   - knowledge-bases

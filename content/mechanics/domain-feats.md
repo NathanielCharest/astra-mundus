@@ -1,7 +1,9 @@
 ---
 title: Domain Feats
 subtitle: What a mage becomes
-order: 18
+order: 19
+group: Feats
+featHeading: 2
 related:
   - magic
   - force-magic

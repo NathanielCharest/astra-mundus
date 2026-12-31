@@ -2,6 +2,7 @@
 title: Attributes and Skills
 subtitle: Three of the body, three of the mind
 order: 2
+group: Characters
 ---
 
 Six attributes describe a character. Strength, Dexterity and Constitution belong to the body; Abstraction, Memory and Willpower belong to the mind. Each one governs two or three skills, and weighs heavily on all of them.

@@ -1,7 +1,9 @@
 ---
 title: Fighter Feats
 subtitle: What practice becomes
-order: 16
+order: 18
+group: Feats
+featHeading: 3
 related:
   - weapon-styles
   - master-levels
@@ -14,75 +16,81 @@ The first twenty-five are where most fighters begin: five for each Style, and al
 
 | Style | Level 1 Feats |
 | --- | --- |
-| Grace | Main Gauche, Light Feet, Quick Hands, Last Word, Feint |
-| Poise | Turn Aside, The Long Look, After You, Measured Strike, Costly Miss |
-| Aggression | Shoulder First, Look at Me, Not Finished, Overcommit, Blood in the Water |
-| Defense | Planted, Behind Me, Hold the Door, Weight Behind It, Answer in Kind |
-| Studious | Corrections, Field Notes, Applied Theory, Second Reading, Point of Failure |
+| Grace | [Main Gauche](#main-gauche), [Light Feet](#light-feet), [Quick Hands](#quick-hands), [Last Word](#last-word), [Feint](#feint) |
+| Poise | [Turn Aside](#turn-aside), [The Long Look](#the-long-look), [After You](#after-you), [Measured Strike](#measured-strike), [Costly Miss](#costly-miss) |
+| Aggression | [Shoulder First](#shoulder-first), [Look at Me](#look-at-me), [Not Finished](#not-finished), [Overcommit](#overcommit), [Blood in the Water](#blood-in-the-water) |
+| Defense | [Planted](#planted), [Behind Me](#behind-me), [Hold the Door](#hold-the-door), [Weight Behind It](#weight-behind-it), [Answer in Kind](#answer-in-kind) |
+| Studious | [Corrections](#corrections), [Field Notes](#field-notes), [Applied Theory](#applied-theory), [Second Reading](#second-reading), [Point of Failure](#point-of-failure) |
 
 Extra damage dice from a Feat are not doubled by a critical hit, and are the same type of damage as the attack they are added to.
 
-## Main Gauche
+## Grace
+
+### Main Gauche
 
 *Requires Grace level 1.*
 
 The second blade is not there to look handsome. After a full attack combo with a melee weapon in each hand, the fighter has +2 AC until the start of their next turn.
 
-## Light Feet
+### Light Feet
 
 *Requires Grace level 1.*
 
 Nobody ever hit a person who had already left. After a full attack combo, the fighter can move up to half their base move speed without spending an action.
 
-## Quick Hands
+### Quick Hands
 
 *Requires Grace level 1.*
 
 There was a knife in that hand a moment ago. The fighter can put away one weapon and draw another without spending an action, even between two attacks of a combo. The new weapon has to allow Grace.
 
-## Last Word
+### Last Word
 
 *Requires Grace level 1.*
 
 The last cut is the one they remember. If the final attack of a full attack combo hits, it deals an extra 1d6 damage.
 
-## Feint
+### Feint
 
 *Requires Grace level 1.*
 
 Everybody watches the first blade, and that is what it is for. The fighter can give up one attack of a full attack combo. The rest of the combo has advantage against a single target of their choice.
 
-## Turn Aside
+## Poise
+
+### Turn Aside
 
 *Requires Poise level 1.*
 
 A missed swing leaves its owner standing somewhere they did not mean to be. When the fighter dodges an attack, their next attack against that attacker, before the end of their next turn, has advantage.
 
-## The Long Look
+### The Long Look
 
 *Requires Poise level 1.*
 
 There is no rule that says you have to watch from where you are standing. When the fighter enters spotting, they can also move up to half their base move speed as part of the same action.
 
-## After You
+### After You
 
 *Requires Poise level 1.*
 
 It is only good manners to let the other person arrive first. While the fighter is in spotting, and an enemy moves to within reach of their melee weapon, they can use a reaction to make a single attack against it. It is a reactive attack, so it uses Perception.
 
-## Measured Strike
+### Measured Strike
 
 *Requires Poise level 1.*
 
 One, if it is the right one, is plenty. Once per turn, on a turn when the fighter does not make a full attack combo, a single attack that hits deals an extra 2d6 damage.
 
-## Costly Miss
+### Costly Miss
 
 *Requires Poise level 1.*
 
 They swung, they missed, and they left an elbow behind. Once per round, when a melee attack misses the fighter, the attacker takes 1d4 damage of the type the fighter's melee weapon deals. The attacker has to be within reach of it.
 
-## Shoulder First
+## Aggression
+
+### Shoulder First
 
 *Requires Aggression level 1.*
 
@@ -90,7 +98,7 @@ Some doors open and some people do. Once per turn, when a melee attack hits, the
 
 **Save DC = 10 + Stability modifier**
 
-## Look at Me
+### Look at Me
 
 *Requires Aggression level 1.*
 
@@ -98,37 +106,39 @@ It hardly matters what is shouted, so long as it is shouted. The fighter spends 
 
 **Save DC = 10 + Exertion modifier**
 
-## Not Finished
+### Not Finished
 
 *Requires Aggression level 1.*
 
 The body has made its decision, and nobody has told the fighter yet. When they drop to 0 HP or lower, they stay conscious until the end of their next turn. They are still [bleeding out](/mechanics/health/), and still make their death checks.
 
-## Overcommit
+### Overcommit
 
 *Requires Aggression level 1.*
 
 There is a sensible amount of weight to put behind a swing, and this is not it. Before attacking, the fighter can choose to take -2 AC until the start of their next turn. The first melee attack that hits this turn then deals an extra 1d6 damage.
 
-## Blood in the Water
+### Blood in the Water
 
 *Requires Aggression level 1.*
 
 It is not a noble instinct, but it is a reliable one. Once per turn, when an attack hits a creature at half its full HP or less, it deals an extra 1d6 damage.
 
-## Planted
+## Defense
+
+### Planted
 
 *Requires Defense level 1.*
 
 The fighter has found a good spot and does not mean to give it up. If they do not move during their turn, they have +2 AC and advantage on Brace saving throws until the start of their next turn.
 
-## Behind Me
+### Behind Me
 
 *Requires Defense level 1.*
 
 Two words, and usually there is no time for more. While the fighter is in spotting, they can make spotting checks against attacks on any ally within 5 feet. If they spot a melee attack, they can parry it as though it had been aimed at them.
 
-## Hold the Door
+### Hold the Door
 
 *Requires Defense level 1.*
 
@@ -136,49 +146,53 @@ Plenty of people have meant to go around. Once per round, when an enemy within 5
 
 **Save DC = 10 + Stability modifier**
 
-## Weight Behind It
+### Weight Behind It
 
 *Requires Defense level 1.*
 
 A wall does not swing often. If the fighter has not moved this turn, the first melee attack they hit with deals an extra 1d6 damage.
 
-## Answer in Kind
+### Answer in Kind
 
 *Requires Defense level 1.*
 
 Fair is fair. When a creature damages the fighter, the first attack the fighter hits it with on their next turn deals an extra 1d8 damage.
 
-## Corrections
+## Studious
+
+### Corrections
 
 *Requires Studious level 1.*
 
 A miss is only a mistake if nothing is learned from it. When one of the fighter's attacks misses, their next attack against the same creature, before the end of their next turn, has +2 to the roll.
 
-## Field Notes
+### Field Notes
 
 *Requires Studious level 1.*
 
 Most fighters could tell you that they hit something. This one could tell you where, and what it was wearing. Once per turn, when an attack hits, the fighter learns one thing about the target: its AC, its hardening, the HP it has left, or its modifier in one skill of their choice.
 
-## Applied Theory
+### Applied Theory
 
 *Requires Studious level 1.*
 
 It was only a matter of time before the reading paid off. Once per turn, the fighter can add the level of one of their [Knowledge Bases](/mechanics/knowledge-bases/) to an attack roll, if they can say how it helps and the DM believes them. Anatomical will do for most people, and Industrial for most doors.
 
-## Second Reading
+### Second Reading
 
 *Requires Studious level 1.*
 
 The first time through was only for the outline. Once per turn, when the fighter hits a creature they already hit on an earlier turn, the attack deals an extra 1d6 damage.
 
-## Point of Failure
+### Point of Failure
 
 *Requires Studious level 1.*
 
 Everything breaks somewhere first. Once per turn, after rolling damage for an attack, the fighter can change one of the weapon's damage dice to its highest number.
 
-## Elegant Dance
+## Beyond the First
+
+### Elegant Dance
 
 *Any Style*
 
@@ -186,7 +200,7 @@ A fighter who takes Elegant Dance does not wait for their turn to change their f
 
 They can use a reaction to change the Style they are using. The weapon still has to support the new one.
 
-## Weak Points
+### Weak Points
 
 *Studious or Grace. Requires Studious level 2.*
 
@@ -194,7 +208,7 @@ A strap, a seam, the soft place under the arm; there is always somewhere, and th
 
 Once per turn, when an attack made in Studious or Grace hits, add the fighter's Abstraction modifier to the damage.
 
-## One After Another
+### One After Another
 
 *Aggression or Grace*
 
@@ -209,7 +223,7 @@ During an attack combo in Aggression or Grace, each attack that hits deals +1 da
 | 2 | +2 |
 | 3 | +3 |
 
-## Gentleman and Scholar
+### Gentleman and Scholar
 
 *Studious*
 
@@ -217,7 +231,7 @@ One hand for the blade and one for the argument.
 
 When the fighter makes a full attack combo in Studious, they may replace one of its attacks with a [spell](/mechanics/spells/) that takes a single action. The rest of the combo goes ahead as usual, and the spell costs its normal mana.
 
-## Never Play Fair
+### Never Play Fair
 
 *Poise or Defense. Requires level 2 in either.*
 

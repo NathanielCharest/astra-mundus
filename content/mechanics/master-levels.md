@@ -2,6 +2,7 @@
 title: Master Levels
 subtitle: Getting better at it
 order: 5
+group: Characters
 related:
   - health
   - proficiency
