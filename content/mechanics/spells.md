@@ -433,7 +433,7 @@ Half of the target boils and the other half freezes, and then the two halves eve
 
 **Upcast:** +1d6 heat and +1d6 cold for each rank.
 
-### Path of Least Resistance
+### Bolt of Blue
 
 *Rank 3. Incantation and Sigil. A line 60 feet long and 5 feet wide, starting at the caster. Reaction save, half.*
 
