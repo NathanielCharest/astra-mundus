@@ -20,7 +20,7 @@ At the end of each Long Rest, the Barrier gives temporary HP.
 
 **Barrier HP = Force level × 5**
 
-The Barrier can be recharged as an action, at 5 HP for each point of mana spent.
+The Barrier can be recharged as an action, at 5 HP for each point of mana spent. One recharge can spend no more mana than the caster's Force level.
 
 ### Force Level 2
 
@@ -63,7 +63,7 @@ As a reaction, the caster may detonate the Barrier on themselves without taking 
 
 ### Force Level 6
 
-The Barrier also recharges on a Short Rest.
+The Barrier also recharges on a Short Rest, and there is no longer a limit on the mana a single recharge can spend.
 
 ## One With Nature
 
@@ -159,7 +159,7 @@ During each Long Rest, the caster chooses spells to crystalize, using the mana t
 | 4 | 11 | 6 |
 | 5 | 16 | 8 |
 
-A crystalized spell works as a spell scroll of that spell, and anyone can use it, magic or no magic. It disintegrates one lunar day after it is made.
+A crystalized spell works as a spell scroll of that spell, and anyone can use it, magic or no magic. Using one counts as casting the spell, so it can set off anything that casting the spell would. It disintegrates one lunar day after it is made.
 
 ### Transformation Level 2
 
