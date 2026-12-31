@@ -1,0 +1,65 @@
+name: Adept of Apep
+faction: Cult of Apep
+rank: 7
+level: 7
+role: Mage
+description: An Adept has undone a person and watched it happen. It did not upset them. That was the test.
+scores:
+  strength: 9
+  dexterity: 14
+  constitution: 14
+  abstraction: 18
+  memory: 13
+  willpower: 15
+skills:
+  - Imagination 2
+  - Working Recall 2
+  - Focus 2
+  - Nimbleness 1
+training:
+  - Primal 4
+  - Divination 2
+  - Arcane 2
+  - Cultural 1
+proficient:
+  - Casting rolls
+  - Focus
+  - Conditioning
+  - Reaction
+armor: Light
+main: Dagger
+feats:
+  - Evil Eye
+  - Slow to Mend
+  - Catching
+  - Blood Price
+  - Nothing Wasted
+spells:
+  - Spoil
+  - Whisper of Doubt
+  - Rot Bloom
+  - Everything Rots
+  - Come Undone
+  - Ill Omen
+  - Shared Nightmare
+  - Look Away
+carries:
+  - name: Potion of Healing
+    strength: Rare
+powers:
+  - name: Touched by the Coil
+    when: Always on
+    rules: Takes half damage from necrotic and poison damage. A poison has no other effect on it.
+  - name: Shadowstep
+    when: Once every three turns
+    rules: The Adept vanishes and appears in another patch of dim light or darkness that it can see within 30 feet. This takes no action.
+    proposed: true
+  - name: Expendable Pawns
+    when: Once per turn
+    rules: The Adept kills a willing cultist within 30 feet. This takes no action. It then regains 6 mana, or uses the highest number on every damage die of the next spell it casts this turn.
+    proposed: true
+tactics:
+  - Marks the toughest enemy with Evil Eye, then casts Come Undone on them.
+  - Uses Expendable Pawns on a cultist who is about to fall anyway.
+  - Moves with Shadowstep whenever a fighter reaches it.
+  - Casts Look Away and leaves when it runs out of cultists.

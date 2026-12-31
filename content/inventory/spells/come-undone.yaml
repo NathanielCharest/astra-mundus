@@ -1,0 +1,14 @@
+name: Come Undone
+domain: Primal
+rank: 4
+uses:
+  - Damage
+  - Control
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+save: Conditioning save, half
+rules: The target takes 8d6 necrotic damage and has disadvantage on saving throws until the end of the caster's next turn. On a successful save, it takes half the damage and has no disadvantage.
+upcast: +2d6 for each rank.
+flavor: Every knot in you was tied by somebody. I have found the end of the string.

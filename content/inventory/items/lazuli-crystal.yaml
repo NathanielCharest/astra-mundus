@@ -1,0 +1,5 @@
+name: Lazuli Crystal
+kind: Thrown
+rarity: Very Rare
+license: true
+effect: Throw it up to 30 feet as an action. It is used up. Every creature within 10 feet of where it lands makes a Brace save against DC 14. On a failure, it takes 2d6 cold damage and frost holds it. Its move speed is 0 until it spends an action to break free.

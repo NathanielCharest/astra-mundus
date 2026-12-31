@@ -15,7 +15,7 @@ const known = [
 <div class="card enemy">
   <h3 id={enemy.id}>{enemy.title}</h3>
   <p class="card-line">
-    Master Level {enemy.level} · {enemy.role} ·{' '}
+    Master Level {enemy.level} · {enemy.role}{enemy.boss && ', boss'} ·{' '}
     {enemy.factionHref ? <a href={enemy.factionHref}>{enemy.faction}</a> : enemy.faction}
   </p>
   <p class="about">{enemy.description}</p>
@@ -30,12 +30,12 @@ const known = [
     }
   </dl>
 
-  <h4>Attacks</h4>
-  <ul class="attacks">
+  {enemy.attacks.length > 0 && <h4>Attacks</h4>}
+  <ul class="attacks" hidden={!enemy.attacks.length}>
     {
-      enemy.attacks.map(({ title, href, bonus, style, damage, range, critical }) => (
+      enemy.attacks.map(({ title, href, bonus, inCombo, style, damage, range, critical }) => (
         <li>
-          <strong>{href ? <a href={href}>{title}</a> : title}</strong> {bonus} to hit, {damage}<span>{[style, range, critical && `critical on ${critical}`].filter(Boolean).join(', ')}</span>
+          <strong>{href ? <a href={href}>{title}</a> : title}</strong> {bonus} to hit, {damage}<span>{[style, range, critical && `critical on ${critical}`, inCombo && `${inCombo} to hit in a combo`].filter(Boolean).join(', ')}</span>
         </li>
       ))
     }
@@ -70,6 +70,26 @@ const known = [
 
   <h4>How It Fights</h4>
   <ul class="tactics">{enemy.tactics.map((line) => <li>{line}</li>)}</ul>
+
+  {
+    enemy.powers.length > 0 && (
+      <>
+        <h4>Powers</h4>
+        <ul class="powers">
+          {enemy.powers.map(({ title, when, proposed, rules }) => (
+            <li>
+              <strong>{title}</strong>
+              {when && <span>{when}</span>}
+              {proposed && <b class="proposed">Proposed</b>}
+              {rules.map((part) => (
+                <p>{part}</p>
+              ))}
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
 
   {
     known.map(({ label, items }) => (

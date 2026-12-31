@@ -1,0 +1,5 @@
+name: Command Stimulant
+kind: Injected
+rarity: Very Rare
+license: true
+effect: Inject it without spending an action. For three of the user's turns, they have advantage on Focus saving throws and can cast one Divination spell each turn without spending an action. That spell must be rank 2 or lower. A character can use one per Long Rest.

@@ -1,0 +1,5 @@
+name: Mindfog Canister
+kind: Thrown
+rarity: Very Rare
+license: true
+effect: Throw it up to 30 feet as an action. It is used up. Mist fills 10 feet around where it lands, for three of the thrower's turns. A creature that starts its turn in the mist makes a Focus save against DC 13. On a failure, roll a d6. On 1 to 3, it loses one action this turn. On 4 to 6, it must spend one action attacking the nearest creature.

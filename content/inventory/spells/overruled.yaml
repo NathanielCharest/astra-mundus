@@ -1,0 +1,12 @@
+name: Overruled
+domain: Force
+rank: 2
+uses:
+  - Control
+elements:
+  - Incantation
+save: Focus save
+target: One creature casting a spell
+rules: The caster can cast this as a reaction when a creature they can see casts a spell. The target makes a Focus save. On a failure, its spell has no effect if the spell's rank is equal to or lower than the rank of Overruled. The mana and the materials are still spent.
+upcast: it can stop a spell of the higher rank.
+flavor: '"The motion is denied. So is the next one." Judge Celeste'

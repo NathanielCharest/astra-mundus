@@ -1,0 +1,50 @@
+name: Swordmaster
+faction: Imperium Militaris
+rank: 5
+level: 8
+role: Skirmisher
+description: A teacher of the two stances who no longer has to choose between them.
+scores:
+  strength: 20
+  dexterity: 14
+  constitution: 14
+  abstraction: 10
+  memory: 12
+  willpower: 16
+skills:
+  - Stability 3
+  - Perception 3
+  - Brace 1
+training:
+  - Aggression 4
+  - Defense 4
+  - Kinesthetic 2
+proficient:
+  - Aggression
+  - Defense
+  - Perception
+armor: Heavy
+main: Greatsword
+feats:
+  - Overcommit
+  - Never Play Fair
+  - Answer in Kind
+  - Weight Behind It
+  - One After Another
+carries:
+  - name: Potion of Healing
+    strength: Rare
+powers:
+  - name: Two Stances
+    when: Always on
+    rules: The Swordmaster has the benefits of Aggression and Defense at the same time.
+    proposed: true
+  - name: Kanpeki
+    when: Once per Long Rest
+    rules: The perfect form. It takes no action to enter and lasts for three of the Swordmaster's turns. Its critical range grows by 1, and it regains its reaction whenever it parries.
+    proposed: true
+tactics:
+  - Lets the enemy come close, and spots every attack with advantage. The parry is where most of its damage comes from.
+  - Makes full attack combos with advantage from Aggression level 4 when the target has already used its reaction.
+  - Enters Kanpeki when it drops to half HP, or when it meets an equal.
+  - Salutes before a duel. Spares anyone who fought well and stays down.

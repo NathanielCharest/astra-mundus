@@ -1,0 +1,11 @@
+name: One Breath, One Shot
+section: Poise
+requires: Poise level 3
+uses:
+  - Accuracy
+  - Damage
+when: Always on
+suits:
+  - Snipers
+rules: Until the fighter moves on their turn, their ranged attacks add 1 to their critical range. If they move afterward on the same turn, they have -2 AC until the start of their next turn.
+flavor: In, out, hold.

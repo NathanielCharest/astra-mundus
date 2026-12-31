@@ -1,0 +1,71 @@
+name: Phantom
+faction: Imperial Judiciary
+rank: 7
+level: 10
+role: Shooter
+description: The person a Justice sends when there will be no trial. Phantoms work from a long way off, and the warrant is always in order.
+scores:
+  strength: 12
+  dexterity: 20
+  constitution: 14
+  abstraction: 18
+  memory: 12
+  willpower: 17
+skills:
+  - Precision 3
+  - Nimbleness 3
+  - Imagination 2
+  - Perception 2
+training:
+  - Force 5
+  - Poise 4
+  - Kinesthetic 2
+  - Anatomical 2
+proficient:
+  - Poise
+  - Nimbleness
+  - Casting rolls
+  - Perception
+armor: Light
+main: HR-17
+spare: Dagger
+feats:
+  - Barrier
+  - Eyelines
+  - Mortal Attack
+  - Breathe Out
+  - One Breath, One Shot
+  - A Long Way Off
+spells:
+  - Step Back
+  - Stay
+  - Spike of Will
+  - Overruled
+  - Thus Far
+carries:
+  - name: Mindfog Canister
+    count: 2
+powers:
+  - name: Refraction Field
+    when: One action
+    rules: The Phantom spends 10 Barrier HP. For ten of its turns, nobody can see or hear it while it is in dim light or darkness. This counts as stealth, and it needs no roll. It ends when the Phantom fires a weapon. Spike of Will does not end it.
+    proposed: true
+  - name: Long Verdict
+    when: Always on
+    rules: The Phantom can cast Spike of Will at a target up to 300 feet away.
+  - name: Airstep
+    when: Always on
+    rules: While the Phantom has any Barrier HP, it can walk on walls and stand in the air up to 10 feet above the ground.
+  - name: Fade
+    when: Once per turn
+    rules: If the Phantom has not attacked or been attacked since its last turn, it can become hidden at the end of its turn without an action or a roll.
+  - name: Warrant of Execution
+    when: One scroll, one action
+    rules: The scroll names one creature, and a Justice has signed it. The Phantom reads it within 120 feet of that creature. The target makes a Conditioning save against DC 17. It takes 10d6 Impact damage and loses its next turn; on a success, it takes half the damage and loses nothing. The scroll turns to ash.
+    proposed: true
+tactics:
+  - Sets up at 100 feet or more, on a wall or a roof, inside the Refraction Field.
+  - Reads the Warrant of Execution first, from hiding. Follows it with Breathe Out and one shot.
+  - After the first shot everyone knows roughly where it is. It uses Fade, moves, and shoots again from somewhere else.
+  - Drops a Mindfog Canister between itself and anyone who climbs up.
+  - Leaves when the target is dead. Nobody else is in the warrant.

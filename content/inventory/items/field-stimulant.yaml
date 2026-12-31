@@ -1,0 +1,5 @@
+name: Field Stimulant
+kind: Injected
+rarity: Rare
+license: true
+effect: Inject it without spending an action. The user regains 2d4 HP and takes half damage from weapons until the start of their next turn. A character can use one per Long Rest.

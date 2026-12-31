@@ -1,0 +1,14 @@
+name: Everything Rots
+domain: Primal
+rank: 2
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+target: Every creature within 10 feet of a point the caster can see
+save: Conditioning save, half
+rules: Each creature takes 5d4 necrotic damage.
+upcast: +2d4 for each rank.
+flavor: Breathe in. That sweetness is you.

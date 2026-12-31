@@ -1,0 +1,77 @@
+name: Curse of Apep
+faction: Cult of Apep
+rank: 11
+level: 10
+role: Leader
+description: The cult's general, in plate the color of old blood. Cultists who die near a Curse are not wasted.
+scores:
+  strength: 20
+  dexterity: 12
+  constitution: 17
+  abstraction: 12
+  memory: 12
+  willpower: 20
+skills:
+  - Stability 3
+  - Focus 3
+  - Brace 2
+  - Perception 1
+training:
+  - Aggression 4
+  - Primal 5
+  - Cultural 2
+  - Anatomical 1
+proficient:
+  - Aggression
+  - Casting rolls
+  - Focus
+  - Brace
+armor: Heavy
+main: Scythe
+feats:
+  - One With Nature
+  - The Bite
+  - Slow to Mend
+  - Eat What You Kill
+  - Thorns
+  - Overcommit
+spells:
+  - Spoil
+  - Rot Bloom
+  - Poultice
+  - Everything Rots
+  - Green Rain
+  - Come Undone
+  - Not Yet
+carries:
+  - name: Fang Venom
+    count: 1
+  - name: Potion of Healing
+    strength: Very Rare
+powers:
+  - name: Touched by the Coil
+    when: Always on
+    rules: Takes half damage from necrotic and poison damage. A poison has no other effect on it.
+  - name: Shadow Host
+    when: Always on
+    rules: Other cultists of Master Level 7 or lower within 30 feet have +2 on attack rolls and saving throws.
+    proposed: true
+  - name: Voice of Ending
+    when: Always on
+    rules: Enemies within 30 feet regain half as much HP from any healing.
+  - name: Death as Discipline
+    when: Reaction
+    rules: When an ally within 60 feet drops to 0 HP, the Curse chooses one effect. It regains 10 HP; or it casts a spell of rank 3 or lower without paying mana; or its attacks and saving throws have advantage until the end of its next turn.
+  - name: Crush the Light
+    when: Once per Short Rest, both actions
+    rules: Every enemy within 20 feet makes a Focus save against DC 19. It takes 6d6 necrotic damage and its move speed is 0 until the end of its next turn; on a success, it takes half the damage and can still move. Every light in the area goes out.
+  - name: Shadow Coronation
+    when: Once per Long Rest, one action
+    rules: For five of its turns, the Curse stands 10 feet above the ground and has Flight. It takes half damage. Enemies within 60 feet have disadvantage on death checks.
+    proposed: true
+tactics:
+  - Leads from the front, with at least four cultists inside Shadow Host.
+  - Makes full attack combos with advantage from Aggression level 4. The Bite adds necrotic damage, and Slow to Mend does not apply to it.
+  - Takes something from every cultist that falls, with Death as Discipline.
+  - Uses Crush the Light when it is surrounded, and Shadow Coronation at half HP.
+  - The cultists scatter when it falls.

@@ -1,0 +1,39 @@
+name: Caimen
+faction: Imperium Militaris
+rank: 2
+level: 3
+role: Skirmisher
+description: A soldier trained to fight with empty hands. A Caimen gets inside a weapon's reach and takes the weapon away.
+scores:
+  strength: 17
+  dexterity: 13
+  constitution: 14
+  abstraction: 9
+  memory: 9
+  willpower: 13
+skills:
+  - Stability 2
+  - Brace 1
+  - Exertion 1
+training:
+  - Aggression 2
+  - Kinesthetic 1
+proficient:
+  - Aggression
+  - Brace
+  - Reaction
+armor: Medium
+main: Fist
+'off': Fist
+feats:
+  - Body Blow
+  - By the Wrist
+  - Keep Coming
+carries:
+  - name: Potion of Healing
+    strength: Common
+tactics:
+  - Picks the enemy with the best weapon and stays on them.
+  - Makes a full attack combo with advantage from Aggression level 2 on the first attack. Two hits trigger Body Blow, so the target cannot parry the next Caimen.
+  - Saves its reaction for By the Wrist. A dropped weapon gets kicked away.
+  - Drinks the potion at half HP. Prefers to take prisoners.

@@ -1,0 +1,88 @@
+name: Master of Apep
+faction: Cult of Apep
+rank: 10
+level: 10
+role: Mage
+description: A Master leads a whole circle of the cult and has read the last page of its scripture. In dim light, its edges do not hold still.
+scores:
+  strength: 10
+  dexterity: 16
+  constitution: 14
+  abstraction: 21
+  memory: 16
+  willpower: 18
+skills:
+  - Imagination 4
+  - Working Recall 2
+  - Focus 2
+  - Nimbleness 1
+training:
+  - Primal 6
+  - Divination 4
+  - Arcane 4
+  - Cultural 2
+proficient:
+  - Casting rolls
+  - Focus
+  - Conditioning
+  - Reaction
+armor: Light
+main: Dagger
+feats:
+  - Evil Eye
+  - Slow to Mend
+  - Catching
+  - Blood Price
+  - Nothing Wasted
+  - Known Quantity
+spells:
+  - Spoil
+  - Whisper of Doubt
+  - Rot Bloom
+  - Everything Rots
+  - Come Undone
+  - Not Yet
+  - Ill Omen
+  - Shared Nightmare
+  - Look Away
+  - Wrong Enemy
+  - Borrowed Hands
+carries:
+  - name: Potion of Mana
+    strength: Very Rare
+  - name: Potion of Healing
+    strength: Very Rare
+powers:
+  - name: Touched by the Coil
+    when: Always on
+    rules: Takes half damage from necrotic and poison damage. A poison has no other effect on it.
+  - name: Shadowstep
+    when: Once every three turns
+    rules: The Master vanishes and appears in another patch of dim light or darkness that it can see within 30 feet. This takes no action.
+    proposed: true
+  - name: Aura of Rot
+    when: Always on
+    rules: An enemy that starts its turn within 15 feet takes 1d6 necrotic damage. Bright light stops the aura.
+  - name: Living Entropy
+    when: Always on
+    rules: When the Master casts a spell of rank 3 or higher, every other cultist within 60 feet gains 5 temporary HP. The next melee attack each of them hits with deals an extra 1d6 necrotic damage.
+  - name: Withering Command
+    when: Once per Short Rest, one action
+    rules: Up to three creatures within 60 feet make a Focus save against DC 20. On a failure, a creature's move speed is 0 and it loses one action, until the end of its next turn.
+  - name: Unmake Entirely
+    when: Once per Long Rest, both actions
+    rules: |-
+      One creature within 60 feet makes a Reaction save against DC 20. It takes 12d6 necrotic damage, or half on a success.
+
+      A creature this drops to 0 HP is erased. Nothing is left of the body. People forget its name and its face, and they notice only that something is missing. Those who saw it happen remember. Ordinary magic cannot bring it back; the DM decides what could.
+    proposed: true
+  - name: World Without Form
+    when: Once per Long Rest
+    rules: When the Master drops to 0 HP, it comes apart into shadow and has 30 HP. For ten of its turns, it takes half damage, passes through creatures and walls, and can cast only cantrips. At the end of that time, or at 0 HP, it is gone.
+    proposed: true
+tactics:
+  - Keeps cultists around it and the lights out. Bright light turns off its aura.
+  - Opens with Withering Command, then Come Undone at rank 5 on one of the creatures that failed.
+  - Every spell of rank 3 or higher also feeds the cultists through Living Entropy.
+  - Saves Unmake Entirely for somebody the party loves, and says the name first.
+  - It has to be beaten twice. World Without Form leaves it weak, but not harmless.

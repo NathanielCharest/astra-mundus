@@ -1,0 +1,41 @@
+name: Footman
+faction: Imperium Militaris
+rank: 2
+level: 3
+role: Defender
+description: A trained sword and shield soldier. Footmen hold the front rank and wear an enemy down with small hits.
+scores:
+  strength: 16
+  dexterity: 12
+  constitution: 14
+  abstraction: 8
+  memory: 9
+  willpower: 14
+skills:
+  - Stability 2
+  - Perception 1
+  - Brace 1
+training:
+  - Defense 2
+  - Kinesthetic 1
+proficient:
+  - Defense
+  - Brace
+  - Conditioning
+armor: Medium
+main: Longsword
+'off': Shield
+spare: Javelin
+feats:
+  - Near Enough
+  - The Flat of It
+  - Take It on the Shield
+carries:
+  - name: Javelin
+  - name: Potion of Healing
+    strength: Common
+tactics:
+  - Stands in front of the Strikers and makes a full attack combo every turn. The Flat of It pushes a hurt enemy back into their line of fire.
+  - Parries the first melee attack it spots. Saves Take It on the Shield for an attack on an ally.
+  - Drinks the Potion of Healing at half HP, behind another Footman.
+  - Falls back on order, one step at a time, and never leaves a wounded soldier behind.

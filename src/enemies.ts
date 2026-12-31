@@ -22,13 +22,16 @@ export interface Enemy {
   factionHref?: string;
   level: number;
   role: string;
+  boss: boolean;
   description: string;
   /** Names and values, for the top of the card. */
   facts: [string, string][];
-  attacks: { title: string; href?: string; bonus: string; style: string; damage: string; range: string; critical: string }[];
+  attacks: { title: string; href?: string; bonus: string; inCombo: string; style: string; damage: string; range: string; critical: string }[];
   combo: string;
   scores: { name: string; score: number; skills: { name: string; total: string; proficient: boolean }[] }[];
   tactics: string[];
+  /** What only this enemy can do, in paragraphs. */
+  powers: { title: string; when: string; proposed: boolean; rules: string[] }[];
   feats: Known[];
   spells: Known[];
   gear: Known[];
@@ -113,13 +116,17 @@ export async function allEnemies(): Promise<Enemy[]> {
         })
         .filter(Boolean)
         .join(', ');
+      // One With Nature can give Primal its own save DC.
+      const saves = [...new Set(sheet.casting.map(({ saveDc }) => saveDc))]
+        .map((dc) => [dc, sheet.casting.filter(({ domain, saveDc }) => saveDc === dc && cast.some((spell) => spell.domain === domain)).map(({ domain }) => domain)] as const)
+        .filter(([, domains]) => domains.length);
       const facts: [string, string][] = [
-        ['HP', `${sheet.averageHp}, or ${dice}d4 + ${plus}`],
+        ['HP', enemy.boss > 1 ? `${sheet.averageHp * enemy.boss}, or ${enemy.boss} × (${dice}d4 + ${plus})` : `${sheet.averageHp}, or ${dice}d4 + ${plus}`],
         ['Barrier', barrier ? `${barrier} temporary HP` : ''],
         ['AC', [`${sheet.ac}`, armor && `${enemy.armor.toLowerCase()} armor`, sheet.shield && 'a shield'].filter(Boolean).join(', ')],
         ['Move speed', `${sheet.speed} feet`],
         ['Mana', cast.length ? `${sheet.mana}` : ''],
-        ['Spell save', cast.length ? `DC ${sheet.saveDc}` : ''],
+        ['Spell save', saves.length > 1 ? saves.map(([dc, domains]) => `DC ${dc} for ${domains.join(' and ')}`).join(', ') : saves.map(([dc]) => `DC ${dc}`).join('')],
         ['Casting roll', casting],
         ['Training', enemy.training.join(', ')],
       ];
@@ -135,7 +142,7 @@ export async function allEnemies(): Promise<Enemy[]> {
       };
       const main = attacks.find(({ weapon }) => weapon.title === enemy.main);
       const off = !main?.weapon.twoHanded && attacks.find(({ weapon }) => weapon.title === enemy.off);
-      const combo = !main ? '' : off ? `${main.combo - 1} with the ${main.weapon.title}, then 1 with the ${off.weapon.title}` : `${main.combo} with the ${main.weapon.title}`;
+      const combo = !main ? '' : off ? `${main.combo - 1} with the ${main.weapon.title}, then 1 with the ${off === main ? 'other hand' : off.weapon.title}` : `${main.combo} with the ${main.weapon.title}`;
 
       const saveOf = (feat: { save: string }) => {
         const [, start, skill] = feat.save.match(/^(\d+) \+ (.+) modifier$/) ?? [];
@@ -154,7 +161,7 @@ export async function allEnemies(): Promise<Enemy[]> {
             {
               title: found.title,
               href: hrefOf(found.title),
-              note: [holds, fact('Charges') && `${fact('Charges')} charges`, spell && spellNote(spell.rank)].filter(Boolean).join(', '),
+              note: [holds, fact('Charges') && `${fact('Charges')} ${fact('Charges') === '1' ? 'charge' : 'charges'}`, spell && spellNote(spell.rank)].filter(Boolean).join(', '),
               html: inside ? [spell && `<p>${[spell.target, spell.save].filter(Boolean).join('. ')}.</p>`, inside.html].filter(Boolean).join('') : '',
             },
           ];
@@ -172,6 +179,17 @@ export async function allEnemies(): Promise<Enemy[]> {
             html: `<p>${fill(data.cores[potion.core], brew.strength)}.</p>`,
           };
         }
+        // A spell stored with the Alchemy Feat, such as "Crystal of Fogbank".
+        const [, stored] = name.match(/^Crystal of (.+)$/) ?? [];
+        if (stored) {
+          const spell = pick(spells, stored, 'spells inventory');
+          return {
+            title: name,
+            href: spell.href,
+            note: [`rank ${spell.rank}`, (spell.save || spell.attack) && spellNote(spell.rank), times].filter(Boolean).join(', '),
+            html: `<p>${[spell.target, spell.save].filter(Boolean).join('. ')}</p>${spell.html}`,
+          };
+        }
         const found = pick(gear, name, 'inventories or the Apothecary');
         const effect = found.facts.find(([label]) => label === 'Effect')?.[1];
         return { title: name, href: hrefOf(name), note: times, html: effect ? `<p>${effect}</p>` : '' };
@@ -184,12 +202,14 @@ export async function allEnemies(): Promise<Enemy[]> {
         factionHref: pages.find(({ title }) => title.replace(/^The /, '') === enemy.faction)?.href,
         level: enemy.level,
         role: enemy.role,
+        boss: enemy.boss > 1,
         description: enemy.description,
         facts: facts.filter(([, value]) => value),
-        attacks: attacks.map(({ weapon, bonus, style, damageBonus }) => ({
+        attacks: attacks.map(({ weapon, bonus, comboBonus, style, damageBonus }) => ({
           title: weapon.title,
           href: hrefOf(weapon.title),
           bonus: signed(bonus),
+          inCombo: comboBonus === bonus ? '' : signed(comboBonus),
           style,
           damage: `${weapon.damage}${damageBonus ? ` ${damageBonus < 0 ? '−' : '+'} ${Math.abs(damageBonus)}` : ''} ${weapon.type}`,
           range: weapon.range,
@@ -202,6 +222,7 @@ export async function allEnemies(): Promise<Enemy[]> {
           skills: skillsOf[name].map((skill) => ({ name: skill, total: signed(sheet.totals[skill]), proficient: enemy.proficient.includes(skill) })),
         })),
         tactics: enemy.tactics,
+        powers: enemy.powers.map(({ name, when, proposed, rules }) => ({ title: name, when, proposed, rules: rules.split(/\n\s*\n/) })),
         feats: known.map((feat) => ({ title: feat.title, href: feat.href, note: saveOf(feat), html: feat.growsWith ? grown(feat, trained) : feat.html })),
         spells: cast.map(({ title, href, rank, mana, target, range, save, attack, html }) => ({
           title,
@@ -212,7 +233,7 @@ export async function allEnemies(): Promise<Enemy[]> {
         gear: [...carried, ...packed],
         names: [],
       };
-      result.names = [...result.attacks, ...result.feats, ...result.spells, ...result.gear].map(({ title }) => title);
+      result.names = [...result.attacks, ...result.powers, ...result.feats, ...result.spells, ...result.gear].map(({ title }) => title);
       return { rank: enemy.rank, result };
     })
     .sort((a, b) => a.result.faction.localeCompare(b.result.faction) || a.rank - b.rank || a.result.level - b.result.level)

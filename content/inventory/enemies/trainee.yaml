@@ -1,0 +1,41 @@
+name: Trainee
+faction: Imperial Judiciary
+rank: 1
+level: 2
+role: Defender
+description: A student of the judicial academy on a first assignment. The baton is new. The Barrier flickers.
+scores:
+  strength: 14
+  dexterity: 10
+  constitution: 13
+  abstraction: 14
+  memory: 10
+  willpower: 12
+skills:
+  - Imagination 1
+  - Stability 1
+  - Brace 1
+training:
+  - Force 2
+  - Defense 1
+  - Cultural 1
+proficient:
+  - Casting rolls
+  - Defense
+  - Focus
+armor: Medium
+main: Club
+'off': Shield
+feats:
+  - Barrier
+  - Due Notice
+spells:
+  - Rebuke
+  - Step Back
+  - Garnish
+  - Stay
+tactics:
+  - Stays beside a Bailiff and does as it is told.
+  - States the charge for Due Notice, then casts Garnish to hurt a target and mend its own Barrier.
+  - Detonates 10 HP of the Barrier when somebody gets too close.
+  - Casts Stay on a runner. Runs for help when its Barrier is gone.

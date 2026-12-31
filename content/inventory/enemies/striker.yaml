@@ -1,0 +1,39 @@
+name: Striker
+faction: Imperium Militaris
+rank: 2
+level: 3
+role: Shooter
+description: An archer who works with the front rank. A Striker shoots at whoever the swords have just hit.
+scores:
+  strength: 10
+  dexterity: 17
+  constitution: 13
+  abstraction: 10
+  memory: 10
+  willpower: 15
+skills:
+  - Precision 2
+  - Perception 2
+training:
+  - Poise 2
+  - Grace 1
+  - Kinesthetic 1
+proficient:
+  - Poise
+  - Perception
+  - Reaction
+armor: Light
+main: Shortbow
+spare: Dagger
+feats:
+  - On Cue
+  - Loose and Gone
+  - A Long Way Off
+carries:
+  - name: Potion of Healing
+    strength: Common
+tactics:
+  - Starts about 60 feet away, behind Footmen or Caimen. A Long Way Off needs that distance.
+  - Shoots, then uses Loose and Gone to step back out of reach.
+  - Uses its reaction for On Cue every round. A Striker with no ally in melee is much weaker.
+  - Draws the dagger only when cornered. Drinks the potion, then runs.

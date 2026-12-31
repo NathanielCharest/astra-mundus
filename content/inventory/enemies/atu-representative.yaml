@@ -1,0 +1,55 @@
+name: ATU Representative
+faction: Arcanist Trade Union
+rank: 4
+level: 6
+role: Mage
+description: The friendly face of the Trade Union. A Representative arrives with a contract, a gift and a very small gun.
+scores:
+  strength: 10
+  dexterity: 14
+  constitution: 12
+  abstraction: 16
+  memory: 16
+  willpower: 17
+skills:
+  - Focus 2
+  - Imagination 2
+  - Long Recall 1
+training:
+  - Divination 3
+  - Poise 1
+  - Cultural 2
+  - Psychological 1
+proficient:
+  - Casting rolls
+  - Focus
+  - Long Recall
+  - Poise
+armor: Light
+main: Hand crossbow
+feats:
+  - Foresight
+  - Captive Audience
+  - The Right Word
+  - Heckle
+spells:
+  - Whisper of Doubt
+  - Such a Good Idea
+  - You Know Me
+  - Look Away
+  - Wrong Enemy
+carries:
+  - name: Numbing Dart
+    count: 3
+  - name: Mist Crystal
+    count: 2
+  - name: Potion of Healing
+    strength: Common
+  - name: Potion of Loose Tongue
+    strength: Rare
+tactics:
+  - Prefers to talk. Uses You Know Me before the conversation, and The Right Word during it.
+  - If it comes to a fight, casts Wrong Enemy on the strongest one.
+  - Shoots a Numbing Dart from the sleeve at anyone who gets close. Uses Heckle on the attack that would have hit.
+  - Casts Look Away and walks out, or breaks the Mist Crystal if the door is blocked.
+  - Never kills a customer. A debt cannot be collected from a body.

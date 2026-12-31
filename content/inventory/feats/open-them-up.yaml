@@ -1,0 +1,11 @@
+name: Open Them Up
+section: Grace
+requires: Grace level 2
+uses:
+  - Accuracy
+  - Teamwork
+when: Once per combo
+suits:
+  - Rogues
+rules: When two attacks in the same full attack combo hit the same creature, its AC is 2 lower until the start of the fighter's next turn.
+flavor: The second cut goes where the first one pointed.

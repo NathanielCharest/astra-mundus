@@ -1,0 +1,9 @@
+name: Gauntlet
+group: One-Handed
+damage: 1d6
+type: Impact
+criticalOn: '20'
+styles:
+  - Aggression
+  - Defense
+rarity: Common

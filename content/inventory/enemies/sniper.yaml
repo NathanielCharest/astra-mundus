@@ -1,0 +1,50 @@
+name: Sniper
+faction: Imperium Militaris
+rank: 5
+level: 8
+role: Shooter
+description: A marksman with an HR-17. The Militaris sends one Sniper where it would otherwise send a company.
+scores:
+  strength: 12
+  dexterity: 20
+  constitution: 14
+  abstraction: 10
+  memory: 10
+  willpower: 18
+skills:
+  - Precision 3
+  - Perception 2
+  - Nimbleness 2
+training:
+  - Poise 4
+  - Kinesthetic 2
+proficient:
+  - Poise
+  - Perception
+  - Nimbleness
+armor: Light
+main: HR-17
+spare: Shortsword
+feats:
+  - Breathe Out
+  - One Breath, One Shot
+  - A Long Way Off
+  - On Cue
+  - Through the Gap
+carries:
+  - name: Potion of Swiftness
+    strength: Rare
+  - name: Potion of Healing
+    strength: Rare
+powers:
+  - name: Ranged Reversal
+    when: Reaction
+    rules: When an attack misses the Sniper, it can make one ranged attack against the attacker. This is a reactive attack.
+  - name: Battle Meditation
+    when: Once per Long Rest
+    rules: The Sniper spends a minute in meditation before a fight. For the first three rounds, it has one more reaction in each round.
+tactics:
+  - Finds a high place more than 60 feet away and does not move from it.
+  - Uses one action for Breathe Out and one to shoot, on the first turn. After that, makes full attack combos while the enemies cross open ground.
+  - Picks healers first, then casters who are channeling.
+  - Dodges with advantage on its spotting checks. When somebody reaches melee, it drinks the Potion of Swiftness and finds another place.
