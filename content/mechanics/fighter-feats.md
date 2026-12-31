@@ -10,15 +10,17 @@ related:
 
 Not everyone who picks a Feat wants to be a mage. These belong to people who would rather settle things with a weapon, and each one builds on the [Weapon Styles](/mechanics/weapon-styles/). A Feat works only while its fighter is using a Style it names.
 
-The first fifteen are where most fighters begin: three for each Style, and all they ask is level 1 in it. The rest come after.
+The first twenty-five are where most fighters begin: five for each Style, and all they ask is level 1 in it. The rest come after.
 
 | Style | Level 1 Feats |
 | --- | --- |
-| Grace | Main Gauche, Light Feet, Quick Hands |
-| Poise | Turn Aside, The Long Look, After You |
-| Aggression | Shoulder First, Look at Me, Not Finished |
-| Defense | Planted, Behind Me, Hold the Door |
-| Studious | Corrections, Field Notes, Applied Theory |
+| Grace | Main Gauche, Light Feet, Quick Hands, Last Word, Feint |
+| Poise | Turn Aside, The Long Look, After You, Measured Strike, Costly Miss |
+| Aggression | Shoulder First, Look at Me, Not Finished, Overcommit, Blood in the Water |
+| Defense | Planted, Behind Me, Hold the Door, Weight Behind It, Answer in Kind |
+| Studious | Corrections, Field Notes, Applied Theory, Second Reading, Point of Failure |
+
+Extra damage dice from a Feat are not doubled by a critical hit, and are the same type of damage as the attack they are added to.
 
 ## Main Gauche
 
@@ -38,6 +40,18 @@ Nobody ever hit a person who had already left. After a full attack combo, the fi
 
 There was a knife in that hand a moment ago. The fighter can put away one weapon and draw another without spending an action, even between two attacks of a combo. The new weapon has to allow Grace.
 
+## Last Word
+
+*Requires Grace level 1.*
+
+The last cut is the one they remember. If the final attack of a full attack combo hits, it deals an extra 1d6 damage.
+
+## Feint
+
+*Requires Grace level 1.*
+
+Everybody watches the first blade, and that is what it is for. The fighter can give up one attack of a full attack combo. The rest of the combo has advantage against a single target of their choice.
+
 ## Turn Aside
 
 *Requires Poise level 1.*
@@ -55,6 +69,18 @@ There is no rule that says you have to watch from where you are standing. When t
 *Requires Poise level 1.*
 
 It is only good manners to let the other person arrive first. While the fighter is in spotting, and an enemy moves to within reach of their melee weapon, they can use a reaction to make a single attack against it. It is a reactive attack, so it uses Perception.
+
+## Measured Strike
+
+*Requires Poise level 1.*
+
+One, if it is the right one, is plenty. Once per turn, on a turn when the fighter does not make a full attack combo, a single attack that hits deals an extra 2d6 damage.
+
+## Costly Miss
+
+*Requires Poise level 1.*
+
+They swung, they missed, and they left an elbow behind. Once per round, when a melee attack misses the fighter, the attacker takes 1d4 damage of the type the fighter's melee weapon deals. The attacker has to be within reach of it.
 
 ## Shoulder First
 
@@ -78,6 +104,18 @@ It hardly matters what is shouted, so long as it is shouted. The fighter spends 
 
 The body has made its decision, and nobody has told the fighter yet. When they drop to 0 HP or lower, they stay conscious until the end of their next turn. They are still [bleeding out](/mechanics/health/), and still make their death checks.
 
+## Overcommit
+
+*Requires Aggression level 1.*
+
+There is a sensible amount of weight to put behind a swing, and this is not it. Before attacking, the fighter can choose to take -2 AC until the start of their next turn. The first melee attack that hits this turn then deals an extra 1d6 damage.
+
+## Blood in the Water
+
+*Requires Aggression level 1.*
+
+It is not a noble instinct, but it is a reliable one. Once per turn, when an attack hits a creature at half its full HP or less, it deals an extra 1d6 damage.
+
 ## Planted
 
 *Requires Defense level 1.*
@@ -98,6 +136,18 @@ Plenty of people have meant to go around. Once per round, when an enemy within 5
 
 **Save DC = 10 + Stability modifier**
 
+## Weight Behind It
+
+*Requires Defense level 1.*
+
+A wall does not swing often. If the fighter has not moved this turn, the first melee attack they hit with deals an extra 1d6 damage.
+
+## Answer in Kind
+
+*Requires Defense level 1.*
+
+Fair is fair. When a creature damages the fighter, the first attack the fighter hits it with on their next turn deals an extra 1d8 damage.
+
 ## Corrections
 
 *Requires Studious level 1.*
@@ -115,6 +165,18 @@ Most fighters could tell you that they hit something. This one could tell you wh
 *Requires Studious level 1.*
 
 It was only a matter of time before the reading paid off. Once per turn, the fighter can add the level of one of their [Knowledge Bases](/mechanics/knowledge-bases/) to an attack roll, if they can say how it helps and the DM believes them. Anatomical will do for most people, and Industrial for most doors.
+
+## Second Reading
+
+*Requires Studious level 1.*
+
+The first time through was only for the outline. Once per turn, when the fighter hits a creature they already hit on an earlier turn, the attack deals an extra 1d6 damage.
+
+## Point of Failure
+
+*Requires Studious level 1.*
+
+Everything breaks somewhere first. Once per turn, after rolling damage for an attack, the fighter can change one of the weapon's damage dice to its highest number.
 
 ## Elegant Dance
 

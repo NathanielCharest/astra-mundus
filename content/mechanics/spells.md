@@ -87,7 +87,7 @@ It works on dogs, and it works on people. The target's move speed is 0 until the
 
 The caster takes hold of something without going over to fetch it. They choose one creature, or one loose object no bigger than a person. While they channel the spell, for up to ten of their turns, they can spend an action to move it 10 feet for each rank of the spell, in any direction, as long as it stays in range.
 
-An unwilling creature makes a Brace save each time, and a success means it does not move. A creature is set down at the end of each move. An object can be left hanging in the air.
+An unwilling creature makes a Brace save each time, and a success means it does not move. A creature is let go at the end of each move, and [falls](/mechanics/health/) if there is nothing under it. An object can be left hanging in the air.
 
 If the target has been moved more than 20 feet in a single turn when it strikes a solid object or another creature, it takes 1d6 Impact damage for each rank of the spell. A creature it strikes takes the same, unless it gets out of the way with a Reaction save.
 
