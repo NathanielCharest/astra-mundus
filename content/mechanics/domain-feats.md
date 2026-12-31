@@ -1,7 +1,7 @@
 ---
 title: Domain Feats
 subtitle: What a mage becomes
-order: 10
+order: 11
 related:
   - magic
   - force-magic
