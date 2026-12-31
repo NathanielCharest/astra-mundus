@@ -7,10 +7,10 @@ map:
 containedBy:
   - rayaume-dore
 contains:
-  - anton-stand
-  - temple-district
-  - windward-district
-  - thunderdown-district
+  - antons-stand
+  - Temple District
+  - Windward District
+  - Thunderdown District
 notes: >-
   The average temperature is 28 C, and the average hour brings 580 lightning strikes to the broader region. Many arrive in tight, destructive burst-storms the locals call 'zippy-booms'. They are proud of surviving Lake Drakon and nearly as proud of what they make beside it: materials for the highest-quality enchantments, spellscrolls, and magi-tech. The shoals supply the weaveglass, the surrounding forests supply the Cracklepines, and both are renewable.
 history:
@@ -33,7 +33,7 @@ history:
   - title: Imperial Annexation and Democratic Reforms
     date: -103
     text: >-
-      When Royaume Doré was conquered, Galehaven went with it into the Rising Empire. Democratic reforms were mandated. Galehaven held its elections and, for many decades, went on favoring the Lightbringer family. It took the growing interest of the Arcanist Trade Union to eventually shift the city’s politics.
+      When Rayaume Doré was conquered, Galehaven went with it into the Rising Empire. Democratic reforms were mandated. Galehaven held its elections and, for many decades, went on favoring the Lightbringer family. It took the growing interest of the Arcanist Trade Union to eventually shift the city’s politics.
   - title: The Modern Galehaven
     date: 0
     text: >-

@@ -1,6 +1,6 @@
 ---
 // Every Feat in one list, gathered from the Feat chapters, with filters.
-import RulesLayout from '../../layouts/RulesLayout.astro';
+import Layout from '../../layouts/Layout.astro';
 import { allFeats, domains, knowledge, plain, styles } from '../../rules';
 
 const feats = (await allFeats()).sort((a, b) => a.title.localeCompare(b.title));
@@ -13,7 +13,7 @@ const choices = [
 ];
 ---
 
-<RulesLayout title="Find a Feat" path="/mechanics/feats/">
+<Layout title="Find a Feat" path="/mechanics/feats/">
   <h1>Find a Feat</h1>
   <p class="lead">Every Feat in the rules, in one place.</p>
   <form class="filters" id="filters" data-noun="Feat">
@@ -81,6 +81,6 @@ const choices = [
       ))
     }
   </div>
-</RulesLayout>
+</Layout>
 
 <script src="../../scripts/finder.ts"></script>

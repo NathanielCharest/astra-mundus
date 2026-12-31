@@ -7,17 +7,19 @@ const { events } = Astro.props;
 
 {
   events.length > 0 && (
-    <div class="history">
-      <h3>Historical Events</h3>
-      <ul>
-        {events.map((event) => (
-          <li>
-            <strong>{event.title}</strong>{' '}({event.date})
-            <br />
-            <em>{event.text}</em>
+    <section>
+      <h2>History</h2>
+      <ol class="timeline">
+        {events.map(({ title, date, text }, index) => (
+          <li id={`event-${index + 1}`}>
+            <span class="date">{date.replaceAll('-', '−')}</span>
+            <div>
+              <h3>{title}</h3>
+              <p>{text}</p>
+            </div>
           </li>
         ))}
-      </ul>
-    </div>
+      </ol>
+    </section>
   )
 }

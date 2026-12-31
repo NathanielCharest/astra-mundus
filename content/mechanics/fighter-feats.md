@@ -12,7 +12,7 @@ related:
 
 Not everyone who picks a Feat wants to be a mage. These belong to people who would rather settle things with a weapon, and each one builds on the [Weapon Styles](/mechanics/weapon-styles/). A Feat works only while its fighter is using a Style it names.
 
-The first twenty-five are where most fighters begin: five for each Style, and all they ask is level 1 in it. The rest come after. [For Rogues](#for-rogues), near the end, is for anybody who would rather not be seen doing it.
+The first twenty-five are where most fighters begin: five for each Style, and all they ask is level 1 in it. The rest come after. [For Rogues](#for-rogues) is for anybody who would rather not be seen doing it, [For Tacticians](#for-tacticians) is for people with a plan, and [Behind a Shield](#behind-a-shield) explains itself.
 
 | Style | Level 1 Feats |
 | --- | --- |
@@ -278,3 +278,53 @@ The clever part of a knife fight is the leaving. Once per turn, when the rogue m
 *Requires Grace level 2.*
 
 The first cut is a surprise, and so is the second if it is quick enough. When the rogue starts a full attack combo from stealth, the first two attacks have advantage.
+
+## For Tacticians
+
+These three are **exploits**. An exploit is used when a melee attack hits, and it takes the place of that attack's damage. A fighter who has more than one can use each of them once per turn, on a different hit.
+
+### Take the Leg
+
+*Requires Studious level 1.*
+
+It is a hinge, and hinges only go one way. Once per turn, when a melee attack hits, the fighter can deal no damage with it. The target makes a Brace saving throw instead, and if it fails, its move speed is 0 until the end of its next turn.
+
+**Save DC = 10 + Deconstruction modifier**
+
+### Open the Guard
+
+*Requires Studious level 1.*
+
+The blade goes wide on purpose, and so does the shield that follows it. Once per turn, when a melee attack hits, the fighter can deal no damage with it. The next attack one of their allies makes against the target, before the start of the fighter's next turn, has advantage.
+
+### Take the Hand
+
+*Requires Studious level 2.*
+
+Nobody thinks about the wrist until it stops. Once per turn, when a melee attack hits, the fighter can deal no damage with it. The target makes a Reaction saving throw instead. If it fails, it has -2 on its attack rolls and cannot use reactions until the end of its next turn.
+
+**Save DC = 10 + Deconstruction modifier**
+
+## Behind a Shield
+
+These work only while the fighter is carrying a [shield](/mechanics/armor/#shields).
+
+### The Flat of It
+
+*Requires Defense level 1.*
+
+It is a large piece of wood with a handle; there was only ever one way this would go. The fighter's full attack combo gains one off-hand attack with the shield, which deals 1d4 Impact damage. If it hits, the target makes a Brace saving throw or is pushed back 5 feet.
+
+**Save DC = 10 + Stability modifier**
+
+### Room for Two
+
+*Requires Defense level 1.*
+
+Mind your elbows. At the start of their turn, the fighter chooses one ally within 5 feet. The ally has +1 AC until the start of the fighter's next turn, for as long as they stay within 5 feet.
+
+### Take It on the Shield
+
+*Requires Defense level 2.*
+
+The sound is dreadful, and it is much better than the other sound. When an attack hits the fighter, or an ally within 5 feet, the fighter can use a reaction to reduce the damage by 1d6 + their Defense level.

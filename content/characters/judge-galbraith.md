@@ -5,10 +5,10 @@ order: 8
 faction: Rising Empire
 portrait: /characters/judge-galbraith.png
 affiliations:
-  - judiciary
+  - imperial-judiciary
   - serraquema
   - rayaume-dore
-  - amaranthine
+  - Amaranthine
 summary: >-
   Judge Keter Galbraith oversees the south-eastern territories beside Lord Umbrail with an uncompromising military vigilance. He is known for iron discipline and harsh justice. His task is to monitor the notoriously magical woodlands that have grown around the ruins of Neomonde, and to suppress unauthorized cult and arcana activity there.
 notes: >-

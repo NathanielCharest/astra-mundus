@@ -1,39 +1,28 @@
 ---
 import { render } from 'astro:content';
-import Layout from '../../layouts/Layout.astro';
-import EntryHeader from '../../components/EntryHeader.astro';
+import EntryPage from '../../components/EntryPage.astro';
+import Facts from '../../components/Facts.astro';
 import History from '../../components/History.astro';
 import Notes from '../../components/Notes.astro';
-import TaxonomyBlock from '../../components/TaxonomyBlock.astro';
 import { entryPaths } from '../../entries';
 
 export const getStaticPaths = () => entryPaths('factions');
 
-const { data } = Astro.props.entry;
-const { Content } = await render(Astro.props.entry);
-const hasTaxonomy = data.members.length > 0 || data.locations.length > 0;
+const { entry } = Astro.props;
+const { data } = entry;
+const { Content } = await render(entry);
 ---
 
-<Layout title={data.title}>
-  <div class="faction-detail">
-    <EntryHeader title={data.title} subtitle={data.subtitle} />
-    <div class="main-content">
-      <div class="emblem-pane">
-        <img src={data.emblem} alt={`Emblem of ${data.title}`} />
-      </div>
-      <div class="description-pane">
-        <Content />
-        <Notes text={data.notes} />
-        {
-          hasTaxonomy && (
-            <div class="taxonomy-pane">
-              <TaxonomyBlock heading="Notable Members" names={data.members} />
-              <TaxonomyBlock heading="Controlled Locations" names={data.locations} />
-            </div>
-          )
-        }
-        <History events={data.history} />
-      </div>
-    </div>
-  </div>
-</Layout>
+<EntryPage
+  entry={entry}
+  trail={[{ title: 'Factions', href: '/factions/' }]}
+  image={{ path: data.emblem, alt: `Emblem of ${data.title}` }}
+>
+  <Fragment slot="facts">
+    <Facts heading="Notable members" names={data.members} />
+    <Facts heading="Locations" names={data.locations} />
+  </Fragment>
+  <Content />
+  <Notes text={data.notes} />
+  <History events={data.history} />
+</EntryPage>

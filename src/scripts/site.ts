@@ -1,14 +1,16 @@
-// The rules menu on small screens, and the search box.
+// The menu on small screens, the search box, and links to closed sections.
 export {};
 
 interface Item {
   title: string;
-  chapter: string;
+  where: string;
   href: string;
   text: string;
+  page?: boolean;
 }
 
 const root = document.documentElement;
+const inRules = document.body.classList.contains('rules');
 const button = document.querySelector<HTMLButtonElement>('.menu-button')!;
 const menu = document.querySelector<HTMLElement>('.menu')!;
 const box = document.querySelector<HTMLElement>('.search')!;
@@ -38,7 +40,7 @@ const fold = (text: string) => text.toLowerCase().replace(/[\u2018\u2019]/g, "'"
 
 let items: Promise<Item[]> | undefined;
 function load() {
-  items ??= fetch('/mechanics/search.json').then((response) => {
+  items ??= fetch('/search.json').then((response) => {
     if (!response.ok) throw new Error(String(response.status));
     return response.json();
   });
@@ -48,9 +50,9 @@ function load() {
 
 function score(item: Item, query: string, words: string[]) {
   const title = fold(item.title);
-  const all = `${title} ${fold(item.chapter)} ${fold(item.text)}`;
+  const all = `${title} ${fold(item.where)} ${fold(item.text)}`;
   if (!words.every((word) => all.includes(word))) return 0;
-  if (title === query) return item.chapter ? 100 : 110;
+  if (title === query) return item.page ? 110 : 100;
   if (title.startsWith(query)) return 80;
   if (words.every((word) => title.includes(word))) return 60;
   const text = fold(item.text);
@@ -106,9 +108,11 @@ async function search() {
   const found = list
     .map((item) => ({ item, points: score(item, query, words) }))
     .filter(({ points }) => points > 0)
+    // Of two equal matches, the one from this half of the site comes first.
+    .map(({ item, points }) => ({ item, points: points + (item.href.startsWith('/mechanics/') === inRules ? 5 : 0) }))
     .sort((a, b) => b.points - a.points);
   if (!found.length) {
-    message(`Nothing in the rules matches “${input.value.trim()}”.`);
+    message(`Nothing here matches “${input.value.trim()}”.`);
     return;
   }
   const shown = found.slice(0, 12);
@@ -117,7 +121,7 @@ async function search() {
       const link = document.createElement('a');
       link.href = item.href;
       const where = document.createElement('small');
-      where.textContent = item.chapter || 'Chapter';
+      where.textContent = item.where;
       link.append(marked('strong', item.title, words), where, marked('span', snippet(item.text, words), words));
       return link;
     }),
@@ -173,3 +177,11 @@ document.addEventListener('keydown', (event) => {
     input.focus();
   }
 });
+
+/** A link to a closed section opens it. */
+function openSection() {
+  const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (target instanceof HTMLDetailsElement) target.open = true;
+}
+addEventListener('hashchange', openSection);
+openSection();

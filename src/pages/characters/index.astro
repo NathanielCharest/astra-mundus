@@ -1,38 +1,27 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import PageTitle from '../../components/PageTitle.astro';
+import PictureCard from '../../components/PictureCard.astro';
 import { sorted } from '../../entries';
 
 const characters = await sorted('characters');
 const factions = [...new Set(characters.map((c) => c.data.faction))];
 ---
 
-<Layout title="Characters of the Realm">
-  <PageTitle
-    title="Characters of the Realm"
-    tagline="Major Players in the History of Astra Mundus."
-  />
+<Layout title="Characters" path="/characters/">
+  <h1>Characters</h1>
+  <p class="lead">Major players in the history of Astra Mundus.</p>
   {
     factions.map((faction) => (
-      <div class="faction-block">
-        <h2 class="faction-heading">{faction}</h2>
-        <div class="character-grid">
+      <section class="index-group">
+        <h2>{faction}</h2>
+        <div class="picture-cards">
           {characters
-            .filter((c) => c.data.faction === faction)
+            .filter(({ data }) => data.faction === faction)
             .map(({ id, data }) => (
-              <a class="character-card" href={`/characters/${id}/`}>
-                <img
-                  src={data.portrait}
-                  alt={`Portrait of ${data.title}`}
-                  class="character-portrait"
-                />
-                <div class="character-info">
-                  <h3>{data.title}</h3>
-                </div>
-              </a>
+              <PictureCard href={`/characters/${id}/`} title={data.title} subtitle={data.subtitle} image={data.portrait} />
             ))}
         </div>
-      </div>
+      </section>
     ))
   }
 </Layout>

@@ -1,6 +1,6 @@
 ---
 import { render } from 'astro:content';
-import RulesLayout from '../../layouts/RulesLayout.astro';
+import Layout from '../../layouts/Layout.astro';
 import SpellCard from '../../components/SpellCard.astro';
 import { entryPaths, findEntry, sorted } from '../../entries';
 import { spellSections, type Spell } from '../../rules';
@@ -35,7 +35,7 @@ const previous = chapters[position - 1];
 const next = chapters[position + 1];
 ---
 
-<RulesLayout title={data.title} path={`/mechanics/${id}/`}>
+<Layout title={data.title} path={`/mechanics/${id}/`}>
   <p class="crumb">{data.group}</p>
   <h1>{data.title}</h1>
   <p class="lead">{data.subtitle}</p>
@@ -98,4 +98,4 @@ const next = chapters[position + 1];
     {previous && <a href={`/mechanics/${previous.id}/`}>← {previous.data.title}</a>}
     {next && <a class="next-chapter" href={`/mechanics/${next.id}/`}>{next.data.title} →</a>}
   </nav>
-</RulesLayout>
+</Layout>

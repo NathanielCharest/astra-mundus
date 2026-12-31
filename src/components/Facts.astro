@@ -1,4 +1,5 @@
 ---
+// One heading in the panel of facts, with a list of entries under it.
 import RefList from './RefList.astro';
 
 interface Props {
@@ -10,9 +11,9 @@ const { heading, names } = Astro.props;
 
 {
   names.length > 0 && (
-    <div class="taxonomy-block">
-      <h3>{heading}</h3>
+    <section>
+      <h2>{heading}</h2>
       <RefList names={names} />
-    </div>
+    </section>
   )
 }

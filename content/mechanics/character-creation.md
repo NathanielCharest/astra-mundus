@@ -9,7 +9,7 @@ related:
   - master-levels
 ---
 
-This chapter makes a character in the order that saves the most rubbing out. Everything it mentions has a chapter of its own, and the links go there. A new character starts at Master Level 1. If you would like to see it done first, there is a short example at the end, and the example builds take a [Rogue](/mechanics/rogue/), a [White Mage](/mechanics/white-mage/) and a [Black Mage](/mechanics/black-mage/) all the way to level 5.
+This chapter makes a character in the order that saves the most rubbing out. Everything it mentions has a chapter of its own, and the links go there. A new character starts at Master Level 1. If you would like to see it done first, there is a short example at the end, and the example builds take a [Rogue](/mechanics/rogue/), a [White Mage](/mechanics/white-mage/), a [Black Mage](/mechanics/black-mage/) and a [Fighter](/mechanics/fighter/) all the way to level 5.
 
 ## 1. Roll Your Scores
 
@@ -86,7 +86,7 @@ Master Level 1 comes with a Feat, and a Poor character has a second one. The att
 | Number | How to get it |
 | --- | --- |
 | [HP](/mechanics/health/) | 3 + Xd4, where X is your Constitution reserve, and at least 1 |
-| [AC](/mechanics/armor/) | 8 + Nimbleness modifier, or your armor's Base AC and as much of the bonus as it lets you keep |
+| [AC](/mechanics/armor/) | 8 + Nimbleness modifier, or your armor's Base AC and as much of the bonus as it lets you keep. A [shield](/mechanics/armor/#shields) adds 2 |
 | [Mana](/mechanics/magic/) | Master Level × Abstraction reserve |
 | [Save DC](/mechanics/magic/#save-dc) for spells | 8 + Imagination modifier, plus your proficiency bonus if you are proficient in casting rolls |
 | [Readied spells](/mechanics/magic/#readied-spells) | Master Level + Working Recall modifier |

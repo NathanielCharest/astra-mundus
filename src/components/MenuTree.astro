@@ -1,0 +1,23 @@
+---
+// Entries in the side menu, with the ones inside them indented below.
+import type { Branch } from '../wiki';
+
+interface Props {
+  entries: Branch[];
+  path: string;
+}
+const { entries, path } = Astro.props;
+---
+
+<ul>
+  {
+    entries.map(({ title, href, children }) => (
+      <li>
+        <a href={href} aria-current={href === path ? 'page' : undefined}>
+          {title}
+        </a>
+        {children.length > 0 && <Astro.self entries={children} path={path} />}
+      </li>
+    ))
+  }
+</ul>

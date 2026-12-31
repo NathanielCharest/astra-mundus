@@ -7,7 +7,7 @@ map:
 containedBy:
   - sarushima-ko
 contains:
-  - amaranthine
+  - Amaranthine
   - neomonde
   - galehaven
 notes: >-
@@ -28,7 +28,7 @@ history:
   - title: The Surrender of Amaranthine
     date: -103
     text: >-
-      With Neomonde gone, few forces remained to stop the Empire. Within a year the Emperor was received in Amaranthine by Royaume's royal family, her surviving nobles, and the clergy. Rayaume Doré was formally annexed as the Seventh Kingdom of Mankind. It was wounded, and it is still proud; its grain feeds the Empire, and its rivers carry trade and travelers throughout the Southern Kingdoms.
+      With Neomonde gone, few forces remained to stop the Empire. Within a year the Emperor was received in Amaranthine by Rayaume's royal family, her surviving nobles, and the clergy. Rayaume Doré was formally annexed as the Seventh Kingdom of Mankind. It was wounded, and it is still proud; its grain feeds the Empire, and its rivers carry trade and travelers throughout the Southern Kingdoms.
 ---
 
 Rayaume Doré is a kingdom of abundance and legacy. It was once the heart of the Southern Kingdom of Humanity, and its fertile jungles, sacred rivers, and arcane sanctuaries made it the cultural and agricultural center of Sarushima-Ko. From the sacred city of Neomonde to the towering spires of Amaranthine, it has long believed itself blessed by the world’s rhythm. Today it bows to the Emperor. It is still beautiful.

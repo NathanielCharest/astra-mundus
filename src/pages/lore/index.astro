@@ -1,13 +1,19 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import PageTitle from '../../components/PageTitle.astro';
-import EntryList from '../../components/EntryList.astro';
+import PictureCard from '../../components/PictureCard.astro';
+import { sorted } from '../../entries';
+
+const lore = await sorted('lore');
 ---
 
-<Layout title="Lore Compendium">
-  <PageTitle
-    title="Lore Compendium"
-    tagline="An index of the recorded knowledge within Astra Mundus."
-  />
-  <EntryList section="lore" />
+<Layout title="Lore" path="/lore/">
+  <h1>Lore</h1>
+  <p class="lead">An index of the recorded knowledge within Astra Mundus.</p>
+  <div class="picture-cards square">
+    {
+      lore.map(({ id, data }) => (
+        <PictureCard href={`/lore/${id}/`} title={data.title} subtitle={data.subtitle} image={data.image} />
+      ))
+    }
+  </div>
 </Layout>

@@ -6,8 +6,8 @@ faction: Rising Empire
 portrait: /characters/emperor-of-mankind.png
 affiliations:
   - unkai-mikuni
-  - imperium-militaris
-  - judiciary
+  - Imperium Militaris
+  - imperial-judiciary
 summary: >-
   A half-elf from the windswept tundras of the First Kingdom. The Emperor of Mankind achieved the impossible when He united the warring humanoid races under a single banner.
 notes: >-

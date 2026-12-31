@@ -1,30 +1,147 @@
 ---
-import '../styles/global.css';
+// The frame around every page: the bar with the search, the side menu, and the page itself.
+import '@fontsource-variable/alegreya/wght.css';
+import '../styles/site.css';
+import '../styles/wiki.css';
+import MenuTree from '../components/MenuTree.astro';
 import { site } from '../site';
+import { chapterGroups, sectionsOf } from '../rules';
+import { wikiMenu } from '../wiki';
 
 interface Props {
   title: string;
+  /** The path of this page, to mark it in the menus. */
+  path: string;
+  description?: string;
+  /** Leave the side menu out on wide screens. */
+  noMenu?: boolean;
 }
-const { title } = Astro.props;
+const { title, path, description, noMenu } = Astro.props;
+const inRules = path.startsWith('/mechanics/');
+const groups = inRules ? await chapterGroups() : [];
+const wiki = inRules ? [] : await wikiMenu();
+const current = (href: string) => (href === path ? 'page' : undefined);
+const here = path.startsWith('/locations/') ? '/world/' : `/${path.split('/')[1]}/`;
+const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}` : site.name;
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>{title}</title>
+    <title>{title === site.name ? title : `${title} · ${area}`}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    {description && <meta name="description" content={description} />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>
+      document.documentElement.classList.add('js');
+    </script>
   </head>
-  <body>
-    <header class="navbar parchment-panel">
-      <h1 class="site-title">{site.name}</h1>
-      <nav class="nav-links">
-        {site.menu.map((item) => <a href={item.href}>{item.label}</a>)}
+  <body class:list={[inRules ? 'rules' : 'wiki', { 'no-menu': noMenu }]}>
+    <a class="skip" href="#main">Skip to the page</a>
+    <header class="bar">
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <a class="home" href="/" aria-current={current('/')}>{site.name}</a>
+      <nav class="sections" aria-label="Sections">
+        {
+          site.menu.map(({ label, href }) => (
+            <a href={href} aria-current={href === here ? (href === path ? 'page' : 'true') : undefined}>
+              {label}
+            </a>
+          ))
+        }
       </nav>
+      <div class="search" role="search">
+        <input
+          type="search"
+          id="search"
+          placeholder="Search"
+          aria-label="Search the wiki and the rules"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <div class="results" hidden></div>
+        <p class="sr-only" aria-live="polite" id="search-status"></p>
+      </div>
     </header>
-    <main><slot /></main>
-    <footer>
-      <p>{site.footer}</p>
-    </footer>
+    <div class="columns">
+      <nav class="menu" id="menu" aria-label={inRules ? 'Rules' : 'Wiki'}>
+        <a class="menu-home" href="/" aria-current={current('/')}>Home</a>
+        {
+          inRules && (
+            <>
+              <a class="overview-link" href="/mechanics/" aria-current={current('/mechanics/')}>All chapters</a>
+              <a class="finder-link" href="/mechanics/feats/" aria-current={current('/mechanics/feats/')}>Find a Feat</a>
+              <a class="finder-link" href="/mechanics/find-a-spell/" aria-current={current('/mechanics/find-a-spell/')}>
+                Find a Spell
+              </a>
+            </>
+          )
+        }
+        {
+          groups.map(({ name, chapters }) => (
+            <section>
+              <h2>{name}</h2>
+              <ul>
+                {chapters.map((chapter) => {
+                  const href = `/mechanics/${chapter.id}/`;
+                  const topics = href === path ? sectionsOf(chapter).slice(1) : [];
+                  return (
+                    <li>
+                      <a href={href} aria-current={current(href)}>
+                        {chapter.data.title}
+                      </a>
+                      {topics.length > 0 && (
+                        <ul class="topics">
+                          {topics.map((topic) => (
+                            <li class={`depth-${topic.depth}`}>
+                              <a href={topic.href.slice(topic.href.indexOf('#'))}>{topic.title}</a>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          ))
+        }
+        {
+          wiki.map(({ name, href, entries }) => (
+            <section>
+              <h2>
+                <a href={href} aria-current={current(href)}>
+                  {name}
+                </a>
+              </h2>
+              <MenuTree entries={entries} path={path} />
+            </section>
+          ))
+        }
+        <section class="other-menu">
+          <h2>{inRules ? 'Wiki' : <a href="/mechanics/">Game Mechanics</a>}</h2>
+          <ul>
+            {
+              (inRules
+                ? site.menu.filter((item) => item.href !== '/mechanics/')
+                : [
+                    { label: 'Character Creation', href: '/mechanics/character-creation/' },
+                    { label: 'Find a Feat', href: '/mechanics/feats/' },
+                    { label: 'Find a Spell', href: '/mechanics/find-a-spell/' },
+                  ]
+              ).map(({ label, href }) => (
+                <li>
+                  <a href={href}>{label}</a>
+                </li>
+              ))
+            }
+          </ul>
+        </section>
+      </nav>
+      <main id="main"><slot /></main>
+    </div>
+    <footer>{site.footer}</footer>
+    <script src="../scripts/site.ts"></script>
   </body>
 </html>

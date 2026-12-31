@@ -62,7 +62,7 @@ If you spot the attack, it misses, and the dodge has used your reaction. If you 
 
 ## Full Attack Combo
 
-A full attack combo takes both of your actions. At base, it is two attacks with the main hand and one with the off hand. With a two-handed weapon, it is two attacks. The number of attacks can increase as a character levels a [Weapon Style](/mechanics/weapon-styles/).
+A full attack combo takes both of your actions. At base, it is two attacks with the main hand and one with the off hand. With a two-handed weapon, or with a [shield](/mechanics/armor/#shields) in the off hand, it is two attacks. The number of attacks can increase as a character levels a [Weapon Style](/mechanics/weapon-styles/).
 
 ## Stealth
 

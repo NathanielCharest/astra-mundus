@@ -2,12 +2,12 @@
 title: Lady Babette du Blé
 subtitle: Marquise of Champs du Goût
 order: 2
-faction: Royaume Doré
+faction: Rayaume Doré
 portrait: /characters/babette-du-ble.png
 affiliations:
-  - royaume-dore
-  - champs-du-gout
-  - ville-de-vache
+  - rayaume-dore
+  - Champs du Goût
+  - Ville-de-Vache
 summary: >-
   Lady Babette governs the fertile province of Champs du Goût and sees no reason why farmland should be dowdy. Her people love her and her peers dismiss her; she rules with flamboyance, generosity, and a flair for the absurd.
 notes: >-
