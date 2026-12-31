@@ -15,7 +15,7 @@ notes: >-
   Keeps a private sanctum hidden beneath the palace, full of relics, forgotten books, and arcane game boards. Has beaten Arcanist Trade Union mages in prediction contests. No one has ever won two years of the Xi-Ching Lottery. He is known to consult Justice Alastair Brandt, so that the Empire is always informed and approving of his Kingdom's ongoing affairs.
 ---
 
-Julienne inherited the throne of Rayaume Doré after his father, King Gérard, surrendered it during the Imperial conquest seventy years ago. He was taken to the Second Kingdom as a diplomatic hostage during the transition. There he was formally instructed in imperial law, in elven culture and, most notably, in divination magic.
+Julienne inherited the throne of Rayaume Doré after his father, King Gérard, surrendered it during the Imperial conquest a hundred and three years ago. He was taken to the Second Kingdom as a diplomatic hostage during the transition. There he was formally instructed in imperial law, in elven culture and, most notably, in divination magic.
 
 He is now one of the Empire’s most celebrated diviners. His art is the Xi-Ching, a High Elven stick-casting method of foresight. Each year he holds a kingdom-wide lottery, and a single citizen wins the right to an audience and a glimpse at their fate.
 
