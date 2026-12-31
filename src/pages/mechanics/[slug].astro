@@ -40,6 +40,13 @@ const next = chapters[position + 1];
   <h1>{data.title}</h1>
   <p class="lead">{data.subtitle}</p>
   {
+    data.group === 'Example Builds' && (
+      <p class="tip">
+        This is an example, and an ordinary one on purpose. Follow it as it is, or take it apart and make something better.
+      </p>
+    )
+  }
+  {
     data.featHeading && (
       <p class="tip">
         Looking for something in particular? <a href="/mechanics/feats/">Find a Feat</a> lists every one, with filters.

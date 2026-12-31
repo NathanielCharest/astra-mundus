@@ -44,7 +44,7 @@ The rules, in plain paragraphs.
 | Cell | Cell |
 ```
 
-`group` is the menu heading the chapter goes under: `Characters`, `Combat`, `Health and Rest`, `Magic` or `Feats`.
+`group` is the menu heading the chapter goes under: `Characters`, `Combat`, `Health and Rest`, `Magic`, `Feats` or `Example Builds`. A page in `Example Builds` starts with a note that it is only one way to do it.
 
 **Feats.** The Feat finder at `/mechanics/feats/` is built from the Feat chapters, so a new Feat appears there by itself. In those chapters, `featHeading` says which heading level starts a Feat (2 for `##`, 3 for `###`). Write what the Feat requires in italics right under its name, such as `*Requires Poise level 1.*`; the filters read the Style, domain or Knowledge Base and the level from that line.
 
