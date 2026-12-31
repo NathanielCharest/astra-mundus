@@ -42,7 +42,7 @@ There is a proper way to ask, and it is usually not the first one that comes to 
 
 *Requires Arcane level 1.*
 
-The hands go up, the vowel comes out long, and the character is already telling everybody to duck. When they recognize a spell as it is being cast, they can use a reaction to give themselves or one ally advantage on the saving throw against it.
+The hands go up, the vowel comes out long, and the character is already telling everybody to duck. Once per scene, when they see or hear a spell being cast, they can use a reaction to give one creature advantage on its saving throw against it. That can be the character, or an ally within 30 feet who can hear them. The spell's rank can be no higher than the character's Arcane level.
 
 ## Mortal Attack
 
@@ -58,7 +58,7 @@ As with other Feats, a critical hit does not double these dice.
 
 *Requires Industrial level 1.*
 
-Everything that stands up is leaning on something. The character's attacks ignore an amount of [hardening](/mechanics/armor/) equal to their Industrial level. Against objects, they roll double damage dice.
+Everything that stands up is leaning on something. The character spends an action to study one object, or one suit of armor, that they can see within 30 feet. Their next weapon attack to hit it, or whoever is wearing it, before the end of their next turn ignores an amount of [hardening](/mechanics/armor/) equal to their Industrial level. If the target is an object, that hit also deals extra damage equal to their Industrial level.
 
 ## The Tell
 
