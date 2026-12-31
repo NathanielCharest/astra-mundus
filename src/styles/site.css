@@ -615,6 +615,223 @@ footer {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
+/* The character maker */
+.shelf {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.shelf p {
+  flex-basis: 100%;
+  margin: 0;
+}
+.maker .hint,
+.said {
+  margin: 0.4rem 0 0.8rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.said:empty {
+  display: none;
+}
+.said {
+  color: var(--text);
+  font-weight: 600;
+}
+.maker .go,
+.views [aria-pressed='true'] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+.maker .danger {
+  border-color: #b3261e;
+  color: #b3261e;
+}
+.views {
+  position: sticky;
+  top: var(--bar);
+  z-index: 5;
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  padding: 0.6rem 0;
+  background: #fff;
+  scroll-margin-top: var(--bar);
+}
+.views:empty {
+  display: none;
+}
+.views button {
+  flex: 1;
+  max-width: 10rem;
+}
+[data-view='make'] .sheet,
+[data-view='sheet'] #form {
+  display: none;
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(10.5rem, 100%), 1fr));
+  gap: 0.75rem;
+  margin: 0.75rem 0;
+}
+.maker label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.maker label :is(input:not([type='checkbox']), select, textarea) {
+  display: block;
+  width: 100%;
+  margin-top: 0.2rem;
+  font-size: 1rem;
+  font-weight: 400;
+}
+.maker textarea {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #8a949e;
+  border-radius: 6px;
+  font-family: inherit;
+  color: inherit;
+}
+.maker input[type='checkbox'] {
+  width: 1.25rem;
+  min-height: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+  vertical-align: middle;
+}
+.fields div button {
+  width: 100%;
+  margin-top: 0.3rem;
+}
+.step {
+  margin-bottom: 2rem;
+}
+.step > label {
+  display: block;
+  margin-top: 0.75rem;
+}
+.pool {
+  margin: 0.9rem 0 0;
+  font-weight: 600;
+}
+.maker .over {
+  color: #b3261e;
+}
+.checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 0.75rem 0;
+}
+.maker .plain {
+  display: table;
+  width: 100%;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.95rem;
+}
+.plain :is(th, td) {
+  padding: 0.35rem 0.5rem 0.35rem 0;
+  text-align: left;
+}
+.plain select {
+  width: 100%;
+  max-width: 9rem;
+}
+.maker small {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+@media (max-width: 24rem) {
+  .maker .plain {
+    display: block;
+    overflow-x: auto;
+  }
+}
+.feat-pick {
+  margin: 0.75rem 0 1rem;
+}
+.maker .rules-text {
+  font-size: 0.95rem;
+}
+.maker .rules-text p {
+  margin: 0.4rem 0;
+}
+.notices {
+  margin-bottom: 1rem;
+  padding: 0.6rem 1rem;
+  background: var(--soft);
+  border-radius: 8px;
+}
+.sheet .who {
+  margin: 0;
+  border: 0;
+  font-family: var(--display);
+  font-size: 2rem;
+}
+.boxes,
+.scores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
+  gap: 0.6rem;
+  margin: 1rem 0;
+}
+.scores {
+  grid-template-columns: repeat(auto-fill, minmax(min(13rem, 100%), 1fr));
+}
+.boxes div,
+.scores > div {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.boxes div {
+  text-align: center;
+}
+.boxes span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.boxes strong {
+  font-size: 1.4rem;
+  white-space: nowrap;
+}
+.scores :is(h3, li) {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+}
+.scores h3 {
+  font-size: 1rem;
+}
+.scores ul {
+  margin: 0.3rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+}
+.learned div {
+  display: grid;
+  grid-template-columns: 9rem minmax(0, 1fr);
+}
+.learned dd {
+  margin: 0;
+}
+.learned dt {
+  color: var(--muted);
+}
+.feat-line h4 {
+  margin: 0.9rem 0 0;
+}
+.written {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 64rem) {
   .sections {
     margin-left: 0;
@@ -695,8 +912,20 @@ footer {
   .tip,
   .jumps,
   .chapter-links,
+  .maker > :not(.sheet),
+  .maker .notices,
   footer {
     display: none;
+  }
+  .maker .sheet {
+    display: block;
+    font-size: 0.85rem;
+  }
+  .sheet :is(tr, .feat-line, .scores > div) {
+    break-inside: avoid;
+  }
+  .sheet .scores {
+    grid-template-columns: repeat(3, 1fr);
   }
   .columns {
     display: block;

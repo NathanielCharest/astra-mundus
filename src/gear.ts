@@ -23,6 +23,8 @@ export interface Gear {
   href: string;
   /** For armor: what it takes to work out somebody's AC in it. */
   armor?: { base: number; rating: number };
+  /** For weapons: what a character sheet needs to know. */
+  weapon?: { damage: string; critical: string; range: string; twoHanded: boolean; ranged: boolean; burst: boolean };
 }
 
 export const gearGroups = [
@@ -72,6 +74,7 @@ export async function allGear(): Promise<Gear[]> {
   const sections = (id: string) => sectionsOf(chapters.find((chapter) => chapter.id === id)!);
   const gear: Gear[] = [];
   const base = new Map<string, Row>();
+  const handling = new Map<string, NonNullable<Gear['weapon']>>();
   const spells = await allSpells();
   const effects = [...(await allFeats()), ...spells];
   const effectOf = (link: string) => {
@@ -86,6 +89,15 @@ export async function allGear(): Promise<Gear[]> {
       const title = row.Weapon.replace(/ \(.*\)/, '');
       const twoHanded = group === 'Two-Handed' || /two-handed/.test(row.Weapon);
       base.set(title, row);
+      const weapon = {
+        damage: row.Damage,
+        critical: row['Critical on'],
+        range: row.Range ?? '5 feet',
+        twoHanded,
+        ranged: !!row.Range,
+        burst: false,
+      };
+      handling.set(title, weapon);
       gear.push({
         id: slug(title),
         title,
@@ -100,6 +112,7 @@ export async function allGear(): Promise<Gear[]> {
         ],
         styles: readStyles(row.Styles),
         type: row.Type,
+        weapon,
         licensed: false,
         href,
       });
@@ -130,6 +143,7 @@ export async function allGear(): Promise<Gear[]> {
           ],
           styles: readStyles(row.Styles),
           type: bow.Type,
+          weapon: { ...handling.get(row.Extends)!, damage: row.Damage, range: row.Range, burst: row.Kind === 'Burst' },
           licensed: true,
           href,
         });
@@ -155,6 +169,7 @@ export async function allGear(): Promise<Gear[]> {
           effect: effectOf(row.Feat || row.Spell),
           styles: readStyles(from.Styles),
           type: from.Type,
+          weapon: handling.get(made)!,
           licensed: true,
           href,
         });
