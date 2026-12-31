@@ -37,13 +37,15 @@ Every spell has a card. The top line gives its rank and what it is for: damage, 
 
 ## Cantrips
 
-A cantrip is a spell small enough to cost nothing. It needs an affinity level of 1 in its domain and no mana, and it has no rank. It cannot be upcast; it grows with the affinity instead.
+A cantrip is a spell small enough to cost nothing. It needs an affinity level of 1 in its domain and no mana, and it has no rank. It cannot be upcast. Instead, its damage dice grow with the caster's [Master Level](/mechanics/master-levels/).
 
-| Affinity level | Cantrip dice |
+| Master Level | Cantrip dice |
 | --- | --- |
-| 1 | 1d4 |
-| 3 | 2d4 |
-| 5 | 3d4 |
+| 1 to 4 | 1d4 |
+| 5 to 8 | 2d4 |
+| 9 to 12 | 3d4 |
+| 13 to 16 | 4d4 |
+| 17 and up | 5d4 |
 
 ## Upcasting
 

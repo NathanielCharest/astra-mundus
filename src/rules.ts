@@ -59,12 +59,16 @@ export interface Spell {
   href: string;
   html: string;
   upcast: string;
+  /** How a cantrip's damage dice grow with Master Level. */
+  growth: string;
   flavor: string;
 }
 
 export const uses = ['Damage', 'Healing', 'Control', 'Protection', 'Boost', 'Utility'];
 export const elements = ['Incantation', 'Sigil', 'Material', 'Channeling'];
 const manaCosts = [0, 1, 3, 6, 10, 15];
+// The Master Levels at which a cantrip gains another of its damage dice.
+const cantripLevels = [5, 9, 13, 17];
 
 const entities: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", '#x27': "'" };
 
@@ -166,6 +170,7 @@ function readSpell(section: RuleSection, domain: string): Spell {
     href: section.href,
     html: '',
     upcast: '',
+    growth: '',
     flavor: '',
   };
   for (const part of plain(line[1]).replace(/\.$/, '').split('. ')) {
@@ -202,6 +207,8 @@ function readSpell(section: RuleSection, domain: string): Spell {
     spell.damage = dice.join(words.includes(`${dice[0]} or `) ? ' or ' : ' and ') + (later ? `, then ${later[1]}` : '');
     if (!dice.length) throw problem('is for Damage, but names no damage dice');
   }
+  const die = spell.rank === 0 && words.match(/\b1(d\d+)\b.*\bdamage\b/)?.[1];
+  if (die) spell.growth = cantripLevels.map((level, index) => `${index + 2}${die} at ${level}`).join(', ');
   if (spell.uses.includes('Healing')) spell.healing = words.match(/(\d+d\d+) HP/)?.[0] ?? '';
   return spell;
 }
