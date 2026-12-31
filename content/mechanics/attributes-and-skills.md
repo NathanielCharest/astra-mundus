@@ -23,20 +23,20 @@ Attribute scores are measured against everybody else. Across the whole populatio
 
 The modifier is the score minus 10, and it applies to both of the attribute's skills. Each point is one more face of the d20, so each point is worth 5%.
 
-| Score | Modifier | Higher than |
-| --- | --- | --- |
-| 2 | −8 | about 2% of people |
-| 4 | −6 | about 7% |
-| 6 | −4 | about 16% |
-| 8 | −2 | about 31% |
-| 10 | +0 | half |
-| 12 | +2 | about 69% |
-| 14 | +4 | about 84% |
-| 16 | +6 | about 93% |
-| 18 | +8 | about 98% |
-| 20 | +10 | more than 99% |
+| Score | Modifier | Higher than | Success at DC 11 |
+| --- | --- | --- | --- |
+| 2 | −8 | about 2% of people | 10% |
+| 4 | −6 | about 7% | 20% |
+| 6 | −4 | about 16% | 30% |
+| 8 | −2 | about 31% | 40% |
+| 10 | +0 | half | 50% |
+| 12 | +2 | about 69% | 60% |
+| 14 | +4 | about 84% | 70% |
+| 16 | +6 | about 93% | 80% |
+| 18 | +8 | about 98% | 90% |
+| 20 | +10 | more than 99% | 100% |
 
-Odd scores work the same way: a 13 gives +3.
+Odd scores work the same way: a 13 gives +3, and succeeds 65% of the time at DC 11.
 
 ## Strength
 
