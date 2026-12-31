@@ -28,7 +28,7 @@ The base attack bonus is the relevant skill plus the proficiency bonus.
 
 ## Critical Hits
 
-A natural 20 on an attack roll is a critical hit, and it doubles the damage dice.
+A natural 20 on an attack roll is a critical hit, and it doubles the damage dice. The same is true of a casting roll made against a target's AC.
 
 Some [weapons](/mechanics/weapons/) have a wider critical range, and some abilities widen it. With +1 to the range, a natural 19 is a critical hit as well; with +3, anything from 17 up.
 

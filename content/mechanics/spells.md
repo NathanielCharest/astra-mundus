@@ -25,7 +25,7 @@ Each domain hurts people in its own way.
 ## Reading a Spell
 
 - **Elements.** "Or" means any one of them will do, and the spell takes one action. "And" means all of them, and the spell takes both actions.
-- **Against AC.** The caster makes a casting roll against the target's [AC](/mechanics/armor/). If it meets or beats the AC, the spell hits.
+- **Against AC.** The caster makes a casting roll against the target's [AC](/mechanics/armor/). If it meets or beats the AC, the spell hits. A natural 20 is a [critical hit](/mechanics/attack-rolls/), and doubles the spell's damage dice.
 - **Saves.** The target makes the saving throw named. The save DC is 10 + the modifier of the skill the caster uses for the spell. "Half" means a successful save halves the damage, rounded down; otherwise a successful save avoids the spell entirely.
 - **Range.** A spell reaches 60 feet unless it says otherwise.
 
@@ -175,25 +175,25 @@ The caster finds a loose thread and pulls. When the spell is cast, and again at 
 
 *Necrotic, heat*
 
-Everything is on its way to being something else. A transmuter hurries it along.
+Everything is made of something, and what is made can be unmade in the right order. A transmuter works from the recipe; there is no asking nicely, only quantities and heat.
 
-### Kindle
+### Exotherm
 
 *Cantrip. Sigil. Against AC.*
 
-A patch of the target's sleeve decides to be an ember. It takes 1d4 heat damage.
+A small reaction, started somewhere on the target, that gives off more heat than it takes in. The target takes 1d4 heat damage.
 
-### Temper
+### Anneal
 
 *Cantrip. Material: a pinch of iron filings. Touch.*
 
-The caster rubs the filings along a weapon, and the metal remembers the forge. The next hit made with it before the caster's next turn deals an extra 1d4 heat damage.
+The filings are rubbed along a weapon, and the metal takes up a measured dose of heat and holds it. The next hit made with the weapon before the caster's next turn deals an extra 1d4 heat damage.
 
-### Wither
+### Corrode
 
-*Rank 1. Sigil, or Material: a dried flower. Conditioning save.*
+*Rank 1. Sigil, or Material: a pinch of lye. Conditioning save.*
 
-Forty years pass, all of them in one arm. The target takes 3d4 necrotic damage.
+It does to flesh what damp does to iron, and it does not need the winter to do it. The target takes 3d4 necrotic damage.
 
 **Upcast:** +1d4 for each rank.
 
@@ -201,15 +201,15 @@ Forty years pass, all of them in one arm. The target takes 3d4 necrotic damage.
 
 *Rank 2. Incantation and Material: a lump of lead. Reaction save, half.*
 
-Buckles run and plates sag. The target takes 3d6 heat damage, and its AC is 2 lower until the start of the caster's next turn. On a successful save it takes half the damage and its AC does not change.
+Every metal has a temperature at which it stops being armor. The target takes 3d6 heat damage, and its AC is 2 lower until the start of the caster's next turn. On a successful save it takes half the damage and its AC does not change.
 
 **Upcast:** +1d6 for each rank.
 
-### Dust to Dust
+### Total Dissolution
 
-*Rank 3. Incantation, Sigil and Material: a handful of ash. Conditioning save, half.*
+*Rank 3. Incantation, Sigil and Material: a sealed vial of acid. Conditioning save, half.*
 
-The target is reminded of what it is made of. It takes 8d4 necrotic damage. If this kills it, there is nothing left to bury but dust.
+The bonds that keep a body in one piece are undone, all of them, in order. The target takes 8d4 necrotic damage. If this kills it, what is left is a fine gray sediment.
 
 **Upcast:** +2d4 for each rank.
 
