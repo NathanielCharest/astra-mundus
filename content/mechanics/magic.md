@@ -8,7 +8,7 @@ related:
   - attributes-and-skills
 ---
 
-Magic has five domains, and a character can have an affinity for any of them. An affinity lets you cast spells from its domain. Each domain also has a Feat of its own; if you have chosen that Feat, every level of the affinity makes it stronger.
+Magic has five domains, and a character can have an affinity for any of them. An affinity lets you cast spells from its domain. Each domain also has a Feat of its own; if you have chosen that Feat, every level of the affinity makes it stronger. [Domain Feats](/mechanics/domain-feats/) describes them.
 
 | Domain | Feat |
 | --- | --- |
@@ -94,7 +94,7 @@ Every character has a pool of mana. At base, it is their Master Level multiplied
 
 A character at Master Level 3 with an Imagination modifier of +4 has 12 mana. The pool can be empty: an Imagination modifier of zero or lower gives no mana at any level. Some people really are hopeless at it.
 
-At base, mana comes back with a full rest.
+At base, mana comes back with a Long Rest.
 
 ## Channeling
 
