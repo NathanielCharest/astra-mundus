@@ -34,9 +34,15 @@ A character who has no Knowledge Base for the attempt rolls on the attribute alo
 
 At character creation, you have points to spend on Knowledge Bases equal to your Memory modifier. If the modifier is zero or lower, Memory gives you none.
 
-One point buys a Knowledge Base at level 1. You can also spend more to start one at level 2 or level 3, which is as high as a new character can go.
+Each level costs its own number: one point for level 1, two more for level 2, three more for level 3. Level 3 is as high as a new character can go.
 
-A character with a Memory of 17 has seven points. They may have given their whole life to the arcane, or they may have picked up a little of everything; the points are the same, and the lives are not.
+| Starting level | Total cost |
+| --- | --- |
+| 1 | 1 point |
+| 2 | 3 points |
+| 3 | 6 points |
+
+A character with a Memory of 17 has seven points. They may have given their whole life to the arcane, and start with Arcane at level 3 and a single point left for everything else. Or they may have picked up a little of all seven. The points are the same, and the lives are not.
 
 ## Leveling Them
 
