@@ -14,7 +14,7 @@ Each domain of magic has a Feat, and the Feat grows with the affinity. Everythin
 
 ## Barrier
 
-*Force*
+*Grows with Force. Protection and Control.*
 
 A mage who takes Barrier learns to wrap themselves in protective metamaterial. It is armor made of telekinesis, and it takes the blow so that the body does not have to.
 
@@ -71,7 +71,7 @@ The Barrier also recharges on a Short Rest, and there is no longer a limit on th
 
 ## One With Nature
 
-*Primal*
+*Grows with Primal. Healing and Utility.*
 
 A mage who takes One With Nature gains a profound, intuitive connection with casting. They no longer need to understand a spell in theory to bring it about.
 
@@ -103,7 +103,7 @@ During any casting, the caster can spend extra mana to raise the save DC of the 
 
 ## Foresight
 
-*Divination*
+*Grows with Divination. Damage and Utility.*
 
 A diviner who takes Foresight develops an Overmind. It is a summoned creature that exists within the Weave, and it always shares the caster's position and the caster's control.
 
@@ -149,7 +149,7 @@ The caster summons one additional Overmind per Long Rest.
 
 ## Alchemy
 
-*Transformation*
+*Grows with Transformation. Utility.*
 
 A mage who takes Alchemy learns to put a spell into a crystal and leave it there for later.
 
@@ -206,7 +206,7 @@ The caster can crystalize three more spells per Long Rest.
 
 ## Entropy Manipulation
 
-*Thermal*
+*Grows with Thermal. Damage and Utility.*
 
 Casting magic disturbs the Weave, and the disturbance throws off eddies and currents of raw energy. A mage who takes Entropy Manipulation learns to feel them, and then to use them.
 

@@ -1,9 +1,10 @@
 ---
 import { render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
+import FeatCard from '../../components/FeatCard.astro';
 import SpellCard from '../../components/SpellCard.astro';
 import { entryPaths, findEntry, sorted } from '../../entries';
-import { spellSections, type Spell } from '../../rules';
+import { featSections, spellSections, type Feat, type RuleSection, type Spell } from '../../rules';
 
 export const getStaticPaths = () => entryPaths('mechanics');
 
@@ -13,13 +14,18 @@ const related = await Promise.all(
   data.related.map(async (name) => (await findEntry(name)) ?? { title: name, href: undefined }),
 );
 
-// A chapter of spells shows each one as a card, with the cards of a domain side by side.
-const blocks: { html?: string; spells?: Spell[] }[] = [];
-if (data.spellHeading) {
-  for (const { section, spell } of spellSections(Astro.props.entry)) {
+// A chapter of spells or Feats shows each one as a card, side by side under their heading.
+// A Feat that grows is too long for a card, so it stays as text.
+type Card = { spell?: Spell; feat?: Feat };
+const blocks: { html?: string; cards?: Card[] }[] = [];
+if (data.spellHeading || data.featHeading) {
+  const { entry } = Astro.props;
+  const sections = data.spellHeading ? spellSections(entry) : featSections(entry);
+  for (const { section, ...card } of sections as ({ section: RuleSection } & Card)[]) {
     const last = blocks.at(-1);
-    if (spell && last?.spells) last.spells.push(spell);
-    else if (spell) blocks.push({ spells: [spell] });
+    const isCard = card.spell || (card.feat && !card.feat.more);
+    if (isCard && last?.cards) last.cards.push(card);
+    else if (isCard) blocks.push({ cards: [card] });
     else {
       const id = section.href.split('#')[1];
       const heading = id ? `<h${section.depth} id="${id}">${section.title}</h${section.depth}>` : '';
@@ -49,7 +55,7 @@ const next = chapters[position + 1];
   {
     data.featHeading && (
       <p class="tip">
-        Looking for something in particular? <a href="/mechanics/feats/">Find a Feat</a> lists every one, with filters.
+        Looking for something in particular? <a href="/mechanics/feats/">Find a Feat</a> has every card, with filters.
       </p>
     )
   }
@@ -63,12 +69,12 @@ const next = chapters[position + 1];
   {
     blocks.length > 0 ? (
       <article>
-        {blocks.map(({ html, spells }) =>
-          spells ? (
+        {blocks.map(({ html, cards }) =>
+          cards ? (
             <div class="cards">
-              {spells.map((spell) => (
-                <SpellCard spell={spell} inChapter />
-              ))}
+              {cards.map(({ spell, feat }) =>
+                spell ? <SpellCard spell={spell} inChapter /> : <FeatCard feat={feat!} inChapter />,
+              )}
             </div>
           ) : (
             <div class="rules-text" set:html={html} />

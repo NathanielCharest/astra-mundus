@@ -47,7 +47,19 @@ The rules, in plain paragraphs.
 
 `group` is the menu heading the chapter goes under: `Characters`, `Combat`, `Health and Rest`, `Magic`, `Feats` or `Example Builds`. A page in `Example Builds` starts with a note that it is only one way to do it.
 
-**Feats.** The Feat finder at `/mechanics/feats/` is built from the Feat chapters, so a new Feat appears there by itself. In those chapters, `featHeading` says which heading level starts a Feat (2 for `##`, 3 for `###`). Write what the Feat requires in italics right under its name, such as `*Requires Poise level 1.*`; the filters read the Style, domain or Knowledge Base and the level from that line.
+**Feats.** The cards in the Feat chapters and the finder at `/mechanics/feats/` are both built from those chapters, so a new Feat appears in both. Put it under the heading of its Style, domain or Knowledge Base, and write it like this:
+
+```md
+### Pinning Shot
+
+*Requires Poise level 2. Control. Once per turn. For Rogues.*
+
+Once per turn, when the rogue makes a ranged attack with advantage and hits, the target's move speed is halved until the end of its next turn.
+
+*(A boot, a hem, the loose part of a sleeve.)*
+```
+
+The line under the name holds the details, with a period after each: what the Feat requires, what it is good for (`Damage`, `Accuracy`, `Protection`, `Healing`, `Control`, `Movement`, `Teamwork`, `Utility`, or two joined with "and"), when it can be used, and the builds it suits (`Rogues`, `Tacticians`, `Tanks`, `Berserkers`, `Healers`, `Black Mages`). Only what it is good for is always needed; the build stops and names the Feat if that is missing. Use `Works in Aggression or Grace` for a Feat that asks for a Style without a level. A line such as `**Save DC = 10 + Stability modifier**` moves up into the card's details, and the last line, in brackets, is the flavor text. `featHeading` in the chapter's settings says which heading level starts a Feat (2 for `##`, 3 for `###`). A Feat with smaller headings under it, such as Barrier, says `Grows with Force`: its chapter shows it as text, and the finder folds the higher levels away.
 
 **Spells.** The cards in the Spells chapter and the finder at `/mechanics/find-a-spell/` are both built from `content/mechanics/spells.md`. Write a spell like this:
 

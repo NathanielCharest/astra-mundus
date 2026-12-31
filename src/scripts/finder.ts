@@ -2,6 +2,7 @@
 // Each entry lists what it is under the name of a field, as data-<name>="one|two".
 const form = document.querySelector<HTMLFormElement>('#filters')!;
 const entries = [...document.querySelectorAll<HTMLElement>('[data-entry]')];
+const groups = [...document.querySelectorAll<HTMLElement>('[data-group]')];
 const count = document.querySelector<HTMLElement>('#count')!;
 const none = document.querySelector<HTMLElement>('#none')!;
 const clear = form.querySelector('button')!;
@@ -31,13 +32,19 @@ function filter() {
       more.open = words.some((word) => inside.includes(word));
     }
   }
+  // Leave out a heading, and the link to it, when nothing under it matches.
+  for (const group of groups) {
+    group.hidden = !group.querySelector('[data-entry]:not([hidden])');
+    const link = document.querySelector<HTMLElement>(`.jumps a[href="#${group.querySelector('h2')!.id}"]`);
+    if (link) link.hidden = group.hidden;
+  }
   count.textContent = `${shown} ${noun}${shown === 1 ? '' : 's'}`;
   none.hidden = shown > 0;
   // Keep the filters in the address, so a list can be shared or returned to.
   const params = new URLSearchParams();
   for (const { name, value } of [text, ...selects]) if (value.trim()) params.set(name, value.trim());
   clear.hidden = !params.size;
-  history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
+  history.replaceState(null, '', (params.size ? `?${params}` : location.pathname) + location.hash);
 }
 
 const params = new URLSearchParams(location.search);

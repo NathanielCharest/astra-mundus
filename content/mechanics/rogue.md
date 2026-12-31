@@ -105,5 +105,5 @@ This rogue is good enough to get by. These are places where a different choice w
 - The leftover point of Dexterity, and whether another background would have wasted it.
 - The expertise at level 4. It could have gone into a Weapon Style.
 - The bow. There are others on the [weapons](/mechanics/weapons/) table.
-- The other Feats [for rogues](/mechanics/fighter-feats/#for-rogues): Quiet Shot, Pinning Shot and Quiet Work.
+- The other Feats [for rogues](/mechanics/feats/?suits=Rogues): Quiet Shot, Pinning Shot and Quiet Work.
 - Abstraction. This rogue has none to speak of, and a rogue with a little magic is another animal entirely.

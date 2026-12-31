@@ -1,10 +1,18 @@
 ---
-// Every Feat in one list, gathered from the Feat chapters, with filters.
+// Every Feat as a card, gathered from the Feat chapters and grouped, with filters.
 import Layout from '../../layouts/Layout.astro';
-import { allFeats, domains, knowledge, plain, styles } from '../../rules';
+import FeatCard from '../../components/FeatCard.astro';
+import { allFeats, builds, domains, featUses, knowledge, plain, styles } from '../../rules';
 
-const feats = (await allFeats()).sort((a, b) => a.title.localeCompare(b.title));
-const kinds = [...new Set(feats.map((feat) => feat.kind))].sort();
+const feats = await allFeats();
+const groups = [...styles, 'More Than One Style', ...domains, 'Knowledge Bases', 'General'].map((name) => ({
+  name,
+  id: name.toLowerCase().replaceAll(' ', '-'),
+  feats: feats.filter((feat) => feat.group === name),
+}));
+const grouped = groups.flatMap((group) => group.feats);
+const lost = feats.find((feat) => !grouped.includes(feat));
+if (lost) throw new Error(`The Feat "${lost.title}" is under "${lost.group}", which the Feat finder does not show.`);
 const levels = [...new Set(feats.map((feat) => feat.level))].filter(Boolean).sort();
 const choices = [
   { label: 'Weapon Styles', tags: styles },
@@ -15,18 +23,11 @@ const choices = [
 
 <Layout title="Find a Feat" path="/mechanics/feats/">
   <h1>Find a Feat</h1>
-  <p class="lead">Every Feat in the rules, in one place.</p>
-  <form class="filters" id="filters" data-noun="Feat">
+  <p class="lead">Every Feat in the rules, one card each.</p>
+  <form class="filters four" id="filters" data-noun="Feat">
     <label class="wide">
       Name or effect
       <input type="search" name="q" placeholder="dodge, extra damage, Barrier" autocomplete="off" />
-    </label>
-    <label>
-      Kind
-      <select name="kind">
-        <option value="">Any kind</option>
-        {kinds.map((kind) => <option>{kind}</option>)}
-      </select>
     </label>
     <label>
       Belongs to
@@ -44,6 +45,20 @@ const choices = [
       </select>
     </label>
     <label>
+      Good for
+      <select name="use">
+        <option value="">Anything</option>
+        {featUses.map((use) => <option>{use}</option>)}
+      </select>
+    </label>
+    <label>
+      Suits
+      <select name="suits">
+        <option value="">Anybody</option>
+        {builds.map((build) => <option>{build}</option>)}
+      </select>
+    </label>
+    <label>
       Level needed
       <select name="level" data-most>
         <option value="">Any level</option>
@@ -53,34 +68,42 @@ const choices = [
     <p class="count"><span id="count" aria-live="polite">{feats.length} Feats</span> <button type="reset" hidden>Clear filters</button></p>
   </form>
   <p class="none" id="none" hidden>No Feat matches all of that. Try clearing a filter.</p>
-  <div class="feats">
-    {
-      feats.map((feat) => (
-        <article
-          class="feat"
-          data-entry
-          data-kind={feat.kind}
-          data-for={feat.tags.join('|')}
-          data-level={feat.level}
-          data-text={plain(`${feat.title} ${feat.requirement} ${feat.html} ${feat.more}`).toLowerCase()}
-        >
-          <h2>
-            <a href={feat.href}>{feat.title}</a>
-          </h2>
-          <p class="needs">
-            <span class="kind">{feat.kind}</span> {feat.requirement || 'No requirement'}
-          </p>
-          <div class="rules-text" set:html={feat.html} />
-          {feat.more && (
-            <details>
-              <summary>Higher levels</summary>
-              <div class="rules-text" set:html={feat.more} />
-            </details>
-          )}
-        </article>
-      ))
-    }
-  </div>
+  <nav class="jumps" aria-label="Jump to">
+    {groups.map(({ name, id }) => <a href={`#${id}`}>{name}</a>)}
+  </nav>
+  {
+    groups.map(({ name, id, feats }) => (
+      <section data-group>
+        <h2 id={id}>{name}</h2>
+        <div class="cards">
+          {feats.map((feat) => (
+            <article
+              class:list={{ whole: feat.more }}
+              data-entry
+              data-for={feat.tags.join('|')}
+              data-use={feat.uses.join('|')}
+              data-suits={feat.suits.join('|')}
+              data-level={feat.level}
+              data-text={[
+                feat.title,
+                feat.requires,
+                feat.worksIn,
+                ...feat.uses,
+                feat.when,
+                ...feat.suits,
+                feat.save && `Save DC ${feat.save}`,
+                plain(`${feat.html} ${feat.more}`),
+              ]
+                .join(' ')
+                .toLowerCase()}
+            >
+              <FeatCard feat={feat} />
+            </article>
+          ))}
+        </div>
+      </section>
+    ))
+  }
 </Layout>
 
 <script src="../../scripts/finder.ts"></script>

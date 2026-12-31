@@ -12,19 +12,38 @@ export interface RuleSection {
 
 export interface Feat {
   title: string;
-  kind: string;
-  /** The requirement as written in the chapter, or an empty string. */
-  requirement: string;
+  /** The heading it goes under in the Feat finder. */
+  group: string;
+  /** What it requires, or an empty string. */
+  requires: string;
+  /** The Styles it works in, where that is not the same as what it requires. */
+  worksIn: string;
+  /** The domain whose level it grows with, for Domain Feats. */
+  growsWith: string;
   /** Styles, domains and Knowledge Bases the Feat belongs to. */
   tags: string[];
-  /** The level it asks for, or 0 if it names none. */
+  /** The same in short, with levels, such as "Poise 2". */
+  label: string;
+  /** The highest level it asks for, or 0 if it names none. */
   level: number;
+  /** What it is for, such as Damage or Control. */
+  uses: string[];
+  /** When it can be used, such as "Once per turn". */
+  when: string;
+  /** The example builds it suits. */
+  suits: string[];
+  save: string;
+  /** The heading level of its name in the chapter. */
+  depth: number;
   href: string;
   html: string;
+  flavor: string;
   /** What higher levels add, for Feats that grow. */
   more: string;
 }
 
+export const featUses = ['Damage', 'Accuracy', 'Protection', 'Healing', 'Control', 'Movement', 'Teamwork', 'Utility'];
+export const builds = ['Rogues', 'Tacticians', 'Tanks', 'Berserkers', 'Healers', 'Black Mages'];
 export const styles = ['Grace', 'Poise', 'Aggression', 'Defense', 'Studious'];
 export const domains = ['Force', 'Primal', 'Divination', 'Transformation', 'Thermal'];
 export const knowledge = [
@@ -111,43 +130,96 @@ export async function chapterGroups() {
   return [...groups].map(([name, chapters]) => ({ name, chapters }));
 }
 
-export async function allFeats(): Promise<Feat[]> {
-  const feats: Feat[] = [];
-  for (const chapter of await sorted('mechanics')) {
-    const depth = chapter.data.featHeading;
-    if (!depth) continue;
-    const kind = chapter.data.title.replace(/ Feats$/, '');
-    let current: Feat | undefined;
-    for (const section of sectionsOf(chapter)) {
-      if (section.depth > depth && current) {
-        // A deeper heading belongs to the Feat above it.
-        current.more += `<h3>${section.title}</h3>${section.html}`;
-      } else if (section.depth === depth) {
-        // The line in italics under the name says what the Feat requires.
-        const line = section.html.match(/^<p><em>(.*?)<\/em><\/p>/s);
-        const requirement = line ? plain(line[1]) : '';
-        const tags = /any style/i.test(requirement)
-          ? styles
-          : [...styles, ...domains, ...knowledge].filter((tag) =>
-              new RegExp(`\\b${tag}\\b`).test(requirement),
-            );
-        current = {
-          title: section.title,
-          kind,
-          requirement,
-          tags,
-          level: Number(requirement.match(/level (\d)/)?.[1] ?? 0),
-          href: section.href,
-          html: line ? section.html.slice(line[0].length) : section.html,
-          more: '',
-        };
-        feats.push(current);
-      } else {
-        current = undefined;
-      }
-    }
+/** Reads a Feat from its section. The README explains how a Feat is written. */
+function readFeat(section: RuleSection, under: string): Feat {
+  const problem = (what: string) => new Error(`The Feat "${section.title}" ${what}.`);
+  const line = section.html.match(/^<p><em>(.*?)<\/em><\/p>/s);
+  if (!line) throw problem('needs its line of details in italics under the name');
+  const feat: Feat = {
+    title: section.title,
+    group: '',
+    requires: '',
+    worksIn: '',
+    growsWith: '',
+    tags: [],
+    label: '',
+    level: 0,
+    uses: [],
+    when: '',
+    suits: [],
+    save: '',
+    depth: section.depth,
+    href: section.href,
+    html: '',
+    flavor: '',
+    more: '',
+  };
+  for (const part of plain(line[1]).replace(/\.$/, '').split('. ')) {
+    const words = part.split(' and ');
+    if (part.startsWith('Requires ')) feat.requires = part.slice(9);
+    else if (part.startsWith('Works in ')) feat.worksIn = part.slice(9);
+    else if (part.startsWith('Grows with ')) feat.growsWith = part.slice(11);
+    else if (part.startsWith('For ')) {
+      feat.suits = part.slice(4).split(' and ');
+      const unknown = feat.suits.find((name) => !builds.includes(name));
+      if (unknown) throw problem(`is for "${unknown}", which is not one of the builds: ${builds.join(', ')}`);
+    } else if (words.every((word) => featUses.includes(word))) feat.uses = words;
+    else if (feat.when) throw problem(`has a detail that is not understood: "${feat.when}" or "${part}"`);
+    else feat.when = part;
   }
-  return feats;
+  if (!feat.uses.length) throw problem(`needs to say what it is good for: ${featUses.join(', ')}`);
+
+  const needs = `${feat.requires} ${feat.worksIn} ${feat.growsWith}`;
+  feat.tags = /any style/i.test(needs)
+    ? styles
+    : [...styles, ...domains, ...knowledge].filter((tag) => new RegExp(`\\b${tag}\\b`).test(needs));
+  feat.level = Math.max(0, ...[...feat.requires.matchAll(/level (\d)/g)].map(([, level]) => Number(level)));
+  feat.label =
+    [...feat.requires.matchAll(/(\w+) level (\d)/g)].map(([, name, level]) => `${name} ${level}`).join(' + ') ||
+    feat.requires.replace(/^level (\d) in (.*)$/, '$2 $1') ||
+    feat.worksIn.replace(/^any/, 'Any') ||
+    feat.growsWith ||
+    'General';
+  // "Works in" is only worth a line of its own when it is more than the one Style or domain.
+  if (feat.tags.length === 1 && feat.requires) feat.worksIn = '';
+  feat.group = under || (knowledge.includes(feat.tags[0]) ? 'Knowledge Bases' : (feat.tags[0] ?? 'General'));
+
+  feat.html = section.html
+    .slice(line[0].length)
+    .replace(/<p><strong>Save DC = (.*?)<\/strong><\/p>/s, (all, text) => {
+      // A Feat that grows has several parts, so its DC stays beside the part it is for.
+      if (feat.growsWith) return all;
+      feat.save = text;
+      return '';
+    })
+    .replace(/<p><em>\((.*?)\)<\/em><\/p>\s*$/s, (_, text) => ((feat.flavor = text), ''))
+    .trim();
+  return feat;
+}
+
+/** A chapter's sections, with each Feat read into a card. */
+export function featSections(chapter: CollectionEntry<'mechanics'>) {
+  const depth = chapter.data.featHeading;
+  let under = '';
+  let current: Feat | undefined;
+  return sectionsOf(chapter).map((section) => {
+    let feat: Feat | undefined;
+    if (depth && section.depth > depth && current) {
+      // A deeper heading belongs to the Feat above it.
+      current.more += `<h4>${section.title}</h4>${section.html}`;
+    } else {
+      if (section.depth === depth) feat = readFeat(section, knowledge.includes(under) ? '' : under);
+      else if (section.depth === 2) under = section.title;
+      current = feat;
+    }
+    return { section, feat };
+  });
+}
+
+export async function allFeats(): Promise<Feat[]> {
+  return (await sorted('mechanics'))
+    .filter((chapter) => chapter.data.featHeading)
+    .flatMap((chapter) => featSections(chapter).flatMap(({ feat }) => feat ?? []));
 }
 
 /** Reads a spell from its section. The README explains how a spell is written. */
