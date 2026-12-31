@@ -9,7 +9,7 @@ related:
   - master-levels
 ---
 
-This chapter makes a character in the order that saves the most rubbing out. Everything it mentions has a chapter of its own, and the links go there. A new character starts at Master Level 1. If you would like to see it done first, there is a short example at the end, and the example builds take a [Rogue](/mechanics/rogue/) and a [White Mage](/mechanics/white-mage/) all the way to level 5.
+This chapter makes a character in the order that saves the most rubbing out. Everything it mentions has a chapter of its own, and the links go there. A new character starts at Master Level 1. If you would like to see it done first, there is a short example at the end, and the example builds take a [Rogue](/mechanics/rogue/), a [White Mage](/mechanics/white-mage/) and a [Black Mage](/mechanics/black-mage/) all the way to level 5.
 
 ## 1. Roll Your Scores
 

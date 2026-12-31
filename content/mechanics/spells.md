@@ -29,7 +29,7 @@ Each domain hurts people in its own way.
 Every spell has a card. The top line gives its rank and what it is for: damage, healing, control, protection, a boost to somebody, or plain utility. The line in brackets at the bottom is only there for the flavor, and has no effect on the rules.
 
 - **Elements.** "Or" means any one of them will do, and the spell takes one action. "And" means all of them, and the spell takes both actions.
-- **Spontaneous.** The DC of the Imagination check to cast the spell when it is neither [Readied nor Memorized](/mechanics/magic/#readied-spells). A spell that is one or the other needs no check. Upcasting adds 2 to the DC for each rank.
+- **Spontaneous.** The DC of the Imagination check to cast a ranked spell when it is neither [Readied nor Memorized](/mechanics/magic/#readied-spells). A spell that is one or the other needs no check. Upcasting adds 2 to the DC for each rank.
 - **Against AC.** The caster makes a casting roll against the target's [AC](/mechanics/armor/). If it meets or beats the AC, the spell hits. A natural 20 is a [critical hit](/mechanics/attack-rolls/), and doubles the spell's damage dice.
 - **Saves.** The target makes the saving throw named. The [save DC](/mechanics/magic/#save-dc) is 8 + the caster's Imagination modifier, plus their proficiency bonus if they are proficient in casting rolls. "Half" means a successful save halves the damage, rounded down; otherwise a successful save avoids the spell entirely.
 - **Range.** A spell reaches 60 feet unless it says otherwise. "Touch" means the caster has to be able to put a hand on the target.
@@ -38,7 +38,7 @@ Every spell has a card. The top line gives its rank and what it is for: damage, 
 
 ## Cantrips
 
-A cantrip is a spell small enough to cost nothing. It needs an affinity level of 1 in its domain and no mana, and it has no rank. It cannot be upcast. Instead, its damage dice grow with the caster's [Master Level](/mechanics/master-levels/).
+A cantrip is a spell small enough to cost nothing. It needs an affinity level of 1 in its domain and no mana, and it has no rank. It never needs to be [Readied](/mechanics/magic/#readied-spells), and is always cast without a check. It cannot be upcast. Instead, its damage dice grow with the caster's [Master Level](/mechanics/master-levels/).
 
 | Master Level | Cantrip dice |
 | --- | --- |

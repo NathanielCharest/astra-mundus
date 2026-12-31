@@ -11,7 +11,7 @@ const Name = inChapter ? 'h3' : 'h2';
 const facts = [
   ['Casting', spell.casting],
   ['Actions', spell.actions === 1 ? '1 action' : 'Both actions'],
-  ['Spontaneous', `DC ${spell.spontaneous}`],
+  ['Spontaneous', spell.rank ? `DC ${spell.spontaneous}` : ''],
   ['Range', spell.range],
   ['Target', spell.target],
   ['Attack', spell.attack ? 'Against AC' : ''],

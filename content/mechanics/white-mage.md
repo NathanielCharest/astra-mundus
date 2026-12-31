@@ -59,7 +59,7 @@ One With Nature is what makes the Druid work. It lets Focus stand in for casting
 
 Each of them has one [Readied spell](/mechanics/magic/#readied-spells) at level 1, and it should be Poultice. Every level after that adds another. Neither has the Memory to keep any [Memorized](/mechanics/magic/#memorized-spells).
 
-Anything else is [spontaneous](/mechanics/magic/#spontaneous-casting), and takes an Imagination check. The Cleric rolls +4, and can manage a rank 1 spell half the time. The Druid rolls −1, and should not plan on it.
+Cantrips need no place on the list. Any other spell is [spontaneous](/mechanics/magic/#spontaneous-casting), and takes an Imagination check. The Cleric rolls +4, and can manage a rank 1 spell half the time. The Druid rolls −1, and should not plan on it.
 
 ## Level 2
 
@@ -98,7 +98,7 @@ Anything else is [spontaneous](/mechanics/magic/#spontaneous-casting), and takes
 | Mana | 4 | 30 | 4 | 30 |
 | Save DC | 13 | 15 | 13 | 15 |
 | Readied spells | 1 | 5 | 1 | 5 |
-| Imagination check to cast anything else | +4 | +5 | −1 | −1 |
+| Imagination check for any other ranked spell | +4 | +5 | −1 | −1 |
 | Focus roll to keep a channel | +2 | +5 | +5 | +7 |
 | Move speed | 20 feet | 20 feet | 25 feet | 30 feet |
 

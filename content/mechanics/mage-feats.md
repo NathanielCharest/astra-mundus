@@ -10,7 +10,7 @@ related:
   - spells
 ---
 
-These Feats ask for more than an interest. Each one belongs to a domain of [magic](/mechanics/magic/), and most require an affinity level of 3 in it. The ones [for healers](#for-healers), at the end, can be taken much sooner. None of them needs the [Domain Feat](/mechanics/domain-feats/), though several get along with it very well.
+These Feats ask for more than an interest. Each one belongs to a domain of [magic](/mechanics/magic/), and most require an affinity level of 3 in it. The ones [for healers](#for-healers) and [for black mages](#for-black-mages), at the end, can be taken much sooner. None of them needs the [Domain Feat](/mechanics/domain-feats/), though several get along with it very well.
 
 | Feat | Requires |
 | --- | --- |
@@ -30,6 +30,12 @@ These Feats ask for more than an interest. Each one belongs to a domain of [magi
 | [Living Medicine](#living-medicine) | Primal 1, Natural 1 |
 | [Thorns](#thorns) | Primal 2 |
 | [Share the Hurt](#share-the-hurt) | Primal 1 |
+| [Due Notice](#due-notice) | Force 1 |
+| [Controlled Burn](#controlled-burn) | Thermal 1 |
+| [Thermal Shock](#thermal-shock) | Thermal 2 |
+| [Evil Eye](#evil-eye) | Primal 1 |
+| [Blood Price](#blood-price) | Primal 1 |
+| [Catching](#catching) | Primal 2 |
 
 ## Force
 
@@ -146,3 +152,43 @@ The rose has never once apologized. Once per round, when an enemy hits a creatur
 *Requires Primal level 1.*
 
 There is only so much pain in the room, and it can be carried by two. When an ally within 30 feet takes damage, the caster can use a reaction to take half of it in their place.
+
+## For Black Mages
+
+Six for people whose friends stand behind them.
+
+### Due Notice
+
+*Requires Force level 1.*
+
+The law prefers that people know what is about to happen to them. Once per turn, before casting a spell at a creature that can hear and understand them, the caster can name the charge. If the spell damages that creature, it takes an extra 1d4 Impact damage.
+
+### Controlled Burn
+
+*Requires Thermal level 1.*
+
+Any fool can set fire to a room. When the caster's Thermal spell damages every creature in an area or a line, they can choose one creature to leave out of it, or two from Thermal level 3. The spell does nothing to them.
+
+### Thermal Shock
+
+*Requires Thermal level 2.*
+
+Heat a glass, then put it in the snow. Once per turn, when one of the caster's spells deals cold damage to a creature that an earlier spell of theirs dealt heat damage to since the start of their last turn, it deals an extra 1d6 cold damage. It works the other way around as well, and then the extra damage is heat.
+
+### Evil Eye
+
+*Requires Primal level 1.*
+
+It is only a look. People have crossed rivers to get out from under it. As an action, the caster marks one creature they can see within 60 feet. For ten of the caster's turns, the creature has -2 on its saving throws against the caster's Primal spells. Only one creature can be marked at a time.
+
+### Blood Price
+
+*Requires Primal level 1.*
+
+The old spells were never free; somebody simply stopped mentioning it. Once per turn, when one of the caster's ranked Primal spells damages a creature, they can lose 1d4 HP to deal an extra 2d4 necrotic damage to it. Nothing can reduce the loss, and temporary HP cannot pay it. It can bring the caster to 0.
+
+### Catching
+
+*Requires Primal level 2.*
+
+Rot is not particular. Once per turn, when necrotic damage from one of the caster's spells drops a creature to 0 HP, another creature of their choice within 10 feet of it takes 2d4 necrotic damage. This cannot set itself off again.

@@ -62,7 +62,7 @@ Every creature in the line takes 3d6 Slashing damage.
 *("Draw the line once, and draw it cleanly." Judge Galbraith, on sentencing)*
 ```
 
-The line under the name holds the details, with a period after each. It needs a rank (or `Cantrip`), what the spell is for (`Damage`, `Healing`, `Control`, `Protection`, `Boost`, `Utility`, or two joined with "and") and its Casting Elements. The range, target, `Against AC` and saving throw are there when they apply; without a range, the card says 60 feet. The build stops and names the spell if something is missing. The last line, in brackets, is the flavor text. The cards work out by themselves the Spontaneous DC, from the rank, and how the dice grow with Master Level, from the spell's own dice and its `**Upcast:**` line.
+The line under the name holds the details, with a period after each. It needs a rank (or `Cantrip`), what the spell is for (`Damage`, `Healing`, `Control`, `Protection`, `Boost`, `Utility`, or two joined with "and") and its Casting Elements. The range, target, `Against AC` and saving throw are there when they apply; without a range, the card says 60 feet. The build stops and names the spell if something is missing. The last line, in brackets, is the flavor text. The cards work out by themselves the Spontaneous DC, from the rank (cantrips have none), and how the dice grow with Master Level, from the spell's own dice and its `**Upcast:**` line.
 
 ## Building
 

@@ -43,7 +43,7 @@ export interface Spell {
   /** 0 for a cantrip. */
   rank: number;
   mana: number;
-  /** The DC to cast it when it is neither Readied nor Memorized. */
+  /** The DC to cast it when it is neither Readied nor Memorized, or 0 for a cantrip. */
   spontaneous: number;
   /** What it is for, such as Damage or Healing. */
   uses: string[];
@@ -196,7 +196,7 @@ function readSpell(section: RuleSection, domain: string): Spell {
   if (!spell.uses.length) throw problem('needs to say what it is for, such as Damage');
   if (!spell.casting) throw problem('needs a Casting Element');
   spell.mana = manaCosts[spell.rank];
-  spell.spontaneous = 13 + 2 * spell.rank;
+  spell.spontaneous = spell.rank ? 13 + 2 * spell.rank : 0;
   if (!spell.range) spell.range = /the caster$/.test(spell.target) ? 'From the caster' : '60 feet';
 
   spell.html = section.html

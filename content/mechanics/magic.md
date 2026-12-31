@@ -68,7 +68,7 @@ At each [Long Rest](/mechanics/long-rest/), a caster chooses the spells they wil
 
 **Readied spells = Master Level + Working Recall modifier**
 
-They can be any spells the caster has the affinity level for, from any domain, and choosing them does not take an activity. A Readied spell is not used up by casting it. A total of zero or lower readies nothing.
+Cantrips never need a check, so they do not need a place here. The rest can be any spells the caster has the affinity level for, from any domain, and choosing them does not take an activity. A Readied spell is not used up by casting it. A total of zero or lower readies nothing.
 
 ## Memorized Spells
 
@@ -84,13 +84,12 @@ A caster can change one Memorized spell for another whenever they gain a [Master
 
 ## Spontaneous Casting
 
-A spell that is neither Readied nor Memorized can still be cast, if the caster has the affinity level and the mana. They have to put it together on the spot, with an Imagination check.
+A ranked spell that is neither Readied nor Memorized can still be cast, if the caster has the affinity level and the mana. They have to put it together on the spot, with an Imagination check.
 
 **Spontaneous DC = 13 + 2 × spell rank**
 
 | Spell | Spontaneous DC |
 | --- | --- |
-| Cantrip | 13 |
 | Rank 1 | 15 |
 | Rank 2 | 17 |
 | Rank 3 | 19 |
