@@ -95,7 +95,7 @@ export const blank = (id: string): Character => ({
   name: '',
   concept: '',
   level: 1,
-  rolls: [14, 13, 12, 10, 9, 8],
+  rolls: [16, 15, 13, 12, 11, 10],
   place: [0, 1, 2, 3, 4, 5],
   rolled: false,
   rerolled: false,
