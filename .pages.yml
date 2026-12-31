@@ -940,6 +940,52 @@ content:
             type: string
             description: "The file name of another entry, such as rayaume-dore, becomes a link. Anything else shows as plain text."
             list: true
+          - name: eras
+            label: Eras
+            type: object
+            description: "Only for a timeline: the great movements, in order."
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.date}: {fields.title}"
+            fields:
+              - name: title
+                label: Title
+                type: string
+                required: true
+              - name: date
+                label: Years
+                type: string
+                description: "Such as -300 to -250. The present is 0."
+                required: true
+              - name: text
+                label: Text
+                type: text
+                required: true
+              - name: moments
+                label: Moments
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                    summary: "{fields.date}: {fields.title}"
+                fields:
+                  - name: title
+                    label: Title
+                    type: string
+                    required: true
+                  - name: date
+                    label: Year
+                    type: string
+                    required: true
+                  - name: mark
+                    label: Label
+                    type: string
+                    description: "Such as The Third Kingdom. Leave it empty for none."
+                  - name: text
+                    label: Text
+                    type: text
+                    required: true
           - name: sections
             label: Hidden sections
             type: object

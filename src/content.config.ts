@@ -66,6 +66,19 @@ export const collections = {
         image: z.string().optional(),
         caption: z.string().optional(),
         affiliations: refs,
+        // For a timeline: the great movements, each with its moments.
+        eras: z
+          .array(
+            z.object({
+              title: z.string(),
+              date: z.coerce.string(),
+              text: z.string(),
+              moments: z
+                .array(z.object({ title: z.string(), date: z.coerce.string(), text: z.string(), mark: z.string().optional() }))
+                .default([]),
+            }),
+          )
+          .default([]),
         sections: z
           .array(z.object({ title: z.string(), dc: z.number(), text: z.string() }))
           .default([]),

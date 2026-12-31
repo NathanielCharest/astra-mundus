@@ -98,7 +98,8 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
             <>
               <h2>Explore</h2>
               <a href="/explore/" aria-current={current('/explore/')}>Browse all the lore</a>
-              <a href="/timeline/" aria-current={current('/timeline/')}>Timeline</a>
+              <a href="/lore/grand-timeline/" aria-current={current('/lore/grand-timeline/')}>The Grand Timeline</a>
+              <a href="/timeline/" aria-current={current('/timeline/')}>Every recorded event</a>
             </>
           )
         }
@@ -166,7 +167,7 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
           <ul>
             {
               (inRules
-                ? [{ label: 'Browse all the lore', href: '/explore/' }, { label: 'Timeline', href: '/timeline/' }, ...site.menu.filter((item) => item.href !== '/mechanics/')]
+                ? [{ label: 'Browse all the lore', href: '/explore/' }, { label: 'The Grand Timeline', href: '/lore/grand-timeline/' }, ...site.menu.filter((item) => item.href !== '/mechanics/')]
                 : [
                     { label: 'Character Creation', href: '/mechanics/character-creation/' },
                     { label: 'Make a Character', href: '/mechanics/character-sheet/' },
