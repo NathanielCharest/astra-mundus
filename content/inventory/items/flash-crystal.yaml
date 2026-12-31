@@ -1,0 +1,5 @@
+name: Flash Crystal
+kind: Thrown
+rarity: Very Rare
+license: true
+effect: Throw it up to 30 feet as an action. It is used up. Every creature within 10 feet of where it lands makes a Reaction save against DC 14. On a failure, it cannot see until the end of its next turn; it has disadvantage on attack rolls and cannot use reactions.

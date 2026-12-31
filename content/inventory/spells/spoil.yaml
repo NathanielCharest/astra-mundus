@@ -1,0 +1,10 @@
+name: Spoil
+domain: Primal
+rank: 0
+uses:
+  - Damage
+elements:
+  - Incantation
+save: Conditioning save
+rules: The target takes 1d4 necrotic damage, and it cannot regain HP until the start of the caster's next turn.
+flavor: Fruit does this too. It takes fruit a week.

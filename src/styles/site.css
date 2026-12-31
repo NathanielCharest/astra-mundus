@@ -737,12 +737,29 @@ main > form > h2,
   padding-left: 1.1rem;
   list-style: disc;
 }
-.enemy :is(.attacks, .known, h5) span {
+.enemy :is(.attacks, .powers, .known, h5) span {
   color: var(--muted);
   font-weight: 400;
 }
 .enemy .attacks span::before {
   content: ' · ';
+}
+.enemy .powers li {
+  margin-bottom: 0.6rem;
+}
+.enemy .powers p {
+  margin: 0.1rem 0 0.35rem;
+}
+.enemy .powers span {
+  margin-left: 0.4rem;
+}
+.enemy .proposed {
+  margin-left: 0.5rem;
+  padding: 0.05rem 0.45rem;
+  border: 1px solid currentColor;
+  border-radius: 1rem;
+  color: var(--domain);
+  font-size: 0.75rem;
 }
 .enemy .known {
   display: flex;

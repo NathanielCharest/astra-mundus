@@ -1,0 +1,60 @@
+name: Magistrate
+faction: Imperial Judiciary
+rank: 3
+level: 7
+role: Defender
+description: The law in one city. A Magistrate hears cases in the morning and carries out the sentences in the afternoon.
+scores:
+  strength: 17
+  dexterity: 10
+  constitution: 14
+  abstraction: 17
+  memory: 12
+  willpower: 14
+skills:
+  - Imagination 3
+  - Stability 2
+  - Brace 2
+training:
+  - Force 4
+  - Defense 3
+  - Cultural 2
+proficient:
+  - Casting rolls
+  - Defense
+  - Brace
+  - Focus
+armor: Heavy
+main: CG-38
+feats:
+  - Barrier
+  - Contempt of Court
+  - Hard Landing
+  - Due Notice
+  - Letter of the Law
+spells:
+  - Rebuke
+  - Step Back
+  - Garnish
+  - Stay
+  - Overruled
+  - Strike It From the Record
+  - Thus Far
+  - Kneel
+carries:
+  - name: Judicial Manacles
+  - name: Potion of Healing
+    strength: Common
+powers:
+  - name: Accelerate
+    when: Once per turn
+    rules: The Magistrate spends 5 Barrier HP and moves up to its move speed. This takes no action, and enemies cannot use reactions against the move.
+  - name: Ward Veil
+    when: Always on
+    rules: The Magistrate can extend its Barrier with a reaction to an ally within 60 feet, instead of 15.
+tactics:
+  - Names the charge, then the sentence.
+  - Saves its reaction for Overruled when a caster is present. Otherwise extends the Barrier to a Bailiff.
+  - Casts Kneel or Stay on the strongest fighter, then closes in with the CG-38 and Contempt of Court. Aims every push at a wall, for Hard Landing.
+  - Releases Clear the Court from the CG-38 when surrounded.
+  - Withdraws with its wounded if the Barrier and the mana are both spent. It has the names, and it will write to a Judge.

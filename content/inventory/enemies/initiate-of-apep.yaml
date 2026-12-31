@@ -1,0 +1,54 @@
+name: Initiate of Apep
+faction: Cult of Apep
+rank: 5
+level: 3
+role: Mage
+description: The first rank allowed to hold the magic. They have learned that everything is held together by something, and how to find where it is tied.
+scores:
+  strength: 10
+  dexterity: 12
+  constitution: 13
+  abstraction: 16
+  memory: 12
+  willpower: 12
+skills:
+  - Imagination 1
+  - Working Recall 1
+  - Focus 1
+training:
+  - Primal 3
+  - Arcane 1
+  - Cultural 1
+proficient:
+  - Casting rolls
+  - Focus
+  - Conditioning
+armor: Light
+main: Dagger
+feats:
+  - Evil Eye
+  - Slow to Mend
+  - Catching
+spells:
+  - Spoil
+  - Rot Bloom
+  - Everything Rots
+carries:
+  - name: Potion of Healing
+    strength: Common
+powers:
+  - name: Touched by the Coil
+    when: Always on
+    rules: Takes half damage from necrotic and poison damage. A poison has no other effect on it.
+  - name: Fed by Endings
+    when: Always on
+    rules: When the Initiate drops a creature to 0 HP, it gains 5 temporary HP.
+  - name: Command the Weak
+    when: Once per Short Rest, one action
+    rules: A creature within 30 feet that has 10 HP or less makes a Focus save against DC 13. On a failure, it cannot move or use reactions until the end of its next turn.
+tactics:
+  - Stays behind the Unversed and marks one enemy with Evil Eye.
+  - Casts Everything Rots on a group, even when an Unversed is in it.
+  - Uses Spoil on a target that is about to be healed.
+  - Finishes the weakest enemy itself, for Fed by Endings.
+  - Will talk if captured. It believes that explaining is a kindness.

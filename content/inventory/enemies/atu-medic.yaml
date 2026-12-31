@@ -1,0 +1,53 @@
+name: ATU Medic
+faction: Arcanist Trade Union
+rank: 2
+level: 4
+role: Support
+description: A field medic with a dart pistol. One magazine is for the client. The other is for everyone else.
+scores:
+  strength: 11
+  dexterity: 15
+  constitution: 13
+  abstraction: 14
+  memory: 12
+  willpower: 12
+skills:
+  - Precision 2
+  - Deconstruction 1
+  - Nimbleness 1
+training:
+  - Poise 2
+  - Transformation 1
+  - Anatomical 2
+  - Industrial 1
+proficient:
+  - Poise
+  - Precision
+  - Reaction
+armor: Light
+main: Hand crossbow
+spare: Dagger
+feats:
+  - Field Dressing
+  - Catch
+  - Loose and Gone
+spells:
+  - Exotherm
+  - Carbide Edge
+carries:
+  - name: Mending Dart
+    count: 4
+  - name: Numbing Dart
+    count: 3
+  - name: Potion of Healing
+    strength: Common
+    count: 2
+  - name: Potion of Swiftness
+    strength: Common
+  - name: Crystal of Fogbank
+tactics:
+  - Stays 30 feet behind the Mercenaries, near cover.
+  - Shoots a Mending Dart into any ally below half HP. Shoots Numbing Darts at whoever is hitting them.
+  - Throws a Potion of Healing with Catch when a dart is not enough.
+  - Uses the Crystal of Fogbank to cover a retreat.
+  - Will treat a wounded enemy after the fight, and will send a bill.

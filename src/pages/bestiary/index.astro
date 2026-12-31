@@ -75,10 +75,12 @@ const smith = locksmith(factions.map(({ name }) => name));
                 enemy.title,
                 enemy.faction,
                 enemy.role,
+                enemy.boss ? 'boss' : '',
                 enemy.description,
                 ...enemy.facts.flat(),
                 ...enemy.attacks.flatMap(({ title, damage, style }) => [title, damage, style]),
                 ...enemy.tactics,
+                ...enemy.powers.flatMap(({ title, rules, proposed }) => [title, ...rules, proposed ? 'proposed' : '']),
                 ...[...enemy.feats, ...enemy.spells, ...enemy.gear].map(({ title, note, html }) => `${title} ${note} ${plain(html)}`),
               ]
                 .join(' ')

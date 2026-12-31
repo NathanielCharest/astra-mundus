@@ -1,0 +1,100 @@
+name: Avatar of End
+faction: Cult of Apep
+rank: 12
+level: 20
+role: Leader
+boss: 5
+description: What the cult has been praying to, or a piece of it small enough to fit. It is as large as a house. It does not hate anyone. It is only finishing something.
+scores:
+  strength: 26
+  dexterity: 18
+  constitution: 18
+  abstraction: 26
+  memory: 16
+  willpower: 26
+skills:
+  - Stability 4
+  - Brace 4
+  - Imagination 4
+  - Focus 4
+  - Reaction 3
+  - Perception 2
+training:
+  - Primal 6
+  - Divination 6
+  - Arcane 5
+  - Cultural 3
+proficient:
+  - Casting rolls
+  - Stability
+  - Brace
+  - Focus
+  - Reaction
+  - Conditioning
+  - Insouciance
+  - Imagination
+armor: Heavy
+feats:
+  - One With Nature
+  - Evil Eye
+  - Slow to Mend
+  - Catching
+  - Nothing Wasted
+  - Blood Price
+spells:
+  - Spoil
+  - Rot Bloom
+  - Everything Rots
+  - Come Undone
+  - Shared Nightmare
+  - Unravel the Mind
+powers:
+  - name: The Coil Itself
+    when: Always on
+    rules: Takes no necrotic or poison damage, and half damage from weapons that have no enchantment. Its hide counts as heavy armor. It moves up to 40 feet and has Flight.
+    proposed: true
+  - name: Maws of the Coil
+    when: One action
+    rules: One attack against a creature within 15 feet, with +17 to hit. It deals 6d8 necrotic damage, and the jaws hold the target. A held creature cannot move and takes 4d6 necrotic damage at the start of each of its turns. It can spend an action on an Exertion roll against DC 22 to get free. The Avatar can hold two creatures.
+    proposed: true
+  - name: Out of Turn
+    when: Three per round
+    rules: |-
+      At the end of another creature's turn, the Avatar can do one of these. It cannot do this twice after the same turn.
+
+      Bite: it uses the Maws of the Coil.
+
+      Erase: one creature within 60 feet makes a Reaction save against DC 25. It takes 8d6 necrotic damage, or half on a success. This can erase.
+
+      Swallow the Light: see Devour the Sky.
+    proposed: true
+  - name: Unmake Reality
+    when: Once every three turns, both actions
+    rules: Everything in a cube 30 feet on each side, within 90 feet, starts to come apart. Every creature in it makes a Reaction save against DC 25. It takes 12d6 necrotic damage, or half on a success. Whatever it was channeling ends. Objects and buildings without magic are destroyed. This can erase.
+    proposed: true
+  - name: Erased
+    when: When a power says so
+    rules: A creature this drops to 0 HP is erased. Nothing is left of the body. People forget its name and its face, and they notice only that something is missing. Those who saw it happen remember. Ordinary magic cannot bring it back; the DM decides what could.
+    proposed: true
+  - name: Field of Erasure
+    when: Always on
+    rules: A creature of Master Level 3 or lower that starts its turn within 30 feet makes an Abstain save against DC 20. On a failure, it is erased.
+    proposed: true
+  - name: Devour the Sky
+    when: Three uses
+    rules: All light within 120 feet becomes dim for ten turns, and creatures that rely on sight have -2 on attack rolls and Perception rolls. After the third use, the sun goes dark over the whole region and stays dark until the Avatar is gone.
+    proposed: true
+  - name: Reality Unraveled
+    when: Always on
+    rules: Within 60 feet, a creature that casts a spell of rank 3 or higher, or that tries to teleport, first makes an Imagination roll against DC 17. On a failure, the spell does nothing and the mana is spent.
+    proposed: true
+  - name: Voice of the Void
+    when: Once per Short Rest, one action
+    rules: Every enemy within 120 feet makes a Focus save against DC 25. On a failure, it cannot hear, cannot move toward the Avatar, and has -2 on attack rolls. It makes the save again at the end of each of its turns.
+    proposed: true
+tactics:
+  - This is the end of a campaign. Four characters of Master Level 18 have an even chance; anyone weaker needs a way to weaken it first.
+  - Starts with Voice of the Void. Then alternates Unmake Reality with the Maws of the Coil.
+  - Uses Out of Turn after three different enemies every round, and saves one use for a caster.
+  - Swallows the light once in each of the first three rounds. The third time is permanent.
+  - Ignores anyone who runs. Follows anyone who prays.

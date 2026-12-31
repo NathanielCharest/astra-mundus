@@ -1,0 +1,11 @@
+name: Near Enough
+section: Defense
+requires: level 1 in Poise or Defense
+worksIn: Poise or Defense
+uses:
+  - Damage
+when: Once per turn
+suits:
+  - Tanks
+rules: Once per turn, when a melee attack in a full attack combo misses, it still deals 1d4 damage of the weapon's type.
+flavor: The rim of the shield counts.

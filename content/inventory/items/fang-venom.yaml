@@ -1,0 +1,5 @@
+name: Fang Venom
+kind: Poison
+rarity: Rare
+secret: true
+effect: One dose goes on a weapon as an action. The next creature hit with that weapon makes a Conditioning save against DC 14. On a failure, until the end of its next turn, it cannot move or use reactions, and it has one action on its turn instead of two.

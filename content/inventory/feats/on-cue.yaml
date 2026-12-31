@@ -1,0 +1,11 @@
+name: On Cue
+section: Poise
+requires: Poise level 2
+uses:
+  - Damage
+  - Teamwork
+when: Reaction
+suits:
+  - Snipers
+rules: When an ally's melee attack hits a creature, the fighter can use a reaction to make one ranged attack against that creature. This is a reactive attack, so it uses Perception.
+flavor: Two people, one count.

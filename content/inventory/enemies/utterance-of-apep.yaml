@@ -1,0 +1,67 @@
+name: Utterance of Apep
+faction: Cult of Apep
+rank: 8
+level: 7
+role: Support
+description: The cult's healer. An Utterance decides what is allowed to mend and what is not.
+scores:
+  strength: 16
+  dexterity: 10
+  constitution: 15
+  abstraction: 13
+  memory: 12
+  willpower: 18
+skills:
+  - Focus 3
+  - Stability 2
+  - Brace 1
+training:
+  - Primal 4
+  - Aggression 2
+  - Anatomical 2
+  - Cultural 1
+proficient:
+  - Casting rolls
+  - Aggression
+  - Focus
+  - Conditioning
+armor: Heavy
+main: Scythe
+feats:
+  - One With Nature
+  - Slow to Mend
+  - Thorns
+  - Shepherd
+  - Read the Wound
+spells:
+  - Spoil
+  - Rot Bloom
+  - Poultice
+  - Everything Rots
+  - Green Rain
+  - Draw It Out
+  - Vigil
+  - Come Undone
+carries:
+  - name: Coil Venom
+    count: 2
+  - name: Potion of Healing
+    strength: Rare
+powers:
+  - name: Touched by the Coil
+    when: Always on
+    rules: Takes half damage from necrotic and poison damage. A poison has no other effect on it.
+  - name: Aura of Withering
+    when: Always on
+    rules: Enemies within 10 feet regain half as much HP from any healing.
+  - name: Unraveling Vitality
+    when: Reaction
+    rules: When an enemy within 30 feet regains HP, it makes a Conditioning save against DC 17. On a failure, it takes 3d6 necrotic damage.
+  - name: Command of Pain
+    when: Once per Short Rest, one action
+    rules: One creature within 60 feet makes a Conditioning save against DC 17. It takes 5d6 psychic damage and loses one action on its next turn; on a success, it takes half the damage and loses nothing.
+tactics:
+  - Stays in the middle of the fight, so that Aura of Withering covers the enemy's front line.
+  - Heals the cult with Green Rain. Shepherd and Thorns then protect the one that matters most.
+  - Keeps its reaction for Unraveling Vitality. The party's healer learns to stop.
+  - Uses Command of Pain on whoever is about to break through.

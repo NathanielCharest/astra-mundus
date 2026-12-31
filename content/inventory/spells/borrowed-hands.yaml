@@ -1,0 +1,12 @@
+name: Borrowed Hands
+domain: Divination
+rank: 4
+uses:
+  - Control
+elements:
+  - Channeling
+range: 30 feet
+save: Focus save
+rules: On a failed save, the caster chooses what the target does with the first action of each of its turns. They cannot make it hurt itself. The target makes a new save at the end of each of its turns, and whenever it takes damage; a success ends the spell. It lasts while the caster channels it, for up to ten of their turns.
+upcast: one more target for each rank.
+flavor: They are your hands. They have always been your hands. Look how well they move.

@@ -1,0 +1,10 @@
+name: Slow to Mend
+section: Primal
+requires: Primal level 2
+uses:
+  - Control
+when: Always on
+suits:
+  - Black Mages
+rules: When necrotic damage from one of the caster's spells hurts a creature, that creature regains half as much HP from any healing. This lasts until the end of the caster's next turn.
+flavor: The bandage comes away gray.

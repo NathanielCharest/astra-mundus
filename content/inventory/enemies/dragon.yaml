@@ -1,0 +1,62 @@
+name: Dragon
+faction: Imperium Militaris
+rank: 6
+level: 11
+role: Leader
+description: The commander of an unarmed company. Soldiers stand straighter near a Dragon, and it is not only discipline.
+scores:
+  strength: 24
+  dexterity: 18
+  constitution: 17
+  abstraction: 10
+  memory: 12
+  willpower: 18
+skills:
+  - Stability 4
+  - Brace 3
+  - Perception 2
+training:
+  - Aggression 6
+  - Defense 3
+  - Kinesthetic 3
+proficient:
+  - Aggression
+  - Brace
+  - Conditioning
+  - Focus
+armor: Medium
+main: Fist
+'off': Fist
+feats:
+  - Body Blow
+  - By the Wrist
+  - No Such Wall
+  - Keep Coming
+  - One After Another
+  - Shoulder First
+  - Not Finished
+carries:
+  - name: Potion of Healing
+    strength: Very Rare
+  - name: Field Stimulant
+powers:
+  - name: Hammer of Form
+    when: Once per turn
+    rules: When the Dragon hits a creature, the attack deals an extra 3d6 Impact damage. The target makes a Brace save against DC 21. On a failure, its move speed is 0 and it has -2 on attack rolls until the end of its next turn.
+  - name: Unbreakable Radiance
+    when: Always on
+    rules: The Dragon's allies within 30 feet have +1 AC and +1 on saving throws. This ends while the Dragon is unconscious.
+    proposed: true
+  - name: Echoing Cry
+    when: Reaction
+    rules: When an ally within 60 feet takes damage, that ally can move 10 feet and make one attack at once.
+  - name: Commander's Surge
+    when: Once per Long Rest
+    rules: This takes no action and lasts for three of the Dragon's turns. The Dragon takes half damage. The first attack each ally makes on each of its turns has advantage, if that ally can see the Dragon.
+    proposed: true
+tactics:
+  - Fights in the middle of its company. Unbreakable Radiance is worth more than its fists.
+  - Uses Hammer of Form on the strongest enemy each turn and leaves the others to its soldiers.
+  - Uses Echoing Cry to pull a hurt ally out of danger.
+  - Starts Commander's Surge when the company is about to break, or about to win.
+  - Never retreats before its soldiers do.

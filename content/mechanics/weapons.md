@@ -73,6 +73,8 @@ These are common examples. The DM can add to them or change them. Firearms and e
 
 The Longsword is the only conventional weapon that allows every Style.
 
+Everyone has two **Fists**. They cannot be dropped, disarmed or taken away. A character can fight with one in each hand. A **Gauntlet** is worn, so it cannot be dropped either.
+
 ### Two-Handed
 
 A two-handed weapon has no off-hand attack, so its full attack combo starts at two attacks.

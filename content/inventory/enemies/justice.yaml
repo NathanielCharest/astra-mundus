@@ -1,0 +1,87 @@
+name: Justice
+faction: Imperial Judiciary
+rank: 5
+level: 14
+role: Leader
+boss: 4
+description: One of the few who speak with the Emperor's own voice, over whole kingdoms. It takes a whole party to face one.
+scores:
+  strength: 20
+  dexterity: 14
+  constitution: 18
+  abstraction: 22
+  memory: 14
+  willpower: 20
+skills:
+  - Imagination 4
+  - Stability 3
+  - Brace 3
+  - Focus 2
+training:
+  - Force 6
+  - Defense 5
+  - Cultural 4
+proficient:
+  - Casting rolls
+  - Defense
+  - Brace
+  - Focus
+armor: Heavy
+main: CG-35
+feats:
+  - Barrier
+  - Contempt of Court
+  - Hard Landing
+  - Due Notice
+  - Long Arm
+  - Letter of the Law
+  - Never Play Fair
+  - Planted
+spells:
+  - Rebuke
+  - Step Back
+  - Garnish
+  - Stay
+  - Overruled
+  - Strike It From the Record
+  - Clear the Court
+  - Thus Far
+  - Kneel
+  - Grip
+  - Telekinesis
+carries:
+  - name: Judicial Manacles
+  - name: Potion of Healing
+    strength: Exquisite
+powers:
+  - name: The Court Is in Session
+    when: Twice per round
+    rules: At the end of another creature's turn, the Justice can take one action. It cannot do this twice after the same turn.
+    proposed: true
+  - name: Orbital Justice
+    when: Once every three turns, both actions
+    rules: The Justice flies to a point within 90 feet and strikes the ground. Every creature within 20 feet of that point makes a Reaction save against DC 22. It takes 8d6 Impact damage and cannot use reactions until the end of its next turn; on a success, it takes half the damage and keeps its reactions.
+  - name: Thrown Gavel
+    when: Always on
+    rules: The Justice can throw the CG-35 up to 60 feet for any of its attacks. It returns at once. A creature hit while it channels a spell has disadvantage on the save to hold it.
+  - name: Backlash
+    when: When Overruled stops a spell
+    rules: The caster of the stopped spell takes 4d6 Impact damage.
+  - name: Crushing Verdict
+    when: Once per Long Rest, both actions
+    rules: Every enemy of Master Level 5 or lower within 60 feet makes a Focus save against DC 22. On a failure, it drops to 0 HP. Every other enemy in range makes a Brace save against the same DC, and takes 4d6 Impact damage on a failure.
+    proposed: true
+  - name: Edicts of the Emperor
+    when: Three per Long Rest, one action each
+    rules: |-
+      The Justice carries three laws in the Emperor's hand. Each one works like a Judge's Edict. It covers 500 feet for an hour and binds everyone, the Justice included. It must forbid one act that a person can choose not to do.
+
+      The first time each turn that a creature breaks a law, it makes a Focus save against DC 22. It takes 6d6 psychic damage and loses one action on its next turn; on a success, it takes half the damage and loses nothing. A creature that breaks two laws with one act makes one save.
+    proposed: true
+tactics:
+  - Needs no help. It is a hard fight for four characters of Master Level 12, and a deadly one below that.
+  - Arrives by Orbital Justice, into the middle of the party.
+  - Reads an Edict on the first turn. Reads another when the party has learned to live with the first.
+  - Uses The Court Is in Session for the CG-35 and Garnish between other turns. Garnish keeps the Barrier standing.
+  - Stops the first healing spell with Overruled. Uses Crushing Verdict on hired help and summoned creatures.
+  - Accepts a surrender at any time. The sentence is then carried out in public.

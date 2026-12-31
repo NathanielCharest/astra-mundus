@@ -1,0 +1,42 @@
+name: Swordsman
+faction: Imperium Militaris
+rank: 3
+level: 5
+role: Skirmisher
+description: A duelist with a long two-handed blade and two stances. Yoyaku waits for the enemy to swing. Shinryaku swings first.
+scores:
+  strength: 18
+  dexterity: 14
+  constitution: 14
+  abstraction: 10
+  memory: 10
+  willpower: 14
+skills:
+  - Stability 2
+  - Perception 2
+  - Brace 1
+training:
+  - Defense 2
+  - Aggression 2
+  - Kinesthetic 1
+proficient:
+  - Defense
+  - Aggression
+  - Brace
+armor: Medium
+main: Greatsword
+spare: Shortsword
+feats:
+  - Elegant Dance
+  - Overcommit
+  - Never Play Fair
+  - Answer in Kind
+carries:
+  - name: Potion of Healing
+    strength: Common
+    count: 2
+tactics:
+  - Begins in Yoyaku, which is Defense. Attacks once and enters spotting, then parries. Never Play Fair gives the free attack advantage.
+  - Moves to Shinryaku, which is Aggression, when an enemy is hurt or alone. Declares Overcommit and makes a full attack combo.
+  - Uses Elegant Dance to go back to Yoyaku before the enemy answers.
+  - Will accept a duel, and will keep to its terms.

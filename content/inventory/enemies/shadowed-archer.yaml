@@ -1,0 +1,43 @@
+name: Shadowed Archer
+faction: Cult of Apep
+rank: 4
+level: 3
+role: Shooter
+description: A hunter who has changed what they hunt. The arrows are thin and black, and one is usually enough to slow a horse.
+scores:
+  strength: 9
+  dexterity: 17
+  constitution: 12
+  abstraction: 9
+  memory: 10
+  willpower: 15
+skills:
+  - Precision 2
+  - Nimbleness 2
+training:
+  - Poise 2
+  - Natural 1
+  - Kinesthetic 1
+proficient:
+  - Poise
+  - Nimbleness
+  - Perception
+armor: Light
+main: Shortbow
+spare: Dagger
+feats:
+  - Quick Dose
+  - Pinning Shot
+  - Quiet Shot
+carries:
+  - name: Coil Venom
+    count: 4
+powers:
+  - name: Cruel Precision
+    when: Once per turn
+    rules: An attack that hits a creature whose move speed is lowered, or who cannot use reactions, deals an extra 1d6 damage.
+tactics:
+  - Shoots from hiding with Coil Venom on the arrow. A slowed target is easier for everyone.
+  - Looks for a target that is already held or slowed, for Cruel Precision.
+  - Enters stealth again after each volley, if there is cover.
+  - Has no ampoule, and does not stay to be caught.

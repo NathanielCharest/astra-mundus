@@ -1,0 +1,56 @@
+name: ATU Codex
+faction: Arcanist Trade Union
+rank: 3
+level: 6
+role: Support
+description: An analyst who sees the whole fight at once and tells the others about it. The team hears the voice in their heads, calm and slightly bored.
+scores:
+  strength: 10
+  dexterity: 15
+  constitution: 13
+  abstraction: 17
+  memory: 14
+  willpower: 16
+skills:
+  - Focus 2
+  - Deconstruction 2
+  - Imagination 1
+training:
+  - Divination 3
+  - Studious 2
+  - Arcane 1
+  - Industrial 1
+proficient:
+  - Casting rolls
+  - Studious
+  - Focus
+  - Reaction
+armor: Light
+main: HM-9
+spare: Dagger
+feats:
+  - Foresight
+  - Field Notes
+  - Known Quantity
+  - Seen This One
+spells:
+  - Whisper of Doubt
+  - Ill Omen
+  - The Choir Below
+  - Eyes in the Back
+  - Unravel the Mind
+carries:
+  - name: Thunder Crystal
+  - name: Crystal of Quickset
+  - name: Potion of Healing
+    strength: Common
+powers:
+  - name: Cognitive Targeting
+    when: One action
+    rules: The Codex chooses one creature it can see. Until the Codex chooses another, its allies within 60 feet deal an extra 1d6 damage with the first weapon attack that hits that creature each round.
+tactics:
+  - Spends its first action on Cognitive Targeting, and changes the target only when it falls.
+  - Has the Overmind channel The Choir Below, and channels Unravel the Mind itself.
+  - Uses its stored d20s on the enemy's most important roll, not on its own.
+  - Breaks the Crystal of Quickset under the first fighter who comes close.
+  - Leaves early, with the notes. The notes are worth more than the team.

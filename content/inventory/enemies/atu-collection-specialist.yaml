@@ -1,0 +1,53 @@
+name: ATU Collection Specialist
+faction: Arcanist Trade Union
+rank: 5
+level: 7
+role: Skirmisher
+description: The person who comes when the letters stop working. An implant takes away fear, and seems to have taken a few other things too.
+scores:
+  strength: 13
+  dexterity: 18
+  constitution: 15
+  abstraction: 12
+  memory: 10
+  willpower: 15
+skills:
+  - Precision 2
+  - Perception 2
+  - Nimbleness 1
+training:
+  - Grace 3
+  - Psychological 2
+  - Industrial 1
+proficient:
+  - Grace
+  - Perception
+  - Conditioning
+  - Reaction
+armor: Light
+main: CS-33
+feats:
+  - Between Blows
+  - Feint
+  - Gone Already
+  - Under the Skin
+  - Last Word
+carries:
+  - name: Mindfog Canister
+    count: 2
+  - name: Potion of Healing
+    strength: Rare
+powers:
+  - name: Panic
+    when: Once per turn
+    rules: When a creature takes psychic damage from the CS-33, it makes a Focus save against DC 14. On a failure, it cannot move toward the Specialist and has -2 on attack rolls until the end of its next turn.
+  - name: Numb State
+    when: Always on
+    rules: An implant blocks what the Specialist feels. It takes half psychic damage. Nothing can frighten or charm it, and spells cannot change what it believes or whom it trusts.
+    proposed: true
+tactics:
+  - Announces the amount owed.
+  - Opens with a Mindfog Canister on the group, then goes after the debtor alone.
+  - Releases Ill Omen from the CS-33 on the first hit of a combo, so Panic lands early.
+  - Uses Feint on a target with a good AC.
+  - Stops the moment the debt is paid, even in the middle of a fight.

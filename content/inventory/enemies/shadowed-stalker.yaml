@@ -1,0 +1,43 @@
+name: Shadowed Stalker
+faction: Cult of Apep
+rank: 2
+level: 2
+role: Skirmisher
+description: An Unversed who lived long enough to be taught something. It still has the ampoule, and by now it has stopped thinking about it.
+scores:
+  strength: 10
+  dexterity: 16
+  constitution: 13
+  abstraction: 8
+  memory: 10
+  willpower: 12
+skills:
+  - Precision 1
+  - Nimbleness 2
+training:
+  - Grace 2
+  - Natural 1
+  - Kinesthetic 1
+proficient:
+  - Grace
+  - Nimbleness
+  - Reaction
+armor: Light
+main: Sickle
+'off': Sickle
+feats:
+  - Quick Dose
+  - Two Against One
+carries:
+  - name: Coil Venom
+    count: 3
+  - name: Rib Ampoule
+powers:
+  - name: Shadowcoil Reflexes
+    when: Once per round
+    rules: When an attack misses the Stalker, it can move 10 feet at once. This does not use its reaction.
+tactics:
+  - Comes in from the side while the Unversed hold the front.
+  - Puts Coil Venom on a sickle with Quick Dose, then makes a full attack combo.
+  - Slips between enemies with Shadowcoil Reflexes so that they stand close together.
+  - Breaks the Rib Ampoule at 5 HP or less, if two enemies are near.

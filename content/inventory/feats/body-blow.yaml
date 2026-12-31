@@ -1,0 +1,13 @@
+name: Body Blow
+section: Aggression
+requires: Aggression level 1
+uses:
+  - Control
+when: Once per combo
+suits:
+  - Berserkers
+rules: |-
+  When two attacks in the same full attack combo hit the same creature, it makes a Conditioning saving throw. On a failure, it cannot use reactions until the end of its next turn.
+
+  **Save DC = 10 + Stability modifier**
+flavor: Right under the ribs.

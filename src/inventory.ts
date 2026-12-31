@@ -112,6 +112,8 @@ const schemas = {
     /** Master Level. */
     level: number.int().min(1).max(20),
     role: words,
+    /** For an enemy that faces a whole party alone: its HP is this many times as high. */
+    boss: number.int().min(1).max(10).default(1),
     description: words,
     scores: z.object({
       strength: score,
@@ -133,6 +135,18 @@ const schemas = {
     feats: names,
     spells: names,
     carries: z.array(z.object({ name: words, strength: some, count: number.int().min(1).default(1) })).default([]),
+    /** What only this enemy can do. */
+    powers: z
+      .array(
+        z.object({
+          name: words,
+          when: some,
+          rules: words,
+          /** Goes beyond the rules, and waits for a decision. */
+          proposed: z.boolean().default(false),
+        }),
+      )
+      .default([]),
     tactics: names,
   }),
 };

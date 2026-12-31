@@ -1,0 +1,70 @@
+name: ATU Manager
+faction: Arcanist Trade Union
+rank: 7
+level: 11
+role: Leader
+description: The head of a regional office. A Manager has never lost an argument, because the spectacles are also a weapon.
+scores:
+  strength: 12
+  dexterity: 14
+  constitution: 16
+  abstraction: 20
+  memory: 16
+  willpower: 20
+skills:
+  - Focus 4
+  - Imagination 3
+  - Long Recall 2
+  - Nimbleness 1
+training:
+  - Divination 6
+  - Studious 1
+  - Cultural 3
+  - Psychological 3
+  - Industrial 2
+proficient:
+  - Casting rolls
+  - Focus
+  - Long Recall
+  - Reaction
+armor: Light
+main: Dagger
+feats:
+  - Foresight
+  - Known Quantity
+  - Word of Warning
+  - Captive Audience
+  - Heckle
+  - Letter of the Law
+  - Under the Skin
+spells:
+  - Whisper of Doubt
+  - Ill Omen
+  - Such a Good Idea
+  - You Know Me
+  - Look Away
+  - Shared Nightmare
+  - Unravel the Mind
+  - Wrong Enemy
+  - The Quiet Room
+  - Borrowed Hands
+carries:
+  - name: Command Stimulant
+  - name: Mist Crystal
+    count: 2
+  - name: Potion of Healing
+    strength: Exquisite
+powers:
+  - name: Disintegrating Spectacles
+    when: Once every other turn, one action
+    rules: A thin green beam crosses up to 60 feet to one creature. It makes a Reaction save against DC 19. It takes 8d6 heat damage, or half on a success. A creature this drops to 0 HP is out of the fight; if the DM decides that it dies, only ash is left.
+  - name: Numb State
+    when: Always on
+    rules: An implant blocks what the Manager feels. It takes half psychic damage. Nothing can frighten or charm it, and spells cannot change what it believes or whom it trusts.
+    proposed: true
+tactics:
+  - Has read the file on every member of the party, and says so.
+  - Channels Borrowed Hands on the strongest fighter. The Overminds channel The Quiet Room and Unravel the Mind.
+  - Uses the Disintegrating Spectacles whenever they are ready, on whoever is most hurt.
+  - Injects the Command Stimulant when the fight turns, and drinks the Exquisite Potion of Healing at a third of its HP.
+  - Offers a job to anyone who impresses it. The offer is real.

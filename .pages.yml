@@ -550,8 +550,12 @@ content:
           - name: role
             label: Role
             type: string
-            description: "Such as Defender or Skirmisher."
+            description: "Defender, Skirmisher, Shooter, Mage, Support or Leader."
             required: true
+          - name: boss
+            label: Boss
+            type: number
+            description: "Only for an enemy that faces a whole party alone. 4 gives it four times its HP."
           - name: description
             label: Description
             type: text
@@ -648,7 +652,7 @@ content:
               - name: name
                 label: Name
                 type: string
-                description: "An item, or a potion such as Potion of Healing."
+                description: "An item, a potion such as Potion of Healing, or a stored spell such as Crystal of Fogbank."
                 required: true
               - name: strength
                 label: Strength
@@ -659,6 +663,32 @@ content:
               - name: count
                 label: How many
                 type: number
+          - name: powers
+            label: Powers
+            type: object
+            description: "What only this enemy can do. Use Feats, spells and items first."
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.name}"
+            fields:
+              - name: name
+                label: Name
+                type: string
+                required: true
+              - name: when
+                label: How often
+                type: string
+                description: "Such as Once per turn, or Reaction."
+              - name: rules
+                label: Rules
+                type: text
+                description: "Leave a blank line between paragraphs."
+                required: true
+              - name: proposed
+                label: Proposed
+                type: boolean
+                description: "It goes beyond the rules and has not been decided. Turn this off to accept it."
           - name: tactics
             label: How it fights
             type: string

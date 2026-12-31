@@ -1,0 +1,5 @@
+name: Numbing Dart
+kind: Ammunition
+rarity: Rare
+license: true
+effect: A dart for a hand crossbow or a pistol. It is used up when it is shot. On a hit, the target makes a Conditioning save against DC 13. On a failure, it has -2 on attack rolls and cannot use reactions until the end of its next turn.
