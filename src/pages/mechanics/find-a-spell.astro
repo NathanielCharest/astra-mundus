@@ -1,0 +1,78 @@
+---
+// Every spell as a card, gathered from the Spells chapter, with filters.
+import RulesLayout from '../../layouts/RulesLayout.astro';
+import SpellCard from '../../components/SpellCard.astro';
+import { allSpells, domains, elements, plain, uses } from '../../rules';
+
+const spells = await allSpells();
+const ranks = [...new Set(spells.map((spell) => spell.rank))].sort();
+const filters = [
+  { label: 'Domain', name: 'domain', any: 'Any domain', options: domains.map((name) => [name, name]) },
+  {
+    label: 'Rank',
+    name: 'rank',
+    any: 'Any rank',
+    options: ranks.map((rank) => [String(rank), rank ? `Rank ${rank}` : 'Cantrip']),
+  },
+  { label: 'Good for', name: 'use', any: 'Anything', options: uses.map((name) => [name, name]) },
+  { label: 'Casting', name: 'element', any: 'Any element', options: elements.map((name) => [name, name]) },
+];
+---
+
+<RulesLayout title="Find a Spell" path="/mechanics/find-a-spell/">
+  <h1>Find a Spell</h1>
+  <p class="lead">Every spell in the rules, one card each.</p>
+  <form class="filters four" id="filters" data-noun="spell">
+    <label class="wide">
+      Name or effect
+      <input type="search" name="q" placeholder="cold, push, Touch" autocomplete="off" />
+    </label>
+    {
+      filters.map(({ label, name, any, options }) => (
+        <label>
+          {label}
+          <select name={name}>
+            <option value="">{any}</option>
+            {options.map(([value, text]) => (
+              <option value={value}>{text}</option>
+            ))}
+          </select>
+        </label>
+      ))
+    }
+    <p class="count"><span id="count" aria-live="polite">{spells.length} spells</span> <button type="reset" hidden>Clear filters</button></p>
+  </form>
+  <p class="none" id="none" hidden>No spell matches all of that. Try clearing a filter.</p>
+  <p class="tip">New to spells? <a href="/mechanics/spells/#reading-a-spell">Reading a Spell</a> explains the cards.</p>
+  <div class="cards">
+    {
+      spells.map((spell) => (
+        <article
+          data-entry
+          data-domain={spell.domain}
+          data-rank={spell.rank}
+          data-use={spell.uses.join('|')}
+          data-element={spell.elements.join('|')}
+          data-text={[
+            spell.title,
+            spell.domain,
+            spell.rank ? `rank ${spell.rank}` : 'cantrip',
+            ...spell.uses,
+            spell.casting,
+            spell.range,
+            spell.target,
+            spell.attack ? 'against AC' : '',
+            spell.save,
+            plain(`${spell.html} ${spell.upcast}`),
+          ]
+            .join(' ')
+            .toLowerCase()}
+        >
+          <SpellCard spell={spell} />
+        </article>
+      ))
+    }
+  </div>
+</RulesLayout>
+
+<script src="../../scripts/finder.ts"></script>

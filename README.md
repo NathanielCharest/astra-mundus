@@ -48,6 +48,22 @@ The rules, in plain paragraphs.
 
 **Feats.** The Feat finder at `/mechanics/feats/` is built from the Feat chapters, so a new Feat appears there by itself. In those chapters, `featHeading` says which heading level starts a Feat (2 for `##`, 3 for `###`). Write what the Feat requires in italics right under its name, such as `*Requires Poise level 1.*`; the filters read the Style, domain or Knowledge Base and the level from that line.
 
+**Spells.** The cards in the Spells chapter and the finder at `/mechanics/find-a-spell/` are both built from `content/mechanics/spells.md`. Write a spell like this:
+
+```md
+### Shear
+
+*Rank 2. Damage. Incantation and Sigil. A line 30 feet long and 5 feet wide, starting at the caster. Reaction save, half.*
+
+Every creature in the line takes 3d6 Slashing damage.
+
+**Upcast:** +1d6 for each rank.
+
+*("Draw the line once, and draw it cleanly." Judge Galbraith, on sentencing)*
+```
+
+The line under the name holds the details, with a period after each. It needs a rank (or `Cantrip`), what the spell is for (`Damage`, `Healing`, `Control`, `Protection`, `Boost`, `Utility`, or two joined with "and") and its Casting Elements. The range, target, `Against AC` and saving throw are there when they apply; without a range, the card says 60 feet. The build stops and names the spell if something is missing. The last line, in brackets, is the flavor text.
+
 ## Building
 
 With [Node.js](https://nodejs.org) 22.23.4 or later:

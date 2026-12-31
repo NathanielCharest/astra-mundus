@@ -1,0 +1,51 @@
+---
+import type { Spell } from '../rules';
+
+interface Props {
+  spell: Spell;
+  /** In the chapter, the card is what links to the spell lead to. */
+  inChapter?: boolean;
+}
+const { spell, inChapter } = Astro.props;
+const Name = inChapter ? 'h3' : 'h2';
+const facts = [
+  ['Casting', spell.casting],
+  ['Actions', spell.actions === 1 ? '1 action' : 'Both actions'],
+  ['Range', spell.range],
+  ['Target', spell.target],
+  ['Attack', spell.attack ? 'Against AC' : ''],
+  ['Save', spell.save.replace(' save', '').replace(', half', ', for half')],
+  ['Damage', spell.damage],
+  ['Healing', spell.healing],
+].filter(([, value]) => value);
+---
+
+<div class={`card ${spell.domain.toLowerCase()}`}>
+  <Name id={inChapter ? spell.href.split('#')[1] : undefined}>
+    {inChapter ? spell.title : <a href={spell.href}>{spell.title}</a>}
+  </Name>
+  <p class="card-line">
+    {spell.domain} · {spell.rank ? `Rank ${spell.rank} · ${spell.mana} mana` : 'Cantrip · no mana'} · {spell.uses.join(', ')}
+  </p>
+  <dl>
+    {
+      facts.map(([name, value]) => (
+        <div>
+          <dt>{name}</dt>
+          <dd>{value}</dd>
+        </div>
+      ))
+    }
+  </dl>
+  <div class="rules-text">
+    <Fragment set:html={spell.html} />
+    {
+      spell.upcast && (
+        <p>
+          <strong>Upcast:</strong> <Fragment set:html={spell.upcast} />
+        </p>
+      )
+    }
+  </div>
+  {spell.flavor && <p class="flavor">(<Fragment set:html={spell.flavor} />)</p>}
+</div>
