@@ -75,7 +75,7 @@ The Barrier also recharges on a Short Rest, and there is no longer a limit on th
 
 A mage who takes One With Nature gains a profound, intuitive connection with casting. They no longer need to understand a spell in theory to bring it about.
 
-For the casting roll of a Primal spell, they may use Focus in place of whichever skill the spell would call for. If their Willpower reserve is higher than their Abstraction reserve, it sets their mana pool instead.
+For the casting roll of a Primal spell, they may use Focus in place of whichever skill the spell would call for. They may also use Focus in place of Imagination for the [save DC](/mechanics/magic/#save-dc) of their Primal spells. If their Willpower reserve is higher than their Abstraction reserve, it sets their mana pool instead.
 
 ### Primal Level 2
 

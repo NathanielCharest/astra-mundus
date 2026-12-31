@@ -14,7 +14,7 @@ A character can be proficient in three kinds of thing:
 
 - **Weapon Styles.** Every weapon is marked with the [Weapon Styles](/mechanics/weapon-styles/) it can be used with.
 - **Skills.**
-- **Casting rolls.**
+- **Casting rolls.** This one also adds your proficiency bonus to the [save DC](/mechanics/magic/#save-dc) of your spells.
 
 When you roll for something you are proficient in, add your proficiency bonus.
 
