@@ -73,6 +73,14 @@ A thought, narrowed until it has a point. The target takes 2d6 Piercing damage.
 
 **Upcast:** +1d6 for each rank.
 
+### Hollow Bullet
+
+*Rank 1. Incantation or Sigil. Against AC. Brace save against the push.*
+
+There is nothing in it. It is a hole in the air, moving very fast, and it arrives like a mule. The target takes 1d10 Impact damage and makes a Brace save. On a failure, it is pushed 10 feet away from the caster.
+
+**Upcast:** +1d6 damage, and 5 feet farther, for each rank.
+
 ### Stay
 
 *Rank 1. Incantation. Brace save.*
@@ -424,6 +432,14 @@ Warm air and cold air are introduced, and nobody can see a thing. Fog fills a sp
 Half of the target boils and the other half freezes, and then the two halves even out. It takes 3d6 heat damage and 3d6 cold damage.
 
 **Upcast:** +1d6 heat and +1d6 cold for each rank.
+
+### Path of Least Resistance
+
+*Rank 3. Incantation and Sigil. A line 60 feet long and 5 feet wide, starting at the caster. Reaction save, half.*
+
+Lightning is lazy, and always takes the easiest way to where it is going. The caster has just made that everybody in front of them. Every creature in the line takes 5d6 lightning damage.
+
+**Upcast:** +1d6 for each rank.
 
 ### Updraft
 
