@@ -424,6 +424,12 @@ content:
             label: Target or area
             type: string
             description: "Such as One creature the caster can see."
+          - name: reaction
+            label: Cast as a reaction
+            type: select
+            description: "Smite: when the caster's melee attack hits. Shield: when the caster is attacked. Empty for every other spell."
+            options:
+              values: ["Smite", "Shield"]
           - name: againstAC
             label: Rolled against AC
             type: boolean

@@ -155,8 +155,8 @@ export async function allEnemies(): Promise<Enemy[]> {
           if (found?.group !== 'Enchanted Weapons') return [];
           const fact = (name: string) => found.facts.find(([other]) => other === name)?.[1] ?? '';
           const holds = plain(fact('Spell') || fact('Feat'));
-          const spell = spells.find(({ title }) => holds.startsWith(title));
-          const inside = spell ?? feats.find(({ title }) => holds.startsWith(title));
+          const spell = spells.find(({ title }) => `${holds},`.startsWith(`${title},`));
+          const inside = spell ?? feats.find(({ title }) => `${holds},`.startsWith(`${title},`));
           return [
             {
               title: found.title,

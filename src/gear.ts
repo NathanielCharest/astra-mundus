@@ -85,7 +85,7 @@ export async function allGearAndSecrets(): Promise<Gear[]> {
   const spells = await allSpells();
   const effects = [...(await allFeats()), ...spells];
   const effectOf = (link: string) => {
-    const found = effects.find(({ title }) => plain(link).startsWith(title));
+    const found = effects.find(({ title }) => `${plain(link)},`.startsWith(`${title},`));
     if (!found) throw new Error(`The Armory cannot find a Feat or a spell called "${plain(link)}".`);
     return `${found.uses.join(' ')} ${plain(found.html)}`;
   };

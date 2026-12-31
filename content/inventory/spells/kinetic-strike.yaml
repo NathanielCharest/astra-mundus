@@ -1,0 +1,16 @@
+name: Kinetic Strike
+domain: Force
+rank: 1
+uses:
+  - Damage
+  - Control
+elements:
+  - Incantation
+reaction: Smite
+save: Brace save against the launch
+rules: |-
+  The creature takes 1d6 Impact damage and makes a Brace save. On a failure, it is launched 10 feet in a direction the caster chooses. The direction can be anywhere in the half circle in front of the caster, including straight up.
+
+  If something solid or another creature stops it early, the collision deals another 1d6 damage of the same type. A creature it strikes takes that damage too. If it ends in the air, it [falls](/mechanics/health/).
+upcast: +1d6 damage, 5 feet farther, and +1 to the save DC, for each rank.
+flavor: '"The blade is a courtesy. The verdict is what moves you." Justice Brandt'

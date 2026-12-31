@@ -82,7 +82,9 @@ const schemas = {
     /** Whether the caster needs every element, or any one of them. */
     allElements: z.boolean().default(false),
     material: some,
-    range: words.regex(/^(\d+ feet|Touch|Self|Within .* of the caster)$/, 'must be a distance such as "30 feet", or Touch or Self').optional(),
+    /** Cast as a reaction: a Smite to a melee hit, a Shield to being attacked. */
+    reaction: z.enum(['Smite', 'Shield']).optional(),
+    range: words.regex(/^(\d+ feet|Touch|Self|Any distance|Within .* of the caster)$/, 'must be a distance such as "30 feet", or Touch or Self').optional(),
     target: some,
     againstAC: z.boolean().default(false),
     save: words.regex(/^\w+ save\b/, 'must start with a skill and the word save, such as "Brace save, half"').optional(),
@@ -348,7 +350,7 @@ function spellCards(domain: string, heading: string) {
     .filter((spell) => spell.domain === domain)
     .sort((a, b) => a.rank - b.rank)
     .map((spell) => {
-      const { name, rank, uses, elements, allElements, material, range = '', target, againstAC, save = '', rules, upcast, flavor } = spell;
+      const { name, rank, uses, elements, allElements, material, reaction = '', range = '', target, againstAC, save = '', rules, upcast, flavor } = spell;
       const hasMaterial = elements.includes('Material');
       if (hasMaterial !== !!material) throw new Error(`The spell "${name}" needs both the Material element and the name of its material, or neither.`);
       const others = elements.filter((element) => element !== 'Material');
@@ -359,6 +361,7 @@ function spellCards(domain: string, heading: string) {
         rank ? `Rank ${rank}` : 'Cantrip',
         both(uses),
         hasMaterial ? `${casting}: ${material}` : casting,
+        reaction,
         againstAC ? 'Against AC' : '',
         range,
         target,

@@ -1,0 +1,15 @@
+name: Corrosive Touch
+domain: Transformation
+rank: 1
+uses:
+  - Damage
+  - Control
+elements:
+  - Incantation
+reaction: Smite
+rules: |-
+  The creature takes 2d4 necrotic damage, and its AC is 1 lower for ten rounds.
+
+  If the necrotic damage is higher than the Base AC of the [armor](/mechanics/armor/) the creature is wearing, the caster can also ruin that armor. Its Base AC is permanently 1 lower. This cannot take it below 8.
+upcast: +1d4 damage for each rank. The AC penalty is 2 at rank 3 and 3 at rank 5.
+flavor: '"Pitting visible at one second. Structural loss at three. The straps go first."'
