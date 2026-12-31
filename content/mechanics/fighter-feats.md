@@ -12,7 +12,7 @@ related:
 
 Not everyone who picks a Feat wants to be a mage. These belong to people who would rather settle things with a weapon, and each one builds on the [Weapon Styles](/mechanics/weapon-styles/). A Feat works only while its fighter is using a Style it names.
 
-The first twenty-five are where most fighters begin: five for each Style, and all they ask is level 1 in it. The rest come after. [For Rogues](#for-rogues) is for anybody who would rather not be seen doing it, [For Tacticians](#for-tacticians) is for people with a plan, and [Behind a Shield](#behind-a-shield) explains itself.
+The first twenty-five are where most fighters begin: five for each Style, and all they ask is level 1 in it. The rest come after. [For Rogues](#for-rogues) is for anybody who would rather not be seen doing it, [For Tacticians](#for-tacticians) is for people with a plan, [Behind a Shield](#behind-a-shield) explains itself, and [For Berserkers](#for-berserkers) is for people who have stopped listening.
 
 | Style | Level 1 Feats |
 | --- | --- |
@@ -328,3 +328,55 @@ Mind your elbows. At the start of their turn, the fighter chooses one ally withi
 *Requires Defense level 2.*
 
 The sound is dreadful, and it is much better than the other sound. When an attack hits the fighter, or an ally within 5 feet, the fighter can use a reaction to reduce the damage by 1d6 + their Defense level.
+
+## For Berserkers
+
+The first three need some [Primal](/mechanics/magic/) magic. The other three only need a bad temper.
+
+### Animal Focus
+
+*Requires Aggression level 1 and Primal level 1.*
+
+There is one thing in the world, and it is over there. As an action, and for no mana, the berserker takes on the focus of an animal for ten of their turns. They can hold only one at a time, and choosing another replaces it.
+
+| Animal | What it gives |
+| --- | --- |
+| Wolf | +2 to melee attack rolls against an enemy who has one of the berserker's allies within 5 feet of it |
+| Bear | Each weapon hit on the berserker deals 1 less damage, or 2 less from Primal level 3 |
+| Cat | +10 feet of move speed, and +2 to Nimbleness rolls |
+
+### The Bite
+
+*Requires Aggression level 1 and Primal level 2.*
+
+The weapon is only there to be polite. Once per turn, when the berserker hits with a melee attack, they can spend 1 mana to deal an extra 1d6 cold, lightning or necrotic damage, or 2d6 from Primal level 3.
+
+### Eat What You Kill
+
+*Requires Aggression level 1 and Primal level 2.*
+
+It is a figure of speech, for the most part. Once per turn, when the berserker's melee attack drops a creature to 0 HP, they can spend 1 mana to regain HP.
+
+**HP regained = Primal level × d4**
+
+It can never give back more HP than the creature had at full health.
+
+### Keep Coming
+
+*Requires Aggression level 1.*
+
+All that did was tell them where you are. Once per round, when an enemy damages the berserker, the berserker can move up to half their base move speed toward it. This does not take an action or a reaction.
+
+### Who's Next?
+
+*Requires Aggression level 1.*
+
+It is not really a question. Once per turn, when the berserker's melee attack drops an enemy to 0 HP, every enemy within 15 feet who saw it makes a Focus saving throw. Those who fail have -2 on attack rolls against the berserker until the end of their next turn.
+
+**Save DC = 10 + Exertion modifier**
+
+### No Such Wall
+
+*Requires Aggression level 2.*
+
+Several people have tried to explain it to them. Once per round, the berserker can ignore one effect that would push them, slow them or hold them in place, as it happens. If it is an effect that lasts, it ends for them.
