@@ -1,0 +1,20 @@
+name: Oath
+section: Primal
+requires: Primal level 1
+uses:
+  - Healing
+  - Damage
+when: While the Code is kept
+suits:
+  - Paladins
+rules: |-
+  The character vows to uphold one virtue, such as Mercy or Honesty. With the DM, they turn it into a **Code** that says what the virtue asks of them.
+
+  If they break the Code, this Feat stops working. At their next [Long Rest](/mechanics/long-rest/), the DM names an **Act of Redemption**. The Feat works again once they complete it.
+
+  **Primal level 1.** The character's mana pool is larger by their Master Level.
+
+  **Primal level 2.** The character memorizes one [smite](/mechanics/spells/#smites) from any domain. It does not count toward the most spells they can have [Memorized](/mechanics/magic/#memorized-spells). They use their Primal level in place of the affinity level the smite needs, including when they upcast it.
+
+  **Primal level 3.** The character can spend an action and any amount of mana to heal an ally they touch. The ally regains 5 HP for each point of mana, up to their full HP.
+flavor: Say it out loud. Somebody has to hear it.

@@ -7,5 +7,6 @@ uses:
 when: At the start of a turn
 suits:
   - Tanks
+  - Paladins
 rules: At the start of their turn, the fighter chooses one ally within 5 feet. The ally has +1 AC until the start of the fighter's next turn, while they stay within 5 feet.
 flavor: Mind your elbows.

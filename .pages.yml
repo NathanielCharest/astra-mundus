@@ -504,7 +504,7 @@ content:
             type: select
             description: "The example builds it fits. Up to two."
             options:
-              values: ["Rogues", "Tacticians", "Tanks", "Berserkers", "Snipers", "Tinkerers", "Healers", "Black Mages", "Concoctors", "Bards"]
+              values: ["Rogues", "Tacticians", "Tanks", "Berserkers", "Snipers", "Tinkerers", "Healers", "Black Mages", "Concoctors", "Bards", "Paladins", "Kinetic Soldiers"]
               multiple: true
           - name: rules
             label: Rules

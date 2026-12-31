@@ -9,7 +9,7 @@ related:
   - master-levels
 ---
 
-Follow these steps in order. The links lead to the full rules. [Make a Character](/mechanics/character-sheet/) uses the same steps and does the math for you. A new character starts at Master Level 1. There is a short example at the end of this chapter. The example builds take a [Rogue](/mechanics/rogue/), a [White Mage](/mechanics/white-mage/), a [Black Mage](/mechanics/black-mage/), a [Green Mage](/mechanics/green-mage/), a [Fighter](/mechanics/fighter/), a [Berserker](/mechanics/berserker/) and a [Shooter](/mechanics/shooter/) to level 5.
+Follow these steps in order. The links lead to the full rules. [Make a Character](/mechanics/character-sheet/) uses the same steps and does the math for you. A new character starts at Master Level 1. There is a short example at the end of this chapter. The example builds take a [Rogue](/mechanics/rogue/), a [White Mage](/mechanics/white-mage/), a [Black Mage](/mechanics/black-mage/), a [Green Mage](/mechanics/green-mage/), a [Fighter](/mechanics/fighter/), a [Berserker](/mechanics/berserker/), a [Shooter](/mechanics/shooter/) and a [Spellmartial](/mechanics/spellmartial/) to level 5.
 
 ## 1. Roll Your Scores
 
