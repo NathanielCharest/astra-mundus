@@ -1,6 +1,6 @@
 ---
 title: Rogue
-subtitle: Levels 1 to 5, with a bow or with knives
+subtitle: Levels 1 to 5, as a Bow or Knives build
 order: 21
 group: Example Builds
 related:
@@ -10,15 +10,15 @@ related:
   - knowledge-feats
 ---
 
-A rogue wins by choosing when the fight starts. They hide, or they let somebody louder go first, and then they put one good hit exactly where it hurts. When that fails, they are quick enough to be somewhere else.
+A rogue chooses when the fight starts. They hide or let an ally go first; then they land one precise, damaging hit. If that fails, they are fast enough to escape.
 
-This guide makes one rogue and takes them two ways. The **Bow** keeps its distance and shoots from hiding. The **Knives** work up close, beside a friend. Everything is the same for both unless the guide says otherwise.
+This guide builds one rogue with two paths. The **Bow** keeps its distance and shoots from hiding. The **Knives** fight up close beside an ally. Both paths make the same choices unless the guide says otherwise.
 
 ## Level 1
 
 ### Scores
 
-These are modest dice: 14, 13, 12, 10, 9 and 8. Most players will roll a little better, and will have a few more points to spend.
+This guide uses modest scores: 14, 13, 12, 10, 9 and 8. Most players will roll a little better and have more points to spend.
 
 | | STR | DEX | CON | ABS | MEM | WIL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -26,17 +26,17 @@ These are modest dice: 14, 13, 12, 10, 9 and 8. Most players will roll a little 
 | Modifier | −1 | +2 | +1 | −1 | +1 | +0 |
 | Reserve | −1 | 4 | 3 | −2 | 2 | 0 |
 
-Dexterity does nearly all of the work, so it gets the best roll. Constitution comes second, because a rogue does get caught sometimes. Memory pays for what they know.
+Dexterity matters most, so it gets the best roll. Constitution comes second, for HP. Memory pays for Knowledge Bases.
 
 ### Background
 
-**Poor.** They carried bodies for a surgeon who paid by the head and did not ask questions, and they learned where everything is kept. That gives them Anatomical at level 1. The walk home taught them to fight, which gives them one [Weapon Style](/mechanics/weapon-styles/) at level 1. Being Poor also brings a second Feat.
+**Poor.** They carried bodies for a surgeon who asked no questions. That gives them Anatomical at level 1. The streets taught them to fight, which gives them one [Weapon Style](/mechanics/weapon-styles/) at level 1. A Poor character also gets a second Feat.
 
 ### Points
 
 - **Memory** gives 2 points. They buy Kinesthetic at level 1, for moving quietly, and Industrial at level 1, for locks.
-- **Dexterity** gives 4 points. Two of them raise the background's Style to level 2, and one buys the other Style at level 1. One is left over, and this guide has no use for it.
-- **Willpower** gives nothing, so there is no early training in skills.
+- **Dexterity** gives 4 points. Two of them raise the background's Style to level 2, and one buys the other Style at level 1. One is left over.
+- **Willpower** gives no points.
 
 ### The Two Paths
 
@@ -49,18 +49,18 @@ Dexterity does nearly all of the work, so it gets the best roll. Constitution co
 | Weapons | A shortbow, and a dagger for emergencies | A rapier, and a dagger in the other hand |
 | Armor | Light | Light |
 
-Nimbleness is what hides them, and Eyelines lets them do it with one action instead of two. That leaves the other action for the shot.
+Nimbleness is the skill for hiding. Eyelines lets them hide with one action instead of two, which leaves the other action for an attack.
 
 ## Level 2
 
 - **Attribute point:** Dexterity, to 15.
-- **Skill points:** one in Nimbleness and one in Precision. The first makes them faster and harder to find, and the second helps every attack.
+- **Skill points:** one in Nimbleness and one in Precision. Nimbleness improves speed and hiding; Precision improves every attack.
 
 ## Level 3
 
 - **Attribute point:** Dexterity, to 16. The modifier goes up to +3.
-- **Feat:** [Mortal Attack](/mechanics/knowledge-feats/#mortal-attack). Once per turn, a hit with advantage on a humanoid deals an extra 1d6. The surgeon would be so proud.
-- **Armor:** none, from now on. They are quick enough that light armor only gets in the way.
+- **Feat:** [Mortal Attack](/mechanics/knowledge-feats/#mortal-attack). Once per turn, a hit with advantage on a humanoid deals an extra 1d6.
+- **Armor:** none from now on. Their Nimbleness bonus is now worth more than light armor.
 
 ## Level 4
 
@@ -69,10 +69,10 @@ Nimbleness is what hides them, and Eyelines lets them do it with one action inst
 
 ## Level 5
 
-- **Attribute point:** Dexterity, to 17. It changes nothing today, and the next point will.
+- **Attribute point:** Dexterity, to 17. The modifier goes up at 18.
 - **Proficiency:** the bonus goes up to +2.
-- **Feat for the Bow:** [Loose and Gone](/mechanics/fighter-feats/#loose-and-gone), to be behind something else before anyone answers.
-- **Feat for the Knives:** [Gone Already](/mechanics/fighter-feats/#gone-already), for the same reason, at closer range.
+- **Feat for the Bow:** [Loose and Gone](/mechanics/fighter-feats/#loose-and-gone), to move to new cover after each shot.
+- **Feat for the Knives:** [Gone Already](/mechanics/fighter-feats/#gone-already), to get away after a hit.
 
 ## The Numbers
 
@@ -87,23 +87,23 @@ Nimbleness is what hides them, and Eyelines lets them do it with one action inst
 
 ## How a Turn Goes
 
-**Bow.** Hide with one action and shoot with the other. If the shot hits from hiding, it deals 2d4 for the bow, 2d6 for Measured Strike and 2d6 for Mortal Attack. Then Loose and Gone moves them up to 20 feet, to the next piece of cover. Against AC 13, that comes to about 15 damage a turn.
+**Bow.** Hide with one action and shoot with the other. A hit from hiding deals 2d4 for the bow, 2d6 for Measured Strike and 2d6 for Mortal Attack. Loose and Gone then moves them up to 20 feet to new cover. Against AC 13, this averages about 15 damage a turn.
 
-**Knives.** Wait for a friend to get there first; it is only polite. Then make a full attack combo, which is three attacks with the rapier and one with the dagger. Two Against One gives one of them advantage, and that is the one Mortal Attack wants. Against AC 13, that comes to about 18 damage a turn, and Gone Already gets them 10 feet clear afterward.
+**Knives.** Wait for an ally to engage first. Then make a full attack combo, with three rapier attacks and one dagger attack. Two Against One gives one attack advantage, which triggers Mortal Attack. Against AC 13, this averages about 18 damage a turn. Gone Already then moves them 10 feet away.
 
 ## Where It Struggles
 
-- **Alone.** Without a friend beside the target, the Knives lose their advantage, and drop to about 10 damage a turn.
-- **In the open.** The Bow needs something to hide behind. An empty field is a long afternoon.
-- **Against things that are not people.** Mortal Attack only works on humanoids.
-- **When cornered.** AC 12 does not stop much, and nothing in this build teaches them to [dodge](/mechanics/taking-a-turn/#dodge).
+- **Alone.** Without an ally beside the target, the Knives lose their advantage and drop to about 10 damage a turn.
+- **In the open.** The Bow needs cover to hide.
+- **Against non-humanoids.** Mortal Attack only works on humanoids.
+- **When cornered.** AC 12 is low, and nothing in this build helps them [dodge](/mechanics/taking-a-turn/#dodge).
 
 ## Make It Yours
 
-This rogue is good enough to get by. These are places where a different choice would change them:
+This is a solid but basic rogue. Consider changing these choices:
 
-- The leftover point of Dexterity, and whether another background would have wasted it.
+- The leftover point of Dexterity. Another background might use it.
 - The expertise at level 4. It could have gone into a Weapon Style.
-- The bow. There are others on the [weapons](/mechanics/weapons/) table.
+- The bow. There are other options on the [weapons](/mechanics/weapons/) table.
 - The other Feats [for rogues](/mechanics/feats/?suits=Rogues): Quiet Shot, Pinning Shot and Quiet Work.
-- Abstraction. This rogue has none to speak of, and a rogue with a little magic is another animal entirely.
+- Abstraction. A rogue with a little magic plays very differently.

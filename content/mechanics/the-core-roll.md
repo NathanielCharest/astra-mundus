@@ -1,6 +1,6 @@
 ---
 title: The Core Roll
-subtitle: One d20, and what you bring to it
+subtitle: How the d20 works
 order: 1
 group: Characters
 related:
@@ -9,21 +9,21 @@ related:
   - proficiency
 ---
 
-Everything in Astra Mundus that might go wrong goes through the same die. The d20 sits at the center of the game, and the smaller dice answer to it.
+The d20 is the core die of Astra Mundus. Any attempt that might fail uses it.
 
 ## Rolling the d20
 
-When a character tries something and the outcome is in doubt, the player rolls a d20 and adds what the character brings to the attempt: the modifier of the skill behind it, the level of a Knowledge Base if one applies, and the proficiency bonus if the character is proficient. The total is measured against a Difficulty Class, or DC, which says how hard the thing is to do. Meet it or beat it, and the attempt succeeds.
+Roll a d20 when a character tries something and the outcome is in doubt. Add the modifier of the skill being used. Add the level of a Knowledge Base if one applies, and the proficiency bonus if the character is proficient. Compare the total to the Difficulty Class (DC), which measures how hard the attempt is. If you meet or beat the DC, you succeed.
 
 **d20 + skill modifier + Knowledge Base level + proficiency bonus ≥ DC**
 
-The base DC is 11. Against it, a person of perfectly average ability and no particular training succeeds half the time.
+The base DC is 11. An average person with no training succeeds half the time.
 
-If there is no doubt, there is no roll.
+If the outcome is not in doubt, do not roll.
 
 ## Saving Throws
 
-A saving throw is a roll to resist something being done to you. It names the skill you roll, such as a Brace saving throw, and the DC you roll against.
+A saving throw is a roll to resist something done to you. It names a skill and a DC, such as a Brace saving throw against DC 13.
 
 ## Advantage
 
@@ -31,4 +31,4 @@ When you have advantage on a roll, roll two d20s and take the higher.
 
 ## The Smaller Dice
 
-The d20 decides whether a thing happens. The smaller dice (d4, d6, d8, d10 and d12) decide how much of it happens: the damage a blow deals, or the size of some other effect.
+The d20 decides whether something happens. The smaller dice (d4, d6, d8, d10 and d12) decide how much: the damage of a hit, or the size of another effect.

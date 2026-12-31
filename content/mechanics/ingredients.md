@@ -1,6 +1,6 @@
 ---
 title: Ingredients
-subtitle: What goes in the bag, and where it came from
+subtitle: Every ingredient, by rarity
 order: 15.6
 group: Crafting
 ingredientHeading: 3
@@ -10,7 +10,7 @@ related:
   - knowledge-bases
 ---
 
-Everything here can go into a [potion](/mechanics/potions/), either as the Core that decides what the potion does or as a Reagent that changes how. The [Alchemy Lab](/mechanics/alchemy-lab/) can go looking for them, and try them together.
+Any of these can go into a [potion](/mechanics/potions/). An ingredient can be the Core, which decides what the potion does, or a Reagent, which changes it. You can forage for them and combine them in the [Alchemy Lab](/mechanics/alchemy-lab/).
 
 ## Ubiquitous
 
@@ -18,67 +18,67 @@ Everything here can go into a [potion](/mechanics/potions/), either as the Core 
 
 *Natural. Combination. Core: Healing. Forest, Jungle, Mountains and Wetland.*
 
-*(Nobody agrees on which ones. They all seem to work a little.)*
+*(Mint, sage, or whatever grows by the door.)*
 
 ### Reindeer Moss
 
 *Natural. Attenuation. Core: Constitution. Mountains and Tundra.*
 
-*(It has never been in a hurry, and it would like you not to be either.)*
+*(It survives under six feet of snow.)*
 
 ### Gutter Nettle
 
 *Natural. Augmentation. Core: Poison. City, Forest and Wetland.*
 
-*(Picked with gloves by people who know, and without them by people who are about to.)*
+*(Wear gloves.)*
 
 ### Sea Salt
 
 *Natural. Solvation. Core: Antidote. Coast and Desert.*
 
-*(It keeps the fish, and it keeps the fisherman.)*
+*(It keeps fish and cleans wounds.)*
 
 ### Charcoal
 
 *Industrial. Attenuation. Core: Antidote. City, Forest, Mountains and Tundra.*
 
-*(A burned thing with room in it for other things.)*
+*(Grind it fine. It soaks up almost anything.)*
 
 ### Iron Filings
 
 *Industrial. Combination. Core: Stoneskin. City, Coast, Mountains and Ruins.*
 
-*(Swept up from under somebody else's work.)*
+*(Swept off the smithy floor.)*
 
 ### Lamp Oil
 
 *Industrial. Solvation. Core: Volatile. City and Desert.*
 
-*(Every kitchen has some, which explains several of the fires.)*
+*(Keep it away from the stove.)*
 
 ### Temple Dust
 
 *Arcane. Augmentation. Core: Willpower. City and Ruins.*
 
-*(Mostly it is dust. The rest is people having meant it.)*
+*(Centuries of prayer settle into the cracks.)*
 
 ### Grave Soil
 
 *Arcane. Combination. Core: Poison. Forest, Jungle, Ruins and Wetland.*
 
-*(Ask first. It costs nothing, and somebody may be listening.)*
+*(Ask the dead first.)*
 
 ### Old Ice
 
 *Arcane. Solvation. Core: Swiftness. Mountains and Tundra.*
 
-*(It has been water before, and remembers how to run.)*
+*(It remembers being a river.)*
 
 ### Drift Glass
 
 *Arcane. Attenuation. Core: Night Sight. Coast and Desert.*
 
-*(Light went into it a long time ago and has not finished coming out.)*
+*(It glows faintly for an hour after sunset.)*
 
 ## Common
 
@@ -86,97 +86,97 @@ Everything here can go into a [potion](/mechanics/potions/), either as the Core 
 
 *Natural. Attenuation. Core: Healing. City, Forest and Wetland.*
 
-*(Bitter, and so was the aunt who swore by it.)*
+*(Bitter. Chew it anyway.)*
 
 ### Comb Honey
 
 *Natural. Solvation. Core: Healing. City, Forest, Jungle and Mountains.*
 
-*(The bees were asked. The bees said no.)*
+*(Smoke the hive first.)*
 
 ### Cracklepine Resin
 
 *Natural. Augmentation. Core: Volatile. Coast and Forest.*
 
-*(It pops in the fire and jumps out of it. Do not lean over the pot.)*
+*(It spits in the fire. Do not lean over the pot.)*
 
 ### Drowsy Lily
 
 *Natural. Combination. Core: Sleep. Jungle and Wetland.*
 
-*(The frogs under it are never in any trouble.)*
+*(The frogs beneath it are always asleep.)*
 
 ### Goat Thistle
 
 *Natural. Augmentation. Core: Strength. Mountains and Tundra.*
 
-*(Goats eat it, and look what happened to them.)*
+*(The goats that eat it can break a fence.)*
 
 ### Cactus Pear
 
 *Natural. Solvation. Core: Constitution. Desert.*
 
-*(All of the water for a mile around, and it is very sure whose it is.)*
+*(The only water for a mile. Mind the spines.)*
 
 ### Ribbon Kelp
 
 *Natural. Combination. Core: Water Breathing. Coast and Wetland.*
 
-*(Cut it long and let it dry. It goes on swaying a little, on the line.)*
+*(Hung up to dry, it still sways with the tide.)*
 
 ### Lye
 
 *Industrial. Solvation. Core: Poison. City.*
 
-*(Soap, before it has learned any manners.)*
+*(Soap makers use it. It burns skin.)*
 
 ### Zinc
 
 *Industrial. Attenuation. Core: Stoneskin. Desert, Mountains and Ruins.*
 
-*(A dull gray metal that takes the damage so that something better does not have to.)*
+*(It corrodes first and protects the metal under it.)*
 
 ### Verdigris
 
 *Industrial. Augmentation. Core: Poison. City, Coast and Ruins.*
 
-*(The prettiest thing that ever happened to a cheap pot.)*
+*(Green crust from old copper pots.)*
 
 ### Spirits of Wine
 
 *Industrial. Solvation. Core: Loose Tongue. City.*
 
-*(It dissolves almost anything, promises included.)*
+*(It dissolves almost anything, including good sense.)*
 
 ### Candle Stubs
 
 *Arcane. Attenuation. Core: Willpower. City and Ruins.*
 
-*(Somebody sat up with these.)*
+*(Left over from an all-night vigil.)*
 
 ### Wisp Ash
 
 *Arcane. Combination. Core: Night Sight. Forest, Jungle and Wetland.*
 
-*(What is left in the lantern, on nights when nobody lit the lantern.)*
+*(Found in lanterns that nobody lit.)*
 
 ### Circle Chalk
 
 *Arcane. Augmentation. Core: Memory. City and Ruins.*
 
-*(Scraped up after the circle was closed. Check that it was closed.)*
+*(Make sure the circle is closed before you scrape it up.)*
 
 ### Hailstone
 
 *Arcane. Augmentation. Core: Swiftness. Coast, Mountains and Tundra.*
 
-*(Catch it before it lands. The ones that have landed have given up.)*
+*(Catch it before it lands.)*
 
 ### Blue Sand
 
 *Arcane. Combination. Core: Antidote. Desert.*
 
-*(The wind sorts it from the rest, and no one has found out why.)*
+*(The wind sorts it from the other sand.)*
 
 ## Rare
 
@@ -184,85 +184,85 @@ Everything here can go into a [potion](/mechanics/potions/), either as the Core 
 
 *Natural. Augmentation. Core: Healing. Forest, Mountains and Tundra.*
 
-*(It opens for an hour. Somebody has to be awake for it.)*
+*(It opens for one hour a night.)*
 
 ### Tortoise-Beast Shell
 
 *Natural. Combination. Core: Stoneskin. Desert.*
 
-*(They shed a plate every few years, and walk on without looking back.)*
+*(They shed one plate every few years.)*
 
 ### Glass Frog Slime
 
 *Natural. Solvation. Core: Climbing. Jungle and Wetland.*
 
-*(You can see its heart beating, and it can see your hands coming.)*
+*(You can see its heart beat through the skin.)*
 
 ### Widow Cap
 
 *Natural. Attenuation. Core: Poison. Forest and Wetland.*
 
-*(It tastes delicious. That was in the only letter we have on the subject.)*
+*(The victims all say it tastes delicious.)*
 
 ### Snow Lynx Whisker
 
 *Natural. Combination. Core: Dexterity. Mountains and Tundra.*
 
-*(Found on the ground, or not at all. Nobody has ever pulled one twice.)*
+*(Look for them on the ground. Do not pull one.)*
 
 ### Blind Eel Oil
 
 *Natural. Solvation. Core: Quiet. Coast and Wetland.*
 
-*(It lives where nothing makes a sound, and does not care for company.)*
+*(It lives in water too deep for sound.)*
 
 ### Quicksilver
 
 *Industrial. Solvation. Core: Swiftness. City, Mountains and Ruins.*
 
-*(It will not stay where it is put. That is the point of it.)*
+*(It never sits still.)*
 
 ### Fire Salts
 
 *Industrial. Augmentation. Core: Volatile. Desert and Mountains.*
 
-*(Keep them dry. Keep them cold. Keep them at your cousin's house.)*
+*(Keep them dry. Keep them cold.)*
 
 ### Amber
 
 *Industrial. Attenuation. Core: Memory. Coast and Forest.*
 
-*(A fly stopped to think, and it is still thinking.)*
+*(There is a fly inside, perfectly kept.)*
 
 ### Weaveglass Dust
 
 *Arcane. Augmentation. Core: Abstraction. Coast.*
 
-*(The shoals give it up in storms. The Empire counts the big pieces, and sweeps for the rest.)*
+*(Storms wash it onto the shoals. The Empire claims the big pieces.)*
 
 ### Echo Moss
 
 *Arcane. Combination. Core: Loose Tongue. Jungle and Ruins.*
 
-*(Speak kindly near it. It repeats things.)*
+*(It repeats what it hears.)*
 
 ### Broken Oath Ink
 
 *Arcane. Solvation. Core: Willpower. City and Ruins.*
 
-*(Lifted from a contract that somebody did not keep. There is no shortage; there is only a shortage of people who admit it.)*
+*(Lifted from a contract that somebody broke.)*
 
 ### Sleeping Frost
 
 *Arcane. Attenuation. Core: Sleep. Tundra.*
 
-*(It grows on the inside of the window, in the shape of a hand on a forehead.)*
+*(It grows on the inside of windows, in the shape of a hand.)*
 
 ### Mirage Water
 
 *Arcane. Attenuation. Core: Quiet. Desert.*
 
-*(Walk toward it with a jar and do not look straight at it.)*
+*(Do not look straight at it, or it is gone.)*
 
 ## Very Rare
 
@@ -270,73 +270,73 @@ Everything here can go into a [potion](/mechanics/potions/), either as the Core 
 
 *Natural. Combination. Core: Healing. Forest.*
 
-*(The oldest trees in Sulin give it to people they like. It is a short list.)*
+*(Only the oldest trees in Sulin give it, and only to people they like.)*
 
 ### King Viper Venom
 
 *Natural. Augmentation. Core: Poison. Desert and Jungle.*
 
-*(The king does not chase anyone. He has never needed to.)*
+*(One bite kills an ox.)*
 
 ### Cliff Eagle Feather
 
 *Natural. Attenuation. Core: Flight. Coast, Mountains and Tundra.*
 
-*(The nest is easy to reach, once.)*
+*(The nests are a long way up.)*
 
 ### Night Orchid
 
 *Natural. Attenuation. Core: Night Sight. Jungle.*
 
-*(It turns to follow the moon, and on dark nights it turns to follow you.)*
+*(It turns to follow the moon. On dark nights it follows you.)*
 
 ### Bell Bronze
 
 *Industrial. Combination. Core: Strength. Mountains and Ruins.*
 
-*(From the old clan bells of Volnyr. It took nine people to ring one, and none of them would let go first.)*
+*(From the old clan bells of Volnyr. It took nine people to ring one.)*
 
 ### Sunken Gold
 
 *Industrial. Solvation. Core: Constitution. Coast and Ruins.*
 
-*(It has been at the bottom for a long time, and came up exactly the same.)*
+*(A century underwater, and no tarnish.)*
 
 ### Assayer's Acid
 
 *Industrial. Solvation. Core: Volatile. City.*
 
-*(It tells the truth about gold. It is not gentle about anything else.)*
+*(It leaves gold alone and eats everything else.)*
 
 ### Still Water Pearl
 
 *Arcane. Solvation. Core: Water Breathing. Coast and Wetland.*
 
-*(It was made by something that held its breath for a hundred years.)*
+*(The oyster stayed shut for a hundred years.)*
 
 ### Lightning Glass
 
 *Arcane. Augmentation. Core: Swiftness. Coast and Desert.*
 
-*(The sky put its finger down, just here, and the sand never got over it.)*
+*(Dig where the lightning struck the sand.)*
 
 ### Burned Page
 
 *Arcane. Combination. Core: Memory. City and Ruins.*
 
-*(The fire read it last. The words are still in there, somewhere between the ash and the smell.)*
+*(The words are still in the ash.)*
 
 ### Humming Lotus
 
 *Natural. Attenuation. Core: Mana. Jungle and Wetland.*
 
-*(It holds one note, all night. Mages stop to listen, and cannot tell you afterward how long they stood there.)*
+*(It hums one note all night. Mages lose hours listening to it.)*
 
 ### Moonmilk
 
 *Arcane. Solvation. Core: Mana. Mountains and Ruins.*
 
-*(It seeps out of the rock where somebody started a spell and never finished it. It tastes like chalk, and then like an idea.)*
+*(It seeps from the rock where somebody left a spell unfinished.)*
 
 ## Exquisite
 
@@ -344,55 +344,55 @@ Everything here can go into a [potion](/mechanics/potions/), either as the Core 
 
 *Natural. Solvation. Core: Healing. Jungle and Wetland.*
 
-*(People have looked for one all their lives, and died very healthy from the walking.)*
+*(Some people search their whole lives for one.)*
 
 ### Leviathan Oil
 
 *Natural. Solvation. Core: Strength. Coast.*
 
-*(It washes up in a gray lump. Every gull on the beach stands well back from it.)*
+*(It washes up in gray lumps. The gulls will not touch it.)*
 
 ### Oldest Acorn
 
 *Natural. Combination. Core: Abstraction. Forest.*
 
-*(It has had a very good idea, and has been waiting for the right century.)*
+*(It fell before the Empire was founded, and it has not sprouted yet.)*
 
 ### Star Iron
 
 *Industrial. Augmentation. Core: Stoneskin. Desert, Mountains and Tundra.*
 
-*(It fell all that way and was not even dented.)*
+*(It fell from the sky without a dent.)*
 
 ### Judge's Seal Wax
 
 *Industrial. Combination. Core: Willpower. City.*
 
-*(It has to come from a sentence that was carried out. Do not ask the archivist how many there are to choose from.)*
+*(It must come from a sentence that was carried out.)*
 
 ### Glacier Heart
 
 *Arcane. Attenuation. Core: Constitution. Mountains and Tundra.*
 
-*(Blue all the way through, and very slightly warm.)*
+*(Blue all the way through, and slightly warm.)*
 
 ### Drowned Bell Silt
 
 *Arcane. Augmentation. Core: Loose Tongue. Ruins and Wetland.*
 
-*(From the lake at Neomonde, where nothing rings any more. It comes up in the net like something that wants to be asked.)*
+*(From the lake at Neomonde, where nothing rings any more.)*
 
 ### Weaver's Silk
 
 *Arcane. Combination. Core: Mana. Forest and Ruins.*
 
-*(This spider gave up on barns, and builds in the Weave. You can only see the web when you are very tired.)*
+*(These spiders build in the Weave. You can only see the web when you are very tired.)*
 
 ### Capacitor Salt
 
 *Industrial. Augmentation. Core: Mana. City.*
 
-*(Scraped out of a spell capacitor that somebody filled too many times. The Trade Union would like it back.)*
+*(Scraped out of a burned-out spell capacitor. The Trade Union wants it back.)*
 
 ## Legendary
 
@@ -400,19 +400,19 @@ Everything here can go into a [potion](/mechanics/potions/), either as the Core 
 
 *Natural. Augmentation. Core: Volatile. Coast and Mountains.*
 
-*(It is not hot. It is only waiting to be.)*
+*(Still warm, years after the dragon shed it.)*
 
 ### Tear of the First Tree
 
 *Natural. Solvation. Core: Healing. Forest and Jungle.*
 
-*(It wept once, for somebody in particular. The Wood Elves know the name, and will not say it to a person holding a bottle.)*
+*(It wept once. The Wood Elves know why, and they will not say.)*
 
 ### Oasis Bloom
 
 *Natural. Combination. Core: Swiftness. Desert.*
 
-*(The oasis was not there yesterday, and will not be there tomorrow. Pick quickly.)*
+*(The oasis will be gone tomorrow. Pick quickly.)*
 
 ### Last Clan Ember
 
@@ -424,22 +424,22 @@ Everything here can go into a [potion](/mechanics/potions/), either as the Core 
 
 *Arcane. Augmentation. Core: Willpower. Ruins.*
 
-*(From the capital that the Edict of the Sun burned in a single morning. It still faces east.)*
+*(From the capital that the Edict of the Sun burned in a single morning.)*
 
 ### Weaveglass Pearl
 
 *Arcane. Combination. Core: Flight. Coast.*
 
-*(The storm over the lake has a center, and the center has one of these in it.)*
+*(Found only at the center of the storm over the lake.)*
 
 ### First Snow
 
 *Arcane. Attenuation. Core: Abstraction. Tundra.*
 
-*(From before anyone had a word for it. It melts if you name it.)*
+*(It melts if you name it.)*
 
 ### Knot in the Weave
 
 *Arcane. Attenuation. Core: Mana. Jungle and Mountains.*
 
-*(It got tangled a long time ago, and nobody ever came to see about it. Do not pull on the loose end.)*
+*(Do not pull the loose end.)*

@@ -1,6 +1,6 @@
 ---
 title: Proficiency
-subtitle: What you have practiced
+subtitle: What a character is trained in
 order: 4
 group: Characters
 related:
@@ -10,7 +10,7 @@ related:
   - master-levels
 ---
 
-A character can be proficient in three kinds of thing:
+A character can be proficient in three kinds of things:
 
 - **Weapon Styles.** Every weapon is marked with the [Weapon Styles](/mechanics/weapon-styles/) it can be used with.
 - **Skills.**
@@ -32,4 +32,4 @@ The proficiency bonus starts at +1 and goes up by 1 every four Master Levels.
 
 ## Starting Proficiencies
 
-A new character picks three proficiencies, and a Middle Class background adds three more skills. [Character Creation](/mechanics/character-creation/) goes through it step by step.
+A new character picks three proficiencies, and a Middle Class background adds three more skills. See [Character Creation](/mechanics/character-creation/).

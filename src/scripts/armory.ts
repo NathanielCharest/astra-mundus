@@ -20,13 +20,13 @@ function decode() {
     const real = number > 0 && (drilled || left > 0);
     line.textContent = real ? `Not on the register · ${drilled ? 'Drilled' : 'Capacitor'}` : 'Forgery';
     if (!real) {
-      text.textContent = 'There is no such thing, so this is not a real model number. It is a perfectly good weapon with some paint on it.';
+      text.textContent = 'No weapon uses this number, so it is not a real model number.';
     } else if (drilled) {
       const style = ['Studious', 'Grace', 'Poise', 'Aggression', 'Defense'][left];
-      text.textContent = `The number is a real one: it carries a Feat that works in ${style}. The Trade Union says it has never made one.`;
+      text.textContent = `The number is valid. It means a Feat that works in ${style}. The Trade Union has no record of this model.`;
     } else {
       const charges = `${4 - left} ${left === 3 ? 'charge' : 'charges'}`;
-      text.textContent = `The number is a real one: it holds a rank ${left} spell, with ${charges} and a save DC of ${11 + left}. The Trade Union says it has never made one.`;
+      text.textContent = `The number is valid. It means a rank ${left} spell, with ${charges} and a save DC of ${11 + left}. The Trade Union has no record of this model.`;
     }
     return;
   }
@@ -35,13 +35,13 @@ function decode() {
   if (die === 2 || number < 4) {
     line.textContent = 'Forgery';
     text.textContent =
-      'No die has two sides, so this is not a real model number. Somebody has paid a great deal of money for a very convincing pipe.';
+      'This number does not match any damage die, so it is not a real model number.';
   } else {
     line.textContent = `Not on the register · ${power ? 'Power' : 'Burst'}`;
     text.textContent =
-      `The number is a real one: 1d${die} if it takes one hand and 2d${die} if it takes two, ` +
+      `The number is valid. It means 1d${die} for one hand or 2d${die} for two, ` +
       (power ? 'with bigger dice than the bow it extends.' : 'with 1 more attack in a full attack combo.') +
-      ' The Trade Union says it has never made one.';
+      ' The Trade Union has no record of this model.';
   }
 }
 // The finder shows its own message first, so this has to come after it.
@@ -66,7 +66,7 @@ function fit() {
     return { spare, ac: Number(dataset.base) + Math.max(0, Math.min(nimbleness, spare)) };
   });
   const best = Math.max(bare, ...worn.filter(({ spare }) => spare >= 0).map(({ ac }) => ac));
-  unarmored.textContent = ready ? `Without armor: AC ${bare}${bare === best ? ', which is as good as it gets for you' : ''}` : '';
+  unarmored.textContent = ready ? `Without armor: AC ${bare}${bare === best ? ', your best option' : ''}` : '';
   suits.forEach((suit, index) => {
     const note = suit.querySelector<HTMLElement>('.on-you')!;
     const { spare, ac } = worn[index];

@@ -8,12 +8,12 @@ const data = await alchemy();
 
 <Layout title="Alchemy Lab" path="/mechanics/alchemy-lab/">
   <h1>Alchemy Lab</h1>
-  <p class="lead">Find something, and see what it turns into.</p>
+  <p class="lead">Forage for ingredients and brew potions.</p>
   <p class="tip">
-    The rules are in <a href="/mechanics/potions/">Potions</a>, and everything on the shelf is in{' '}
+    The rules are in <a href="/mechanics/potions/">Potions</a>. Every ingredient is in{' '}
     <a href="/mechanics/ingredients/">Ingredients</a>.
   </p>
-  <noscript><p>The Lab needs JavaScript. The rules work just as well with dice.</p></noscript>
+  <noscript><p>The Lab needs JavaScript. You can also roll everything by hand.</p></noscript>
 
   <h2 id="forage">Go Foraging</h2>
   <form class="filters four" id="forage-form">
@@ -21,7 +21,7 @@ const data = await alchemy();
     <label>Knowledge <select name="field">{fields.map((field) => <option>{field}</option>)}</select></label>
     <label>Your bonus <input type="number" name="bonus" placeholder="0" min="-5" max="40" /></label>
     <label>Your d20 <input type="number" name="roll" placeholder="Roll for me" min="1" max="20" /></label>
-    <p class="wide hint">The bonus is Perception + your Knowledge Base level, and proficiency if you have it.</p>
+    <p class="wide hint">The bonus is Perception + your Knowledge Base level. Add proficiency if you have it.</p>
     <p class="count"><button class="go">Forage</button> <button type="button" id="copy" hidden>Copy the list</button></p>
   </form>
   <div id="found" aria-live="polite"></div>
@@ -32,7 +32,7 @@ const data = await alchemy();
     {uses.map((use) => <label>{use} <select name={use.toLowerCase()} /></label>)}
     <label>Your bonus <input type="number" name="skill" placeholder="0" min="-5" max="40" /></label>
     <p class="wide hint">
-      The bonus is Deconstruction + the Knowledge Base for the Core, and proficiency if you have it. Only Reagents rare enough for
+      The bonus is Deconstruction + the Knowledge Base for the Core. Add proficiency if you have it. Only Reagents rare enough for
       the Core are listed.
     </p>
   </form>

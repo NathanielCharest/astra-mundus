@@ -7,7 +7,7 @@ related:
   - attack-rolls
 ---
 
-On each turn, a player gets two actions and a reaction.
+Each turn, a player gets two actions and a reaction.
 
 ## Actions
 
@@ -22,52 +22,52 @@ On each turn, a player gets two actions and a reaction.
 | 2 actions | Make a full attack combo |
 | 2 actions | Cast a spell with more than one casting element |
 
-These are the basics. A character may learn to do more.
+Some Feats and Styles add more options.
 
 ## Move Speed
 
-Your base move speed is 20 feet, plus 5 feet for each point of your Nimbleness modifier. It never goes below 20: a negative modifier takes nothing away.
+Your base move speed is 20 feet, plus 5 feet for each point of your Nimbleness modifier. It never goes below 20.
 
 **Move speed = 20 + 5 × Nimbleness modifier**
 
-A character with a Nimbleness modifier of +2 moves up to 30 feet for each action they spend on it.
+A character with a Nimbleness modifier of +2 moves up to 30 feet per action.
 
 ## Reactions
 
-A reaction happens outside your own turn. There are two ways to use one.
+A reaction happens outside your turn. There are two kinds.
 
-**Prepared.** Spend an action on your turn to prepare a reaction. It can then be any action, taken at another moment in the turn order, up until your next turn.
+**Prepared.** Spend an action on your turn to prepare a reaction. It can be any action, taken at any point before your next turn.
 
 **Unprepared.** If you have spotted an attack, you can parry it or dodge it without preparing. Only a melee attack can be parried.
 
 ## Spotting
 
-Entering spotting means giving up an action to watch for what is coming. While you are in it, roll Perception whenever someone attacks you. If you meet or beat their attack roll, the attack is **spotted**. At base, your proficiency bonus does not apply to this roll.
+Spend an action to enter spotting. While spotting, roll Perception whenever someone attacks you. If you meet or beat their attack roll, the attack is **spotted**. At base, your proficiency bonus does not apply to this roll.
 
 **d20 + Perception ≥ attack roll**
 
-You can do this as many times as you are attacked, but only against the first attack each enemy makes in a round.
+You can spot any number of attacks, but only the first attack each enemy makes in a round.
 
 ## Parry
 
-A parry answers a spotted attack, and it is performed with a melee weapon. You cannot parry a ranged attack. There is no second roll: the attack is blocked, and you get a free attack in return. The free attack is a reactive one, so it uses Perception.
+You can parry a spotted attack if you hold a melee weapon. You cannot parry a ranged attack. There is no second roll. The attack is blocked, and you get a free attack. The free attack is reactive, so it uses Perception.
 
 ## Dodge
 
-A dodge is for getting out of the way entirely. Say that you mean to dodge before you roll to spot the attack, and add your Reaction modifier to the roll.
+Declare a dodge before you roll to spot the attack. Add your Reaction modifier to the roll.
 
 **d20 + Perception + Reaction ≥ attack roll**
 
-If you spot the attack, it misses, and the dodge has used your reaction. If you do not, you keep the reaction, but you cannot fall back on a parry against that attack. Unlike a parry, a dodge works against ranged attacks; it does not hit anybody back.
+If you spot the attack, it misses and your reaction is spent. If you do not, you keep your reaction, but you cannot parry that attack. A dodge works against ranged attacks; it does not give you a free attack.
 
 ## Full Attack Combo
 
-A full attack combo takes both of your actions. At base, it is two attacks with the main hand and one with the off hand. With a two-handed weapon, or with a [shield](/mechanics/armor/#shields) in the off hand, it is two attacks. The number of attacks can increase as a character levels a [Weapon Style](/mechanics/weapon-styles/).
+A full attack combo takes both of your actions. At base, it is two attacks with the main hand and one with the off hand. With a two-handed weapon, or with a [shield](/mechanics/armor/#shields) in the off hand, it is two attacks. The number can increase as you level a [Weapon Style](/mechanics/weapon-styles/).
 
 ## Stealth
 
-Entering stealth takes both actions, and something to hide behind. Roll Nimbleness; every enemy who might notice rolls Perception. The character is hidden from each one whose roll they meet or beat.
+Entering stealth takes both actions and requires cover. Roll Nimbleness. Every enemy who might notice rolls Perception. You are hidden from each enemy whose roll you meet or beat.
 
 **d20 + Nimbleness ≥ d20 + Perception**
 
-A hidden character has advantage on their next attack against an enemy who has not found them. Attacking ends the stealth, whether it hits or not, and so does stepping out into plain view.
+While hidden, you have advantage on your next attack against an enemy who has not found you. Attacking ends stealth, hit or miss. So does stepping into plain view.

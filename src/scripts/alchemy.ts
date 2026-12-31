@@ -161,7 +161,7 @@ function brew(wanted?: URLSearchParams) {
     text.append(line);
   }
   if (has('Augmentation') && rank === core.rarity) {
-    text.append(make('p', 'It is already Legendary, so the Augmentation only makes it harder to brew.'));
+    text.append(make('p', 'This potion is already Legendary. Augmentation only makes it harder to brew.'));
   }
   potion.replaceChildren(
     make('h3', `${strength.name} ${potionName(kinds)}`),

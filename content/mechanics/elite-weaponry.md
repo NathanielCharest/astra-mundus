@@ -1,6 +1,6 @@
 ---
 title: Elite Weaponry
-subtitle: Things you need a license for
+subtitle: Licensed firearms and enchanted weapons
 order: 10.5
 group: Combat
 related:
@@ -10,21 +10,21 @@ related:
   - imperial-judiciary
 ---
 
-There are [weapons](/mechanics/weapons/) that anybody can buy at a market, and there are weapons that come with paperwork. **Elite weapons** are the second kind. They are firearms, and melee weapons with an enchantment in them. All of them are military issue, so none is less than [Rare](/mechanics/weapons/#rarity).
+**Elite weapons** are firearms and enchanted melee weapons. All of them are military issue, so all of them are [Rare](/mechanics/weapons/#rarity) or above. You need a license to own one. For ordinary weapons, see [Weapons](/mechanics/weapons/).
 
 ## The License
 
-The Imperial Military decides who may have one, and it is strict about it. The trade itself is trusted to the [Arcanist Trade Union](/factions/arcanist-trade-union/), which builds the weapons, sells them and keeps the register. Imperial officers read the register, and they do not announce when they are coming.
+The Imperial Military strictly regulates who may have one. It trusts the [Arcanist Trade Union](/factions/arcanist-trade-union/) with the trade. The Trade Union builds the weapons, sells them and keeps the register. Imperial officers inspect the register without warning.
 
-A license names one person and one weapon. Soldiers carry theirs under their unit's license, and hand the weapon back when they leave.
+A license names one person and one weapon. Soldiers carry theirs under their unit's license. They return the weapon when they leave.
 
-Without the right license, an elite weapon is a crime, and not a small one. It does not matter whether the character bought it, found it, built it or was only holding it for a friend. The [Judiciary](/lore/imperial-judiciary/) treats it as the first act of a rebellion, on the grounds that it often has been.
+Having an elite weapon without the right license is a serious crime. It does not matter how the character got it. The [Judiciary](/lore/imperial-judiciary/) treats it as an act of rebellion.
 
-How a character comes by a license is up to the DM. So is what happens when somebody asks to see it.
+The DM decides how a character can get a license.
 
 ## Firearms
 
-Every firearm extends a bow. It has the same [Styles](/mechanics/weapon-styles/), range, critical range and damage type as the bow it comes from, and it takes the same number of hands. Then it does one of two things better.
+Every firearm extends a bow. It has the same [Styles](/mechanics/weapon-styles/), range, critical range and damage type as the bow it comes from, and it takes the same number of hands. It then improves on the bow in one of two ways.
 
 - **Power.** Its damage dice are one rank higher than the bow's.
 - **Burst.** A full attack combo made with it has 1 more attack.
@@ -40,21 +40,21 @@ The ranks of dice go d4, d6, d8, d10, d12.
 | HR-17 | His Reach 17, long arm rifle | Longbow | Power | 2d8 | 150 feet | Poise, Studious | Very Rare |
 | HS-54 | His Sermon 54, machine gun | Longbow | Burst | 2d6 | 150 feet | Poise, Studious | Very Rare |
 
-All of them deal Piercing damage and land a [critical hit](/mechanics/attack-rolls/#critical-hits) on a natural 20. The HM-9 and the HW-22 are one-handed, and the rest take two. Somebody with an HW-22 in each hand still gets only 1 more attack.
+All of them deal Piercing damage and land a [critical hit](/mechanics/attack-rolls/#critical-hits) on a natural 20. The HM-9 and the HW-22 are one-handed; the rest are two-handed. A character with an HW-22 in each hand still gets only 1 more attack.
 
-The title is for the license, the register and the chaplain. Everybody else uses the letters.
+The title appears on the license and in the register. Everyone else uses the model number.
 
-The **HH-68** is the one on the recruiting posters. It fires high velocity bullets in short bursts, and most of the infantry will tell you that they have never needed the third one. The **HR-17** has a long barrel and a patient owner.
+The **HH-68** is the standard infantry rifle. It fires high velocity bullets in short bursts. The **HR-17** is a long arm rifle for snipers.
 
-A firearm is a ranged weapon, so any Feat that works with a bow works with one. The exception is [Quiet Shot](/mechanics/fighter-feats/#quiet-shot). There is no quiet shot. Firing always ends [stealth](/mechanics/taking-a-turn/#stealth), and everybody in earshot knows roughly where it came from.
+A firearm is a ranged weapon, so any Feat that works with a bow works with one. The exception is [Quiet Shot](/mechanics/fighter-feats/#quiet-shot). Firing always ends [stealth](/mechanics/taking-a-turn/#stealth), and everyone in earshot knows roughly where the shot came from.
 
 ### Reading the Model Number
 
-The numbers are not in any order, and the Trade Union will not explain them. Anybody who has worked in one of its armories can explain them perfectly well.
+The model number is a code for the damage dice. The Trade Union does not explain it to the public, but any armorer can.
 
-1. **Odd or even.** An odd number is a power weapon, and an even one is a burst weapon. If it is odd, take 1 away.
-2. **Divide by 8, and keep the remainder.** That is the damage die. If nothing is left over, it is a d8.
-3. **Count the hands.** It rolls one die for each hand it takes to hold.
+1. **Odd or even.** An odd number is a power weapon; an even number is a burst weapon. If it is odd, subtract 1.
+2. **Divide by 8 and keep the remainder.** The remainder is the damage die. A remainder of 0 means a d8.
+3. **Count the hands.** The weapon rolls one die for each hand it needs.
 
 | Model | Kind | Divided by 8 | Remainder | Hands | Damage |
 | --- | --- | --- | --- | --- | --- |
@@ -65,17 +65,17 @@ The numbers are not in any order, and the Trade Union will not explain them. Any
 | HR-17 | Odd, power | 16 is 2 eights | 0 | 2 | 2d8 |
 | HS-54 | Even, burst | 54 is 6 eights | 6 | 2 | 2d6 |
 
-It works the other way around for a DM who wants a new one. Take any multiple of 8, add 4 for a d4, 6 for a d6 or nothing for a d8, and add 1 more if it is a power weapon.
+A DM can use the same code to number a new firearm. Start with any multiple of 8. Add 4 for a d4, 6 for a d6 or nothing for a d8. Add 1 more for a power weapon.
 
 ## Enchanted Melee Weapons
 
-An enchanted weapon is an ordinary melee weapon with one more thing in it. It keeps its usual damage, type, critical range and Styles. What is added is either a Feat or a spell capacitor, and never both.
+An enchanted weapon is an ordinary melee weapon with either a Feat or a spell capacitor. It never has both. It keeps its usual damage, type, critical range and Styles.
 
-The Military writes them down backward, with the weapon first and what was done to it after: *Halberd, Drilled, Model 14*. Everybody else says DH-14.
+The full nomenclature lists the weapon first and the enchantment second, as in *Halberd, Drilled, Model 14*. In general use, that is a DH-14.
 
 ### Weapons With a Feat
 
-These are called drilled weapons. The weapon has practiced, so that its owner does not have to. While a character is fighting with it, in a Style that the Feat works in, they have the Feat. They do not need the level it usually requires. Somebody who already has the Feat gets nothing more out of it.
+These are called drilled weapons. A character has the Feat while they fight with the weapon in a Style that the Feat works in. They do not need the level it usually requires. A character who already has the Feat gains nothing extra.
 
 | Model | Nomenclature | Feat | Style | Rarity |
 | --- | --- | --- | --- | --- |
@@ -86,12 +86,12 @@ These are called drilled weapons. The weapon has practiced, so that its owner do
 
 ### Weapons With a Spell Capacitor
 
-A capacitor is a crystal, set into the weapon, that holds a single [spell](/mechanics/spells/) and lets it out when told. The owner does not need any magic. It works in one of two ways:
+A capacitor is a crystal set into the weapon. It holds one [spell](/mechanics/spells/). The wielder does not need any magic to use it. It works in two ways:
 
-- **On a hit.** Once per turn, when an attack with the weapon hits, the wielder can let the spell go at the same creature. This does not take an action. A spell made against AC hits without another roll.
-- **On its own.** The wielder can spend an action to cast the spell from the weapon, at anything it could usually target. If it is made against AC, they roll the attack as they would with the weapon.
+- **On a hit.** Once per turn, when an attack with the weapon hits, the wielder can release the spell at the same creature. This does not take an action. A spell made against AC hits without another roll.
+- **On its own.** The wielder can spend an action to cast the spell from the weapon at any target it allows. If the spell is made against AC, they roll the attack as they would with the weapon.
 
-There is no casting roll and no Spontaneous check. The spell is always cast at its own rank, and does not grow with Master Level.
+There is no casting roll and no Spontaneous check. The spell is always cast at its own rank. It does not grow with Master Level.
 
 **Save DC = 11 + the spell's rank**
 
@@ -101,9 +101,9 @@ There is no casting roll and no Spontaneous check. The spell is always cast at i
 | 2 | 2 |
 | 3 | 1 |
 
-Nobody has built a capacitor that will hold more than rank 3, or nobody has registered one.
+No registered capacitor holds a spell above rank 3.
 
-Each use spends a charge. Charges are put back during a [Long Rest](/mechanics/long-rest/), and it does not take an activity. Anybody holding the weapon can do it with mana they have left, before the rest gives it back, and each charge costs the spell's normal mana. They do not need to know the spell. Someone without any mana can take the weapon to a Trade Union workshop, and pay.
+Each use spends a charge. You can restore charges during a [Long Rest](/mechanics/long-rest/) without spending an activity. Each charge costs the spell's normal mana, paid from the mana you have left before the rest restores it. You do not need to know the spell. A character without mana can pay a Trade Union workshop to do it.
 
 | Model | Nomenclature | Spell | Charges | Rarity |
 | --- | --- | --- | --- | --- |
@@ -112,15 +112,15 @@ Each use spends a charge. Charges are put back during a [Long Rest](/mechanics/l
 | CM-45 | Mace, Capacitor, Model 45 | [Poultice](/mechanics/spells/#poultice), rank 1 | 3 | Rare |
 | CS-14 | Spear, Capacitor, Model 14 | [Winter's Breath](/mechanics/spells/#winters-breath), rank 2 | 2 | Very Rare |
 
-The CM-45 is for field surgeons. It is used on its own, on a friend; nobody recommends the other way.
+The CM-45 is for field surgeons. They spend an action to cast Poultice on an ally, without hitting them.
 
-A mage with the [Alchemy](/mechanics/domain-feats/#alchemy) Feat can also put a spell into a weapon for a day, from Transformation level 4. That is not a capacitor, and no license covers it. The Trade Union has raised this with the Military more than once.
+A mage with the [Alchemy](/mechanics/domain-feats/#alchemy) Feat can also put a spell into a weapon for a day, from Transformation level 4. This is not a capacitor, and it does not need a license.
 
 ### Reading an Enchanted Model Number
 
-The first letter is **D** for drilled or **C** for capacitor, and the second is short for the weapon. The number works the way it does on a firearm, but with a different thing to divide by.
+The first letter is **D** for drilled or **C** for capacitor. The second letter stands for the weapon. The number is a code, as on a firearm, but it uses a different divisor.
 
-**Drilled.** Divide by 5, and the remainder is the Style that the Feat works in.
+**Drilled.** Divide by 5. The remainder is the Style that the Feat works in.
 
 | Remainder | Style |
 | --- | --- |
@@ -130,10 +130,10 @@ The first letter is **D** for drilled or **C** for capacitor, and the second is 
 | 4 | Defense |
 | 0 | Studious |
 
-**Capacitor.** Divide by 4, and the remainder is the rank of the spell. Take it from 4 to get the charges. A CS-14 is 3 fours with 2 left over, so the spell is rank 2, with 2 charges. Nothing is ever left with a remainder of 0, because nothing holds a rank 4.
+**Capacitor.** Divide by 4. The remainder is the rank of the spell. Subtract the rank from 4 to get the charges. For a CS-14, 14 divided by 4 leaves 2, so the spell is rank 2 with 2 charges. The remainder is never 0, because no capacitor holds a rank 4 spell.
 
 ## Titled Weapons
 
-A weapon with a name of its own is **Exquisite** or **Legendary**. There is one of each. Nobody issued it, it has no model number, and the Trade Union could not build another one if the Emperor asked.
+A titled weapon is **Exquisite** or **Legendary**. Each one is unique. It is not military issue and has no model number. The Trade Union cannot build another.
 
-His Reach is a title too, but there are racks of those. A titled weapon got its name from something it did.
+Firearm titles such as His Reach are different; they name a model, not a single weapon. A titled weapon earned its name through something it did.

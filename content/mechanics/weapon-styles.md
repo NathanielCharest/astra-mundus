@@ -1,6 +1,6 @@
 ---
 title: Weapon Styles
-subtitle: Five ways to hold a weapon
+subtitle: Five ways to fight
 order: 8
 group: Combat
 related:
@@ -9,7 +9,7 @@ related:
   - taking-a-turn
 ---
 
-There are five Weapon Styles. Each is associated with an attribute, and every [weapon](/mechanics/weapons/) is marked with the Styles it can be used with.
+There are five Weapon Styles. Each one belongs to an attribute. Every [weapon](/mechanics/weapons/) lists the Styles it can be used with.
 
 | Style | Attribute |
 | --- | --- |
@@ -19,13 +19,13 @@ There are five Weapon Styles. Each is associated with an attribute, and every [w
 | Defense | Strength (STR) |
 | Studious | Abstraction (ABS) |
 
-The attribute also decides what you roll to hit. A melee attack made in a Style uses a skill of the Style's attribute: Precision for Dexterity, Stability for Strength, and Deconstruction for Abstraction. [Attack Rolls](/mechanics/attack-rolls/) has the full table, ranged weapons included.
+The attribute also decides what you roll to hit in melee. Dexterity Styles use Precision; Strength Styles use Stability; Studious uses Deconstruction. [Attack Rolls](/mechanics/attack-rolls/) has the full table, including ranged weapons.
 
-At the start of your turn, you can change the Style you are using, if your weapon supports it.
+You can change your Style at the start of your turn, if your weapon supports the new one.
 
 ## Starting Styles
 
-Style levels can be bought at character creation, the same way [Knowledge Bases](/mechanics/knowledge-bases/) are. The points come from the [reserve](/mechanics/attributes-and-skills/) of the Style's own attribute, and a reserve of zero or lower gives none. Strength pays for Aggression and Defense, and Dexterity pays for Grace and Poise. Abstraction pays for Studious out of the same points that buy [magic affinities](/mechanics/magic/), so a scholar has to choose.
+You buy Style levels at character creation, the same way as [Knowledge Bases](/mechanics/knowledge-bases/). The points come from the [reserve](/mechanics/attributes-and-skills/) of the Style's attribute. A reserve of zero or lower gives none. Strength pays for Aggression and Defense; Dexterity pays for Grace and Poise. Abstraction pays for Studious, and those same points also buy [magic affinities](/mechanics/magic/).
 
 | Starting level | Total cost |
 | --- | --- |
@@ -33,7 +33,7 @@ Style levels can be bought at character creation, the same way [Knowledge Bases]
 | 2 | 3 points |
 | 3 | 6 points |
 
-Level 3 is as high as a new character can go. After that, a Style gains experience by Training during a [Long Rest](/mechanics/long-rest/), and an [expertise](/mechanics/master-levels/) can add a level.
+A new character cannot go above level 3. After creation, a Style gains experience by Training during a [Long Rest](/mechanics/long-rest/). An [expertise](/mechanics/master-levels/) can also add a level.
 
 ## What Every Style Gives
 
@@ -43,7 +43,7 @@ Level 3 is as high as a new character can go. After that, a Style gains experien
 | 3 | Add 1 attack to your full attack combo |
 | 6 | Add 1 more attack to your full attack combo |
 
-At levels 2, 4 and 5, the Styles go their own ways.
+Levels 2, 4 and 5 are different for each Style.
 
 ## Grace
 
@@ -55,12 +55,12 @@ At levels 2, 4 and 5, the Styles go their own ways.
 
 - **Level 2:** If you use an attack combo during your turn, you may make one spotting check with advantage before your next turn.
 - **Level 4:** Make all spotting checks with advantage.
-- **Level 5:** You can dodge any attack without spotting it. There is no roll, and the attack misses. It still takes your reaction.
+- **Level 5:** You can dodge any attack without spotting it. There is no roll; the attack misses. This still uses your reaction.
 
 ## Aggression
 
-- **Level 2:** You can make your attacks with advantage, but attacks against you also have advantage until your next turn.
-- **Level 4:** You can make every attack in an attack combo with advantage, but any attack that misses allows the target a free reaction.
+- **Level 2:** You can make your attacks with advantage. If you do, attacks against you also have advantage until your next turn.
+- **Level 4:** You can make every attack in an attack combo with advantage. If you do, each miss gives the target a free reaction.
 - **Level 5:** Roll triple dice on critical hits.
 
 ## Defense
@@ -73,4 +73,4 @@ At levels 2, 4 and 5, the Styles go their own ways.
 
 - **Level 2:** You may add your Perception modifier to all the attack rolls in your attack combos.
 - **Level 4:** Add 1 to the critical range of your weapon during attack combos.
-- **Level 5:** When any attack in a combo lands, roll damage as though every attack in it had hit.
+- **Level 5:** If any attack in a combo hits, roll damage as if every attack in it had hit.

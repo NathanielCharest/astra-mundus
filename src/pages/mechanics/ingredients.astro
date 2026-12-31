@@ -48,7 +48,7 @@ const filters = [
     }
     <p class="count"><span id="count" aria-live="polite">{ingredients.length} ingredients</span> <button type="reset" hidden>Clear filters</button></p>
   </form>
-  <p class="none" id="none" hidden>No ingredient matches all of that. Try clearing a filter.</p>
+  <p class="none" id="none" hidden>No ingredient matches these filters. Try clearing one.</p>
   <nav class="jumps" aria-label="Jump to">
     {groups.map(({ strength, id }) => <a href={`#${id}`}>{strength.name}</a>)}
   </nav>

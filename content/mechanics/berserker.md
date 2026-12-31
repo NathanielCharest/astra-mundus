@@ -1,6 +1,6 @@
 ---
 title: Berserker
-subtitle: Levels 1 to 5, as a Primal or as the Mortal Beast
+subtitle: Levels 1 to 5, as a Primal or a Mortal Beast
 order: 25
 group: Example Builds
 related:
@@ -10,36 +10,36 @@ related:
   - fighter-feats
 ---
 
-A berserker has looked at the usual arrangement, where you try to hit the other person and also try not to be hit, and has dropped the second half. It saves a great deal of time.
+A berserker gives up defense for damage.
 
-This guide makes two of them from the same dice. They fight in the same [Style](/mechanics/weapon-styles/#aggression), and they get there from opposite ends.
+This guide builds two berserkers from the same scores. Both fight in the [Aggression](/mechanics/weapon-styles/#aggression) Style.
 
-**The Primal** comes from the highlands of [Unkai-Mikuni](/locations/unkai-mikuni/), where an old shaman taught them to pay attention the way an animal does: to one thing, completely, until it stops moving. They can be a wolf about it, or a bear, or a cat. They are perfectly calm the whole time, and people find that worse.
+**The Primal** comes from the highlands of [Unkai-Mikuni](/locations/unkai-mikuni/). An old shaman taught them to focus like an animal: on one thing, completely, until it stops moving. They can take on the focus of a wolf, a bear or a cat. They stay calm the whole time.
 
-**The Mortal Beast** has no magic at all. They are only a person, and it says so on their papers. They are very large, they do not get tired when they should, and they have been hit with a cart. The cart was a write-off.
+**The Mortal Beast** has no magic at all. They are just very large, very strong and very hard to stop. They were once hit by a cart. The cart broke.
 
 ## Level 1
 
 ### Scores
 
-These are modest dice: 14, 13, 12, 10, 9 and 8. Most players will roll a little better, and will have a few more points to spend. The number in brackets is the modifier.
+This guide uses modest scores: 14, 13, 12, 10, 9 and 8. Most players will roll a little better and have more points to spend. The number in brackets is the modifier.
 
 | | STR | DEX | CON | ABS | MEM | WIL |
 | --- | --- | --- | --- | --- | --- | --- |
 | Primal | 14 (+2) | 10 (+0) | 12 (+1) | 9 (−1) | 8 (−1) | 13 (+1) |
 | Mortal Beast | 14 (+2) | 10 (+0) | 13 (+1) | 9 (−1) | 8 (−1) | 12 (+1) |
 
-Strength does the hitting for both. The Primal wants Willpower next, because later on it will pay for their magic. The Mortal Beast wants Constitution, so as to be there for longer. Neither of them was ever going to be a scholar.
+Both attack with Strength. The Primal puts Willpower second, because it will pay for their magic later. The Mortal Beast puts Constitution second, for HP.
 
 ### Background
 
-- **Primal: Upper Class.** There is no money in it. The shaman picked one pupil in thirty years, and did not let them give up. They take Primal at level 2 and Natural at level 1.
-- **Mortal Beast: Poor.** Aggression at level 1, Kinesthetic at level 1, and one extra Feat. They were paid by the crate.
+- **Primal: Upper Class.** They did not grow up rich. The shaman took one pupil in thirty years. They take Primal at level 2 and Natural at level 1.
+- **Mortal Beast: Poor.** Aggression at level 1, Kinesthetic at level 1, and one extra Feat. They worked on the docks.
 
 ### Points
 
 - **Primal.** Strength gives 4 points: three for Aggression at level 2, and one for Defense at level 1. Willpower gives 3, which buy +1 each in Stability, Nimbleness and Focus.
-- **Mortal Beast.** Strength gives 4 points. Two raise Aggression to level 2, and one buys Defense at level 1. The last one buys nothing. Willpower gives 2, which buy +1 each in Stability and Abstain.
+- **Mortal Beast.** Strength gives 4 points. Two raise Aggression to level 2, and one buys Defense at level 1. One is left over. Willpower gives 2, which buy +1 each in Stability and Abstain.
 
 ### The Two Paths
 
@@ -52,33 +52,33 @@ Strength does the hitting for both. The Primal wants Willpower next, because lat
 | Weapon | A greataxe | A maul |
 | Armor | Medium | Medium |
 
-Aggression at level 2 is the center of both builds. It gives advantage on every attack, and gives the same to everybody attacking back. Decide each turn whether it is worth it. It usually is, and that is how berserkers die.
+Both builds depend on Aggression at level 2. It gives advantage on their attacks, but enemies also get advantage against them. Decide each turn whether it is worth the risk.
 
 ## Level 2
 
 - **Attribute point:** Strength to 15, for both.
-- **Skill points:** Nimbleness and Focus for the Primal. Nimbleness and Abstain for the Mortal Beast, who has a feeling the second one will come up.
+- **Skill points:** Nimbleness and Focus for the Primal. Nimbleness and Abstain for the Mortal Beast. Abstain helps with death checks.
 
 ## Level 3
 
 - **Attribute point:** Strength to 16. The modifier goes up to +3.
-- **Feat for the Primal:** [One With Nature](/mechanics/domain-feats/#one-with-nature). Willpower now sets their mana, and they have some for the first time.
-- **Readied spells for the Primal:** two, Poultice and Draw It Out. Both are for putting themselves back together.
+- **Feat for the Primal:** [One With Nature](/mechanics/domain-feats/#one-with-nature). Willpower now sets their mana pool, so they have mana for the first time.
+- **Readied spells for the Primal:** two, Poultice and Draw It Out. Both can heal the Primal.
 - **Feat for the Mortal Beast:** [Keep Coming](/mechanics/fighter-feats/#keep-coming).
-- **Armor for the Mortal Beast:** heavy, as soon as somebody makes it in that size.
+- **Armor for the Mortal Beast:** heavy, as soon as they can afford it.
 
 ## Level 4
 
 - **Attribute point:** Willpower to 14 for the Primal, Constitution to 14 for the Mortal Beast.
-- **Expertise:** Primal to level 3 for the Primal, which makes the bear tougher. Aggression to level 3 for the Mortal Beast, which adds an attack to the combo.
-- **Readied spell for the Primal:** Not Yet. A berserker is exactly who it was made for.
+- **Expertise:** Primal to level 3 for the Primal, which improves the bear. Aggression to level 3 for the Mortal Beast, which adds an attack to the combo.
+- **Readied spell for the Primal:** Not Yet, to survive at 0 HP.
 
 ## Level 5
 
 - **Attribute point:** Constitution, to 13 or to 15.
 - **Proficiency:** the bonus goes up to +2.
-- **Feat for the Primal:** [The Bite](/mechanics/fighter-feats/#the-bite), which is where the mana goes from now on.
-- **Readied spell for the Primal:** Green Rain, in case anybody else was hurt.
+- **Feat for the Primal:** [The Bite](/mechanics/fighter-feats/#the-bite), which uses most of their mana.
+- **Readied spell for the Primal:** Green Rain, to heal allies.
 - **Feat for the Mortal Beast:** [No Such Wall](/mechanics/fighter-feats/#no-such-wall).
 
 ## The Numbers
@@ -95,28 +95,28 @@ Aggression at level 2 is the center of both builds. It gives advantage on every 
 | Death check | +1 | +2 | +3 | +5 |
 | Move speed | 25 feet | 30 feet | 20 feet | 25 feet |
 
-Damage is against AC 11 at level 1, and AC 13 at level 5. It counts Overcommit for the Mortal Beast, and The Bite for the Primal at level 5.
+Damage is against AC 11 at level 1 and AC 13 at level 5. It counts Overcommit for the Mortal Beast, and The Bite for the Primal at level 5.
 
 ## How a Turn Goes
 
-**Primal.** Choose the animal before the fight starts, if there is time. The bear is for being outnumbered, the wolf is for having friends, and the cat is for archers. Then make a full attack combo every turn, and spend 1 mana on The Bite with the first hit. A Poultice takes one action, so they can heal themselves and still swing once.
+**Primal.** Choose an animal before the fight starts, if there is time. Use the bear when outnumbered, the wolf beside allies, and the cat against archers. Then make a full attack combo every turn. Spend 1 mana on The Bite with the first hit. Poultice takes one action, so they can heal themselves and still make one attack.
 
-**Mortal Beast.** Walk up to it and hit it with the maul. Take the advantage from Aggression, take the -2 AC from Overcommit, and make three attacks. When something hurts them, Keep Coming closes the distance on somebody else's turn. When something puts them down, Not Finished gives them one more turn of their own, and they know what to do with it.
+**Mortal Beast.** Get close and attack with the maul. Use the advantage from Aggression, take the -2 AC from Overcommit, and make three attacks. When an enemy hurts them, Keep Coming lets them move closer at once. When they drop to 0 HP, Not Finished gives them one more turn.
 
 ## Where It Struggles
 
-- **Against a crowd.** Everyone who attacks a berserker gets advantage, and there is only one berserker.
-- **Primal, when the mana is gone.** The Bite and the healing come out of the same 20 points.
-- **Mortal Beast, against anything clever.** They have no answer to a spell that goes for the mind.
-- **Mortal Beast, against distance.** They will get there. It may take a while.
-- **For everybody else in the party.** Somebody has to carry the bandages. Ask [a white mage](/mechanics/white-mage/), nicely.
+- **Against a crowd.** Every enemy who attacks them gets advantage.
+- **Primal, without mana.** The Bite and their healing share the same 20 mana.
+- **Mortal Beast, against magic.** They have little defense against spells that target the mind.
+- **Mortal Beast, at range.** They have no ranged attack and low speed.
+- **Both, in a long day.** They take a lot of damage. Bring a [white mage](/mechanics/white-mage/).
 
 ## Make It Yours
 
-These two are quite dangerous enough. These are places where a different choice would change them:
+These are solid but basic builds. Consider changing these choices:
 
-- Both of them bought a level of Defense, and this guide never uses it. A fighter can change Style at the start of a turn.
-- [One After Another](/mechanics/fighter-feats/#one-after-another) likes a combo with a great many attacks, and a maul is not the way to get one.
-- [Eat What You Kill](/mechanics/fighter-feats/#eat-what-you-kill), for a Primal with a crowd to get through.
-- [Who's Next?](/mechanics/fighter-feats/#whos-next), for a Mortal Beast with an audience.
-- The Primal's expertise went into the magic. It could have gone into the axe.
+- Both have Defense at level 1, and this guide does not use it. A fighter can change Style at the start of a turn.
+- [One After Another](/mechanics/fighter-feats/#one-after-another) works best in a combo with many attacks. A maul does not give many.
+- [Eat What You Kill](/mechanics/fighter-feats/#eat-what-you-kill), for a Primal who fights groups.
+- [Who's Next?](/mechanics/fighter-feats/#whos-next), for a Mortal Beast who fights groups.
+- The Primal's expertise went into Primal. It could go into Aggression.

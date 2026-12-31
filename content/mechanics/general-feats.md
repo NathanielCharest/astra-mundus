@@ -1,6 +1,6 @@
 ---
 title: General Feats
-subtitle: For anybody at all
+subtitle: Feats with no requirements
 order: 16
 group: Feats
 featHeading: 2
@@ -10,12 +10,12 @@ related:
   - fighter-feats
 ---
 
-These Feats ask for nothing in advance. They need no [Weapon Style](/mechanics/weapon-styles/) and no affinity, and a baker can take one as easily as a Judge.
+These Feats have no requirements. Any character can take them.
 
 ## Walk It Off
 
 *Protection. Always on.*
 
-When the character makes a death check, they can roll Insouciance in place of Abstain. [Health](/mechanics/health/) explains death checks.
+The character can roll Insouciance instead of Abstain on [death checks](/mechanics/health/).
 
-*(Some people hold on because they refuse to go. Others hold on because they have not been paying attention to how bad it is.)*
+*(They have had worse. They have not, but they say so.)*

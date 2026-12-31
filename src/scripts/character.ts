@@ -53,7 +53,7 @@ function save() {
   try {
     localStorage.setItem(key, JSON.stringify({ current: mine.id, party }));
   } catch {
-    say('This browser will not keep the character. Copy the link before you leave.');
+    say('This browser cannot save the character. Copy the link before you leave.');
   }
 }
 
@@ -151,7 +151,7 @@ function scoresStep(sheet: Sheet) {
         again && button('Reroll', () => change(() => {
           mine.rolls[index] = rollScore();
           mine.rerolled = true;
-          say(`The new roll is ${mine.rolls[index]}, and it stands.`);
+          say(`The new roll is ${mine.rolls[index]}, and you must keep it.`);
         }), { 'aria-label': `Reroll total ${index + 1}` }),
       );
     }),
@@ -169,7 +169,7 @@ function scoresStep(sheet: Sheet) {
     }),
   );
   return step('1. Scores', '/mechanics/character-creation/#1-roll-your-scores',
-    'Roll 4d6 six times, here or at the table, and add up the highest three each time. One total can be rerolled, and the new one stands. The totals below are ordinary ones, until you change them.',
+    'Roll 4d6 six times, here or at the table, and add up the highest three each time. You may reroll one total, but you must keep the new one. The totals below are typical scores.',
     button('Roll for me', () => change(() => {
       mine.rolls = mine.rolls.map(() => rollScore());
       mine.rolled = true;
@@ -183,7 +183,7 @@ function backgroundStep() {
   const all = [...book.styles, ...book.domains, ...book.knowledge];
   const groupOf = (name: string) => (book.styles.includes(name) ? 'Weapon Styles' : book.domains.includes(name) ? 'Affinities' : 'Knowledge Bases');
   return step('2. Background', '/mechanics/character-creation/#2-choose-a-socioeconomic-background',
-    'Where a character comes from decides who taught them, and what it cost.',
+    'Your background gives you free levels, a Feat or proficiencies.',
     grid(
       labeled('Background', pick('background', mine.background, backgrounds, (value) => {
         mine.background = value;
@@ -198,8 +198,8 @@ function backgroundStep() {
           all.filter((name) => from.includes(name)).map((value) => ({ value, ...(from.length > 7 && { group: groupOf(value) }) })),
           (value) => (mine.gifts[index] = value), 'Choose one'))),
     ),
-    mine.background === 'Poor' && el('p', { className: 'hint' }, 'Being Poor also brings a second Feat, under step 5.'),
-    mine.background === 'Middle Class' && el('p', { className: 'hint' }, 'Middle Class also brings three more skill proficiencies, under step 4.'),
+    mine.background === 'Poor' && el('p', { className: 'hint' }, 'A Poor character also gets a second Feat in step 5.'),
+    mine.background === 'Middle Class' && el('p', { className: 'hint' }, 'A Middle Class character also gets three more skill proficiencies in step 4.'),
   );
 }
 
@@ -210,7 +210,7 @@ const pool = (sheet: Sheet, name: string) => {
 
 function pointsStep(sheet: Sheet) {
   return step('3. Points', '/mechanics/character-creation/#3-spend-what-your-attributes-give-you',
-    'Level 1 costs 1 point, level 2 costs 2 more, and level 3 costs 3 more. What the background gave is already counted, and free.',
+    'Level 1 costs 1 point, level 2 costs 2 more, and level 3 costs 3 more. Levels from your background are free and already counted.',
     ...sheet.pools.filter(({ attribute }) => attribute !== 'Willpower').flatMap(({ attribute, buys }) => [
       pool(sheet, attribute),
       grid(...buys.map((name) => {
@@ -274,7 +274,7 @@ function featPicker(sheet: Sheet, slot: { key: string; label: string }) {
 
 function featsStep(sheet: Sheet) {
   return step('5. Feats', '/mechanics/feats/',
-    'Only the Feats this character can take are listed. More of them open up with levels in Styles, affinities and Knowledge Bases.',
+    'This lists only the Feats this character can take. Levels in Styles, affinities and Knowledge Bases unlock more.',
     ...featSlots(mine).filter(({ key }) => key === '1' || key === 'poor').map((slot) => featPicker(sheet, slot)));
 }
 
@@ -306,12 +306,12 @@ function levelsStep(sheet: Sheet) {
   });
   const earned = el('details', { open: earnedOpen },
     el('summary', {}, 'Levels earned by use and study'),
-    el('p', { className: 'hint' }, 'Add the levels that came from filling an experience bar.'),
+    el('p', { className: 'hint' }, 'Add levels gained from experience here.'),
     grid(...tracks.map(({ value: name }) =>
       labeled(name, pick(`earned-${name}`, String(mine.earned[name] ?? 0), upTo(6), (value) => (mine.earned[name] = Number(value)))))));
   earned.addEventListener('toggle', () => (earnedOpen = earned.open));
   return step('6. Master Levels', '/mechanics/master-levels/',
-    'Every level brings an attribute point, and then a Feat, two skill points or an expertise in turn.',
+    'Every level gives an attribute point. It also gives a Feat, two skill points or an expertise.',
     grid(labeled('Master Level', pick('level', String(mine.level), upTo(maxLevel, 1), (value) => (mine.level = Number(value))))),
     ...parts, earned);
 }
@@ -320,7 +320,7 @@ function spellsStep(sheet: Sheet) {
   const ranked = sheet.known.filter(({ rank }) => rank > 0);
   if (!sheet.casting.length) return null;
   return step('7. Spells', '/mechanics/magic/#readied-spells',
-    `There is room for ${sheet.readiedLimit} Readied and ${sheet.memorizedLimit} Memorized. Cantrips are always ready, and are already on the sheet.`,
+    `There is room for ${sheet.readiedLimit} Readied and ${sheet.memorizedLimit} Memorized. Cantrips are always ready and already on the sheet.`,
     el('p', { className: sheet.ready.length > sheet.readiedLimit ? 'pool over' : 'pool' }, `Readied: ${sheet.ready.length} of ${sheet.readiedLimit}`),
     el('p', { className: sheet.memorized.length > sheet.memorizedLimit ? 'pool over' : 'pool' }, `Memorized: ${sheet.memorized.length} of ${sheet.memorizedLimit}`),
     el('table', { className: 'plain' },
@@ -345,7 +345,7 @@ function gearStep(sheet: Sheet) {
   const hp = el('input', { type: 'number', name: 'hp', min: '1', inputMode: 'numeric', value: mine.hp ? String(mine.hp) : '', placeholder: `${sheet.averageHp} on average` });
   hp.addEventListener('change', () => change(() => (mine.hp = Math.max(0, Math.trunc(hp.valueAsNumber) || 0))));
   return step(sheet.casting.length ? '8. Gear and HP' : '7. Gear and HP', '/mechanics/armory/',
-    'What a new character can afford is up to the DM. Firearms and enchanted weapons need a license.',
+    'The DM decides what a new character can afford. Firearms and enchanted weapons need a license.',
     grid(
       labeled('Armor', pick('armor', mine.armor, book.armor.map(({ title }) => title), (value) => (mine.armor = value), 'None')),
       labeled('Main hand', pick('main', mine.main, weapons(() => true), (value) => {
@@ -362,8 +362,8 @@ function gearStep(sheet: Sheet) {
       mine.hp = sheet.hpDice.reduce((sum, { count, plus }) => sum + plus + Array.from({ length: count }, () => die(4)).reduce((a, b) => a + b), 0);
       say(`Rolled ${mine.hp} HP.`);
     })),
-    labeled('Everything else', write('carrying', 1500, 'Rope, two potions, somebody else\u2019s letter', true)),
-    labeled('Notes', write('notes', 1500, 'Where they come from, and who is looking for them', true)),
+    labeled('Everything else', write('carrying', 1500, 'Rope, two potions, a letter', true)),
+    labeled('Notes', write('notes', 1500, 'Backstory, allies, enemies', true)),
   );
 }
 
@@ -371,7 +371,7 @@ function showForm(sheet: Sheet) {
   // Rebuilding the form should not lose the reader's place in it.
   const active = document.activeElement?.closest('#form') ? (document.activeElement as HTMLInputElement).name : '';
   at('form').replaceChildren(
-    grid(labeled('Name', write('name', 60, 'Somebody')), labeled('Who they are', write('concept', 120, 'A ferry guard with opinions'))),
+    grid(labeled('Name', write('name', 60, 'Unnamed')), labeled('Who they are', write('concept', 120, 'A retired ferry guard'))),
     scoresStep(sheet), backgroundStep(), pointsStep(sheet), skillsStep(sheet), featsStep(sheet), levelsStep(sheet),
     ...[spellsStep(sheet)].filter((part) => !!part), gearStep(sheet),
     button('See the finished sheet', () => look('sheet'), { className: 'go' }),
@@ -412,7 +412,7 @@ function showSheet(sheet: Sheet) {
           el('summary', {}, sheet.wrong.length ? `${sheet.wrong.length} to fix, ${sheet.todo.length} to look at` : `${sheet.todo.length} left to look at`),
           el('ul', {}, ...notices))]
       : []),
-    el('h2', { className: 'who' }, mine.name || 'Somebody'),
+    el('h2', { className: 'who' }, mine.name || 'Unnamed'),
     el('p', { className: 'card-line' }, [`Master Level ${mine.level}`, mine.background, mine.concept].filter(Boolean).join(' \u00b7 ')),
     el('div', { className: 'boxes' }, ...boxes.map(([name, value]) => el('div', {}, el('span', {}, name), el('strong', {}, value)))),
     el('div', { className: 'scores' }, ...attributes.map((name) =>
@@ -420,7 +420,7 @@ function showSheet(sheet: Sheet) {
         el('h3', {}, `${name} ${sheet.worn[name]}`, el('span', {}, signed(modifier(sheet.worn[name])))),
         el('ul', {}, ...skillsOf[name].map((skill) =>
           el('li', {}, `${skill}${sheet.proficient.includes(skill) ? ' \u2022' : ''}`, el('span', {}, signed(sheet.totals[skill])))))))),
-    el('p', { className: 'hint' }, `A dot marks a proficiency, and its bonus is already counted. Spotting does not use it, so spot with ${signed(sheet.modifiers.Perception)}.`),
+    el('p', { className: 'hint' }, `A dot marks a proficiency. The bonus is already counted. Spotting does not use it; roll ${signed(sheet.modifiers.Perception)} to spot.`),
     el('dl', { className: 'learned' },
       ...([['Weapon Styles', book.styles], ['Affinities', book.domains], ['Knowledge Bases', book.knowledge]] as [string, string[]][]).map(
         ([name, tracks]) => el('div', {}, el('dt', {}, name), el('dd', {}, levelsOf(tracks)))),
@@ -479,7 +479,7 @@ function showShelf() {
     return;
   }
   const chosen = el('select', { name: 'character', 'aria-label': 'Character' },
-    ...party.map(({ id, name }) => new Option(name || 'Somebody', id)));
+    ...party.map(({ id, name }) => new Option(name || 'Unnamed', id)));
   chosen.value = mine.id;
   chosen.addEventListener('change', () => {
     mine = party.find(({ id }) => id === chosen.value)!;
@@ -491,20 +491,20 @@ function showShelf() {
     button('New', () => {
       party.push((mine = blank(newId())));
       save();
-      say('A new character. The others are still in the list.');
+      say('Started a new character. The others are still in the list.');
       look('make');
     }),
     button('Copy link', async () => {
       try {
         await navigator.clipboard.writeText(`${location.origin}${location.pathname}#c=${await pack(mine)}`);
-        say('Copied. The link holds the whole character, as it is now.');
+        say('Copied. The link holds the character as it is now.');
       } catch {
         say('This browser could not copy the link.');
       }
     }),
     button('Print', () => window.print()),
     removing
-      ? button(`Really delete ${mine.name || 'Somebody'}?`, () => {
+      ? button(`Really delete ${mine.name || 'Unnamed'}?`, () => {
           removing = false;
           party = party.filter((other) => other !== mine);
           if (!party.length) party.push(blank(newId()));
@@ -523,7 +523,7 @@ function showShelf() {
             }
           }, 5000);
         }),
-    el('p', { className: 'hint' }, 'Characters are saved in this browser only. A copied link is the way to move one, or to show the DM.'),
+    el('p', { className: 'hint' }, 'Characters are saved only in this browser. Copy a link to move one or to show the DM.'),
   );
 }
 let removing = false;
