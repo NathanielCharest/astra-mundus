@@ -50,6 +50,7 @@ The Sniper shoots with Dexterity, and watches with Willpower. The Tinkerer is no
 | Proficiencies | Poise, Nimbleness, Perception; and Focus, Reaction and Brace from the background | Studious, Perception, casting rolls |
 | Feats | [Measured Strike](/mechanics/fighter-feats/#measured-strike) | [Special Delivery](/mechanics/fighter-feats/#special-delivery) and [Call the Shot](/mechanics/fighter-feats/#call-the-shot) |
 | Weapons | A longbow | Two hand crossbows |
+| Range | 150 feet | 60 feet |
 | Armor | None | Light |
 
 The Sniper has no mana, but a cantrip does not need any. [Step Back](/mechanics/spells/#step-back) pushes somebody 10 feet away, which is a kindness to a person holding a longbow.
@@ -104,8 +105,8 @@ Damage is against AC 11 at level 1, and AC 13 at level 5. The Sniper's is one sh
 
 - **Sniper, up close.** AC 12 and 32 HP. They were told there would be a wall.
 - **Sniper, against a crowd.** One shot a turn is a very good answer to one person.
-- **Sniper, on the move.** Aim is lost the moment they take a step, and short range takes A Long Way Off with it.
-- **Tinkerer, when noticed.** AC 10, and 20 feet to run away in.
+- **Sniper, on the move.** Aim is lost the moment they take a step, and anybody who gets inside 60 feet has taken A Long Way Off away from them.
+- **Tinkerer, when noticed.** AC 10, a range of 60 feet, and 20 feet to run away in.
 - **Tinkerer, on a long day.** At level 1, there are four special bolts and then there are only bolts.
 - **Both, against somebody with a door.** Only one of them has an answer to corners, and it needs a wall in the right place.
 

@@ -33,6 +33,12 @@ Most weapons land a [critical hit](/mechanics/attack-rolls/) only on a natural 2
 
 Some Styles also widen the critical range. In general the two do not add together: use whichever range is wider. Grace at level 4 is the exception, and stacks with the weapon. In a Grace attack combo at that level, a Rapier lands its critical hits on anything from 18 up. Level 5 does not stack, so the same combo then crits from 17 up.
 
+## Range
+
+A melee weapon reaches 5 feet. A ranged weapon has a range of its own, which is how far it can be trusted.
+
+It can shoot farther than that, up to twice its range, but the attack has -4 to the roll. Past twice its range, it does not arrive.
+
 ## Masterwork
 
 A weapon can have a masterwork bonus, depending on its rarity and quality. The bonus is added to its attack rolls and to its damage. A fine weapon can have up to +3. A bonus of +4 or +5 is legendary.
@@ -72,12 +78,12 @@ A two-handed weapon leaves no off hand, so its full attack combo starts at two a
 
 ### Ranged
 
-| Weapon | Damage | Type | Critical on | Styles |
-| --- | --- | --- | --- | --- |
-| Throwing knife | 1d4 | Piercing | 20 | Grace, Poise |
-| Hand crossbow | 1d6 | Piercing | 20 | Poise, Studious |
-| Shortbow (two-handed) | 2d4 | Piercing | 20 | Grace, Poise |
-| Longbow (two-handed) | 2d6 | Piercing | 20 | Poise, Studious |
+| Weapon | Range | Damage | Type | Critical on | Styles |
+| --- | --- | --- | --- | --- | --- |
+| Throwing knife | 20 feet | 1d4 | Piercing | 20 | Grace, Poise |
+| Hand crossbow | 60 feet | 1d6 | Piercing | 20 | Poise, Studious |
+| Shortbow (two-handed) | 90 feet | 2d4 | Piercing | 20 | Grace, Poise |
+| Longbow (two-handed) | 150 feet | 2d6 | Piercing | 20 | Poise, Studious |
 
 ### Exotic
 
