@@ -1,7 +1,7 @@
 ---
 title: Weapons
 subtitle: What it does when it lands
-order: 12
+order: 13
 related:
   - weapon-styles
   - attack-rolls

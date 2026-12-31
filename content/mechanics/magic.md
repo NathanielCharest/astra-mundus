@@ -1,7 +1,7 @@
 ---
 title: Magic
 subtitle: Five domains, and an affinity for each
-order: 15
+order: 16
 related:
   - spells
   - force-magic

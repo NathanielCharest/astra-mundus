@@ -1,0 +1,56 @@
+---
+title: Injury and Trauma
+subtitle: What does not come back with the HP
+order: 9
+related:
+  - health
+  - long-rest
+  - knowledge-bases
+---
+
+HP is back by morning. Some things take longer. An **Injury** is a harm to the body that stays, and a **Trauma** is a harm to the mind that does.
+
+## Getting One
+
+Failing certain saving throws can leave a character with an Injury or a Trauma. The DM decides when, and which. It is a consequence, and it should have something to do with what happened.
+
+## What It Comes With
+
+| | Injury | Trauma |
+| --- | --- | --- |
+| Harms | The body | The mind |
+| Penalty | A negative modifier to one skill or discipline | The same |
+| Treatment gauge | How much treatment it needs | The same |
+| Sometimes | A **Compensation** | A **Quirk** |
+
+A discipline is a Weapon Style, a magic affinity or a Knowledge Base. The penalty applies to every roll that uses it, and to anything worked out from it. A character with -2 to Nimbleness loses 2 AC, and 10 feet of move speed along with it.
+
+## How Bad It Is
+
+| Severity | Penalty | Treatment DC | Treatment gauge |
+| --- | --- | --- | --- |
+| Minor | -1 | 11 | 2 |
+| Serious | -2 | 14 | 4 |
+| Grave | -4 | 17 | 6 |
+
+## Quirks and Compensations
+
+People find ways around things. A Quirk is something the character does to keep a Trauma quiet, and a Compensation is how they work around an Injury. Not every Injury or Trauma has one.
+
+When the character acts it out, the penalty goes away for a while. In a fight, that takes one action, and the penalty is gone until the end of their next turn. Outside of one, it lasts as long as they can reasonably keep it up, and as long as everybody else can stand it.
+
+## Treating It
+
+An attempt at treatment is a Deconstruction roll, against the DC of the Injury or Trauma. [Anatomical](/mechanics/knowledge-bases/) applies to an Injury, and Psychological applies to a Trauma.
+
+**d20 + Deconstruction + Knowledge Base level + proficiency bonus ≥ treatment DC**
+
+Each success fills one point of the gauge. When the gauge is full, the Injury or Trauma is gone, and its penalty with it. A failed attempt costs nothing but the attempt.
+
+Treatment happens during a [Long Rest](/mechanics/long-rest/). Every character gets one attempt for free, and two more if they spend an activity on it. A character can treat themselves.
+
+## Two Examples
+
+**Afraid of Fire.** *Serious Trauma.* The character has -2 to Focus. *Quirk:* they count the exits, out loud.
+
+**Bad Knee.** *Serious Injury.* The character has -2 to Nimbleness. *Compensation:* they put their weight on something, or on someone.

@@ -1,9 +1,10 @@
 ---
 title: Long Rest
 subtitle: What gets done when nobody is chasing you
-order: 9
+order: 10
 related:
   - health
+  - injury-and-trauma
   - knowledge-bases
   - magic
 ---
@@ -14,9 +15,7 @@ A Long Rest is a proper stop: a fire, a door that shuts, and enough hours that n
 
 At the end of a Long Rest, a character has all of their [HP](/mechanics/health/) and all of their [mana](/mechanics/magic/).
 
-They can also tend one Injury or Trauma, their own or somebody else's, at no cost. That is one attempt to treat it.
-
-What counts as an Injury or a Trauma has not been written down yet. Until it is, the DM decides.
+They can also tend one [Injury or Trauma](/mechanics/injury-and-trauma/), their own or somebody else's, at no cost. That is one attempt to treat it.
 
 ## Activities
 

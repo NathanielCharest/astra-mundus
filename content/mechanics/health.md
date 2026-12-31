@@ -18,7 +18,7 @@ X is the character's Conditioning modifier: the one they have at creation for th
 
 A character created with a Conditioning modifier of +4 starts with 3 + 4d4 base HP, which comes to 13 on average. Each Master Level after that gives them 4d4 + 1, or 11 on average. A character with a modifier of +1 or lower starts with 3 + 1d4, and gains 1d4 + 1 each Master Level.
 
-A [Long Rest](/mechanics/long-rest/) restores a character to full HP.
+A [Long Rest](/mechanics/long-rest/) restores a character to full HP. An [Injury or a Trauma](/mechanics/injury-and-trauma/) takes longer.
 
 ## Falling
 
