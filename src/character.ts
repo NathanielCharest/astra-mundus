@@ -6,7 +6,7 @@ export interface Book {
   domains: string[];
   knowledge: string[];
   feats: BookFeat[];
-  spells: { title: string; domain: string; rank: number; mana: number; casting: string; range: string; save: string; attack: boolean; href: string }[];
+  spells: { title: string; domain: string; rank: number; mana: number; casting: string; reaction: string; range: string; save: string; attack: boolean; href: string }[];
   weapons: BookWeapon[];
   armor: { title: string; base: number; rating: number }[];
 }
@@ -361,7 +361,9 @@ export function work(character: Character, book: Book) {
   ];
   // With One With Nature, Focus can stand in for Imagination, and Willpower can set the mana.
   const natural = has('One With Nature') && trained.Primal > 0;
-  const mana = level * Math.max(0, scores.Abstraction - 10, natural ? scores.Willpower - 10 : 0);
+  // Oath adds the Master Level to the mana, and from Primal 2 it holds one smite of any domain, at the Primal level.
+  const oath = has('Oath') ? trained.Primal : 0;
+  const mana = level * Math.max(0, scores.Abstraction - 10, natural ? scores.Willpower - 10 : 0) + (oath ? level : 0);
   const saveDc = 8 + modifiers.Imagination + extra(castingRolls);
   const primalDc = natural ? Math.max(saveDc, 8 + modifiers.Focus + extra(castingRolls)) : saveDc;
   const elements = { Incantation: 'Working Recall', Sigil: 'Precision', Material: 'Deconstruction', Channeling: 'Focus' };
@@ -379,17 +381,25 @@ export function work(character: Character, book: Book) {
       })),
       saveDc: domain === 'Primal' ? primalDc : saveDc,
     }));
-  const known = book.spells.filter(({ domain, rank }) => trained[domain] > 0 && rank <= trained[domain]);
+  const usual = ({ domain, rank }: { domain: string; rank: number }) => trained[domain] > 0 && rank <= trained[domain];
+  const known = book.spells.filter((spell) => usual(spell) || (oath >= 2 && spell.reaction === 'Smite' && spell.rank <= oath));
   const ranked = known.filter(({ rank }) => rank > 0);
   const readiedLimit = casting.length ? Math.max(0, level + modifiers['Working Recall']) : 0;
   const affinityLevels = domains.reduce((sum, domain) => sum + trained[domain], 0);
-  const memorizedLimit = Math.max(0, Math.min(modifiers['Long Recall'], affinityLevels));
+  const recalled = Math.max(0, Math.min(modifiers['Long Recall'], affinityLevels));
+  const memorizedLimit = recalled + (oath >= 2 ? 1 : 0);
   const memorized = ranked.filter(({ title }) => character.memorized.includes(title));
   const ready = ranked.filter(({ title }) => character.ready.includes(title) && !character.memorized.includes(title));
+  const smites = oath >= 2 ? memorized.filter(({ reaction }) => reaction === 'Smite') : [];
+  const sworn = smites.find((spell) => !usual(spell)) ?? smites[0];
+  for (const spell of [...memorized, ...ready]) {
+    if (!usual(spell) && spell !== sworn) wrong.push(`${spell.title} needs ${spell.domain} ${spell.rank}. Oath allows one smite without it, and that one has to be Memorized.`);
+  }
   if (ready.length > readiedLimit) wrong.push(`${ready.length} spells are Readied, and there is room for ${readiedLimit}.`);
   if (memorized.length > memorizedLimit) wrong.push(`${memorized.length} spells are Memorized, and there is room for ${memorizedLimit}.`);
+  else if (memorized.length - (sworn ? 1 : 0) > recalled) wrong.push('One of the Memorized spells has to be a smite, for Oath.');
   for (const domain of domains) {
-    const count = memorized.filter((spell) => spell.domain === domain).length;
+    const count = memorized.filter((spell) => spell !== sworn && spell.domain === domain).length;
     if (count > trained[domain]) wrong.push(`${count} ${domain} spells are Memorized, and ${domain} ${trained[domain]} allows ${trained[domain]}.`);
   }
   if (mana > 0) {

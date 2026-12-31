@@ -18,8 +18,8 @@ export async function readBook(): Promise<Book> {
       if (growsWith) needs.push({ any: [growsWith], level: 1 });
       return { title, group, label, when, save, needs, href, html };
     }),
-    spells: (await allSpells()).map(({ title, domain, rank, mana, casting, range, save, attack, href }) => {
-      return { title, domain, rank, mana, casting, range, save, attack, href };
+    spells: (await allSpells()).map(({ title, domain, rank, mana, casting, reaction, range, save, attack, href }) => {
+      return { title, domain, rank, mana, casting, reaction, range, save, attack, href };
     }),
     weapons: gear.flatMap(({ title, group, styles, type, weapon }) => (weapon ? { title, group, styles, type, ...weapon } : [])),
     armor: gear.flatMap(({ title, armor }) => (armor ? { title, ...armor } : [])),

@@ -6,6 +6,7 @@ uses:
 when: During a combo
 suits:
   - Berserkers
+  - Kinetic Soldiers
 rules: |-
   During an attack combo in Aggression or Grace, each attack that hits deals +1 damage for every attack in the same combo that has already hit.
 

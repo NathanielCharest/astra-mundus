@@ -7,5 +7,6 @@ uses:
 when: Always on
 suits:
   - Tanks
+  - Paladins
 rules: The fighter has +1 AC while a conscious ally is within 5 feet of them.
 flavor: Left foot beside his right foot.
