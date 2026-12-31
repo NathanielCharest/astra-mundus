@@ -35,6 +35,28 @@ Every spell has a card. The top line gives its rank and purpose: damage, healing
 - **Range.** A spell reaches 60 feet unless it says otherwise. "Touch" means the caster must be able to touch the target.
 - **Healing.** A spell cannot raise a creature above its full HP. Healing also stops a creature from [bleeding out](/mechanics/health/).
 - **Stacking.** Two spells that add to the same number, such as AC or damage, do not stack. Use the higher bonus.
+- **Smite.** The spell is cast as a reaction to a melee hit. See [Smites](#smites).
+
+## Smites
+
+A smite is a ranked spell that the caster adds to a melee attack. Each domain has one at rank 1.
+
+| Domain | Smite |
+| --- | --- |
+| Force | [Kinetic Strike](#kinetic-strike) |
+| Primal | [Vampirism](#vampirism) |
+| Divination | [Twisting Smite](#twisting-smite) |
+| Transformation | [Corrosive Touch](#corrosive-touch) |
+| Thermal | [Burning Smite](#burning-smite) |
+
+When the caster hits a creature with a melee weapon, they can use their [reaction](/mechanics/taking-a-turn/#reactions) to cast a smite on it. They decide after they see that the attack hit, and before they roll damage. A smite can be cast during the caster's own turn, even in the middle of a full attack combo.
+
+- **It always lands.** The attack has already hit, so the smite needs no casting roll. Only Kinetic Strike allows a saving throw, against the launch.
+- **It is separate from the weapon's damage.** A critical hit does not double the smite's dice, and the [attribute modifier](/mechanics/attack-rolls/#damage) is not added to them.
+- **It follows the usual rules for spells.** It costs mana, can be upcast, and grows with Master Level. If it is not [Readied or Memorized](/mechanics/magic/#readied-spells), it takes the Spontaneous check. On a failure, the caster loses the reaction but keeps the mana.
+- **In a weapon.** A smite held in a [spell capacitor](/mechanics/elite-weaponry/#weapons-with-a-spell-capacitor) can only be released on a hit.
+
+A caster who smites on their own turn has no reaction left to parry or dodge with until their next turn.
 
 ## Cantrips
 

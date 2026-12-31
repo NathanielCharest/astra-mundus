@@ -424,6 +424,10 @@ content:
             label: Target or area
             type: string
             description: "Such as One creature the caster can see."
+          - name: smite
+            label: Smite
+            type: boolean
+            description: "Cast as a reaction when the caster's melee attack hits."
           - name: againstAC
             label: Rolled against AC
             type: boolean

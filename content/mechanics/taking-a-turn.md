@@ -34,11 +34,13 @@ A character with a Nimbleness modifier of +2 moves up to 30 feet per action.
 
 ## Reactions
 
-A reaction happens outside your turn. There are two kinds.
+A reaction usually happens outside your turn. There are two kinds.
 
 **Prepared.** Spend an action on your turn to prepare a reaction. It can be any action, taken at any point before your next turn.
 
 **Unprepared.** If you have spotted an attack, you can parry it or dodge it without preparing. Only a melee attack can be parried.
+
+Some Feats and spells have reactions of their own, and some of those work during your turn. A [smite](/mechanics/spells/#smites) is a spell cast as a reaction when your melee attack hits.
 
 ## Spotting
 

@@ -1,0 +1,12 @@
+name: Vampirism
+domain: Primal
+rank: 1
+uses:
+  - Damage
+  - Healing
+elements:
+  - Incantation
+smite: true
+rules: The creature takes 1d8 necrotic or 1d8 cold damage; the caster chooses. The caster regains HP equal to half the damage this spell dealt, rounded down.
+upcast: +1d8 for each rank.
+flavor: You had so much of it. You were not even using it all.

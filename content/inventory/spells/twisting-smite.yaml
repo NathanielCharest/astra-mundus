@@ -1,0 +1,17 @@
+name: Twisting Smite
+domain: Divination
+rank: 1
+uses:
+  - Damage
+  - Control
+elements:
+  - Incantation
+smite: true
+rules: |-
+  The creature takes 1d6 psychic damage. The caster can also leave a mark on it, which lasts until the caster's next [Long Rest](/mechanics/long-rest/).
+
+  The caster can use the mark once, after seeing the creature roll a d20. They add 1d4 to that roll or subtract 1d4 from it. This is free; it takes no action or reaction. The caster then rolls another d4 and takes that much psychic damage.
+
+  A creature can hold only one mark. A new one replaces it.
+upcast: +1d6 damage for each rank. The mark also gains one more d4 for each rank, and the caster takes one more d4 when they use it.
+flavor: There is a thread in you now. I have the other end. Do not ask what is holding mine.

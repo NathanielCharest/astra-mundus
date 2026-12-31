@@ -10,7 +10,7 @@ const { spell, inChapter } = Astro.props;
 const Name = inChapter ? 'h3' : 'h2';
 const facts = [
   ['Casting', spell.casting],
-  ['Actions', spell.actions === 1 ? '1 action' : 'Both actions'],
+  ['Actions', spell.smite ? 'Reaction, on a melee hit' : spell.actions === 1 ? '1 action' : 'Both actions'],
   ['Spontaneous', spell.rank ? `DC ${spell.spontaneous}` : ''],
   ['Range', spell.range],
   ['Target', spell.target],
@@ -26,7 +26,7 @@ const facts = [
     {inChapter ? spell.title : <a href={spell.href}>{spell.title}</a>}
   </Name>
   <p class="card-line">
-    {spell.domain} · {spell.rank ? `Rank ${spell.rank} · ${spell.mana} mana` : 'Cantrip · no mana'} · {spell.uses.join(', ')}
+    {spell.domain} · {spell.rank ? `Rank ${spell.rank} · ${spell.mana} mana` : 'Cantrip · no mana'} · {[spell.smite && 'Smite', ...spell.uses].filter(Boolean).join(', ')}
   </p>
   <dl>
     {
