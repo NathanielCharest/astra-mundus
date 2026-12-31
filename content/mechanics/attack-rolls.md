@@ -17,3 +17,9 @@ An attack is rolled on the d20, like anything else that might go wrong. The kind
 The first two are general rules, and some weapons will be exceptions.
 
 A melee weapon wants Stability because a blow is only as good as the footing under it. A ranged weapon wants Precision because the shot cannot be corrected once it has left. A reactive attack wants Perception because the opening has to be seen before it can be taken.
+
+## Base Attack Bonus
+
+The base attack bonus is the relevant skill plus the proficiency bonus.
+
+**Base attack bonus = skill + proficiency bonus**
