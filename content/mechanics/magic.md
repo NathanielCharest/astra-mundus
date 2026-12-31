@@ -58,7 +58,51 @@ Spells come in five ranks. To cast a spell, you need an affinity level in its do
 
 Some Feats lower what a spell costs. No discount can take a spell below 1 mana.
 
+A caster can attempt any spell they meet these terms for. Whether it comes easily depends on whether they had it [ready](#readied-spells).
+
 Below the ranks are cantrips, which cost no mana at all. A ranked spell can also be **upcast**, which means casting it at a higher rank for more effect. [Spells](/mechanics/spells/) covers both, and lists the first spells of each domain.
+
+## Readied Spells
+
+At each [Long Rest](/mechanics/long-rest/), a caster chooses the spells they will keep close at hand until the next one. These are their **Readied** spells, and they are cast without a check.
+
+**Readied spells = Master Level + Working Recall modifier**
+
+Cantrips never need a check, so they do not need a place here. The rest can be any spells the caster has the affinity level for, from any domain, and choosing them does not take an activity. A Readied spell is not used up by casting it. A total of zero or lower readies nothing.
+
+## Memorized Spells
+
+Some spells are never put down. A **Memorized** spell is always cast without a check, and does not take up a place among the Readied ones.
+
+Each level a caster has in a domain lets them add one spell from that domain to their Memorized list, as long as they could cast it. The levels they start with count.
+
+**Most spells Memorized = Long Recall modifier**
+
+If there is no room when the level comes, the choice waits until there is.
+
+A caster can change one Memorized spell for another whenever they gain a [Master Level](/mechanics/master-levels/), or at any other time as an easy [Long Term Project](/mechanics/knowledge-bases/#long-term-projects).
+
+## Spontaneous Casting
+
+A ranked spell that is neither Readied nor Memorized can still be cast, if the caster has the affinity level and the mana. They have to put it together on the spot, with an Imagination check.
+
+**Spontaneous DC = 13 + 2 × spell rank**
+
+| Spell | Spontaneous DC |
+| --- | --- |
+| Rank 1 | 15 |
+| Rank 2 | 17 |
+| Rank 3 | 19 |
+| Rank 4 | 21 |
+| Rank 5 | 23 |
+
+A spell that is [upcast](/mechanics/spells/#upcasting) uses the DC of the rank it is cast at.
+
+The check is d20 + Imagination modifier, plus the proficiency bonus for a caster proficient in Imagination. It is not a casting roll, so nothing that helps a casting roll helps here. If the spell also needs a [casting roll](#casting-rolls), that comes afterward.
+
+On a failure there is no spell. The actions are spent, but the mana and any materials are not.
+
+A [crystalized spell](/mechanics/domain-feats/#alchemy) never needs the check. Somebody has already done the hard part.
 
 ## Casting Elements
 

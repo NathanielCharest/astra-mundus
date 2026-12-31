@@ -16,7 +16,9 @@ A Long Rest is a proper stop: a fire, a door that shuts, and enough hours that n
 
 At the end of a Long Rest, a character has all of their [HP](/mechanics/health/) and all of their [mana](/mechanics/magic/).
 
-They can also tend one [Injury or Trauma](/mechanics/injury-and-trauma/), their own or somebody else's, at no cost. That is one attempt to treat it.
+A caster chooses their [Readied spells](/mechanics/magic/#readied-spells) again, to last until the next one.
+
+Everyone can also tend one [Injury or Trauma](/mechanics/injury-and-trauma/), their own or somebody else's, at no cost. That is one attempt to treat it.
 
 ## Activities
 
@@ -25,7 +27,7 @@ There is time for **two activities** in a Long Rest.
 | Activity | What it does |
 | --- | --- |
 | Study or Research | Adds experience to a [Knowledge Base](/mechanics/knowledge-bases/) |
-| Practice | Adds experience to a [magic affinity](/mechanics/magic/) |
+| Practice | Adds experience to a [magic affinity](/mechanics/magic/), or works toward trading a [Memorized spell](/mechanics/magic/#memorized-spells) |
 | Train | Adds experience to a [Weapon Style](/mechanics/weapon-styles/) |
 | Treatment | Two more attempts to treat an Injury or Trauma, the character's own or another's |
 | Crafting | Potion synthesis or smithing |

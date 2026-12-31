@@ -9,7 +9,7 @@ related:
   - master-levels
 ---
 
-This chapter makes a character in the order that saves the most rubbing out. Everything it mentions has a chapter of its own, and the links go there. A new character starts at Master Level 1. If you would like to see it done first, there is a short example at the end, and the example builds take a [Rogue](/mechanics/rogue/) and a [White Mage](/mechanics/white-mage/) all the way to level 5.
+This chapter makes a character in the order that saves the most rubbing out. Everything it mentions has a chapter of its own, and the links go there. A new character starts at Master Level 1. If you would like to see it done first, there is a short example at the end, and the example builds take a [Rogue](/mechanics/rogue/), a [White Mage](/mechanics/white-mage/) and a [Black Mage](/mechanics/black-mage/) all the way to level 5.
 
 ## 1. Roll Your Scores
 
@@ -25,7 +25,7 @@ Then decide which total goes to which [attribute](/mechanics/attributes-and-skil
 | Dexterity (DEX) | Fence, shoot, move quickly, be somewhere else |
 | Constitution (CON) | Stay alive |
 | Abstraction (ABS) | Cast spells, and have the mana for them |
-| Memory (MEM) | Know things |
+| Memory (MEM) | Know things, and keep more spells ready |
 | Willpower (WIL) | Notice, concentrate, and refuse to die |
 
 Each attribute gives you two numbers. The **modifier** is half of the score minus 10, rounded down, and it goes on your rolls. The **reserve** is the score minus 10, and it sets how much you start with. [Attributes and Skills](/mechanics/attributes-and-skills/) has the table.
@@ -89,6 +89,8 @@ Master Level 1 comes with a Feat, and a Poor character has a second one. The att
 | [AC](/mechanics/armor/) | 8 + Nimbleness modifier, or your armor's Base AC and as much of the bonus as it lets you keep |
 | [Mana](/mechanics/magic/) | Master Level × Abstraction reserve |
 | [Save DC](/mechanics/magic/#save-dc) for spells | 8 + Imagination modifier, plus your proficiency bonus if you are proficient in casting rolls |
+| [Readied spells](/mechanics/magic/#readied-spells) | Master Level + Working Recall modifier |
+| [Memorized spells](/mechanics/magic/#memorized-spells) | One for each affinity level, and no more than your Long Recall modifier |
 | [Move speed](/mechanics/taking-a-turn/) | 20 feet + 5 feet for each point of your Nimbleness modifier, and never less than 20 |
 
 ## 7. Find Something to Hold

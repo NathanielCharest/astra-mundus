@@ -116,11 +116,14 @@ A Long Term Project is anything that will not be finished in an evening. The DM 
 | Project | Work needed |
 | --- | --- |
 | A better lockpick | 20 |
+| Trading one [Memorized spell](/mechanics/magic/#memorized-spells) for another | 20 |
 | A masterwork bonus of +1 on a weapon | 100 |
 | A masterwork bonus of +2 | 200 |
 | A masterwork bonus of +3 | 400 |
 
 A character with a Working Recall reserve of 6 rolls 6d4, which is 15 on average. The lockpick takes them two Long Rests, and the first masterwork bonus takes about seven.
+
+Trading a Memorized spell is the exception to most of this. Any caster can set that Project for themselves, at any level of any Knowledge Base or none. [Practice](/mechanics/long-rest/) in the new spell's domain does the work, and the full total still goes onto the affinity's experience bar.
 
 ## Lesser Invention
 
