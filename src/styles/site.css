@@ -406,7 +406,7 @@ footer p {
   gap: 0.5rem 2.5rem;
 }
 .overview h2,
-main > section > h2,
+main section > h2,
 main > h2,
 main > form > h2,
 .step > h2 {
