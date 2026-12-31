@@ -48,7 +48,7 @@ history:
   - title: The Unification of the Seven Kingdoms
     date: -103
     text: >-
-      With the fall of Amaranthine and the surrender of King Gérard's court, the Rising Empire of Mankind officially unified all of Sarushima-Dai and Sarushima-Ko. Seventy years have passed since that final conquest. Mankind looks now to the future under His rule.
+      With the fall of Amaranthine and the surrender of King Gérard's court, the Rising Empire of Mankind officially unified all of Sarushima-Dai and Sarushima-Ko. A hundred and three years have passed since that final conquest. Mankind looks now to the future under His rule.
 ---
 
 The Rising Empire of Mankind is a pancontinental autocracy led by the Emperor of Mankind, forged by conquest and bound by His will. It reaches from the frozen peaks of Unkai-Mikuni to the jungle temples of Rayaume Doré, and it brings elves, dwarves, men, lizardkin, and fae-descended peoples under one law: His. The Empire promises stability, order, and peace. The price is absolute obedience.

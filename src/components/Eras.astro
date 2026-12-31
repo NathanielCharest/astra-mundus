@@ -1,0 +1,48 @@
+---
+// The great movements of a timeline, with a list to jump between them and the moments inside each.
+interface Props {
+  eras: { title: string; date: string; text: string; moments: { title: string; date: string; text: string; mark?: string }[] }[];
+}
+const { eras } = Astro.props;
+/** Years with a real minus sign, and the present by name when an era runs up to it. */
+const years = (date: string) => date.replace(/ to 0$/, ' to today').replaceAll('-', '−');
+---
+
+{
+  eras.length > 0 && (
+    <>
+      <nav class="era-list" aria-label="Eras">
+        <ol>
+          {eras.map(({ title, date }, index) => (
+            <li>
+              <a href={`#era-${index + 1}`}>
+                <strong>{title}</strong>
+                <span>{years(date)}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+      {eras.map(({ title, date, text, moments }, index) => (
+        <section class="era" id={`era-${index + 1}`}>
+          <p class="era-years">{years(date)}</p>
+          <h2>{title}</h2>
+          {text.split('\n').filter(Boolean).map((paragraph) => <p>{paragraph}</p>)}
+          <ol class="timeline">
+            {moments.map((moment) => (
+              <li>
+                <span class="date">{moment.date === '0' ? 'Today' : years(moment.date)}</span>
+                {moment.mark && <span class="mark">{moment.mark}</span>}
+                <h3>{moment.title}</h3>
+                <p>{moment.text}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+      <p class="era-more">
+        This is the short version. <a href="/timeline/">Every recorded event</a> has all the dates, and what each kingdom says about them.
+      </p>
+    </>
+  )
+}

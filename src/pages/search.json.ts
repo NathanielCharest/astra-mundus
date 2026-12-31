@@ -36,6 +36,16 @@ export async function GET() {
           items.push({ title, where: data.title, href: `${href}#event-${index + 1}`, text }),
         );
       }
+      if ('eras' in data) {
+        data.eras.forEach(({ title, text, moments }, index) =>
+          items.push({
+            title,
+            where: data.title,
+            href: `${href}#era-${index + 1}`,
+            text: [text, ...moments.flatMap((moment) => [moment.title, moment.text])].join(' '),
+          }),
+        );
+      }
       // Secrets stay behind their DC: the search finds the heading, and never shows the text.
       if ('sections' in data) {
         data.sections.forEach(({ title, dc }, index) =>
@@ -70,7 +80,7 @@ export async function GET() {
   }
   items.push(
     { title: 'Browse all the lore', where: 'Wiki', href: '/explore/', text: 'Every place, faction, person and piece of lore, with filters.', page: true },
-    { title: 'Timeline', where: 'Wiki', href: '/timeline/', text: 'The history of the world, in order.', page: true },
+    { title: 'Every Recorded Event', where: 'Wiki', href: '/timeline/', text: 'A timeline of all the dated events in the wiki, with filters.', page: true },
   );
   // The Bestiary is locked, so the search only knows that it exists.
   items.push({ title: 'The Bestiary', where: 'Wiki', href: '/bestiary/', text: 'Every enemy, one card each. Locked.', page: true });

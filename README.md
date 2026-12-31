@@ -28,6 +28,7 @@ The details go between the `---` lines, and the main text goes below them, with 
 - **Links to other entries:** in lists such as `affiliations`, `contains` and `members`, write the other entry's file name without `.md`. It becomes a link with that entry's title. A name with no entry yet shows as plain text.
 - **Pictures:** put the file in `public/characters`, for example, and refer to it as `/characters/name.png`. Full-size pictures are fine: the build makes smaller copies for the pages. Until the file is there, the page leaves the picture out.
 - **Lore sections:** each one shows its DC and stays closed until somebody opens it. The search finds its heading, but never shows its text.
+- **The Grand Timeline:** `content/lore/grand-timeline.md` holds the great movements under `eras`, each with its `moments`. An optional `mark`, such as `The Third Kingdom`, shows as a label. The Every Recorded Event page fills itself from the `history` of locations and factions, so keep the dates in both the same.
 - **Order:** `order` sets the position on index pages. Entries without it come last, alphabetically.
 - **Long text:** after `>-`, keep the text on the next line, indented as in the existing files.
 
