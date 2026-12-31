@@ -33,11 +33,13 @@ A discipline is a Weapon Style, a magic affinity or a Knowledge Base. The penalt
 | Serious | -2 | 14 | 4 |
 | Grave | -4 | 17 | 6 |
 
+A Grave one can ask for more than patience. The DM can set a condition that has to be met before treatment does any good: a special facility, a [Long Term Problem](/mechanics/knowledge-bases/) that has to be solved first, or something else that suits the harm.
+
 ## Quirks and Compensations
 
 People find ways around things. A Quirk is something the character does to keep a Trauma quiet, and a Compensation is how they work around an Injury. Not every Injury or Trauma has one.
 
-When the character acts it out, the penalty goes away for a while. In a fight, that takes one action, and the penalty is gone until the end of their next turn. Outside of one, it lasts as long as they can reasonably keep it up, and as long as everybody else can stand it.
+When the character acts it out, the penalty goes away for a while. In a fight, that takes one action, and the penalty is gone until the end of the character's next turn. A party member can spend the action for them instead, if they are close enough to touch the character or be heard by them; a shoulder to lean on counts, and so does somebody else counting the exits. Outside of one, it lasts as long as they can reasonably keep it up, and as long as everybody else can stand it.
 
 ## Treating It
 
