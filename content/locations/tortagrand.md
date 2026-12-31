@@ -28,7 +28,7 @@ history:
   - title: The Silent Conquest
     date: -105
     text: >-
-      The Emperor deployed His Judiciary's covert operatives. These were the Gheists and Phantoms, trained by Sulin's elite rangers and rogues and empowered by Force Magic. They infiltrated Tortagrand’s capital and neutralized its defenders. The Emperor entered Queen Catarina’s palace without drawing His blade and tossed the Edict of Surrender at her feet. Tortagrand became the Sixth Kingdom of Mankind, nine months after Serraquema’s fall.
+      The Emperor deployed His Judiciary's covert operatives. These were the Gheists and Phantoms, trained by Sulin's elite rangers and rogues and empowered by Force Magic. They infiltrated Tortagrand’s capital and neutralized its defenders. The Emperor entered Queen Catarina’s palace without drawing His blade. She was too shrewd to mistake her situation: her guard was disarmed, and the companies from Taa-Msyt were still on their way. No fight she could order would end in anything but ruin, so she surrendered. Tortagrand became the Sixth Kingdom of Mankind, nine months after Serraquema’s fall.
 ---
 
 Tortagrand is a realm of golden deserts, deep oases, and breezewashed ports that stretch along the Eastfaced Coast. Its name is a colonial misunderstanding. The first northern explorers saw the native tortoise-beasts, raised for meat and labor, and mistook them for giant sea turtles. The name stuck, and the place was no less beautiful for it. Tortagrand was a kingdom of wealth, trade, and freedom until the shadows came ashore.
