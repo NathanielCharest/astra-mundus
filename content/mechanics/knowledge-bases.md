@@ -98,7 +98,7 @@ The first number sets how quickly a beginner gets anywhere. The ratio sets how f
 
 ## Study
 
-Study needs something to learn from: a book, a teacher, a body on a table. Once per Long Rest, a character with learning materials at hand can roll a number of d4s equal to their Working Recall modifier, and at least one. The total goes onto the experience bar of one Knowledge Base.
+Study needs something to learn from: a book, a teacher, a body on a table. Once per [Long Rest](/mechanics/long-rest/), as one of their activities, a character with learning materials at hand can roll a number of d4s equal to their Working Recall modifier, and at least one. The total goes onto the experience bar of one Knowledge Base.
 
 **Experience gained = Working Recall modifier × d4**
 
@@ -110,7 +110,7 @@ From level 2, Research takes the place of Study in that Knowledge Base. The roll
 
 ## Long Term Problems
 
-A Long Term Problem is a question that will not be settled in an evening. The DM decides how much work it needs, and Research wears it down. When the work is done, the Problem is solved.
+A Long Term Problem is a question that will not be settled in an evening. The DM decides how much work it needs, and Research wears it down. When the work is done, the Problem is solved. Other members of the party can [Assist](/mechanics/long-rest/).
 
 | Problem | Work needed |
 | --- | --- |
@@ -123,12 +123,12 @@ A character with a Working Recall modifier of +6 rolls 6d4, which is 15 on avera
 
 ## Lesser Invention
 
-*Knowledge Base level 3. A Long Rest action.*
+*Knowledge Base level 3. A Long Rest activity.*
 
 Anybody can work on a problem somebody else has noticed. From level 3, a character can set their own. Together with the DM, the player defines a new Long Term Problem: an idea, a principle, or a new use for something already known. It might be a better lockpick, an enchantment, or a masterwork bonus for a [weapon](/mechanics/weapons/). Research then does the work.
 
 ## Greater Invention
 
-*Knowledge Base level 5. A Long Rest action.*
+*Knowledge Base level 5. A Long Rest activity.*
 
 Greater Invention does the same thing, with a wider idea of what counts as a reasonable question. At this level there is nobody left to say that it cannot be done, or at least nobody better qualified.

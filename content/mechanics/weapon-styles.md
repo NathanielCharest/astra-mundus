@@ -1,7 +1,7 @@
 ---
 title: Weapon Styles
 subtitle: Five ways to hold a weapon
-order: 10
+order: 11
 related:
   - proficiency
   - attack-rolls
@@ -32,7 +32,7 @@ Style levels can be bought at character creation, the same way [Knowledge Bases]
 | 2 | 3 points |
 | 3 | 6 points |
 
-Level 3 is as high as a new character can go.
+Level 3 is as high as a new character can go. After that, a Style gains experience by Training during a [Long Rest](/mechanics/long-rest/), and an [expertise](/mechanics/master-levels/) can add a level.
 
 ## What Every Style Gives
 
