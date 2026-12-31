@@ -5,6 +5,7 @@ import { fold } from './scripts/fold';
 /** Names the text uses that are not the title of the page. */
 const alsoCalled: Record<string, string[]> = {
   'emperor-of-mankind': ['Emperor'],
+  edicts: ['Edict of the Sun', 'Edict of Slumber', 'Edict of Surrender', 'Edict of Absolution', 'Edict'],
 };
 
 interface Name {
