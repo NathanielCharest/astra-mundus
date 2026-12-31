@@ -46,6 +46,13 @@ const facts = [
         </p>
       )
     }
+    {
+      spell.growth && (
+        <p>
+          <strong>By Master Level:</strong> {spell.growth}.
+        </p>
+      )
+    }
   </div>
   {spell.flavor && <p class="flavor">(<Fragment set:html={spell.flavor} />)</p>}
 </div>

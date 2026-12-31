@@ -37,19 +37,36 @@ Every spell has a card. The top line gives its rank and what it is for: damage, 
 
 ## Cantrips
 
-A cantrip is a spell small enough to cost nothing. It needs an affinity level of 1 in its domain and no mana, and it has no rank. It cannot be upcast; it grows with the affinity instead.
+A cantrip is a spell small enough to cost nothing. It needs an affinity level of 1 in its domain and no mana, and it has no rank. It cannot be upcast. Instead, its damage dice grow with the caster's [Master Level](/mechanics/master-levels/).
 
-| Affinity level | Cantrip dice |
+| Master Level | Cantrip dice |
 | --- | --- |
-| 1 | 1d4 |
-| 3 | 2d4 |
-| 5 | 3d4 |
+| 1 to 4 | 1d4 |
+| 5 to 8 | 2d4 |
+| 9 to 12 | 3d4 |
+| 13 to 16 | 4d4 |
+| 17 and up | 5d4 |
 
 ## Upcasting
 
 A spell can be cast at a higher rank than its own. The caster pays the mana cost of the higher rank, and needs the affinity level for it. Every ranked spell lists what it gains for each rank above its own. A spell that is upcast counts as a spell of the higher rank.
 
 A Spike of Will is rank 1 and deals 2d6. Cast at rank 3, it costs 6 mana and deals 4d6.
+
+## Growing with the Caster
+
+Ranked spells grow too, so that the first ones a mage learns are still worth casting years later. At Master Levels 5, 9, 13 and 17, a ranked spell that rolls damage or healing dice gains the extra dice that one rank of upcasting would give it. This costs no mana, and it adds to any upcasting the caster does pay for. Only the dice grow; pushes, ranges and numbers of targets do not.
+
+A channeled spell rolls its dice again and again, so it grows only at Master Levels 9 and 17.
+
+| Master Level | Most ranked spells | Channeled spells |
+| --- | --- | --- |
+| 5 | +1 rank's dice | |
+| 9 | +2 ranks' dice | +1 rank's dice |
+| 13 | +3 ranks' dice | +1 rank's dice |
+| 17 | +4 ranks' dice | +2 ranks' dice |
+
+At Master Level 9, a Spike of Will still costs 1 mana and deals 4d6. Cast at rank 3 by the same mage, it costs 6 mana and deals 6d6. Each spell's card lists its own dice.
 
 ## Force
 
