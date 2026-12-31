@@ -9,6 +9,11 @@ const book: Book = JSON.parse(document.querySelector('#book')!.textContent!);
 const at = (id: string) => document.getElementById(id)!;
 const signed = (value: number) => (value < 0 ? `\u2212${-value}` : `+${value}`);
 const die = (sides: number) => 1 + Math.floor(Math.random() * sides);
+/** One score: 4d6, without the lowest die. */
+const rollScore = () => {
+  const dice = [die(6), die(6), die(6), die(6)];
+  return dice.reduce((sum, roll) => sum + roll) - Math.min(...dice);
+};
 const newId = () => Math.random().toString(36).slice(2, 10);
 
 type Child = Node | string | false | null | undefined;
@@ -144,7 +149,7 @@ function scoresStep(sheet: Sheet) {
       return el('div', {},
         labeled(`Total ${index + 1}`, box),
         again && button('Reroll', () => change(() => {
-          mine.rolls[index] = die(6) + die(6) + die(6);
+          mine.rolls[index] = rollScore();
           mine.rerolled = true;
           say(`The new roll is ${mine.rolls[index]}, and it stands.`);
         }), { 'aria-label': `Reroll total ${index + 1}` }),
@@ -164,9 +169,9 @@ function scoresStep(sheet: Sheet) {
     }),
   );
   return step('1. Scores', '/mechanics/character-creation/#1-roll-your-scores',
-    'Roll 3d6 six times, here or at the table. One total can be rerolled, and the new one stands. The totals below are ordinary ones, until you change them.',
+    'Roll 4d6 six times, here or at the table, and add up the highest three each time. One total can be rerolled, and the new one stands. The totals below are ordinary ones, until you change them.',
     button('Roll for me', () => change(() => {
-      mine.rolls = mine.rolls.map(() => die(6) + die(6) + die(6));
+      mine.rolls = mine.rolls.map(() => rollScore());
       mine.rolled = true;
       mine.rerolled = false;
       say(`Rolled ${mine.rolls.join(', ')}. You may reroll one.`);

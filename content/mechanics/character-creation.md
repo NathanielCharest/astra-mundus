@@ -13,7 +13,7 @@ This chapter makes a character in the order that saves the most rubbing out. Eve
 
 ## 1. Roll Your Scores
 
-Roll 3d6 six times and write down the six totals.
+Roll 4d6 and add up the highest three. Do that six times, and write down the six totals.
 
 You may reroll one of them. The new roll stands, no matter what it is; people have been known to regret this.
 
@@ -99,7 +99,7 @@ Choose [weapons](/mechanics/weapons/) that allow the Styles you have. What a new
 
 ## An Example
 
-The player rolls 14, 13, 12, 11, 9 and 7. They reroll the 7 and get a 10, which is a relief.
+The player's first four dice are 6, 5, 3 and 1. The 1 is dropped, and that makes 14. The other five totals are 13, 12, 11, 9 and 7. They reroll the 7 and get a 10, which is a relief.
 
 | | STR | DEX | CON | ABS | MEM | WIL |
 | --- | --- | --- | --- | --- | --- | --- |

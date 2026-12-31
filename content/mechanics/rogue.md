@@ -18,7 +18,7 @@ This guide makes one rogue and takes them two ways. The **Bow** keeps its distan
 
 ### Scores
 
-These are ordinary dice: 14, 13, 12, 10, 9 and 8, which is close to what most players will roll.
+These are modest dice: 14, 13, 12, 10, 9 and 8. Most players will roll a little better, and will have a few more points to spend.
 
 | | STR | DEX | CON | ABS | MEM | WIL |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -22,7 +22,7 @@ This guide makes two of them from the same dice. One of them shoots because it i
 
 ### Scores
 
-These are ordinary dice: 14, 13, 12, 10, 9 and 8, which is close to what most players will roll. The number in brackets is the modifier.
+These are modest dice: 14, 13, 12, 10, 9 and 8. Most players will roll a little better, and will have a few more points to spend. The number in brackets is the modifier.
 
 | | STR | DEX | CON | ABS | MEM | WIL |
 | --- | --- | --- | --- | --- | --- | --- |
