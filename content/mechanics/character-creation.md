@@ -83,9 +83,9 @@ Master Level 1 comes with a Feat, and a Poor character has a second one. The att
 
 | Number | How to get it |
 | --- | --- |
-| [HP](/mechanics/health/) | 3 + Xd4, where X is your Conditioning reserve, and at least 1 |
+| [HP](/mechanics/health/) | 3 + Xd4, where X is your Constitution reserve, and at least 1 |
 | [AC](/mechanics/armor/) | 8 + Nimbleness modifier, or your armor's Base AC and as much of the bonus as it lets you keep |
-| [Mana](/mechanics/magic/) | Master Level × Imagination reserve |
+| [Mana](/mechanics/magic/) | Master Level × Abstraction reserve |
 | [Move speed](/mechanics/taking-a-turn/) | 20 feet + 5 feet for each point of your Nimbleness modifier, and never less than 20 |
 
 ## 7. Find Something to Hold

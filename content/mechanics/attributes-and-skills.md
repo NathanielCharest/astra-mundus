@@ -67,13 +67,15 @@ A few things are measured in reserves:
 | What | Which reserve |
 | --- | --- |
 | [Starting points](/mechanics/character-creation/) for Styles, affinities and Knowledge Bases, and starting skill points | The attribute's |
-| [HP](/mechanics/health/) dice | Conditioning |
-| [Mana](/mechanics/magic/) | Imagination |
+| [HP](/mechanics/health/) dice | Constitution |
+| [Mana](/mechanics/magic/) | Abstraction |
 | Dice for [Study, Practice and Train](/mechanics/long-rest/) | Working Recall, Imagination, or the Style's skill |
 
 Everything else uses the modifier: rolls, AC, DCs, move speed, and any Feat that asks for one.
 
-A character with a Constitution of 14 has a Conditioning modifier of +2 and a Conditioning reserve of 4. They resist a poison with the first, and roll 4 dice for HP with the second.
+A character with a Constitution of 14 has a modifier of +2 and a reserve of 4. They resist a poison with the first, and roll 4 dice for HP with the second.
+
+HP and mana come from the attribute alone. Skill points in Conditioning or Imagination help with rolls, but they do not add HP or mana.
 
 ## Strength
 

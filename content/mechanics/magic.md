@@ -95,11 +95,11 @@ The affinity is the one for the spell's domain. The proficiency bonus applies if
 
 ## Mana
 
-Every character has a pool of mana. At base, it is their Master Level multiplied by their Imagination reserve.
+Every character has a pool of mana. At base, it is their Master Level multiplied by their Abstraction reserve.
 
-**Mana = Master Level × Imagination reserve**
+**Mana = Master Level × Abstraction reserve**
 
-A character at Master Level 3 with an Imagination reserve of 4 has 12 mana. The pool can be empty: an Imagination reserve of zero or lower gives no mana at any level. Some people really are hopeless at it.
+A character at Master Level 3 with an Abstraction reserve of 4 has 12 mana. The pool can be empty: an Abstraction reserve of zero or lower gives no mana at any level. Some people really are hopeless at it.
 
 All of it comes back with a [Long Rest](/mechanics/long-rest/).
 
