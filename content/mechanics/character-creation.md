@@ -27,11 +27,31 @@ Then decide which total goes to which [attribute](/mechanics/attributes-and-skil
 | Memory (MEM) | Know things |
 | Willpower (WIL) | Notice, concentrate, and refuse to die |
 
-Each modifier is the score minus 10, and it applies to every skill under the attribute.
+Each attribute gives you two numbers. The **modifier** is half of the score minus 10, rounded down, and it goes on your rolls. The **reserve** is the score minus 10, and it sets how much you start with. [Attributes and Skills](/mechanics/attributes-and-skills/) has the table.
 
-## 2. Spend What Your Attributes Give You
+## 2. Choose a Socioeconomic Background
 
-Four attributes come with points to spend, equal to their modifier. A modifier of zero or lower gives none.
+Where a character comes from decides who taught them, and what it cost. Choose one of three, and then say what the life actually was.
+
+| Background | What it gives |
+| --- | --- |
+| Poor | One [Knowledge Base](/mechanics/knowledge-bases/) at level 1, one [Weapon Style](/mechanics/weapon-styles/) at level 1, and one more Feat |
+| Middle Class | One [magic affinity](/mechanics/magic/) at level 1, one Knowledge Base at level 1, and [proficiency](/mechanics/proficiency/) in three more skills |
+| Upper Class | Any three Weapon Styles, affinities or Knowledge Bases at level 1; or one at level 2 and another at level 1 |
+
+**Poor.** Time on the streets taught you things that other people never needed to learn. Choose the Knowledge Base and the Style, and say how you came by them. Nobody hands these out, so there is a story in it.
+
+**Middle Class.** You had a general education from the Empire: some letters, some sums, a little magic, and a firm idea of who paid for it. It left you passably good at a great many things.
+
+**Upper Class.** You had the best tutors that privilege could find, and they were not permitted to give up on you.
+
+These descriptions are the usual story inside the Empire, and yours does not have to be the usual one. Say who taught you, and where. The shamans have favorite pupils too, and a fishing village can give a child a perfectly good general education without the Empire hearing of it. Keep what the background gives, and tell it your own way.
+
+None of these levels cost any points, and you do not need a good score in the attribute behind them.
+
+## 3. Spend What Your Attributes Give You
+
+Five attributes come with points to spend, equal to their reserve. A reserve of zero or lower gives none.
 
 | Attribute | What its points buy |
 | --- | --- |
@@ -39,27 +59,24 @@ Four attributes come with points to spend, equal to their modifier. A modifier o
 | Dexterity | The Grace and Poise Styles |
 | Abstraction | [Magic affinities](/mechanics/magic/) and the Studious Style |
 | Memory | [Knowledge Bases](/mechanics/knowledge-bases/) |
+| Willpower | +1s in skills |
 
-They all cost the same: 1 point in total for level 1, 3 points for level 2, and 6 points for level 3. No new character can go above level 3 in anything.
+Styles, affinities and Knowledge Bases all cost the same: 1 point in total for level 1, 3 points for level 2, and 6 points for level 3. No new character can go above level 3 in anything.
 
-## 3. Decide Where You Come From
+If your background already gave you a level in something, you can build on it, and pay only for the levels you add. Going from level 1 to level 2 costs 2 points, and from level 2 to level 3 costs 3.
 
-Everybody did something before this. Say what it was, and take two things from it:
-
-- one level in a Knowledge Base
-- one [proficiency](/mechanics/proficiency/)
-
-These are on top of anything you have bought or are about to choose. The level can be in a Knowledge Base you already have, as long as it does not go above level 3. A retired judge knows the law; a ferryman knows the river, and probably everyone who has ever crossed it.
+The points from Willpower buy +1s in any [skills](/mechanics/attributes-and-skills/) you like, under any attribute. In each skill, the first +1 costs 1 point, the second costs 2, the third costs 3, and so on, up to +5. They are the mornings you got up and practiced when nobody was making you.
 
 ## 4. Pick Three Proficiencies
 
-Choose three more proficiencies, from Weapon Styles, skills and casting rolls. With the one from your background, that makes four. Your proficiency bonus starts at +1.
+Choose three proficiencies, from Weapon Styles, skills and casting rolls. If you are Middle Class, the three extra skills come on top, for six in all. Your proficiency bonus starts at +1.
 
 ## 5. Choose a Feat
 
-Master Level 1 comes with a Feat. The attribute points and the extra HP begin at Master Level 2. Some of them ask for a level in a Style or an affinity first, so check what you bought in step 2.
+Master Level 1 comes with a Feat, and a Poor character has a second one. The attribute points and the extra HP begin at Master Level 2. Some Feats ask for a level in a Style or an affinity first, so check what you have after step 3.
 
 - [General Feats](/mechanics/general-feats/) are open to anyone.
+- [Knowledge Feats](/mechanics/knowledge-feats/) build on the Knowledge Bases.
 - [Fighter Feats](/mechanics/fighter-feats/) build on the Weapon Styles.
 - [Domain Feats](/mechanics/domain-feats/) and [Mage Feats](/mechanics/mage-feats/) build on the affinities.
 
@@ -67,10 +84,10 @@ Master Level 1 comes with a Feat. The attribute points and the extra HP begin at
 
 | Number | How to get it |
 | --- | --- |
-| [HP](/mechanics/health/) | 3 + Xd4, where X is your Conditioning modifier, and at least 1 |
+| [HP](/mechanics/health/) | 3 + Xd4, where X is your Constitution reserve, and at least 1 |
 | [AC](/mechanics/armor/) | 8 + Nimbleness modifier, or your armor's Base AC and as much of the bonus as it lets you keep |
-| [Mana](/mechanics/magic/) | Master Level × Imagination modifier |
-| [Move speed](/mechanics/taking-a-turn/) | 20 feet + 5 feet for each point of your Nimbleness modifier |
+| [Mana](/mechanics/magic/) | Master Level × Abstraction reserve |
+| [Move speed](/mechanics/taking-a-turn/) | 20 feet + 5 feet for each point of your Nimbleness modifier, and never less than 20 |
 
 ## 7. Find Something to Hold
 
@@ -80,16 +97,17 @@ Choose [weapons](/mechanics/weapons/) that allow the Styles you have. What a new
 
 The player rolls 14, 13, 12, 11, 9 and 7. They reroll the 7 and get a 10, which is a relief.
 
-| STR | DEX | CON | ABS | MEM | WIL |
-| --- | --- | --- | --- | --- | --- |
-| 9 | 14 | 12 | 10 | 11 | 13 |
-| −1 | +4 | +2 | +0 | +1 | +3 |
+| | STR | DEX | CON | ABS | MEM | WIL |
+| --- | --- | --- | --- | --- | --- | --- |
+| Score | 9 | 14 | 12 | 10 | 11 | 13 |
+| Modifier | −1 | +2 | +1 | +0 | +0 | +1 |
+| Reserve | −1 | 4 | 2 | 0 | 1 | 3 |
 
-- **Points.** Dexterity gives 4: three for Grace at level 2, and one for Poise at level 1. Memory gives 1, which buys Cultural at level 1. Strength and Abstraction give nothing.
-- **Background.** They guarded a river ferry for eleven years. They take Kinesthetic at level 1 and a proficiency in Perception.
-- **Proficiencies.** Grace, Poise and Abstain.
-- **Feat.** Main Gauche.
-- **Numbers.** 3 + 2d4 HP, which is 8 on average. AC 12 with no armor. No mana. A move speed of 40 feet.
-- **Weapons.** A rapier, and a dagger for the other hand. Their attack bonus in Grace is +5: 4 for Precision, and 1 for proficiency.
+- **Background.** Poor. They went to work on a river ferry at nine years old, and guarded it for eleven years after that. Hauling rope and staying upright gave them Kinesthetic at level 1. Watching passengers fight, and working out why the loser lost, gave them Studious at level 1.
+- **Points.** Dexterity gives 4: three for Grace at level 2, and one for Poise at level 1. Memory gives 1, which buys Cultural at level 1. Strength and Abstraction give nothing. Willpower gives 3, which buy +1 each in Precision, Nimbleness and Perception.
+- **Proficiencies.** Grace, Perception and Abstain.
+- **Feats.** Main Gauche, and Light Feet for being Poor.
+- **Numbers.** 3 + 2d4 HP, which is 8 on average. AC 11 with no armor. No mana. A move speed of 35 feet.
+- **Weapons.** A rapier, and a dagger for the other hand. Their attack bonus in Grace is +4: 2 for Dexterity, 1 for the training in Precision, and 1 for proficiency.
 
-They will be very hard to catch, and it is important that they are not caught.
+They are quicker than most people, and it is important that they stay that way.

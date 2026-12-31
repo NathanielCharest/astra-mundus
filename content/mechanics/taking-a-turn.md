@@ -25,11 +25,11 @@ These are the basics. A character may learn to do more.
 
 ## Move Speed
 
-Your base move speed is 20 feet, plus 5 feet for each point of your Nimbleness modifier.
+Your base move speed is 20 feet, plus 5 feet for each point of your Nimbleness modifier. It never goes below 20: a negative modifier takes nothing away.
 
 **Move speed = 20 + 5 × Nimbleness modifier**
 
-A character with a Nimbleness modifier of +4 moves up to 40 feet for each action they spend on it.
+A character with a Nimbleness modifier of +2 moves up to 30 feet for each action they spend on it.
 
 ## Reactions
 
@@ -53,8 +53,20 @@ A parry answers a spotted attack, and it is performed with a melee weapon. You c
 
 ## Dodge
 
-A dodge adds your Reaction modifier to your AC, on top of the Nimbleness already in it. It always adds at least 1, however low the modifier goes. Unlike a parry, it works against ranged attacks.
+A dodge is for getting out of the way entirely. Say that you mean to dodge before you roll to spot the attack, and add your Reaction modifier to the roll.
+
+**d20 + Perception + Reaction ≥ attack roll**
+
+If you spot the attack, it misses, and the dodge has used your reaction. If you do not, you keep the reaction, but you cannot fall back on a parry against that attack. Unlike a parry, a dodge works against ranged attacks; it does not hit anybody back.
 
 ## Full Attack Combo
 
 A full attack combo takes both of your actions. At base, it is two attacks with the main hand and one with the off hand. With a two-handed weapon, it is two attacks. The number of attacks can increase as a character levels a [Weapon Style](/mechanics/weapon-styles/).
+
+## Stealth
+
+Entering stealth takes both actions, and something to hide behind. Roll Nimbleness; every enemy who might notice rolls Perception. The character is hidden from each one whose roll they meet or beat.
+
+**d20 + Nimbleness ≥ d20 + Perception**
+
+A hidden character has advantage on their next attack against an enemy who has not found them. Attacking ends the stealth, whether it hits or not, and so does stepping out into plain view.

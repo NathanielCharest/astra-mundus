@@ -25,11 +25,11 @@ Each Master Level also brings one of three other rewards, in a cycle that repeat
 | 2, 6, 10 and so on | Allocate 2 skill points |
 | 4, 8, 12 and so on | Gain an expertise |
 
-[General Feats](/mechanics/general-feats/), [Fighter Feats](/mechanics/fighter-feats/), [Domain Feats](/mechanics/domain-feats/) and [Mage Feats](/mechanics/mage-feats/) list the Feats there are to choose from.
+[General Feats](/mechanics/general-feats/), [Knowledge Feats](/mechanics/knowledge-feats/), [Fighter Feats](/mechanics/fighter-feats/), [Domain Feats](/mechanics/domain-feats/) and [Mage Feats](/mechanics/mage-feats/) list the Feats there are to choose from.
 
 The [proficiency bonus](/mechanics/proficiency/) grows with Master Level too, by 1 at levels 5, 9, 13 and 17.
 
-A skill point adds +1 to a single skill. No skill can hold more than 5 of them until Master Level 10, when that limit comes off as well. The same goes for [affinities](/mechanics/magic/), which stop at level 5 until then.
+A skill point adds +1 to a single skill. No skill can hold more than 5 of them, counting any from [character creation](/mechanics/character-creation/), until Master Level 10, when that limit comes off as well. The same goes for [affinities](/mechanics/magic/), which stop at level 5 until then.
 
 ## Expertises
 

@@ -21,22 +21,24 @@ The skills are faculties, and none of them is a trade. There is no skill for pic
 
 Attribute scores are measured against everybody else. Across the whole population they follow a bell curve centered on 10, and every four points is one standard deviation. Most people sit near the middle. The further a score is from 10, the fewer people share it.
 
-The modifier is the score minus 10, and it applies to every skill the attribute governs. Each point is one more face of the d20, so each point is worth 5%.
+The modifier is half the distance between the score and 10, rounded down, and it applies to every skill the attribute governs. Each point of modifier is one more face of the d20, so it is worth 5%.
+
+**Modifier = (score − 10) ÷ 2, rounded down**
 
 | Score | Modifier | Higher than | Success at DC 11 |
 | --- | --- | --- | --- |
-| 2 | −8 | about 2% of people | 10% |
-| 4 | −6 | about 7% | 20% |
-| 6 | −4 | about 16% | 30% |
-| 8 | −2 | about 31% | 40% |
+| 2 | −4 | about 2% of people | 30% |
+| 4 | −3 | about 7% | 35% |
+| 6 | −2 | about 16% | 40% |
+| 8 | −1 | about 31% | 45% |
 | 10 | +0 | half | 50% |
-| 12 | +2 | about 69% | 60% |
-| 14 | +4 | about 84% | 70% |
-| 16 | +6 | about 93% | 80% |
-| 18 | +8 | about 98% | 90% |
-| 20 | +10 | more than 99% | 100% |
+| 12 | +1 | about 69% | 55% |
+| 14 | +2 | about 84% | 60% |
+| 16 | +3 | about 93% | 65% |
+| 18 | +4 | about 98% | 70% |
+| 20 | +5 | more than 99% | 75% |
 
-Odd scores work the same way: a 13 gives +3, and succeeds 65% of the time at DC 11.
+An odd score has the modifier of the even one below it: a 13 gives +1, like a 12, and a 9 gives −1, like an 8.
 
 Attributes cap at 20 until Master Level 10, when the limit comes off.
 
@@ -46,9 +48,44 @@ A new character's scores come from the dice, and [Character Creation](/mechanics
 
 Skills can also be raised by themselves. Each skill point goes into one skill and adds +1 to it, on top of what the attribute gives. A skill can take up to 5 points this way until Master Level 10, when that limit comes off too.
 
+A new character also has some training behind them already. They get 1 point to spend for each point of Willpower above 10, and at creation each +1 in the same skill costs more than the last.
+
+| Bonus in one skill | Total cost at creation |
+| --- | --- |
+| +1 | 1 |
+| +2 | 3 |
+| +3 | 6 |
+| +4 | 10 |
+| +5 | 15 |
+
+The skill points that come with [Master Levels](/mechanics/master-levels/) are always worth +1 each.
+
 **Skill modifier = attribute modifier + skill points**
 
-A character with a Strength of 14 and 2 skill points in Brace has a Brace modifier of +6, while their Exertion and Stability stay at +4.
+A character with a Strength of 14 and 2 skill points in Brace has a Brace modifier of +4, while their Exertion and Stability stay at +2.
+
+## Reserves
+
+A modifier says how well you do a thing. A **reserve** says how much of it you have in you, and it counts every point of the score above 10, with nothing halved.
+
+**Attribute reserve = score − 10**
+
+**Skill reserve = attribute reserve + skill points**
+
+A few things are measured in reserves:
+
+| What | Which reserve |
+| --- | --- |
+| [Starting points](/mechanics/character-creation/) for Styles, affinities and Knowledge Bases, and starting training in skills | The attribute's |
+| [HP](/mechanics/health/) dice | Constitution |
+| [Mana](/mechanics/magic/) | Abstraction |
+| Dice for [Study, Practice and Train](/mechanics/long-rest/) | Working Recall, Imagination, or the Style's skill |
+
+Everything else uses the modifier: rolls, AC, DCs, move speed, and any Feat that asks for one.
+
+A character with a Constitution of 14 has a modifier of +2 and a reserve of 4. They resist a poison with the first, and roll 4 dice for HP with the second.
+
+HP and mana come from the attribute alone. Skill points in Conditioning or Imagination help with rolls, but they do not add HP or mana.
 
 ## Strength
 

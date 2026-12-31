@@ -31,4 +31,4 @@ The proficiency bonus starts at +1 and goes up by 1 every four Master Levels.
 
 ## Starting Proficiencies
 
-A new character picks three proficiencies, and gets one more from their background. [Character Creation](/mechanics/character-creation/) goes through it step by step.
+A new character picks three proficiencies, and a Middle Class background adds three more skills. [Character Creation](/mechanics/character-creation/) goes through it step by step.

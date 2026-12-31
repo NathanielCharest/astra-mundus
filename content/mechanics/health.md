@@ -7,16 +7,16 @@ related:
   - master-levels
 ---
 
-Health is counted in hit points, or HP. The amount a character has from their own body is their base HP, and it comes from Conditioning.
+Health is counted in hit points, or HP. The amount a character has from their own body is their base HP, and it comes from Constitution.
 
 | When | Base HP |
 | --- | --- |
 | At character creation | 3 + Xd4 |
 | At each Master Level gained | Xd4 + 1 |
 
-X is the character's Conditioning modifier: the one they have at creation for the first roll, and the one they have when the Master Level is gained for the rest. X is never less than 1, however low the modifier goes.
+X is the character's Constitution [reserve](/mechanics/attributes-and-skills/): the one they have at creation for the first roll, and the one they have when the Master Level is gained for the rest. X is never less than 1, however low the reserve goes.
 
-A character created with a Conditioning modifier of +4 starts with 3 + 4d4 base HP, which comes to 13 on average. Each Master Level after that gives them 4d4 + 1, or 11 on average. A character with a modifier of +1 or lower starts with 3 + 1d4, and gains 1d4 + 1 each Master Level.
+A character created with a Constitution reserve of 4 starts with 3 + 4d4 base HP, which comes to 13 on average. Each Master Level after that gives them 4d4 + 1, or 11 on average. A character with a reserve of 1 or lower starts with 3 + 1d4, and gains 1d4 + 1 each Master Level.
 
 A [Long Rest](/mechanics/long-rest/) restores a character to full HP. An [Injury or a Trauma](/mechanics/injury-and-trauma/) takes longer.
 

@@ -24,7 +24,7 @@ At the start of your turn, you can change the Style you are using, if your weapo
 
 ## Starting Styles
 
-Style levels can be bought at character creation, the same way [Knowledge Bases](/mechanics/knowledge-bases/) are. The points come from the modifier of the Style's own attribute, and a modifier of zero or lower gives none. Strength pays for Aggression and Defense, and Dexterity pays for Grace and Poise. Abstraction pays for Studious out of the same points that buy [magic affinities](/mechanics/magic/), so a scholar has to choose.
+Style levels can be bought at character creation, the same way [Knowledge Bases](/mechanics/knowledge-bases/) are. The points come from the [reserve](/mechanics/attributes-and-skills/) of the Style's own attribute, and a reserve of zero or lower gives none. Strength pays for Aggression and Defense, and Dexterity pays for Grace and Poise. Abstraction pays for Studious out of the same points that buy [magic affinities](/mechanics/magic/), so a scholar has to choose.
 
 | Starting level | Total cost |
 | --- | --- |
@@ -54,7 +54,7 @@ At levels 2, 4 and 5, the Styles go their own ways.
 
 - **Level 2:** If you use an attack combo during your turn, you may make one spotting check with advantage before your next turn.
 - **Level 4:** Make all spotting checks with advantage.
-- **Level 5:** You can dodge any attack without spotting it.
+- **Level 5:** You can dodge any attack without spotting it. There is no roll, and the attack misses. It still takes your reaction.
 
 ## Aggression
 

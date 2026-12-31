@@ -1,7 +1,7 @@
 ---
 title: Domain Feats
 subtitle: What a mage becomes
-order: 17
+order: 18
 related:
   - magic
   - force-magic
@@ -21,6 +21,8 @@ At the end of each Long Rest, the Barrier gives temporary HP.
 **Barrier HP = Force level × 5**
 
 The Barrier can be recharged as an action, at 5 HP for each point of mana spent. One recharge can spend no more mana than the caster's Force level.
+
+The Barrier can never hold more HP than a Long Rest gives it, however it is restored.
 
 ### Force Level 2
 
@@ -71,7 +73,7 @@ The Barrier also recharges on a Short Rest, and there is no longer a limit on th
 
 A mage who takes One With Nature gains a profound, intuitive connection with casting. They no longer need to understand a spell in theory to bring it about.
 
-For the casting roll of a Primal spell, they may use Focus in place of whichever skill the spell would call for. If their Focus modifier is higher than their Imagination modifier, it sets their mana pool instead.
+For the casting roll of a Primal spell, they may use Focus in place of whichever skill the spell would call for. If their Willpower reserve is higher than their Abstraction reserve, it sets their mana pool instead.
 
 ### Primal Level 2
 
@@ -216,7 +218,7 @@ Whenever the caster casts a spell, they may use a reaction to cast a Thermal spe
 
 Two spells that close together do not always come apart cleanly, and the second can **backfire**. When the caster casts a spell with this reaction, they make a Focus saving throw. On a failure, they take half the damage they rolled for that spell.
 
-**Backfire DC = 10 + the spell's ordinary mana cost**
+**Backfire DC = 8 + the spell's ordinary mana cost**
 
 Heat and cold also begin to answer each other. When the caster deals damage of one kind to a single target within 10 feet, they may use a reaction to deal half as much again of the other. The caster takes the extra damage too.
 
