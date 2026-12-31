@@ -1,7 +1,7 @@
 ---
 title: Fighter Feats
 subtitle: What practice becomes
-order: 12
+order: 13
 related:
   - weapon-styles
   - master-levels

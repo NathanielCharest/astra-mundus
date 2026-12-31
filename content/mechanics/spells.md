@@ -1,7 +1,7 @@
 ---
 title: Spells
 subtitle: Something to throw
-order: 16
+order: 17
 related:
   - magic
   - domain-feats
@@ -28,7 +28,7 @@ Each domain hurts people in its own way.
 - **Against AC.** The caster makes a casting roll against the target's [AC](/mechanics/armor/). If it meets or beats the AC, the spell hits. A natural 20 is a [critical hit](/mechanics/attack-rolls/), and doubles the spell's damage dice.
 - **Saves.** The target makes the saving throw named. The save DC is 10 + the modifier of the skill the caster uses for the spell. "Half" means a successful save halves the damage, rounded down; otherwise a successful save avoids the spell entirely.
 - **Range.** A spell reaches 60 feet unless it says otherwise. "Touch" means the caster has to be able to put a hand on the target.
-- **Healing.** A spell cannot take a creature above its full HP.
+- **Healing.** A spell cannot take a creature above its full HP. Healing also stops a creature from [bleeding out](/mechanics/health/).
 - **Stacking.** Two spells that add to the same number, such as AC or damage, do not add together. Use whichever bonus is higher.
 
 ## Cantrips
@@ -199,7 +199,7 @@ Somebody sits up with the sick, and does not leave. When the spell is cast, and 
 
 *Rank 3. Incantation and Material: a lock of the target's hair. Touch.*
 
-The caster has a word with whoever comes to collect. The next time the target would drop to 0 HP, within ten of the caster's turns, it drops to 1 HP instead, and the spell ends. A creature can be spared this way only once between Long Rests.
+The caster has a word with whoever comes to collect. The next time the target would drop to 0 HP or lower, within ten of the caster's turns, it drops to 1 HP instead, and the spell ends. A creature can be spared this way only once between Long Rests.
 
 **Upcast:** the target also regains 2d4 HP, when it is spared, for each rank.
 
