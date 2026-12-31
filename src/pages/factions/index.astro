@@ -1,66 +1,19 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import PageTitle from '../../components/PageTitle.astro';
+import PictureCard from '../../components/PictureCard.astro';
 import { sorted } from '../../entries';
 
 const factions = await sorted('factions');
 ---
 
-<Layout title="Factions of the Realm">
-  <PageTitle
-    title="Factions of the Realm"
-    tagline="The political, arcane, and martial powers shaping Astra Mundus."
-  />
-  <div class="faction-grid">
+<Layout title="Factions" path="/factions/">
+  <h1>Factions</h1>
+  <p class="lead">The political, arcane, and martial powers shaping Astra Mundus.</p>
+  <div class="picture-cards">
     {
       factions.map(({ id, data }) => (
-        <a class="faction-card" href={`/factions/${id}/`}>
-          <img src={data.emblem} alt={`Emblem of ${data.title}`} class="faction-emblem" />
-          <div class="faction-info">
-            <h2 class="faction-name">{data.title}</h2>
-          </div>
-        </a>
+        <PictureCard href={`/factions/${id}/`} title={data.title} subtitle={data.subtitle} image={data.emblem} />
       ))
     }
   </div>
 </Layout>
-
-<style>
-  .faction-grid {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2rem;
-    justify-content: center;
-    padding: 2rem 1rem;
-  }
-  .faction-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    padding: 1rem;
-    background-color: #fff;
-    text-decoration: none;
-    color: inherit;
-    max-width: 240px;
-    width: 100%;
-    box-shadow: 0 2px 5px #0000001a;
-    transition: transform 0.2s;
-  }
-  .faction-card:hover {
-    transform: translateY(-4px);
-  }
-  .faction-emblem {
-    width: 100%;
-    height: auto;
-    max-height: 140px;
-    object-fit: contain;
-    margin-bottom: 1rem;
-  }
-  .faction-name {
-    font-size: 1.25rem;
-    font-weight: 700;
-  }
-</style>

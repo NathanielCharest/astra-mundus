@@ -7,10 +7,10 @@ map:
 containedBy:
   - rayaume-dore
 contains:
-  - anton-stand
-  - temple-district
-  - windward-district
-  - thunderdown-district
+  - antons-stand
+  - Temple District
+  - Windward District
+  - Thunderdown District
 notes: >-
   The average temperature is 28 C, and the average hour brings 580 lightning strikes to the broader region. Many arrive in tight, destructive burst-storms the locals call 'zippy-booms'. They are proud of surviving Lake Drakon and nearly as proud of what they make beside it: materials for the highest-quality enchantments, spellscrolls, and magi-tech. The shoals supply the weaveglass, the surrounding forests supply the Cracklepines, and both are renewable.
 history:

@@ -1,0 +1,72 @@
+---
+// The page of one wiki entry: a trail, the title, the text, and a panel of facts beside it.
+import type { CollectionEntry } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import { sorted, type Section } from '../entries';
+import { picture } from '../pictures';
+import { mentionedBy, type Link } from '../wiki';
+
+interface Props {
+  entry: CollectionEntry<Exclude<Section, 'mechanics'>>;
+  /** The pages above this one. */
+  trail: Link[];
+  image?: { path: string; alt: string; caption?: string };
+}
+const { entry, trail, image } = Astro.props;
+const { collection, id, data } = entry;
+const path = `/${collection}/${id}/`;
+const large = picture(image?.path, 960);
+const mentions = await mentionedBy(entry);
+
+const entries = await sorted(collection);
+const position = entries.findIndex((other) => other.id === id);
+const previous = entries[position - 1];
+const next = entries[position + 1];
+const facts = large || Astro.slots.has('facts') || mentions.length > 0;
+---
+
+<Layout title={data.title} path={path} description={data.subtitle}>
+  <nav class="trail" aria-label="You are here">
+    {trail.map(({ title, href }) => <a href={href}>{title}</a>)}
+  </nav>
+  <header class="entry-head">
+    <h1>{data.title}</h1>
+    <p class="lead">{data.subtitle}</p>
+  </header>
+  <div class:list={['entry', { plain: !facts }]}>
+    {
+      facts && (
+        <aside class:list={['facts', { 'no-picture': !large }]}>
+          {large && (
+            <figure>
+              <a href={image!.path} title="Open the full picture">
+                <img src={large} alt={image!.alt} />
+              </a>
+              {image!.caption && <figcaption>{image!.caption}</figcaption>}
+            </figure>
+          )}
+          <div class="fact-lists">
+            <slot name="facts" />
+            {mentions.length > 0 && (
+              <section>
+                <h2>Also mentioned by</h2>
+                <ul>
+                  {mentions.map(({ title, href }) => (
+                    <li>
+                      <a href={href}>{title}</a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+          </div>
+        </aside>
+      )
+    }
+    <article class="prose"><slot /></article>
+  </div>
+  <nav class="chapter-links" aria-label="More entries">
+    {previous && <a href={`/${collection}/${previous.id}/`}>← {previous.data.title}</a>}
+    {next && <a class="next-chapter" href={`/${collection}/${next.id}/`}>{next.data.title} →</a>}
+  </nav>
+</Layout>

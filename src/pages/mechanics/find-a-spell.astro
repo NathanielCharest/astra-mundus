@@ -1,6 +1,6 @@
 ---
 // Every spell as a card, gathered from the Spells chapter, with filters.
-import RulesLayout from '../../layouts/RulesLayout.astro';
+import Layout from '../../layouts/Layout.astro';
 import SpellCard from '../../components/SpellCard.astro';
 import { allSpells, domains, elements, plain, uses } from '../../rules';
 
@@ -19,7 +19,7 @@ const filters = [
 ];
 ---
 
-<RulesLayout title="Find a Spell" path="/mechanics/find-a-spell/">
+<Layout title="Find a Spell" path="/mechanics/find-a-spell/">
   <h1>Find a Spell</h1>
   <p class="lead">Every spell in the rules, one card each.</p>
   <form class="filters four" id="filters" data-noun="spell">
@@ -73,6 +73,6 @@ const filters = [
       ))
     }
   </div>
-</RulesLayout>
+</Layout>
 
 <script src="../../scripts/finder.ts"></script>

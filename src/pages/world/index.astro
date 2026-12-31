@@ -10,19 +10,22 @@ interface Block {
 const blocks: Block[] = parse(source);
 ---
 
-<Layout title="World Overview">
+<Layout title="Locations" path="/world/">
+  <h1>Locations</h1>
+  <p class="lead">The continents, the kingdoms on them, and the cities in those.</p>
   {
-    blocks.map((block) => (
-      <div class="content-block">
-        <h2>{block.heading}</h2>
-        <ul>
-          {block.entries.map(({ name, page, text }) => (
+    blocks.map(({ heading, entries }) => (
+      <section class="index-group">
+        <h2>{heading}</h2>
+        <ul class="places">
+          {entries.map(({ name, page, text }) => (
             <li>
-              <strong>{page ? <a href={`/locations/${page}/`}>{name}</a> : name}:</strong>{' '}{text}
+              <h3>{page ? <a href={`/locations/${page}/`}>{name}</a> : name}</h3>
+              <p>{text}</p>
             </li>
           ))}
         </ul>
-      </div>
+      </section>
     ))
   }
 </Layout>

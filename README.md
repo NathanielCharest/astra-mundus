@@ -6,18 +6,19 @@ The source of the Astra Mundus wiki. The writing lives in `content/`, and [Astro
 | --- | --- |
 | A character, location, faction, lore or game mechanics entry | its file in `content/characters`, `content/locations`, `content/factions`, `content/lore` or `content/mechanics` |
 | The Locations overview page | `content/world.yaml` |
-| The menu, site name or footer | `src/site.ts` |
-| Colors, fonts and spacing | `src/styles/global.css`, or `src/styles/rules.css` for the game mechanics pages |
+| The top menu, site name, front page line or footer | `src/site.ts` |
+| Colors, fonts and spacing | `src/styles/site.css` for the frame and the rules, `src/styles/wiki.css` for the entries and the front page |
 | Pictures and maps | the matching folder in `public/` |
 
 ## Adding an entry
 
 Copy an existing file in the same folder and change its contents. The file name becomes the page address, so `content/characters/bann-lothe.md` is `/characters/bann-lothe/`.
 
-The details go between the `---` lines, and the main text goes below them, with a blank line between paragraphs. The entry appears on its section's index page by itself, except for locations, which you also list in `content/world.yaml`.
+The details go between the `---` lines, and the main text goes below them, with a blank line between paragraphs. The entry appears by itself in the side menu, in the search, on the front page and on its section's index page. The one exception is the Locations page, which you list in `content/world.yaml`. In the menu, a location sits under the one named in its `containedBy`.
 
 - **Links to other entries:** in lists such as `affiliations`, `contains` and `members`, write the other entry's file name without `.md`. It becomes a link with that entry's title. A name with no entry yet shows as plain text.
-- **Pictures:** put the file in `public/characters`, for example, and refer to it as `/characters/name.png`.
+- **Pictures:** put the file in `public/characters`, for example, and refer to it as `/characters/name.png`. Full-size pictures are fine: the build makes smaller copies for the pages. Until the file is there, the page leaves the picture out.
+- **Lore sections:** each one shows its DC and stays closed until somebody opens it. The search finds its heading, but never shows its text.
 - **Order:** `order` sets the position on index pages. Entries without it come last, alphabetically.
 - **Long text:** after `>-`, keep the text on the next line, indented as in the existing files.
 

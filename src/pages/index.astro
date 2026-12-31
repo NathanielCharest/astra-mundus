@@ -1,5 +1,81 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { sorted } from '../entries';
+import { picture } from '../pictures';
+import { allFeats, allSpells } from '../rules';
+import { site } from '../site';
+import { wikiMenu, type Branch } from '../wiki';
+
+const characters = await sorted('characters');
+// The faces along the top, from the two courts in turn.
+const faces = ['justice-brandt', 'king-julienne', 'judge-celeste', 'lady-babette-du-ble', 'emperor-of-mankind']
+  .flatMap((id) => characters.find((character) => character.id === id) ?? [])
+  .filter(({ data }) => picture(data.portrait, 480));
+const menu = await wikiMenu();
+const about: Record<string, string> = {
+  Locations: 'Continents, kingdoms and cities.',
+  Factions: 'Who runs things, and who would like to.',
+  Characters: 'Kings, Judges, Banns, and the Emperor.',
+  Lore: 'What is known, and what it takes to know it.',
+};
+const feats = await allFeats();
+const spells = await allSpells();
 ---
 
-<Layout title="The Lore Compendium" />
+<Layout title={site.name} path="/" description={site.tagline} noMenu>
+  <div class="hero">
+    <div class="hero-words">
+      <h1>{site.name}</h1>
+      <p>{site.tagline}</p>
+      <p class="hero-links">
+        <a href="/world/">Explore the world</a>
+        <a href="/mechanics/">Read the rules</a>
+      </p>
+    </div>
+    <div class="faces">
+      {
+        faces.map(({ id, data }) => (
+          <a href={`/characters/${id}/`}>
+            <img src={picture(data.portrait, 480)} alt="" />
+            <span>{data.title}</span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+  <div class="contents">
+    {
+      menu.map(({ name, href, entries }) => (
+        <section>
+          <h2>
+            <a href={href}>{name}</a>
+          </h2>
+          <p>{about[name]}</p>
+          <ul>
+            {entries
+              .flatMap(function all(entry): Branch[] {
+                return [entry, ...entry.children.flatMap(all)];
+              })
+              .map((entry) => (
+                <li>
+                  <a href={entry.href}>{entry.title}</a>
+                </li>
+              ))}
+          </ul>
+        </section>
+      ))
+    }
+    <section>
+      <h2>
+        <a href="/mechanics/">Game Mechanics</a>
+      </h2>
+      <p>The rules of play.</p>
+      <ul>
+        <li><a href="/mechanics/character-creation/">Character Creation</a></li>
+        <li><a href="/mechanics/feats/">All {feats.length} Feats</a></li>
+        <li><a href="/mechanics/find-a-spell/">All {spells.length} spells</a></li>
+        <li><a href="/mechanics/">Every chapter</a></li>
+      </ul>
+    </section>
+  </div>
+</Layout>

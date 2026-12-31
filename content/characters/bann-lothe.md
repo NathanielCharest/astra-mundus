@@ -5,11 +5,11 @@ order: 3
 faction: Rayaume Doré
 portrait: /characters/lothe.png
 affiliations:
-  - royaume-dore
-  - champs-du-gout
+  - rayaume-dore
+  - Champs du Goût
   - lady-babette-du-ble
-  - ville-de-vache
-  - mercenary-guilds
+  - Ville-de-Vache
+  - Mercenary Guilds
 summary: >-
   An elven immigrant turned military commander. Bann Lothe leads a formidable mercenary company that defends trade routes and performs elite operations across the kingdom.
 notes: >-

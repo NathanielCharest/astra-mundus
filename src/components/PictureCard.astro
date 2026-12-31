@@ -1,0 +1,19 @@
+---
+// A linked picture with a name under it, for the index pages.
+import { picture } from '../pictures';
+
+interface Props {
+  href: string;
+  title: string;
+  subtitle: string;
+  image?: string;
+}
+const { href, title, subtitle, image } = Astro.props;
+const src = picture(image, 480);
+---
+
+<a class="picture-card" href={href}>
+  {src ? <img src={src} alt="" loading="lazy" /> : <span class="no-image" aria-hidden="true">{title[0]}</span>}
+  <strong>{title}</strong>
+  <span>{subtitle}</span>
+</a>

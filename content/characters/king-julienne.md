@@ -5,10 +5,10 @@ order: 1
 faction: Rayaume Doré
 portrait: /characters/king-julienne.png
 affiliations:
-  - royaume-dore
-  - amarantine
-  - imperium-clericus
-  - imperial-court
+  - rayaume-dore
+  - Amaranthine
+  - Imperium Clericus
+  - Imperial Court
 summary: >-
   The sovereign of the Seventh Kingdom. King Julienne carries the burden of a conquered crown with patience and wit. He is beloved, casual, and dangerous to underestimate.
 notes: >-

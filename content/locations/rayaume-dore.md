@@ -7,7 +7,7 @@ map:
 containedBy:
   - sarushima-ko
 contains:
-  - amaranthine
+  - Amaranthine
   - neomonde
   - galehaven
 notes: >-

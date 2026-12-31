@@ -5,12 +5,12 @@ order: 5
 faction: Rayaume Doré
 portrait: /characters/baggins.png
 affiliations:
-  - royaume-dore
-  - champs-du-gout
-  - baggins-clan
+  - rayaume-dore
+  - Champs du Goût
+  - Clan Baggins
   - lady-babette-du-ble
-  - ville-de-vache
-  - agriculture-guilds
+  - Ville-de-Vache
+  - Agriculture Guilds
 summary: >-
   A cheerful, corpulent halfling whose knowledge of farming and regional trade is unmatched. Bann Grocery Baggins runs the agricultural operations of Champs du Goût, and he does it with velvet cunning.
 notes: >-

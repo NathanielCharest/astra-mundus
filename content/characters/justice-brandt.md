@@ -5,10 +5,10 @@ order: 7
 faction: Rising Empire
 portrait: /characters/brandt.png
 affiliations:
-  - judiciary
+  - imperial-judiciary
   - serraquema
   - rayaume-dore
-  - amaranthine
+  - Amaranthine
 summary: >-
   A castaway orphan who became the youngest Judge in imperial history. Justice Brandt of Mont-Blada read the Edict that leveled Neomonde, and his voice guaranteed the submission of the Seventh Kingdom. The Empire sees in him the flames of righteous absolution.
 notes: >-

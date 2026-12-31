@@ -5,9 +5,9 @@ order: 9
 faction: Rising Empire
 portrait: /characters/judge-celeste.png
 affiliations:
-  - judiciary
+  - imperial-judiciary
   - zhiyuanjing
-  - champs-du-gout
+  - Champs du Goût
   - lady-babette-du-ble
   - justice-brandt
 summary: >-

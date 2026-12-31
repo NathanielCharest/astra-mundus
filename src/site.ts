@@ -1,12 +1,13 @@
 // The site name, menu and footer shown on every page.
 export const site = {
-  name: 'Astra Mundus Wiki',
+  name: 'Astra Mundus',
+  tagline: 'Seven kingdoms, one Emperor, and a great many people with opinions about it.',
   menu: [
-    { label: '🌍 Locations', href: '/world/' },
-    { label: '⚔️ Factions', href: '/factions/' },
-    { label: '🧙 Characters', href: '/characters/' },
-    { label: '📚 Lore', href: '/lore/' },
-    { label: '🎲 Game Mechanics', href: '/mechanics/' },
+    { label: 'Locations', href: '/world/' },
+    { label: 'Factions', href: '/factions/' },
+    { label: 'Characters', href: '/characters/' },
+    { label: 'Lore', href: '/lore/' },
+    { label: 'Game Mechanics', href: '/mechanics/' },
   ],
   footer: 'Thanks Sable!',
 };

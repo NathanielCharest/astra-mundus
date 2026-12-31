@@ -1,0 +1,53 @@
+// Everything the search looks through: one item for each wiki entry, and one for each heading.
+import { sorted } from '../entries';
+import { plain, sectionsOf } from '../rules';
+
+interface Item {
+  title: string;
+  /** Where it is: a section of the wiki, or the page it belongs to. */
+  where: string;
+  href: string;
+  text: string;
+  /** True for a whole page. */
+  page?: boolean;
+}
+
+export async function GET() {
+  const items: Item[] = [];
+  const sections = { locations: 'Location', factions: 'Faction', characters: 'Character', lore: 'Lore' } as const;
+  for (const section of ['locations', 'factions', 'characters', 'lore'] as const) {
+    for (const { id, data, rendered } of await sorted(section)) {
+      const href = `/${section}/${id}/`;
+      const text = [
+        data.subtitle,
+        'summary' in data ? data.summary : '',
+        plain(rendered?.html ?? ''),
+        'notes' in data ? data.notes : '',
+      ];
+      items.push({ title: data.title, where: sections[section], href, text: text.filter(Boolean).join(' '), page: true });
+      if ('history' in data) {
+        data.history.forEach(({ title, text }, index) =>
+          items.push({ title, where: data.title, href: `${href}#event-${index + 1}`, text }),
+        );
+      }
+      // Secrets stay behind their DC: the search finds the heading, and never shows the text.
+      if ('sections' in data) {
+        data.sections.forEach(({ title, dc }, index) =>
+          items.push({ title, where: data.title, href: `${href}#section-${index + 1}`, text: `Behind a DC ${dc}.` }),
+        );
+      }
+    }
+  }
+  for (const chapter of await sorted('mechanics')) {
+    for (const { title, depth, href, html } of sectionsOf(chapter)) {
+      items.push({
+        title,
+        where: depth === 1 ? 'Rules' : `Rules: ${chapter.data.title}`,
+        href,
+        text: plain(html),
+        ...(depth === 1 && { page: true }),
+      });
+    }
+  }
+  return new Response(JSON.stringify(items), { headers: { 'Content-Type': 'application/json' } });
+}

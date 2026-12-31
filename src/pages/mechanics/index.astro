@@ -1,5 +1,5 @@
 ---
-import RulesLayout from '../../layouts/RulesLayout.astro';
+import Layout from '../../layouts/Layout.astro';
 import { allFeats, allSpells, chapterGroups } from '../../rules';
 
 const groups = await chapterGroups();
@@ -7,7 +7,7 @@ const feats = await allFeats();
 const spells = await allSpells();
 ---
 
-<RulesLayout title="Game Mechanics" path="/mechanics/">
+<Layout title="Game Mechanics" path="/mechanics/">
   <h1>Game Mechanics</h1>
   <p class="lead">The rules of play in Astra Mundus.</p>
   <p class="tip">
@@ -32,4 +32,4 @@ const spells = await allSpells();
       ))
     }
   </div>
-</RulesLayout>
+</Layout>
