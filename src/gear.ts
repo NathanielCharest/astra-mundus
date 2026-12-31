@@ -34,10 +34,10 @@ export const gearGroups = [
   'Spell Materials',
 ];
 
-type Row = Record<string, string>;
+export type Row = Record<string, string>;
 
 /** The rows of every table in a section, by the names of their columns. */
-function rowsOf(html: string): Row[] {
+export function rowsOf(html: string): Row[] {
   const cells = (row: string, tag: string) =>
     [...row.matchAll(new RegExp(`<${tag}[^>]*>(.*?)</${tag}>`, 'gs'))].map(([, cell]) => cell.trim());
   return [...html.matchAll(/<table>(.*?)<\/table>/gs)].flatMap(([, table]) => {

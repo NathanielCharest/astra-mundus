@@ -506,6 +506,38 @@ footer {
 .on-you.best {
   font-weight: 700;
 }
+.card.common {
+  --domain: #3f7d3a;
+}
+.card.rare {
+  --domain: #1d5fa8;
+}
+.card.very-rare {
+  --domain: #6b46a8;
+}
+.card.exquisite {
+  --domain: #8a6a00;
+}
+.card.legendary {
+  --domain: #c2410c;
+}
+.potion {
+  margin-top: 1rem;
+}
+.filters .hint {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.filters .go {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+  font-weight: 600;
+}
+.haul {
+  margin: 1rem 0 0;
+}
 .cards .whole {
   grid-column: 1 / -1;
 }

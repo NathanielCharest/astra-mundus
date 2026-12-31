@@ -6,7 +6,9 @@ import SpellCard from '../../components/SpellCard.astro';
 import { entryPaths, findEntry, sorted } from '../../entries';
 import { featSections, spellSections, type Feat, type RuleSection, type Spell } from '../../rules';
 
-export const getStaticPaths = () => entryPaths('mechanics');
+// The Ingredients chapter has a page of its own, with filters.
+export const getStaticPaths = async () =>
+  (await entryPaths('mechanics')).filter(({ params }) => params.slug !== 'ingredients');
 
 const { data, id } = Astro.props.entry;
 const { Content } = await render(Astro.props.entry);
@@ -63,6 +65,13 @@ const next = chapters[position + 1];
     ['weapons', 'armor', 'elite-weaponry'].includes(id) && (
       <p class="tip">
         Looking for something in particular? <a href="/mechanics/armory/">The Armory</a> has a card for everything, with filters.
+      </p>
+    )
+  }
+  {
+    id === 'potions' && (
+      <p class="tip">
+        In a hurry? The <a href="/mechanics/alchemy-lab/">Alchemy Lab</a> rolls for forage and works out recipes.
       </p>
     )
   }

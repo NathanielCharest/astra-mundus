@@ -45,7 +45,7 @@ The rules, in plain paragraphs.
 | Cell | Cell |
 ```
 
-`group` is the menu heading the chapter goes under: `Characters`, `Combat`, `Health and Rest`, `Magic`, `Feats` or `Example Builds`. A page in `Example Builds` starts with a note that it is only one way to do it.
+`group` is the menu heading the chapter goes under: `Characters`, `Combat`, `Health and Rest`, `Magic`, `Crafting`, `Feats` or `Example Builds`. A page in `Example Builds` starts with a note that it is only one way to do it.
 
 **Feats.** The cards in the Feat chapters and the finder at `/mechanics/feats/` are both built from those chapters, so a new Feat appears in both. Put it under the heading of its Style, domain or Knowledge Base, and write it like this:
 
@@ -78,6 +78,18 @@ Every creature in the line takes 3d6 Slashing damage.
 The line under the name holds the details, with a period after each. It needs a rank (or `Cantrip`), what the spell is for (`Damage`, `Healing`, `Control`, `Protection`, `Boost`, `Utility`, or two joined with "and") and its Casting Elements. The range, target, `Against AC` and saving throw are there when they apply; without a range, the card says 60 feet. The build stops and names the spell if something is missing. The last line, in brackets, is the flavor text. The cards work out by themselves the Spontaneous DC, from the rank (cantrips have none), and how the dice grow with Master Level, from the spell's own dice and its `**Upcast:**` line.
 
 **Weapons, armor and items.** The Armory at `/mechanics/armory/` is built from the tables in the Weapons, Armor and Elite Weaponry chapters, and from the materials in the Spells chapter. Add a row to one of those tables, and it gets a card. A firearm's `Extends` and an enchanted weapon's `Made from` have to name a weapon in the Weapons chapter; the build stops and says so if they do not.
+
+**Ingredients and potions.** The Ingredients page and the Alchemy Lab are built from `content/mechanics/ingredients.md` and the tables in `content/mechanics/potions.md`, so changing a number in a table changes the Lab. Put an ingredient under the heading of its rarity, and write it like this:
+
+```md
+### Sea Salt
+
+*Natural. Solvation. Core: Antidote. Coast and Desert.*
+
+*(It keeps the fish, and it keeps the fisherman.)*
+```
+
+The line under the name holds its Knowledge (`Natural`, `Arcane`, `Industrial`), its Use (`Solvation`, `Augmentation`, `Attenuation`, `Combination`), its Core, and its biomes last. A new Core needs a row in the Potions chapter first, where the words in italics (*dice*, *bonus*, *time*, *save*) are filled in by the strength of the potion. The build stops and names the ingredient if something does not fit.
 
 ## Building
 

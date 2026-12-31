@@ -15,7 +15,7 @@ On each turn, a player gets two actions and a reaction.
 | --- | --- |
 | 1 action | Make a single attack |
 | 1 action | Move, up to your base move speed |
-| 1 action | Drink a potion |
+| 1 action | Drink a [potion](/mechanics/potions/) |
 | 1 action | Cast a spell with one casting element |
 | 1 action | Enter spotting |
 | 1 action | Prepare a reaction |
