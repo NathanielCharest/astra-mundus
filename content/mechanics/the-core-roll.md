@@ -4,7 +4,7 @@ subtitle: One d20, and what you bring to it
 order: 1
 ---
 
-Astra Mundus is built on the engine of Dungeons & Dragons, fifth edition. If you have played it, most of this will feel like home; the attributes and skills are where the two part ways.
+Everything in Astra Mundus that might go wrong goes through the same die. The d20 sits at the center of the game, and the smaller dice answer to it.
 
 ## Rolling the d20
 

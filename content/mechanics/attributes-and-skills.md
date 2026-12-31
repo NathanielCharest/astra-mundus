@@ -4,7 +4,7 @@ subtitle: Three of the body, three of the mind
 order: 2
 ---
 
-Six attributes describe a character. Strength, Dexterity and Constitution belong to the body; Abstraction, Memory and Willpower belong to the mind. Each one governs two skills.
+Six attributes describe a character. Strength, Dexterity and Constitution belong to the body; Abstraction, Memory and Willpower belong to the mind. Each one governs two skills, and weighs heavily on both.
 
 | Attribute | Skills |
 | --- | --- |
@@ -16,26 +16,6 @@ Six attributes describe a character. Strength, Dexterity and Constitution belong
 | Willpower (WIL) | Focus, Abstain |
 
 The skills are faculties, and none of them is a trade. There is no skill for picking locks. There is Nimbleness for the fingers, Deconstruction for the mechanism, and Focus for the guard coming up the stairs; which one you roll depends on how you go about it.
-
-## Modifiers
-
-Each attribute has a score, and the score sets its modifier.
-
-| Score | Modifier |
-| --- | --- |
-| 1 | −5 |
-| 2–3 | −4 |
-| 4–5 | −3 |
-| 6–7 | −2 |
-| 8–9 | −1 |
-| 10–11 | +0 |
-| 12–13 | +1 |
-| 14–15 | +2 |
-| 16–17 | +3 |
-| 18–19 | +4 |
-| 20 | +5 |
-
-A skill uses the modifier of the attribute that governs it. A character who is proficient in the skill adds their proficiency bonus as well.
 
 ## Strength
 
