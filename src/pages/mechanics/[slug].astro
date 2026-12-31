@@ -50,36 +50,36 @@ const next = chapters[position + 1];
   {
     data.group === 'Example Builds' && (
       <p class="tip">
-        This is an example, and an ordinary one on purpose. Follow it as it is, or take it apart and make something better.
+        This is an example of an ordinary character. Follow it as written, or change it to make something better.
       </p>
     )
   }
   {
     data.featHeading && (
       <p class="tip">
-        Looking for something in particular? <a href="/mechanics/feats/">Find a Feat</a> has every card, with filters.
+        <a href="/mechanics/feats/">Find a Feat</a> lists every Feat, with filters.
       </p>
     )
   }
   {
     ['weapons', 'armor', 'elite-weaponry'].includes(id) && (
       <p class="tip">
-        Looking for something in particular? <a href="/mechanics/armory/">The Armory</a> has a card for everything, with filters.
+        <a href="/mechanics/armory/">The Armory</a> lists every item, with filters.
       </p>
     )
   }
   {
     id === 'potions' && (
       <p class="tip">
-        In a hurry? The <a href="/mechanics/alchemy-lab/">Alchemy Lab</a> rolls for forage and works out recipes, and the
-        <a href="/mechanics/apothecary/">Apothecary</a> has every potion.
+        The <a href="/mechanics/alchemy-lab/">Alchemy Lab</a> rolls your foraging and works out recipes. The{' '}
+        <a href="/mechanics/apothecary/">Apothecary</a> lists every potion.
       </p>
     )
   }
   {
     data.spellHeading && (
       <p class="tip">
-        Looking for something in particular? <a href="/mechanics/find-a-spell/">Find a Spell</a> has every card, with filters.
+        <a href="/mechanics/find-a-spell/">Find a Spell</a> lists every spell, with filters.
       </p>
     )
   }

@@ -19,7 +19,7 @@ const filters = [
 
 <Layout title="The Apothecary" path="/mechanics/apothecary/">
   <h1>The Apothecary</h1>
-  <p class="lead">Every potion on the shelf, and what is in it. Please do not shake the jars.</p>
+  <p class="lead">Every potion and what it is made from.</p>
   <form class="filters" id="filters" data-noun="potion">
     <label>
       Name or ingredient
@@ -40,14 +40,14 @@ const filters = [
     }
     <p class="count"><span id="count" aria-live="polite">{stock.length} potions</span> <button type="reset" hidden>Clear filters</button></p>
   </form>
-  <p class="none" id="none" hidden>Nothing on the shelves matches all of that. Try clearing a filter.</p>
+  <p class="none" id="none" hidden>No potion matches these filters. Try clearing one.</p>
   <nav class="jumps" aria-label="Jump to">
     {shelves.map(({ name, id }) => <a href={`#${id}`}>{name}</a>)}
   </nav>
   <p class="tip">
-    Drinking a potion takes one action, and only one of each kind works at a time. The rest of the rules are in{' '}
-    <a href="/mechanics/potions/">Potions</a>. Choose what a potion is brewed on to open the recipe in the{' '}
-    <a href="/mechanics/alchemy-lab/">Alchemy Lab</a>, where Combination can put two of these in one bottle.
+    Drinking a potion takes one action. Only one potion of each kind works at a time. The full rules are in{' '}
+    <a href="/mechanics/potions/">Potions</a>. Choose an ingredient to open its recipe in the{' '}
+    <a href="/mechanics/alchemy-lab/">Alchemy Lab</a>. Combination can put two effects in one potion.
   </p>
   {
     shelves.map(({ name, id, potions }) => (

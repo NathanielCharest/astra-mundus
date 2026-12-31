@@ -330,7 +330,7 @@ export function work(character: Character, book: Book) {
   const most = middle ? 6 : 3;
   if (proficient.length > most) wrong.push(`${proficient.length} proficiencies are chosen, and this background has ${most}.`);
   else if (proficient.length < most) todo.push(`Choose ${most - proficient.length} more ${most - proficient.length === 1 ? 'proficiency' : 'proficiencies'}.`);
-  if (middle && others > 3) wrong.push('Three of the six proficiencies have to be skills.');
+  if (middle && others > 3) wrong.push('Three of the six proficiencies must be skills.');
   const extra = (name: string) => (proficient.includes(name) ? proficiency : 0);
   const totals = each(skills, (name) => modifiers[name] + extra(name));
 

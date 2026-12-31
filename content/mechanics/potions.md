@@ -10,33 +10,33 @@ related:
   - knowledge-bases
 ---
 
-A potion is one ingredient that knows what it wants to be, and up to four others that help. This chapter covers finding them and brewing them. The [Alchemy Lab](/mechanics/alchemy-lab/) does the arithmetic, and can go foraging for you. The [Apothecary](/mechanics/apothecary/) has every potion on its shelves, and what each one is brewed from.
+A potion is made from one main ingredient and up to four others. This chapter covers how to find ingredients and brew them. The [Alchemy Lab](/mechanics/alchemy-lab/) does the math and can roll your foraging. The [Apothecary](/mechanics/apothecary/) lists every potion and what it is brewed from.
 
 ## Ingredients
 
-Every [ingredient](/mechanics/ingredients/) has five things worth knowing.
+Every [ingredient](/mechanics/ingredients/) has five traits.
 
 - **Rarity.** Ubiquitous, Common, Rare, Very Rare, Exquisite or Legendary.
-- **Core.** What a potion does, if this is what it is built on.
-- **Use.** What the ingredient does when it is added to a potion built on something else: Solvation, Augmentation, Attenuation or Combination.
+- **Core.** What the potion does if this is its main ingredient.
+- **Use.** What the ingredient does when added to another potion: Solvation, Augmentation, Attenuation or Combination.
 - **Biome.** Where it is found.
-- **Knowledge.** The [Knowledge Base](/mechanics/knowledge-bases/) that covers it: Natural for things that live, Arcane for things that have been near magic, and Industrial for things that are dug up, refined or swept off a workshop floor.
+- **Knowledge.** The [Knowledge Base](/mechanics/knowledge-bases/) that covers it. Natural covers living things; Arcane covers magical things; Industrial covers mined and refined materials.
 
-There are three ways to get one.
+There are three ways to get ingredients.
 
-**Forage.** Go out and look, during a Long Rest.
+**Forage.** Search for them during a Long Rest.
 
-**Buy.** Ubiquitous and Common ingredients are in any market. Rare ones take a proper apothecary, in a proper city. Very Rare ones have to be ordered, through somebody who knows somebody. Exquisite and Legendary ones are not for sale, whatever the person selling them says. Prices are up to the DM.
+**Buy.** Any market sells Ubiquitous and Common ingredients. A city apothecary sells Rare ones. Very Rare ones must be ordered through the right contact. Exquisite and Legendary ones are not for sale. The DM sets the prices.
 
-**Acquire.** Take it from something that was using it, be given it, or find it in a place that has been shut for a long time. This is how most people come by the last two rarities.
+**Acquire.** Harvest them, receive them as a gift, or find them while exploring. Most Exquisite and Legendary ingredients come this way.
 
 ## Foraging
 
-Forage is an activity for a [Long Rest](/mechanics/long-rest/). The character chooses one of the three kinds of Knowledge to look with, and searches the biome they are resting in. They do not need any levels in it, though it helps.
+Forage is an activity for a [Long Rest](/mechanics/long-rest/). The character searches the biome they are resting in. They choose Natural, Arcane or Industrial. They do not need any levels in it.
 
 **Forage roll = d20 + Perception + Knowledge Base level + proficiency bonus**
 
-The proficiency bonus counts for a character who is proficient in Perception. The total decides how many ingredients they find.
+Add the proficiency bonus if the character is proficient in Perception. The total decides how many ingredients they find.
 
 | Forage roll | Ingredients found |
 | --- | --- |
@@ -46,7 +46,7 @@ The proficiency bonus counts for a character who is proficient in Perception. Th
 | 21 to 25 | 4 |
 | 26 or more | 5 |
 
-Then roll a d100 for each one, and add the Forage roll to it. That is how rare it is.
+Then roll a d100 for each ingredient and add the Forage roll. This decides its rarity.
 
 | d100 + Forage roll | Rarity |
 | --- | --- |
@@ -57,30 +57,30 @@ Then roll a d100 for each one, and add the Forage roll to it. That is how rare i
 | 123 to 129 | Exquisite |
 | 130 or more | Legendary |
 
-Nobody finds a Legendary ingredient with a Forage roll below 30. It takes somebody who has spent a career looking at the ground.
+A Legendary ingredient takes a Forage roll of at least 30.
 
-The biome, the Knowledge and the rarity narrow it down to a short list, and the DM chooses from that, or rolls. If nothing on the list is that rare in that place, take the next rarity down.
+The biome, the Knowledge Base and the rarity give a short list of ingredients. The DM chooses from the list or rolls. If the list is empty, use the next rarity down.
 
 ## The Recipe
 
-Every potion starts with one ingredient as its **Core**. That ingredient's rarity is the potion's **strength**, and its Core is what the potion does. Its own Use does not matter this time.
+Every potion starts with one ingredient as its **Core**. That ingredient's rarity sets the potion's **strength**. Its Core decides what the potion does. Ignore its Use.
 
-Then add **Reagents**. Each one does what its Use says, and its own Core does not matter, unless it is there for Combination.
+Then add **Reagents**. Each one does what its Use says. Ignore its Core, unless its Use is Combination.
 
 | Use | What it adds | Brewing DC |
 | --- | --- | --- |
 | Solvation | The potion makes 4 doses instead of 2 | +2 |
 | Augmentation | The potion is one strength higher, up to Legendary | +2 |
-| Attenuation | It takes the edge off, and the brewing is easier | -4 |
-| Combination | The Reagent's own Core is in the potion too, at the potion's strength | +2 |
+| Attenuation | The potion is easier to brew | -4 |
+| Combination | The potion also gains the Reagent's Core, at the potion's strength | +2 |
 
 There are three limits.
 
-- **One of each.** A potion can have one Reagent for each Use, so four at the most.
-- **Nothing cheaper than the Core.** A Reagent has to be at least as rare as the ingredient the potion is built on. Sea salt does not do anything for a dragon scale.
-- **Something new.** A Reagent used for Combination has to have a different Core from the potion's own.
+- **One of each.** A potion can have one Reagent for each Use, for a maximum of four.
+- **Nothing more common than the Core.** A Reagent must be at least as rare as the Core ingredient.
+- **No repeated Core.** A Reagent used for Combination must have a different Core from the potion.
 
-Reagents do not have to match the Knowledge or the biome of the Core.
+Reagents do not have to match the Knowledge Base or biome of the Core.
 
 ## Brewing
 
@@ -88,9 +88,9 @@ Potion synthesis is Crafting, which is an activity for a [Long Rest](/mechanics/
 
 **Brewing roll = d20 + Deconstruction + Knowledge Base level + proficiency bonus**
 
-The Knowledge Base is the one that covers the Core. The proficiency bonus counts for a character who is proficient in Deconstruction. A mage with the [Alchemy](/mechanics/domain-feats/#alchemy) Feat adds their Imagination modifier as well, from Transformation level 2.
+Use the Knowledge Base that covers the Core. Add the proficiency bonus if the character is proficient in Deconstruction. From Transformation level 2, a mage with the [Alchemy](/mechanics/domain-feats/#alchemy) Feat also adds their Imagination modifier.
 
-The DC comes from the ingredient the potion is built on, before any Augmentation, and each Reagent changes it.
+The rarity of the Core ingredient sets the DC, before any Augmentation. Each Reagent then changes it.
 
 | Built on | Brewing DC |
 | --- | --- |
@@ -101,13 +101,13 @@ The DC comes from the ingredient the potion is built on, before any Augmentation
 | Exquisite | 20 |
 | Legendary | 23 |
 
-If the roll fails, there is no potion, and the Reagents are gone. The Core can be saved and tried again, unless the roll missed by 5 or more. Then everything is gone, and so is the pot.
+If the roll fails, there is no potion and the Reagents are lost. The Core ingredient can be used again. If the roll misses by 5 or more, the Core ingredient and the pot are lost too.
 
-A finished potion keeps until somebody uses it.
+A finished potion does not expire.
 
 ## What a Potion Does
 
-The strength of the potion fills in the numbers.
+The potion's strength sets its numbers.
 
 | Strength | Dice | Bonus | Time | Save DC |
 | --- | --- | --- | --- | --- |
@@ -118,42 +118,42 @@ The strength of the potion fills in the numbers.
 | Exquisite | 9d4 | 3 | a day | 15 |
 | Legendary | 12d4 | 4 | a week | 16 |
 
-The words in italics are the ones to look up.
+Look up the words in italics in the table above.
 
 | Core | What it does | Shelf |
 | --- | --- | --- |
 | Healing | The drinker regains *dice* HP | Remedies |
 | Mana | The drinker regains *dice* mana, up to their usual maximum | Remedies |
-| Antidote | It ends one poison or disease in the drinker, if that is no stronger than the potion | Remedies |
+| Antidote | Ends one poison or disease in the drinker, if it is no stronger than the potion | Remedies |
 | Attribute | The drinker adds *bonus* to every roll with the skills of that attribute, for *time* | Boosts |
 | Swiftness | The drinker's move speed is 10 feet higher, for *time* | Getting Around |
 | Stoneskin | The drinker has a hardening of *bonus* against Piercing, Slashing and Impact damage, for *time* | Boosts |
 | Quiet | The drinker makes no sound, and has advantage on rolls to enter stealth, for *time* | Getting Around |
 | Climbing | The drinker can walk on walls and ceilings at their usual speed, for *time* | Getting Around |
 | Flight | The drinker gains Flight, at their usual move speed, for a number of turns equal to *dice* | Getting Around |
-| Night Sight | The drinker sees in the dark as though it were day, for *time* | Getting Around |
+| Night Sight | The drinker sees in the dark as if it were day, for *time* | Getting Around |
 | Water Breathing | The drinker can breathe water as well as air, for *time* | Getting Around |
-| Poison | Whoever takes it is dealt *dice* poison damage, or half on a Conditioning save against DC *save* | Under the Counter |
+| Poison | The target takes *dice* poison damage, or half on a Conditioning save against DC *save* | Under the Counter |
 | Volatile | It can be thrown up to 30 feet as an action, and deals *dice* heat damage to every creature within 5 feet of where it lands, or half on a Reaction save against DC *save* | Under the Counter |
-| Loose Tongue | For *time*, the drinker has to make a Focus save against DC *save* each time they want to tell a lie | Under the Counter |
-| Sleep | Whoever drinks it makes a Conditioning save against DC *save*, or sleeps for *time*. Any damage wakes them | Under the Counter |
+| Loose Tongue | For *time*, the drinker must make a Focus save against DC *save* each time they try to lie | Under the Counter |
+| Sleep | The drinker makes a Conditioning save against DC *save*. On a failure, they sleep for *time*. Any damage wakes them | Under the Counter |
 
-Nothing below Very Rare has a Core of Mana. If it were easy to pick up off the ground, somebody would have paved it.
+Nothing below Very Rare has a Core of Mana.
 
 The attribute Cores are named for their attribute: Strength, Dexterity, Constitution, Abstraction, Memory and Willpower.
 
 ## Using One
 
-Drinking a potion takes [one action](/mechanics/taking-a-turn/), and so does pouring one into somebody who cannot drink it themselves.
+Drinking a potion takes [one action](/mechanics/taking-a-turn/). So does giving one to someone who cannot drink it themselves.
 
-A character can have one potion of each Core working at a time. Another of the same kind takes the place of the first. Healing, Mana and Antidote are over at once, so they never get in the way.
+A character can have one potion of each Core active at a time. A second one replaces the first. Healing, Mana and Antidote take effect at once, so this limit does not apply to them.
 
-**Poison** does not have to be drunk. It takes an action to put a dose on a weapon, and the next hit with that weapon delivers it.
+**Poison** can also go on a weapon. It takes an action to apply a dose. The next hit with that weapon delivers it.
 
 ## An Example
 
-A healer has Moonwort, which is Rare, with a Core of Healing. On its own it makes 2 doses of a Rare potion, at DC 14, and each one restores 4d4 HP.
+A healer has Moonwort, which is Rare and has a Core of Healing. On its own, it makes 2 doses of a Rare potion at DC 14. Each dose restores 4d4 HP.
 
-They add Glass Frog Slime for Solvation, and Widow Cap for Attenuation. Both of those are Rare too, so both of them work. Now there are 4 doses, and the DC is 14 + 2 - 4, which is 12.
+They add Glass Frog Slime for Solvation, and Widow Cap for Attenuation. Both are Rare, so both work. The potion now makes 4 doses, and the DC is 14 + 2 - 4 = 12.
 
-Widow Cap is a poison when a potion is built on it. In this one it is only there to keep things calm. It is important to be clear about which is which, and to label the jar.
+Widow Cap has a Core of Poison, but a Reagent's Core does not count here. The potion is safe to drink.

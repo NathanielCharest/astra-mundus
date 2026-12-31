@@ -67,7 +67,7 @@ const choices = [
     </label>
     <p class="count"><span id="count" aria-live="polite">{feats.length} Feats</span> <button type="reset" hidden>Clear filters</button></p>
   </form>
-  <p class="none" id="none" hidden>No Feat matches all of that. Try clearing a filter.</p>
+  <p class="none" id="none" hidden>No Feat matches these filters. Try clearing one.</p>
   <nav class="jumps" aria-label="Jump to">
     {groups.map(({ name, id }) => <a href={`#${id}`}>{name}</a>)}
   </nav>

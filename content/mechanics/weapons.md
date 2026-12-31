@@ -1,6 +1,6 @@
 ---
 title: Weapons
-subtitle: What it does when it lands
+subtitle: Damage, range and rarity
 order: 9
 group: Combat
 related:
@@ -9,7 +9,7 @@ related:
   - armor
 ---
 
-Every weapon has a damage die, a damage type, and a mark for each [Weapon Style](/mechanics/weapon-styles/) it can be used with.
+Every weapon has a damage die, a damage type and a rarity. It also lists the [Weapon Styles](/mechanics/weapon-styles/) it can be used with.
 
 ## Damage Dice
 
@@ -21,49 +21,49 @@ Every weapon has a damage die, a damage type, and a mark for each [Weapon Style]
 | Two-handed | Double dice, such as 2d4 or 2d6 |
 | Greataxe | 1d12 |
 
-A weapon that rolls 2d12 is getting into legendary territory.
+A weapon that rolls 2d12 would be close to legendary.
 
 ## Damage Types
 
-Weapons deal **Piercing**, **Slashing** or **Impact** damage. The type matters most against [armor](/mechanics/armor/) with hardening, which only works on the types it names.
+Weapons deal **Piercing**, **Slashing** or **Impact** damage. The type matters against [armor](/mechanics/armor/) with hardening, which works only on the types it lists.
 
 ## Critical Range
 
-Most weapons land a [critical hit](/mechanics/attack-rolls/) only on a natural 20. A few are keen enough to do it on a 19 as well.
+Most weapons land a [critical hit](/mechanics/attack-rolls/) only on a natural 20. A few also do it on a 19.
 
-Some Styles also widen the critical range. In general the two do not add together: use whichever range is wider. Grace at level 4 is the exception, and stacks with the weapon. In a Grace attack combo at that level, a Rapier lands its critical hits on anything from 18 up. Level 5 does not stack, so the same combo then crits from 17 up.
+Some Styles also widen the critical range. The two usually do not stack; use the wider range. Grace at level 4 is the exception. A Rapier in a level 4 Grace attack combo lands a critical hit on 18 or higher. Grace at level 5 does not stack, so the same combo lands one on 17 or higher.
 
 ## Range
 
-A melee weapon reaches 5 feet. A ranged weapon has a range of its own, which is how far it can be trusted.
+A melee weapon reaches 5 feet. Each ranged weapon lists its own range.
 
-It can shoot farther than that, up to twice its range, but the attack has -4 to the roll. Past twice its range, it does not arrive.
+A ranged weapon can shoot up to twice its range, with -4 to the attack roll. It cannot shoot farther than that.
 
 ## Rarity
 
-Every weapon has a rarity, and so does every suit of [armor](/mechanics/armor/). From the easiest to find to the hardest, they are:
+Every weapon and every suit of [armor](/mechanics/armor/) has a rarity.
 
 | Rarity | Where it comes from |
 | --- | --- |
-| Ubiquitous | Any market, and most kitchens |
+| Ubiquitous | Any market |
 | Common | Any smith |
-| Uncommon | A good smith, who will want to know what it is for |
+| Uncommon | A good smith |
 | Rare | Military issue |
-| Very Rare | Military issue, for the people the Military is counting on |
-| Exquisite | One of a kind, with a name of its own |
-| Legendary | One of a kind, and people have stopped arguing about whether it exists |
+| Very Rare | Military issue, for elite units |
+| Exquisite | One of a kind, with its own title |
+| Legendary | One of a kind, and the subject of legends |
 
-Military issue is always Rare or above. Everything else that is made to be sold is Uncommon at the most. [Elite Weaponry](/mechanics/elite-weaponry/) covers what the Military issues, and the [titled weapons](/mechanics/elite-weaponry/#titled-weapons) above it.
+Military issue is always Rare or above. Anything else made for sale is Uncommon or below. [Elite Weaponry](/mechanics/elite-weaponry/) covers military issue and [titled weapons](/mechanics/elite-weaponry/#titled-weapons).
 
 ## Masterwork
 
-A weapon can have a masterwork bonus, depending on its rarity and quality. The bonus is added to its attack rolls and to its damage. A fine weapon can have up to +3. A bonus of +4 or +5 is legendary.
+A weapon can have a masterwork bonus, based on its rarity and quality. Add the bonus to attack rolls and damage. A fine weapon can have up to +3. A bonus of +4 or +5 is legendary.
 
-A character who knows enough can also work one into a weapon themselves, as a [Long Term Project](/mechanics/knowledge-bases/).
+A character can also add a masterwork bonus to a weapon as a [Long Term Project](/mechanics/knowledge-bases/).
 
 ## Example Weapons
 
-These are conventional weapons to start from, and the DM can add to them or change them. Firearms and enchanted weapons need a license, and have [a chapter of their own](/mechanics/elite-weaponry/).
+These are common examples. The DM can add to them or change them. Firearms and enchanted weapons need a license; see [Elite Weaponry](/mechanics/elite-weaponry/).
 
 ### One-Handed
 
@@ -78,11 +78,11 @@ These are conventional weapons to start from, and the DM can add to them or chan
 | Spear | 1d6 | Piercing | 20 | Poise, Defense | Common |
 | Longsword | 1d6 | Slashing | 20 | All five | Uncommon |
 
-The Longsword is special. It is the one conventional weapon that allows every Style.
+The Longsword is the only conventional weapon that allows every Style.
 
 ### Two-Handed
 
-A two-handed weapon leaves no off hand, so its full attack combo starts at two attacks.
+A two-handed weapon has no off-hand attack, so its full attack combo starts at two attacks.
 
 | Weapon | Damage | Type | Critical on | Styles | Rarity |
 | --- | --- | --- | --- | --- | --- |

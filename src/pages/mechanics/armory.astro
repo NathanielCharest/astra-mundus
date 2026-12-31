@@ -48,7 +48,7 @@ const filters = [
     <p class="card-line"></p>
     <p class="rules-text"></p>
   </div>
-  <p class="none" id="none" hidden>Nothing in the Armory matches all of that. Try clearing a filter.</p>
+  <p class="none" id="none" hidden>No item matches these filters. Try clearing one.</p>
   <nav class="jumps" aria-label="Jump to">
     {groups.map(({ name, id }) => <a href={`#${id}`}>{name}</a>)}
   </nav>
@@ -58,7 +58,7 @@ const filters = [
         <h2 id={id}>{name}</h2>
         {name === 'Armor' && (
           <form class="filters four fitting" id="fitting" aria-label="Try it on">
-            <p class="wide"><strong>Try it on.</strong> Put in your scores, and each suit of armor shows your AC in it.</p>
+            <p class="wide"><strong>Try it on.</strong> Enter your scores to see your AC in each suit of armor.</p>
             <label>Strength <input type="number" name="str" min="1" max="30" inputmode="numeric" /></label>
             <label>Dexterity <input type="number" name="dex" min="1" max="30" inputmode="numeric" /></label>
             <label>Nimbleness points <input type="number" name="nim" min="0" max="20" placeholder="0" inputmode="numeric" /></label>

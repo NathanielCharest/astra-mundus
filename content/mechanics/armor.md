@@ -1,6 +1,6 @@
 ---
 title: Armor
-subtitle: Whether you wear it or it wears you
+subtitle: AC, strength ratings and shields
 order: 10
 group: Combat
 related:
@@ -25,19 +25,19 @@ Without armor, your AC is 8 plus your Nimbleness modifier. The armor's Base AC r
 
 ## Strength Rating
 
-How your Strength compares with the armor's strength rating decides how well you wear it.
+Compare your Strength with the armor's strength rating.
 
 | Your Strength | Effect |
 | --- | --- |
 | Below the rating | Your Dexterity score drops by 2 for every point you are short |
 | Equal to the rating | No penalty, and no Nimbleness bonus to AC |
-| Above the rating | You keep 1 point of your Nimbleness bonus to AC for every point you have to spare, up to your full bonus |
+| Above the rating | You keep 1 point of your Nimbleness bonus to AC for every point above it, up to your full bonus |
 
-Take a suit of medium armor, with a strength rating of 12. A character with a Strength of 10 is 2 points short, so their Dexterity drops by 4 while they wear it, and everything that depends on Dexterity drops with it. A character with a Strength of 15 has 3 points to spare. They keep up to 3 points of their Nimbleness bonus, for an AC of up to 15. It takes a Dexterity of 16 to use all of it.
+For example, medium armor has a strength rating of 12. A character with a Strength of 10 is 2 points short. Their Dexterity drops by 4 while they wear it, along with everything based on Dexterity. A character with a Strength of 15 is 3 points above it. They keep up to 3 points of their Nimbleness bonus, for an AC of up to 15. They need a Dexterity of 16 to use all 3.
 
 ## Shields
 
-A shield is carried in the off hand, and adds **+2 to AC**. It works with any armor or with none. It has no strength rating, and the bonus does not depend on Nimbleness.
+A shield goes in the off hand and adds **+2 to AC**. It works with any armor or none. It has no strength rating, and the bonus does not depend on Nimbleness.
 
 | Shield | AC | Strength rating | Rarity |
 | --- | --- | --- | --- |
@@ -45,8 +45,8 @@ A shield is carried in the off hand, and adds **+2 to AC**. It works with any ar
 
 **AC with a shield = AC + 2**
 
-The hand that holds it cannot do anything else. There is no off-hand attack, so a full attack combo with one weapon and a shield starts at two attacks. A two-handed weapon leaves no hand for one at all.
+The shield hand cannot do anything else. You lose the off-hand attack, so a full attack combo with one weapon and a shield starts at two attacks. You cannot use a shield with a two-handed weapon.
 
 ## Hardening
 
-Hardening reduces the damage you take by a flat amount. It applies only to the types of damage the armor specifies. Most armor has a hardening of 0, and an individual suit will say so if it has more.
+Hardening reduces the damage you take by a flat amount. It applies only to the damage types the armor lists. Most armor has a hardening of 0.

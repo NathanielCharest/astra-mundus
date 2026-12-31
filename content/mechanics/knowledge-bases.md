@@ -1,6 +1,6 @@
 ---
 title: Knowledge Bases
-subtitle: What a life has taught you
+subtitle: What a character has learned
 order: 3
 group: Characters
 related:
@@ -9,7 +9,7 @@ related:
   - weapons
 ---
 
-Attributes and skills describe what a character is capable of. Knowledge Bases describe what they have learned. They are chosen when the character is created, and they can be leveled through play.
+Attributes and skills describe what a character can do. Knowledge Bases describe what they have learned. You choose them at character creation and level them through play.
 
 There are seven.
 
@@ -25,39 +25,39 @@ There are seven.
 
 ## Knowledge Checks
 
-Most of the time, a Knowledge Base is there to answer a question. Do I recognize these sigils? Can I tell what is wrong with her? Is that animal frightened, or is it hungry?
+A Knowledge Base usually answers a question. Do I recognize these sigils? What is wrong with this patient? Is that animal frightened or hungry?
 
-These questions mostly come up when nobody is swinging anything. That is a rule of thumb and not a law; if knowing something would help in the middle of a fight, it helps. The [Knowledge Feats](/mechanics/knowledge-feats/) are there for exactly that.
+These questions usually come up outside of combat, but a Knowledge Base can help in a fight too. The [Knowledge Feats](/mechanics/knowledge-feats/) are built for that.
 
-The skill says how a character goes about something, and the Knowledge Base says what they understand about it. When a Knowledge Base applies to the attempt, its level is added to the skill modifier.
+The skill is how a character attempts something. The Knowledge Base is what they understand about it. When one applies, add its level to the skill modifier.
 
 **d20 + skill modifier + Knowledge Base level + proficiency bonus ≥ DC**
 
-[Proficiency](/mechanics/proficiency/) has its own chapter, and only counts for a character who has it.
+Add the proficiency bonus only if the character is [proficient](/mechanics/proficiency/).
 
-The same skill turns to different work depending on what stands behind it. Deconstruction with Industrial opens a lock; with Arcane, it unpicks a spell; with Psychological, it finds the crack in somebody's story. Finding a dry place to sleep, or building one, is Imagination with Industrial.
+One skill can do different work with different Knowledge Bases. Deconstruction with Industrial opens a lock; with Arcane, it unpicks a spell; with Psychological, it finds the flaw in a story. Imagination with Industrial builds a shelter.
 
-Say the lock has a DC of 15. A character with a Deconstruction modifier of +2 and Industrial at level 3 adds 2 and 3, and opens it 55% of the time. Without Industrial, the same character opens it 40% of the time.
+For example, a lock has a DC of 15. A character with a Deconstruction modifier of +2 and Industrial at level 3 adds 5 to the roll. They open it 55% of the time. Without Industrial, they open it 40% of the time.
 
-A character who has no Knowledge Base for the attempt rolls on the skill alone.
+A character without a relevant Knowledge Base rolls on the skill alone.
 
 ## What Each Level Means
 
-Each level adds +1, or 5%, to the rolls the Knowledge Base applies to. It also says how well you know the subject, and what you can do with it. Everything a lower level gives, a higher level keeps.
+Each level adds +1, or 5%, to the rolls the Knowledge Base applies to. Some levels also unlock something new. You keep everything from the lower levels.
 
 | Level | What you know | What it unlocks |
 | --- | --- | --- |
 | 1 | You identify the basic concepts of the subject automatically, with no roll | |
 | 2 | You speak its language well enough to be recognized as an adept | Research |
 | 3 | You know enough to add something of your own | Lesser Invention |
-| 4 | You are fluent enough to be called a master, and recognize most concepts that are not cutting edge | |
+| 4 | You are a master, and recognize all but the newest concepts | |
 | 5 | You are one of the leading minds in the Empire | Greater Invention |
 
 ## Choosing Them
 
-At [character creation](/mechanics/character-creation/), you have points to spend on Knowledge Bases equal to your Memory [reserve](/mechanics/attributes-and-skills/). If the reserve is zero or lower, Memory gives you none. Your background can also give you a level or two to start from.
+At [character creation](/mechanics/character-creation/), you get points for Knowledge Bases equal to your Memory [reserve](/mechanics/attributes-and-skills/). A reserve of zero or lower gives none. Your background can also give you a level or two.
 
-Each level costs its own number: one point for level 1, two more for level 2, three more for level 3. Level 3 is as high as a new character can go.
+Level 1 costs one point, level 2 costs two more, and level 3 costs three more. A new character cannot go above level 3.
 
 | Starting level | Total cost |
 | --- | --- |
@@ -65,11 +65,11 @@ Each level costs its own number: one point for level 1, two more for level 2, th
 | 2 | 3 points |
 | 3 | 6 points |
 
-A character with a Memory of 17 has seven points. They may have given their whole life to the arcane, and start with Arcane at level 3 and a single point left for everything else. Or they may have picked up a little of all seven. The points are the same, and the lives are not.
+A character with a Memory of 17 has seven points. They could be an arcane specialist, with Arcane at level 3 and one point left over. They could also take all seven Knowledge Bases at level 1.
 
 ## Leveling Them
 
-A Knowledge Base goes up to level 5. Each one has an experience bar, and when the bar is full, the level goes up and a new bar begins.
+A Knowledge Base goes up to level 5. Each one has an experience bar. When the bar is full, the level goes up and a new bar begins.
 
 | To reach level | Experience needed |
 | --- | --- |
@@ -79,13 +79,13 @@ A Knowledge Base goes up to level 5. Each one has an experience bar, and when th
 | 4 | 800 |
 | 5 | 1,600 |
 
-Every level takes twice the work of the one before it. The beginnings of a subject can be picked up in a season or two; the far end of it takes most people a career.
+Each level takes twice the experience of the one before it.
 
-The bar fills by using the Knowledge Base, and by Study or Research. An [expertise](/mechanics/master-levels/) can also add a level, but before Master Level 10 it cannot take a Knowledge Base above level 3. Until then, anything past that has to be earned.
+You fill the bar by using the Knowledge Base, and by Study or Research. An [expertise](/mechanics/master-levels/) can also add a level. Before Master Level 10, an expertise cannot take a Knowledge Base above level 3; you have to earn those levels with experience.
 
 ### Changing the Pace
 
-These numbers are the standard, and a DM can change them to suit the campaign. Choose what level 1 costs, and how many times more each level costs than the last.
+A DM can change these numbers to suit the campaign. Choose the cost of level 1 and the ratio between levels.
 
 **Cost of a level = cost of level 1 × ratio, once for each level after the first**
 
@@ -95,11 +95,11 @@ These numbers are the standard, and a DM can change them to suit the campaign. C
 | Standard | 2 | 100 | 200 | 400 | 800 | 1,600 |
 | Long | 3 | 100 | 300 | 900 | 2,700 | 8,100 |
 
-The first number sets how quickly a beginner gets anywhere. The ratio sets how far away mastery is.
+The cost of level 1 sets how fast beginners progress. The ratio sets how long mastery takes.
 
 ## Study
 
-Study needs something to learn from: a book, a teacher, a body on a table. Once per [Long Rest](/mechanics/long-rest/), as one of their activities, a character with learning materials at hand can roll a number of d4s equal to their Working Recall reserve, and at least one. The total goes onto the experience bar of one Knowledge Base.
+Study needs a source, such as a book, a teacher or a specimen. It is a [Long Rest](/mechanics/long-rest/) activity, once per Long Rest. Roll a number of d4s equal to your Working Recall reserve, with a minimum of one. The total goes onto the experience bar of one Knowledge Base.
 
 **Experience gained = Working Recall reserve × d4**
 
@@ -107,11 +107,11 @@ Study needs something to learn from: a book, a teacher, a body on a table. Once 
 
 *Knowledge Base level 2*
 
-From level 2, Research takes the place of Study in that Knowledge Base. The roll is the same, and it now counts twice: the full total goes onto the experience bar, and the full total also goes toward a Long Term Project in the same subject.
+From level 2, Research takes the place of Study in that Knowledge Base. The roll is the same, but it counts twice. The full total goes onto the experience bar; the full total also goes toward a Long Term Project in the same subject.
 
 ## Long Term Projects
 
-A Long Term Project is anything that will not be finished in an evening. The DM decides how much work it needs, and Research puts the work in. Other members of the party can [Assist](/mechanics/long-rest/).
+A Long Term Project takes more than one Long Rest. The DM decides how much work it needs. Research does the work. Other members of the party can [Assist](/mechanics/long-rest/).
 
 | Project | Work needed |
 | --- | --- |
@@ -121,18 +121,18 @@ A Long Term Project is anything that will not be finished in an evening. The DM 
 | A masterwork bonus of +2 | 200 |
 | A masterwork bonus of +3 | 400 |
 
-A character with a Working Recall reserve of 6 rolls 6d4, which is 15 on average. The lockpick takes them two Long Rests, and the first masterwork bonus takes about seven.
+A character with a Working Recall reserve of 6 rolls 6d4, for an average of 15. The lockpick takes them two Long Rests. The first masterwork bonus takes about seven.
 
-Trading a Memorized spell is the exception to most of this. Any caster can set that Project for themselves, at any level of any Knowledge Base or none. [Practice](/mechanics/long-rest/) in the new spell's domain does the work, and the full total still goes onto the affinity's experience bar.
+Trading a Memorized spell works differently. Any caster can set that Project, with or without a Knowledge Base. [Practice](/mechanics/long-rest/) in the new spell's domain does the work. The full total still goes onto the affinity's experience bar.
 
 ## Lesser Invention
 
 *Knowledge Base level 3. A Long Rest activity.*
 
-Anybody can work on a Project somebody else has set. From level 3, a character can set their own. Together with the DM, the player defines a new Long Term Project: an idea, a principle, or a new use for something already known. It might be a better lockpick, an enchantment, or a masterwork bonus for a [weapon](/mechanics/weapons/). Research then does the work.
+Anyone can work on an existing Project. From level 3, a character can create one. The player and the DM define it together. It can be an idea, a principle, or a new use for something already known. It might be a better lockpick, an enchantment, or a masterwork bonus for a [weapon](/mechanics/weapons/). Research then does the work.
 
 ## Greater Invention
 
 *Knowledge Base level 5. A Long Rest activity.*
 
-Greater Invention does the same thing, with a wider idea of what counts as a reasonable Project. At this level there is nobody left to say that it cannot be done, or at least nobody better qualified.
+Greater Invention works like Lesser Invention, but the DM should allow far more ambitious Projects.

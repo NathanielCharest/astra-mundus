@@ -1,6 +1,6 @@
 ---
 title: Long Rest
-subtitle: What gets done when nobody is chasing you
+subtitle: Recovery and activities
 order: 13
 group: Health and Rest
 related:
@@ -10,19 +10,19 @@ related:
   - magic
 ---
 
-A Long Rest is a proper stop: a fire, a door that shuts, and enough hours that nobody is counting them.
+A Long Rest is a full night's stop in a safe place.
 
 ## What It Gives Back
 
-At the end of a Long Rest, a character has all of their [HP](/mechanics/health/) and all of their [mana](/mechanics/magic/).
+A Long Rest restores all [HP](/mechanics/health/) and all [mana](/mechanics/magic/).
 
-A caster chooses their [Readied spells](/mechanics/magic/#readied-spells) again, to last until the next one.
+Casters choose new [Readied spells](/mechanics/magic/#readied-spells).
 
-Everyone can also tend one [Injury or Trauma](/mechanics/injury-and-trauma/), their own or somebody else's, at no cost. That is one attempt to treat it.
+Each character also gets one free attempt to treat an [Injury or Trauma](/mechanics/injury-and-trauma/), their own or someone else's.
 
 ## Activities
 
-There is time for **two activities** in a Long Rest.
+Each character can do **two activities** during a Long Rest.
 
 | Activity | What it does |
 | --- | --- |
@@ -37,7 +37,7 @@ There is time for **two activities** in a Long Rest.
 
 ## Study, Practice and Train
 
-These three work the same way. Each can be done once per Long Rest. The character rolls a number of d4s equal to a skill's [reserve](/mechanics/attributes-and-skills/), and at least one, and the total goes onto one experience bar.
+These three work the same way. Each can be done once per Long Rest. Roll a number of d4s equal to a skill's [reserve](/mechanics/attributes-and-skills/), with a minimum of one. Add the total to one experience bar.
 
 | Activity | Roll | Goes toward |
 | --- | --- | --- |
@@ -45,9 +45,9 @@ These three work the same way. Each can be done once per Long Rest. The characte
 | Practice | Imagination reserve × d4 | One affinity |
 | Train | The Style's skill reserve × d4 | One Weapon Style |
 
-The Style's skill is the one it attacks with in melee: Precision for Grace and Poise, Stability for Aggression and Defense, and Deconstruction for Studious.
+The Style's skill is the one it uses for melee attacks. Grace and Poise use Precision; Aggression and Defense use Stability; Studious uses Deconstruction.
 
-The levels cost the same in all three, and the DM can [change the pace](/mechanics/knowledge-bases/) of them together.
+All three use the same experience costs. The DM can [change the pace](/mechanics/knowledge-bases/).
 
 | To reach level | Experience needed |
 | --- | --- |
@@ -62,10 +62,10 @@ Knowledge Bases stop at level 5. An affinity can only reach level 6 from Master 
 
 ## Crafting
 
-Crafting makes things the character already knows how to make, in one of two ways: **potion synthesis** or **smithing**. Something nobody in the party knows how to make is a Long Term Project first.
+Crafting makes something the character already knows how to make. It covers **potion synthesis** and **smithing**. If nobody in the party knows how to make something, it starts as a Long Term Project.
 
-For a mage with the [Alchemy](/mechanics/domain-feats/) Feat, putting spells into crystals, weapons or armor is Crafting too. One activity covers everything they are able to crystalize that night. It is paid for with the mana they have left, before the rest gives it back.
+A mage with the [Alchemy](/mechanics/domain-feats/) Feat can also use Crafting to put spells into crystals, weapons or armor. One activity covers everything they can crystalize that night. It uses the mana they have left before the rest restores it.
 
 ## Assist
 
-The character sits down beside somebody else's Long Term Project and makes themselves useful. They need at least level 1 in the Knowledge Base it belongs to. They roll the same dice they would for Study, and the total goes toward the Project. None of it goes onto their own experience bar; it was not their Project.
+The character helps with someone else's Long Term Project. They need at least level 1 in its Knowledge Base. They roll the same dice as for Study, and the total goes toward the Project. They gain no experience from it.
