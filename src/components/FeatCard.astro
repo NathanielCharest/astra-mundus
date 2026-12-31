@@ -1,0 +1,54 @@
+---
+import { domains, knowledge, styles, type Feat } from '../rules';
+
+interface Props {
+  feat: Feat;
+  /** In the chapter, the card is what links to the Feat lead to. */
+  inChapter?: boolean;
+}
+const { feat, inChapter } = Astro.props;
+const Name = inChapter ? (`h${feat.depth}` as 'h2' | 'h3') : 'h3';
+const [first] = feat.tags;
+const color = knowledge.includes(first)
+  ? 'knowledge'
+  : [...styles, ...domains].includes(feat.group)
+    ? feat.group.toLowerCase()
+    : '';
+const facts = [
+  ['Requires', feat.requires.replace(/^./, (letter) => letter.toUpperCase())],
+  ['Works in', feat.worksIn.replace(/^./, (letter) => letter.toUpperCase())],
+  ['Grows with', feat.growsWith && `${feat.growsWith} level`],
+  ['When', feat.when],
+  ['Save DC', feat.save],
+  ['Suits', feat.suits.join(', ')],
+].filter(([, value]) => value);
+---
+
+<div class={`card ${color}`}>
+  <Name id={inChapter ? feat.href.split('#')[1] : undefined}>
+    {inChapter ? feat.title : <a href={feat.href}>{feat.title}</a>}
+  </Name>
+  <p class="card-line">
+    {feat.label} · {feat.uses.join(', ')}
+  </p>
+  <dl>
+    {
+      facts.map(([name, value]) => (
+        <div>
+          <dt>{name}</dt>
+          <dd>{value}</dd>
+        </div>
+      ))
+    }
+  </dl>
+  <div class="rules-text" set:html={feat.html} />
+  {
+    feat.more && (
+      <details>
+        <summary>Higher levels</summary>
+        <div class="rules-text" set:html={feat.more} />
+      </details>
+    )
+  }
+  {feat.flavor && <p class="flavor">(<Fragment set:html={feat.flavor} />)</p>}
+</div>

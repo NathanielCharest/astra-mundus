@@ -14,6 +14,8 @@ These Feats ask for nothing in advance. They need no [Weapon Style](/mechanics/w
 
 ## Walk It Off
 
-Some people hold on because they refuse to go. Others hold on because they have not been paying attention to how bad it is.
+*Protection. Always on.*
 
 When the character makes a death check, they can roll Insouciance in place of Abstain. [Health](/mechanics/health/) explains death checks.
+
+*(Some people hold on because they refuse to go. Others hold on because they have not been paying attention to how bad it is.)*
