@@ -57,7 +57,6 @@ powers:
   - name: The Court Is in Session
     when: Twice per round
     rules: At the end of another creature's turn, the Justice can take one action. It cannot do this twice after the same turn.
-    proposed: true
   - name: Orbital Justice
     when: Once every three turns, both actions
     rules: The Justice flies to a point within 90 feet and strikes the ground. Every creature within 20 feet of that point makes a Reaction save against DC 22. It takes 8d6 Impact damage and cannot use reactions until the end of its next turn; on a success, it takes half the damage and keeps its reactions.
@@ -70,14 +69,12 @@ powers:
   - name: Crushing Verdict
     when: Once per Long Rest, both actions
     rules: Every enemy of Master Level 5 or lower within 60 feet makes a Focus save against DC 22. On a failure, it drops to 0 HP. Every other enemy in range makes a Brace save against the same DC, and takes 4d6 Impact damage on a failure.
-    proposed: true
   - name: Edicts of the Emperor
     when: Three per Long Rest, one action each
     rules: |-
       The Justice carries three laws in the Emperor's hand. Each one works like a Judge's Edict. It covers 500 feet for an hour and binds everyone, the Justice included. It must forbid one act that a person can choose not to do.
 
       The first time each turn that a creature breaks a law, it makes a Focus save against DC 22. It takes 6d6 psychic damage and loses one action on its next turn; on a success, it takes half the damage and loses nothing. A creature that breaks two laws with one act makes one save.
-    proposed: true
 tactics:
   - Needs no help. It is a hard fight for four characters of Master Level 12, and a deadly one below that.
   - Arrives by Orbital Justice, into the middle of the party.

@@ -48,7 +48,6 @@ powers:
   - name: Displacement Field
     when: One action
     rules: The Gheist spends 10 Barrier HP. For ten of its turns, nobody can see or hear it while it is in dim light or darkness. This counts as stealth, and it needs no roll. It ends when the Gheist attacks or casts a spell.
-    proposed: true
   - name: Flash Concussor
     when: Once per Short Rest, one action
     rules: Every creature within 10 feet makes a Conditioning save against DC 13. On a failure, it cannot see or hear until the end of its next turn; it has disadvantage on attack rolls and cannot use reactions.

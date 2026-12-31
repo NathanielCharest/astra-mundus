@@ -53,11 +53,9 @@ powers:
   - name: Shadowstep
     when: Once every three turns
     rules: The Adept vanishes and appears in another patch of dim light or darkness that it can see within 30 feet. This takes no action.
-    proposed: true
   - name: Expendable Pawns
     when: Once per turn
     rules: The Adept kills a willing cultist within 30 feet. This takes no action. It then regains 6 mana, or uses the highest number on every damage die of the next spell it casts this turn.
-    proposed: true
 tactics:
   - Marks the toughest enemy with Evil Eye, then casts Come Undone on them.
   - Uses Expendable Pawns on a cultist who is about to fall anyway. It thanks them. They thank it back.
