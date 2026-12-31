@@ -12,7 +12,7 @@ rules: |-
 
   **Force level 1.** When the caster ends Shield, they gain 5 temporary HP. This does not stack with itself. If they have the [Barrier](/mechanics/domain-feats/#barrier) Feat, they can add the 5 HP to the Barrier instead, up to its usual maximum. If they do, they can also detonate the Barrier at once, from Force level 2. This does not take an action or a reaction.
 
-  **Force level 2.** While channeling Shield, the caster has +10 feet of move speed and can hover up to 5 feet above the ground. When they end Shield, they can spend Barrier HP to move at once in any direction, including up. They move up to 5 feet for each point spent. If they end in the air, they [fall](/mechanics/health/#falling).
+  **Force level 2.** While channeling Shield, the caster has +10 feet of move speed and can hover up to 5 feet above the ground. When they end Shield, they can spend Barrier HP to move at once in any direction, including up. They move up to 5 feet for every 5 HP spent. If they end in the air, they [fall](/mechanics/health/#falling).
 
-  **Force level 3.** When an enemy's attack misses the caster while they channel Shield, they can end the spell at once. The enemy rolls the damage that the attack would have dealt. For every 5 points, the caster regains 1 mana or 5 Barrier HP. Barrier HP requires the Barrier Feat and cannot go above its usual maximum.
+  **Force level 3.** When an enemy's attack misses the caster while they channel Shield, they can end the spell at once. The enemy rolls the damage that the attack would have dealt. For every 5 points, the caster regains 1 mana or 5 Barrier HP. The mana cannot be more than they spent on Shield. Barrier HP requires the Barrier Feat and cannot go above its usual maximum.
 flavor: '"A wall that cannot advance is a tomb." Imperium Militaris field manual'

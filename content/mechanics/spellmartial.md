@@ -132,8 +132,8 @@ When an ally is badly hurt, spend an action to heal them with Oath. At level 5, 
 **Kinetic Soldier.** Make a full attack combo from as far away as possible, up to 90 feet. When an enemy attacks, cast Shield before the roll. Then choose:
 
 - **Keep it.** Shield gives +4 AC for up to ten turns, and they can hover and move faster.
-- **End it after a miss.** From Force level 3, the enemy rolls its damage. If it rolls 10, the Kinetic Soldier regains 2 mana, or 10 Barrier HP, or 1 mana and 5 Barrier HP.
-- **End it to escape.** They gain 5 HP for the Barrier and detonate it to push back an enemy within 5 feet. They can then spend more Barrier HP to move 5 feet for each point. With 10 points, they move 50 feet.
+- **End it after a miss.** From Force level 3, the enemy rolls its damage. If it rolls 10, the Kinetic Soldier regains 10 Barrier HP, or 5 Barrier HP and 1 mana. They cannot regain more mana than Shield cost.
+- **End it to escape.** They gain 5 HP for the Barrier and detonate it to push back an enemy within 5 feet. They can then spend more Barrier HP to move 5 feet for every 5 HP. With 10 HP, they move 10 feet.
 
 If a hit might break their channel, they can end Shield first and still get these benefits.
 
