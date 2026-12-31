@@ -10,7 +10,7 @@ related:
   - taking-a-turn
 ---
 
-Some Feats come out of a [Knowledge Base](/mechanics/knowledge-bases/). There are at least two here for each of the seven, and none asks for more than level 1.
+Some Feats come out of a [Knowledge Base](/mechanics/knowledge-bases/). There are two here for each of the seven, and each asks for level 1 in its own.
 
 ## Kinesthetic
 
@@ -42,7 +42,7 @@ The character spends an action to size up a beast they recognize. Until the star
 
 ### Forager
 
-*Requires Natural level 1. Healing. Long Rest. For Concoctors.*
+*Requires Natural level 1. Healing. Long Rest.*
 
 During a [Long Rest](/mechanics/long-rest/) in the wild, the character gathers enough herbs to give one Treatment roll advantage.
 
@@ -52,7 +52,7 @@ During a [Long Rest](/mechanics/long-rest/) in the wild, the character gathers e
 
 ### The Right Word
 
-*Requires Cultural level 1. Utility. Once per scene. For Bards.*
+*Requires Cultural level 1. Utility. Once per scene.*
 
 Once per scene, the character can reroll a failed roll to deal with somebody whose customs they know.
 
@@ -60,29 +60,13 @@ Once per scene, the character can reroll a failed roll to deal with somebody who
 
 ### Letter of the Law
 
-*Requires Cultural level 1. Control. Once per scene. For Bards.*
+*Requires Cultural level 1. Control. Once per scene.*
 
 Once per scene, the character names a real law or custom to an official who can hear them, and the official makes a Focus saving throw. If it fails, they hesitate, and take no action against the character or their party until the end of their next turn.
 
 **Save DC = 10 + Long Recall modifier**
 
 *(Nobody has enforced it in sixty years, but nobody has struck it from the books either.)*
-
-### Everyone Knows This One
-
-*Requires Cultural level 1. Accuracy and Teamwork. One action. For Bards.*
-
-The character spends an action on a song, a story or a very old joke. Until the start of their next turn, every ally within 30 feet who can hear it has +1 on attack rolls and saving throws. Two of these at once do not add together.
-
-*(Nobody can remember learning it.)*
-
-### I Know a Song About This
-
-*Requires Cultural level 1. Accuracy and Teamwork. One action, once per scene. For Bards.*
-
-The character looks at one creature and makes a Long Recall check at DC 14, with whichever Knowledge Base covers it. If it succeeds, the DM tells them one true thing about the creature that would help in a fight, and the next attack against it from an ally who can hear them has advantage.
-
-*(There are eleven verses, and in the ninth one it dies.)*
 
 ## Arcane
 
@@ -148,7 +132,7 @@ A weapon mended this way has -2 to attack and loses any masterwork bonus. The ch
 
 ### The Tell
 
-*Requires Psychological level 1. Accuracy. One action. For Tacticians and Bards.*
+*Requires Psychological level 1. Accuracy. One action. For Tacticians.*
 
 The character spends an action to watch a creature they can see, and it makes a Focus saving throw. If it fails, the character's next roll against it has advantage.
 
@@ -165,23 +149,3 @@ The character spends an action to taunt a creature that can hear them, and it ma
 **Save DC = 10 + Perception modifier**
 
 *(It takes one remark, if it is the right one.)*
-
-### Heckle
-
-*Requires Psychological level 1. Protection and Teamwork. Reaction. For Bards.*
-
-When a creature within 60 feet makes an attack roll, and can hear and understand the character, they can use a reaction to take 1d4 off the roll. They have to do it before anybody knows whether the attack hit.
-
-*(It is hard to commit to a swing while somebody is reviewing it.)*
-
-### Captive Audience
-
-*Requires Psychological level 1 and Cultural level 1. Control. Both actions, once per scene. For Bards.*
-
-Once per scene, the character spends both actions and begins to speak. Each creature of their choice within 30 feet that can hear and understand them makes a Focus saving throw. One that fails is listening. It cannot use reactions or enter spotting, and it has disadvantage on Perception rolls to notice anybody but the character.
-
-This lasts until the start of the character's next turn, and they can spend an action on each turn after that to go on for another. A creature stops listening as soon as it takes damage.
-
-**Save DC = 10 + Long Recall modifier**
-
-*(The guards agreed that it had been a very good story. They could not agree on how many people had walked past.)*

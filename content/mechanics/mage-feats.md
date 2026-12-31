@@ -58,7 +58,7 @@ Once per turn, when one of the caster's spells restores HP, one creature it heal
 
 ### Living Medicine
 
-*Requires Primal level 1 and Natural level 1. Healing and Teamwork. Long Rest. For Healers and Concoctors.*
+*Requires Primal level 1 and Natural level 1. Healing and Teamwork. Long Rest. For Healers.*
 
 During each [Long Rest](/mechanics/long-rest/), without spending an activity, the caster prepares a number of living poultices equal to their Primal level. Anyone can spend an action to press one onto a creature within reach, which regains 2d4 HP. Whatever is left withers at the end of the next Long Rest.
 
@@ -136,7 +136,7 @@ It can never give back more HP than the creature had at full health. A field mou
 
 ### Known Quantity
 
-*Requires Divination level 3. Accuracy and Teamwork. Always on. For Bards.*
+*Requires Divination level 3. Accuracy and Teamwork. Always on.*
 
 When a creature fails a saving throw against one of the caster's Divination spells, the next attack roll anyone makes against it before the start of the caster's next turn has advantage.
 
@@ -144,49 +144,13 @@ When a creature fails a saving throw against one of the caster's Divination spel
 
 ### Word of Warning
 
-*Requires Divination level 3. Protection and Teamwork. Reaction. For Bards.*
+*Requires Divination level 3. Protection and Teamwork. Reaction.*
 
 When an ally within 60 feet is attacked, the caster can use a reaction to make the spotting check for them. If the ally means to dodge, they add the ally's Reaction modifier to the roll. If it succeeds, the attack is spotted, and the ally can use their own reaction to parry or dodge it.
 
 *("Left," says the diviner, and their friend goes left.)*
 
 ## Transformation
-
-### One for the Pot
-
-*Requires Transformation level 1. Utility and Teamwork. Once per turn. For Concoctors.*
-
-Once per turn, when the caster casts a Transformation spell, they can also use one [potion](/mechanics/potions/) without spending an action. They can drink it, or give it to a creature within reach.
-
-*(One hand for the work, one hand for the bottle. Do not confuse the hands.)*
-
-### Catch
-
-*Requires Transformation level 1. Teamwork. One action. For Concoctors.*
-
-The caster spends an action to throw a potion to an ally within 30 feet. It takes effect at once, and the ally does not spend an action to drink it. An ally who is unconscious gets it too, mostly in the face.
-
-*(Dosage by trajectory. Results within acceptable limits.)*
-
-### The Dregs
-
-*Requires Transformation level 1. Utility. Long Rest. For Concoctors.*
-
-Once per Long Rest, when the caster brews a potion, there is one more dose left in the pot. It is one strength lower than the others, or Ubiquitous if they are.
-
-*(Residue is cloudy, bitter and entirely effective. Do not hold it up to the light.)*
-
-### Infusion
-
-*Requires Transformation level 2. Utility and Teamwork. Long Rest. For Concoctors.*
-
-Once per Long Rest, when the caster brews a potion, they can put a spell into one dose of it. It has to be a ranked spell that they have Readied or Memorized, with a range of Touch, and one that is cast on a creature. They use up its materials, and pay for it with the mana they have left, before the rest gives it back.
-
-**Cost to infuse = the spell's normal mana cost + 1**
-
-Whoever drinks that dose is also the target of the spell, as though the caster had just cast it on them. It has to be drunk; a mist or a splash loses the spell. The spell fades at the end of the next Long Rest. The potion does not.
-
-*(Shake gently. If it shakes back, put it down and leave the room.)*
 
 ### Catalyst
 
@@ -198,7 +162,7 @@ When one of the caster's spells deals heat damage to a creature, the next of the
 
 ### Surface Treatment
 
-*Requires Transformation level 3. Protection. Long Rest. For Concoctors.*
+*Requires Transformation level 3. Protection. Long Rest.*
 
 As a Crafting activity during a [Long Rest](/mechanics/long-rest/), the caster can treat one suit of [armor](/mechanics/armor/). Until the next Long Rest, its hardening against one damage type of their choice is 1 higher, or 2 higher from Transformation level 5. A suit can hold only one treatment at a time.
 
