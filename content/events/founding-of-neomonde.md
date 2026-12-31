@@ -1,7 +1,7 @@
 ---
 title: The Founding of Neomonde
 subtitle: The New World
-date: -750
+date: '-750'
 stub: true
 unwritten:
   - "Who led the ships"

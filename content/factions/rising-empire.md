@@ -30,7 +30,7 @@ history:
     text: >-
       Everyone expected the Emperor to march directly on the thick forests of Sulin. He turned south instead and invaded Volnyr, the dwarven kingdom, whose mountains were thought impenetrable. After eleven brutal years the royal palace at Zhelezgrad fell, and Volnyr was absorbed as the Third Kingdom.
   - title: The Edict of Slumber and the Fall of Sulin
-    date: -239
+    date: '-239'
     text: >-
       The Emperor had declared an Edict of Slumber over Sulin, which slowed the wood elves’ reflexes and disrupted their guerrilla resistance. Without Volnyr’s support, the United Chiefs surrendered. Sulin became the Fourth Kingdom of Mankind.
   - title: Conquest of Sarushima-Dai
@@ -42,11 +42,11 @@ history:
     text: >-
       The Emperor's invisible fleets invaded Serraquema, and the Fifth Kingdom fell within two years. Tortagrand was hoping for aid from Taa-Msyt. The Judiciary's elite operatives infiltrated it swiftly, and it was forced to surrender and become the Sixth Kingdom.
   - title: The Edict of Absolution
-    date: -104
+    date: '-104'
     text: >-
       Rayaume Doré resisted with guerrilla warfare, lizardkin alliances, and magical sabotage. In response the Emperor issued the Edict of Absolution, which leveled the Holy City of Neomonde in a divine quake. The judgment was catastrophic, and it crushed all resistance. The remaining leaders in Amaranthine surrendered soon after.
   - title: The Unification of the Seven Kingdoms
-    date: -103
+    date: '-103'
     text: >-
       With the fall of Amaranthine and the surrender of King Gérard's court, the Rising Empire of Mankind officially unified all of Sarushima-Dai and Sarushima-Ko. A hundred and three years have passed since that final conquest. Mankind looks now to the future under His rule.
 ---

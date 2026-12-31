@@ -1,7 +1,7 @@
 ---
 title: The Surrender of Sulin
 subtitle: The Battle That Never Came
-date: -239
+date: '-239'
 mark: The Fourth Kingdom
 stub: true
 unwritten:

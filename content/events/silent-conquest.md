@@ -1,7 +1,7 @@
 ---
 title: The Silent Conquest
 subtitle: How Tortagrand Fell Without a Battle
-date: -105
+date: '-105'
 mark: The Sixth Kingdom
 stub: true
 unwritten:

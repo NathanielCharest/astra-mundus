@@ -10,6 +10,7 @@ import '@fontsource/amarante/latin-ext.css';
 import '../styles/site.css';
 import '../styles/wiki.css';
 import MenuTree from '../components/MenuTree.astro';
+import { editLinks } from '../edit';
 import { site } from '../site';
 import { chapterGroups, sectionsOf } from '../rules';
 import { wikiMenu } from '../wiki';
@@ -32,6 +33,7 @@ const groups = inRules ? await chapterGroups() : [];
 const wiki = inRules ? [] : await wikiMenu();
 const current = (href: string) => (href === path ? 'page' : undefined);
 const here = path.startsWith('/locations/') ? '/world/' : `/${path.split('/')[1]}/`;
+const edits = editLinks(path);
 const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}` : site.name;
 ---
 
@@ -202,7 +204,20 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
           </ul>
         </section>
       </nav>
-      <main id="main"><slot /></main>
+      <main id="main">
+        {
+          edits.length > 0 && (
+            <p class="edit-links">
+              {edits.map(({ label, href }) => (
+                <a href={href} rel="nofollow">
+                  {label}
+                </a>
+              ))}
+            </p>
+          )
+        }
+        <slot />
+      </main>
     </div>
     <footer><p>{site.footer}</p></footer>
     <script src="../scripts/site.ts"></script>

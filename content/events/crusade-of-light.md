@@ -1,7 +1,7 @@
 ---
 title: The Crusade of Light
 subtitle: The Conquest of the Shanga'a
-date: -280
+date: '-280'
 stub: true
 unwritten:
   - "The name of the warchief"

@@ -1,7 +1,7 @@
 ---
 title: The Director's Concord
 subtitle: The Trade Union Puts It in Writing
-date: -13
+date: '-13'
 stub: true
 unwritten:
   - "The Director's name"

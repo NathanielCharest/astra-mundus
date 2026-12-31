@@ -1,7 +1,7 @@
 ---
 title: The Teleportation Circle Breakthrough
 subtitle: The Year the Empire Got Smaller
-date: -210
+date: '-210'
 stub: true
 unwritten:
   - "Who made the discovery"

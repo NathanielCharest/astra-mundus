@@ -1,7 +1,7 @@
 ---
 title: The Arcane Collective Agreement
 subtitle: How the Trade Union Got Its Own Operatives
-date: -150
+date: '-150'
 stub: true
 unwritten:
   - "Who negotiated it"
