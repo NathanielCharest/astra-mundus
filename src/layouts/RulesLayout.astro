@@ -1,0 +1,103 @@
+---
+// The plain layout for the rules: a menu of chapters, a search box and the text.
+import '../styles/rules.css';
+import { site } from '../site';
+import { chapterGroups, sectionsOf } from '../rules';
+
+interface Props {
+  title: string;
+  /** The path of this page, to mark it in the menu. */
+  path: string;
+}
+const { title, path } = Astro.props;
+const groups = await chapterGroups();
+const current = (href: string) => (href === path ? 'page' : undefined);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{title === 'Game Mechanics' ? title : `${title} · Game Mechanics`}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script is:inline>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the rules</a>
+    <header class="bar">
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <a class="home" href="/mechanics/">Game Mechanics</a>
+      <div class="search" role="search">
+        <input
+          type="search"
+          id="search"
+          placeholder="Search the rules"
+          aria-label="Search the rules"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <div class="results" hidden></div>
+        <p class="sr-only" aria-live="polite" id="search-status"></p>
+      </div>
+      <nav class="wiki-links" aria-label="Wiki">
+        {
+          site.menu
+            .filter((item) => item.href !== '/mechanics/')
+            .map((item) => <a href={item.href}>{item.label.replace(/^\S+ /, '')}</a>)
+        }
+      </nav>
+    </header>
+    <div class="columns">
+      <nav class="menu" id="menu" aria-label="Rules">
+        <a class="overview-link" href="/mechanics/" aria-current={current('/mechanics/')}>All chapters</a>
+        <a class="finder-link" href="/mechanics/feats/" aria-current={current('/mechanics/feats/')}>Find a Feat</a>
+        {
+          groups.map(({ name, chapters }) => (
+            <section>
+              <h2>{name}</h2>
+              <ul>
+                {chapters.map((chapter) => {
+                  const href = `/mechanics/${chapter.id}/`;
+                  const topics = href === path ? sectionsOf(chapter).slice(1) : [];
+                  return (
+                    <li>
+                      <a href={href} aria-current={current(href)}>
+                        {chapter.data.title}
+                      </a>
+                      {topics.length > 0 && (
+                        <ul class="topics">
+                          {topics.map((topic) => (
+                            <li class={`depth-${topic.depth}`}>
+                              <a href={topic.href.slice(topic.href.indexOf('#'))}>{topic.title}</a>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          ))
+        }
+        <section class="wiki-menu">
+          <h2>Wiki</h2>
+          <ul>
+            {site.menu
+              .filter((item) => item.href !== '/mechanics/')
+              .map((item) => (
+                <li>
+                  <a href={item.href}>{item.label.replace(/^\S+ /, '')}</a>
+                </li>
+              ))}
+          </ul>
+        </section>
+      </nav>
+      <main id="main"><slot /></main>
+    </div>
+    <footer>{site.footer}</footer>
+    <script src="../scripts/rules.ts"></script>
+  </body>
+</html>

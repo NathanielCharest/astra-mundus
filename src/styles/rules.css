@@ -1,0 +1,480 @@
+/* The rules pages. Plain on purpose: they are for looking things up. */
+:root {
+  --text: #1f2328;
+  --muted: #59636e;
+  --line: #d9dee3;
+  --soft: #f5f7f9;
+  --link: #0b5cad;
+  --bar: 3.5rem;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-padding-top: calc(var(--bar) + 1rem);
+}
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font:
+    1rem/1.6 system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Arial,
+    sans-serif;
+}
+a {
+  color: var(--link);
+}
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+input,
+select,
+button {
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  border: 1px solid #8a949e;
+  border-radius: 6px;
+  min-height: 2.5rem;
+  padding: 0 0.75rem;
+}
+button {
+  cursor: pointer;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.skip {
+  position: absolute;
+  left: -999px;
+  z-index: 30;
+  background: #fff;
+  padding: 0.5rem 1rem;
+}
+.skip:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}
+
+/* The bar along the top */
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  height: var(--bar);
+  padding: 0 1rem;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.home {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.wiki-links {
+  display: flex;
+  gap: 1rem;
+  margin-left: auto;
+}
+.wiki-links a {
+  color: var(--muted);
+  text-decoration: none;
+}
+.wiki-links a:hover {
+  text-decoration: underline;
+}
+.menu-button,
+.search {
+  display: none;
+}
+.js .search {
+  display: block;
+  position: relative;
+  flex: 1;
+  max-width: 30rem;
+}
+.search input {
+  width: 100%;
+}
+.results {
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  right: 0;
+  max-height: min(30rem, 70vh);
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px #1f232826;
+}
+.results p {
+  margin: 0;
+  padding: 1rem;
+}
+.results a {
+  display: block;
+  padding: 0.6rem 0.9rem;
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.results a:last-child {
+  border-bottom: 0;
+}
+.results a:hover,
+.results a:focus {
+  background: var(--soft);
+  outline-offset: -2px;
+}
+.results small {
+  margin-left: 0.5rem;
+  color: var(--muted);
+}
+.results span {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+mark {
+  background: #fff0b3;
+  color: inherit;
+}
+
+/* The menu and the text */
+.columns {
+  display: grid;
+  grid-template-columns: 17rem minmax(0, 1fr);
+  max-width: 76rem;
+  margin: 0 auto;
+}
+.menu {
+  position: sticky;
+  top: var(--bar);
+  height: calc(100vh - var(--bar));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 1.25rem 1rem 3rem;
+  border-right: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+.menu h2 {
+  margin: 1.25rem 0 0.25rem;
+  padding: 0 0.6rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.menu a {
+  display: block;
+  padding: 0.25rem 0.6rem;
+  color: var(--text);
+  text-decoration: none;
+  border-radius: 5px;
+}
+.menu a:hover {
+  background: var(--soft);
+}
+.menu a[aria-current] {
+  background: #e5f0fb;
+  color: #084a8c;
+  font-weight: 600;
+}
+.menu .overview-link {
+  margin-bottom: 0.35rem;
+}
+.menu .finder-link {
+  border: 1px solid var(--line);
+  padding: 0.4rem 0.6rem;
+}
+.menu .topics {
+  margin: 0.25rem 0 0.5rem 0.6rem;
+  border-left: 1px solid var(--line);
+  font-size: 0.875rem;
+}
+.topics .depth-3 {
+  padding-left: 0.9rem;
+}
+.topics .depth-3 a {
+  color: var(--muted);
+}
+.wiki-menu {
+  display: none;
+}
+main {
+  width: 100%;
+  max-width: 50rem;
+  padding: 2rem 2.5rem 4rem;
+}
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+.crumb {
+  margin: 0 0 0.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.lead {
+  margin: 0.35rem 0 1.5rem;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+.tip {
+  padding: 0.75rem 1rem;
+  background: var(--soft);
+  border-radius: 8px;
+}
+.rules-text {
+  overflow-wrap: break-word;
+}
+.rules-text h2 {
+  margin: 2.5rem 0 0.75rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.45rem;
+  line-height: 1.3;
+}
+.rules-text h3 {
+  margin: 1.75rem 0 0.4rem;
+  font-size: 1.12rem;
+  line-height: 1.35;
+}
+.rules-text p,
+.rules-text ul,
+.rules-text ol {
+  margin: 0 0 0.9rem;
+}
+.rules-text li {
+  margin-bottom: 0.35rem;
+}
+/* The line of requirements or casting details under a name */
+.rules-text :is(h2, h3) + p > em:only-child {
+  font-style: normal;
+  font-size: 0.925rem;
+  color: var(--muted);
+}
+.rules-text table {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1rem 0 1.25rem;
+  font-size: 0.95rem;
+  overflow-wrap: normal;
+}
+.rules-text th,
+.rules-text td {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.rules-text th {
+  background: var(--soft);
+}
+.related {
+  margin-top: 2.5rem;
+}
+.chapter-links {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.next-chapter {
+  margin-left: auto;
+  text-align: right;
+}
+footer {
+  padding: 1.5rem;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  color: var(--muted);
+}
+
+/* The overview */
+.overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: 0.5rem 2.5rem;
+}
+.overview h2 {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1.15rem;
+}
+.overview ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.overview li {
+  padding: 0.4rem 0;
+}
+.overview li a {
+  font-weight: 600;
+}
+.overview li span {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* The Feat finder */
+.filters {
+  display: none;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding: 1rem;
+  background: var(--soft);
+  border-radius: 8px;
+}
+.js .filters {
+  display: grid;
+}
+.filters label {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.filters :is(input, select) {
+  display: block;
+  width: 100%;
+  margin-top: 0.2rem;
+  font-size: 1rem;
+  font-weight: 400;
+}
+.filters .wide,
+.filters .count {
+  grid-column: 1 / -1;
+}
+.count {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 2.5rem;
+  margin: 0;
+  color: var(--muted);
+}
+.feat {
+  padding: 1.1rem 0 0.4rem;
+  border-bottom: 1px solid var(--line);
+}
+.feat h2 {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.35;
+}
+.feat h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+.feat h2 a:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
+.needs {
+  margin: 0.2rem 0 0.5rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.kind {
+  display: inline-block;
+  margin-right: 0.35rem;
+  padding: 0 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  color: var(--text);
+}
+.feat summary {
+  margin-bottom: 0.75rem;
+  cursor: pointer;
+  color: var(--link);
+}
+
+@media (max-width: 64rem) {
+  .wiki-links {
+    display: none;
+  }
+  .wiki-menu {
+    display: block;
+  }
+}
+@media (max-width: 48rem) {
+  .columns {
+    display: block;
+  }
+  main {
+    padding: 1.25rem 1rem 3rem;
+  }
+  h1 {
+    font-size: 1.7rem;
+  }
+  .menu {
+    position: static;
+    height: auto;
+    border-right: 0;
+  }
+  /* With scripts, the menu opens over the page from the button. */
+  .js .menu-button {
+    display: block;
+  }
+  .js .bar .home {
+    display: none;
+  }
+  .js .menu {
+    display: none;
+    position: fixed;
+    inset: var(--bar) 0 0;
+    z-index: 10;
+    background: #fff;
+  }
+  .js.menu-open .menu {
+    display: block;
+  }
+  .js.menu-open body {
+    overflow: hidden;
+  }
+  .js .results {
+    position: fixed;
+    top: calc(var(--bar) + 0.25rem);
+    left: 0.5rem;
+    right: 0.5rem;
+    max-height: 60vh;
+  }
+  .menu {
+    font-size: 1rem;
+  }
+  .menu a {
+    padding: 0.5rem 0.6rem;
+  }
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

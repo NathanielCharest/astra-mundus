@@ -7,7 +7,7 @@ The source of the Astra Mundus wiki. The writing lives in `content/`, and [Astro
 | A character, location, faction, lore or game mechanics entry | its file in `content/characters`, `content/locations`, `content/factions`, `content/lore` or `content/mechanics` |
 | The Locations overview page | `content/world.yaml` |
 | The menu, site name or footer | `src/site.ts` |
-| Colors, fonts and spacing | `src/styles/global.css` |
+| Colors, fonts and spacing | `src/styles/global.css`, or `src/styles/rules.css` for the game mechanics pages |
 | Pictures and maps | the matching folder in `public/` |
 
 ## Adding an entry
@@ -23,13 +23,14 @@ The details go between the `---` lines, and the main text goes below them, with 
 
 ### Game mechanics
 
-Each file in `content/mechanics` is one chapter of the rules. It needs a title and subtitle, and `order` sets its place in the reading order. The rules go below the second `---` in [Markdown](https://www.markdownguide.org/basic-syntax/), so they can use headings, lists and tables. A chapter with two or more `##` headings gets its own table of contents. `related` is optional and lists other entries by file name.
+Each file in `content/mechanics` is one chapter of the rules. It needs a title and subtitle, and `order` sets its place in the reading order. The rules go below the second `---` in [Markdown](https://www.markdownguide.org/basic-syntax/), so they can use headings, lists and tables. The `##` and `###` headings show in the menu while the chapter is open, and the search finds each one by itself. `related` is optional and lists other entries by file name.
 
 ```md
 ---
 title: Name of the mechanic
 subtitle: A short description for the index
 order: 1
+group: Combat
 related:
   - force-magic
 ---
@@ -42,6 +43,10 @@ The rules, in plain paragraphs.
 | --- | --- |
 | Cell | Cell |
 ```
+
+`group` is the menu heading the chapter goes under: `Characters`, `Combat`, `Health and Rest`, `Magic` or `Feats`.
+
+**Feats.** The Feat finder at `/mechanics/feats/` is built from the Feat chapters, so a new Feat appears there by itself. In those chapters, `featHeading` says which heading level starts a Feat (2 for `##`, 3 for `###`). Write what the Feat requires in italics right under its name, such as `*Requires Poise level 1.*`; the filters read the Style, domain or Knowledge Base and the level from that line.
 
 ## Building
 
