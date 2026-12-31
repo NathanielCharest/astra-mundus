@@ -69,7 +69,7 @@ The spell says whether it needs only one of its listed elements or all of them. 
 
 ## Casting Rolls
 
-Some spells need a casting roll, and some do not. A spell that needs one says what DC the roll has to beat.
+Some spells need a casting roll, and some do not. A spell that needs one says what DC the roll is made against.
 
 The Casting Element decides which skill the caster rolls.
 
