@@ -26,7 +26,7 @@ There are seven.
 
 Most of the time, a Knowledge Base is there to answer a question. Do I recognize these sigils? Can I tell what is wrong with her? Is that animal frightened, or is it hungry?
 
-These questions mostly come up when nobody is swinging anything. That is a rule of thumb and not a law; if knowing something would help in the middle of a fight, it helps.
+These questions mostly come up when nobody is swinging anything. That is a rule of thumb and not a law; if knowing something would help in the middle of a fight, it helps. The [Knowledge Feats](/mechanics/knowledge-feats/) are there for exactly that.
 
 The skill says how a character goes about something, and the Knowledge Base says what they understand about it. When a Knowledge Base applies to the attempt, its level is added to the skill modifier.
 

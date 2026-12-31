@@ -1,7 +1,7 @@
 ---
 title: Mage Feats
 subtitle: For those who stayed on past the basics
-order: 18
+order: 19
 related:
   - magic
   - domain-feats

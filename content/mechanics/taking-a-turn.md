@@ -58,3 +58,11 @@ A dodge adds your Reaction modifier to your AC, on top of the Nimbleness already
 ## Full Attack Combo
 
 A full attack combo takes both of your actions. At base, it is two attacks with the main hand and one with the off hand. With a two-handed weapon, it is two attacks. The number of attacks can increase as a character levels a [Weapon Style](/mechanics/weapon-styles/).
+
+## Stealth
+
+Entering stealth takes both actions, and something to hide behind. Roll Nimbleness; every enemy who might notice rolls Perception. The character is hidden from each one whose roll they meet or beat.
+
+**d20 + Nimbleness ≥ d20 + Perception**
+
+A hidden character has advantage on their next attack against an enemy who has not found them. Attacking ends the stealth, whether it hits or not, and so does stepping out into plain view.

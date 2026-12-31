@@ -76,6 +76,7 @@ Choose three proficiencies, from Weapon Styles, skills and casting rolls. If you
 Master Level 1 comes with a Feat, and a Poor character has a second one. The attribute points and the extra HP begin at Master Level 2. Some Feats ask for a level in a Style or an affinity first, so check what you have after step 3.
 
 - [General Feats](/mechanics/general-feats/) are open to anyone.
+- [Knowledge Feats](/mechanics/knowledge-feats/) build on the Knowledge Bases.
 - [Fighter Feats](/mechanics/fighter-feats/) build on the Weapon Styles.
 - [Domain Feats](/mechanics/domain-feats/) and [Mage Feats](/mechanics/mage-feats/) build on the affinities.
 
