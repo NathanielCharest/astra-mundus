@@ -48,4 +48,4 @@ A character with a Memory of 17 has seven points. They may have given their whol
 
 ## Leveling Them
 
-A Knowledge Base goes up to level 5, and each level adds +1, or 5%, to the rolls it applies to. Each one has an experience bar, which fills in two ways: by using the Knowledge Base, and by studying it during a rest.
+A Knowledge Base goes up to level 5, and each level adds +1, or 5%, to the rolls it applies to. Each one has an experience bar, which fills in two ways: by using the Knowledge Base, and by studying it during a rest. An [expertise](/mechanics/master-levels/) can also add a level.

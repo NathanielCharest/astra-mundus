@@ -1,7 +1,7 @@
 ---
 title: Taking a Turn
 subtitle: Two actions and a reaction
-order: 8
+order: 9
 related:
   - attack-rolls
 ---
@@ -45,8 +45,8 @@ A parry answers a spotted attack, and it is performed with a melee weapon. You c
 
 ## Dodge
 
-A dodge adds your Nimbleness modifier to your AC. It always adds at least 1, however low the modifier goes. Unlike a parry, it works against ranged attacks.
+A dodge adds your Reaction modifier to your AC, on top of the Nimbleness already in it. It always adds at least 1, however low the modifier goes. Unlike a parry, it works against ranged attacks.
 
 ## Full Attack Combo
 
-A full attack combo takes both of your actions. It is at least two attacks with the main hand and one with the off hand. The number of attacks can increase as a character levels.
+A full attack combo takes both of your actions. At base, it is two attacks with the main hand and one with the off hand. With a two-handed weapon, it is two attacks. The number of attacks can increase as a character levels a [Weapon Style](/mechanics/weapon-styles/).

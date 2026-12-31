@@ -10,7 +10,7 @@ related:
 
 A character can be proficient in three kinds of thing:
 
-- **Weapon Styles.** Every weapon has Weapon Styles associated with it.
+- **Weapon Styles.** Every weapon is marked with the [Weapon Styles](/mechanics/weapon-styles/) it can be used with.
 - **Skills.**
 - **Casting rolls.**
 

@@ -1,7 +1,7 @@
 ---
 title: Domain Feats
 subtitle: What a mage becomes
-order: 10
+order: 13
 related:
   - magic
   - force-magic
@@ -20,7 +20,7 @@ At the end of each Long Rest, the Barrier gives temporary HP.
 
 **Barrier HP = Force level × 5**
 
-The Barrier can be recharged as an action, at 5 HP for each point of mana spent.
+The Barrier can be recharged as an action, at 5 HP for each point of mana spent. One recharge can spend no more mana than the caster's Force level.
 
 ### Force Level 2
 
@@ -63,7 +63,7 @@ As a reaction, the caster may detonate the Barrier on themselves without taking 
 
 ### Force Level 6
 
-The Barrier also recharges on a Short Rest.
+The Barrier also recharges on a Short Rest, and there is no longer a limit on the mana a single recharge can spend.
 
 ## One With Nature
 
@@ -109,7 +109,7 @@ A diviner who takes Foresight develops an Overmind. It is a summoned creature th
 
 The caster may spend both actions and 1 mana to order the Overmind to strike a creature. The creature makes a Focus saving throw or takes psychic damage.
 
-**Overmind strike = Divination level × d6 psychic damage**
+**Overmind strike = Divination level × d4 psychic damage**
 
 **Save DC = 10 + the caster's Focus modifier**
 
@@ -129,7 +129,7 @@ Ordering the Overmind to strike now takes one action instead of both.
 
 Once per Long Rest, the caster may use a reaction to force a reroll of any die or set of dice.
 
-The caster may also spend both actions, as they would on a full attack combo, to have the Overmind attack every enemy in a 30-foot cone in front of them. Damage is rolled once, and every target makes its own saving throw. The caster also suffers the psychic damage from this attack. A diviner has to be cautious with what they let loose.
+The caster may also spend both actions, as they would on a full attack combo, to have the Overmind attack every enemy in a 30-foot cone in front of them. It deals the same damage as a strike, rolled once, and every target makes its own saving throw. The caster also suffers the psychic damage from this attack. A diviner has to be cautious with what they let loose.
 
 ### Divination Level 5
 
@@ -159,7 +159,7 @@ During each Long Rest, the caster chooses spells to crystalize, using the mana t
 | 4 | 11 | 6 |
 | 5 | 16 | 8 |
 
-A crystalized spell works as a spell scroll of that spell, and anyone can use it, magic or no magic. It disintegrates one lunar day after it is made.
+A crystalized spell works as a spell scroll of that spell, and anyone can use it, magic or no magic. Using one counts as casting the spell, so it can set off anything that casting the spell would. It disintegrates one lunar day after it is made.
 
 ### Transformation Level 2
 

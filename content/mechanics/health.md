@@ -1,7 +1,7 @@
 ---
 title: Health
 subtitle: How much you can take
-order: 7
+order: 8
 related:
   - attributes-and-skills
   - master-levels

@@ -1,7 +1,7 @@
 ---
 title: Magic
 subtitle: Five domains, and an affinity for each
-order: 9
+order: 12
 related:
   - force-magic
   - master-levels
@@ -32,7 +32,7 @@ Magic has five domains, and a character can have an affinity for any of them. An
 
 ## Affinity Levels
 
-Affinities follow the same rules as [Knowledge Bases](/mechanics/knowledge-bases/), with Abstraction in the place of Memory. At character creation, you have points to spend on affinities equal to your Abstraction modifier. If the modifier is zero or lower, Abstraction gives you none.
+Affinities follow the same rules as [Knowledge Bases](/mechanics/knowledge-bases/), with Abstraction in the place of Memory. At character creation, you have points to spend on affinities equal to your Abstraction modifier. If the modifier is zero or lower, Abstraction gives you none. The same points also pay for the Studious [Weapon Style](/mechanics/weapon-styles/).
 
 | Starting level | Total cost |
 | --- | --- |
@@ -40,7 +40,7 @@ Affinities follow the same rules as [Knowledge Bases](/mechanics/knowledge-bases
 | 2 | 3 points |
 | 3 | 6 points |
 
-Level 3 is as high as a new character can go, and an affinity stops at level 5 until Master Level 10, when the limit comes off. After creation, an affinity gains experience by being used, and by being studied during a rest.
+Level 3 is as high as a new character can go, and an affinity stops at level 5 until Master Level 10, when the limit comes off. After creation, an affinity gains experience by being used, and by being studied during a rest. An [expertise](/mechanics/master-levels/) can also add a level.
 
 ## Spell Ranks
 
