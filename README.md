@@ -15,6 +15,7 @@ The source of the Astra Mundus wiki. The writing lives in `content/`, and [Astro
 | The Locations overview page | `content/world.yaml` |
 | The top menu, site name, front page line or footer | `src/site.ts` |
 | Colors, fonts and spacing | `src/styles/site.css` for the frame and the rules, `src/styles/wiki.css` for the entries and the front page |
+| The skyline, ferns and street lamps | `tools/draw-art.mjs`, which draws the files in `public/art/`. Run `node tools/draw-art.mjs` after a change |
 | Pictures and maps | the matching folder in `public/` |
 
 ## Adding an entry

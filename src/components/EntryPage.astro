@@ -1,5 +1,5 @@
 ---
-// The page of one wiki entry: a trail, the title, the text, and a panel of facts beside it.
+// The page of one wiki entry: the title and its picture, the text, and a panel of facts beside it.
 import type { CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import { sorted, type Section } from '../entries';
@@ -22,29 +22,34 @@ const entries = await sorted(collection);
 const position = entries.findIndex((other) => other.id === id);
 const previous = entries[position - 1];
 const next = entries[position + 1];
-const facts = large || Astro.slots.has('facts') || mentions.length > 0;
+const facts = Astro.slots.has('facts') || mentions.length > 0;
 ---
 
 <Layout title={data.title} path={path} description={data.subtitle}>
-  <nav class="trail" aria-label="You are here">
-    {trail.map(({ title, href }) => <a href={href}>{title}</a>)}
-  </nav>
-  <header class="entry-head">
-    <h1>{data.title}</h1>
-    <p class="lead">{data.subtitle}</p>
+  <header slot="opener" class:list={['opener', collection, { pictured: large }]}>
+    <div class="opener-words">
+      <nav class="trail" aria-label="You are here">
+        {trail.map(({ title, href }) => <a href={href}>{title}</a>)}
+      </nav>
+      <h1>{data.title}</h1>
+      <p class="lead">{data.subtitle}</p>
+      <slot name="summary" />
+    </div>
+    {
+      large && (
+        <figure>
+          <a href={image!.path} title="Open the full picture">
+            <img src={large} alt={image!.alt} />
+          </a>
+          {image!.caption && <figcaption>{image!.caption}</figcaption>}
+        </figure>
+      )
+    }
   </header>
   <div class:list={['entry', { plain: !facts }]}>
     {
       facts && (
-        <aside class:list={['facts', { 'no-picture': !large }]}>
-          {large && (
-            <figure>
-              <a href={image!.path} title="Open the full picture">
-                <img src={large} alt={image!.alt} />
-              </a>
-              {image!.caption && <figcaption>{image!.caption}</figcaption>}
-            </figure>
-          )}
+        <aside class="facts">
           <div class="fact-lists">
             <slot name="facts" />
             {mentions.length > 0 && (

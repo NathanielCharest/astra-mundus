@@ -43,10 +43,7 @@ const previous = chapters[position - 1];
 const next = chapters[position + 1];
 ---
 
-<Layout title={data.title} path={`/mechanics/${id}/`}>
-  <p class="crumb">{data.group}</p>
-  <h1>{data.title}</h1>
-  <p class="lead">{data.subtitle}</p>
+<Layout title={data.title} path={`/mechanics/${id}/`} crumb={data.group} lead={data.subtitle}>
   {
     data.group === 'Example Builds' && (
       <p class="tip">

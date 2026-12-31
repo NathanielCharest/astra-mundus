@@ -6,9 +6,7 @@ import { sorted } from '../../entries';
 const lore = await sorted('lore');
 ---
 
-<Layout title="Lore" path="/lore/">
-  <h1>Lore</h1>
-  <p class="lead">An index of the recorded knowledge within Astra Mundus.</p>
+<Layout title="Lore" path="/lore/" lead="An index of the recorded knowledge within Astra Mundus.">
   <div class="picture-cards square">
     {
       lore.map(({ id, data }) => (

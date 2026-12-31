@@ -7,10 +7,8 @@ import { readBook } from '../../book';
 const book = await readBook();
 ---
 
-<Layout title="Make a Character" path="/mechanics/character-sheet/">
+<Layout title="Make a Character" path="/mechanics/character-sheet/" lead="Make your choices. The sheet does the math.">
   <div class="maker" id="maker">
-    <h1>Make a Character</h1>
-    <p class="lead">Make your choices. The sheet does the math.</p>
     <noscript><p>This page needs JavaScript. <a href="/mechanics/character-creation/">Character Creation</a> has the same steps on paper.</p></noscript>
     <div id="shelf" class="shelf"></div>
     <p id="said" class="said" role="status"></p>

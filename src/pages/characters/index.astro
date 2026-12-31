@@ -7,9 +7,7 @@ const characters = await sorted('characters');
 const factions = [...new Set(characters.map((c) => c.data.faction))];
 ---
 
-<Layout title="Characters" path="/characters/">
-  <h1>Characters</h1>
-  <p class="lead">Major players in the history of Astra Mundus.</p>
+<Layout title="Characters" path="/characters/" lead="Major players in the history of Astra Mundus.">
   {
     factions.map((faction) => (
       <section class="index-group">

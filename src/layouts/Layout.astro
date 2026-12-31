@@ -1,6 +1,12 @@
 ---
 // The frame around every page: the bar with the search, the side menu, and the page itself.
 import '@fontsource-variable/alegreya/wght.css';
+import '@fontsource-variable/alegreya/wght-italic.css';
+import '@fontsource/alegreya-sans/400.css';
+import '@fontsource/alegreya-sans/400-italic.css';
+import '@fontsource/alegreya-sans/700.css';
+import '@fontsource/amarante/latin.css';
+import '@fontsource/amarante/latin-ext.css';
 import '../styles/site.css';
 import '../styles/wiki.css';
 import MenuTree from '../components/MenuTree.astro';
@@ -12,11 +18,15 @@ interface Props {
   title: string;
   /** The path of this page, to mark it in the menus. */
   path: string;
+  /** The line under the title. With it, the page opens with a green band that holds both. */
+  lead?: string;
+  /** A short line above the title. */
+  crumb?: string;
   description?: string;
   /** Leave the side menu out on wide screens. */
   noMenu?: boolean;
 }
-const { title, path, description, noMenu } = Astro.props;
+const { title, path, lead, crumb, description, noMenu } = Astro.props;
 const inRules = path.startsWith('/mechanics/');
 const groups = inRules ? await chapterGroups() : [];
 const wiki = inRules ? [] : await wikiMenu();
@@ -64,6 +74,19 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
         <p class="sr-only" aria-live="polite" id="search-status"></p>
       </div>
     </header>
+    <slot name="opener">
+      {
+        lead && (
+          <header class="opener">
+            <div class="opener-words">
+              {crumb && <p class="crumb">{crumb}</p>}
+              <h1>{title}</h1>
+              <p class="lead">{lead}</p>
+            </div>
+          </header>
+        )
+      }
+    </slot>
     <div class="columns">
       <nav class="menu" id="menu" aria-label={inRules ? 'Rules' : 'Wiki'}>
         <a class="menu-home" href="/" aria-current={current('/')}>Home</a>
@@ -71,6 +94,7 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
           inRules && (
             <>
               <a class="overview-link" href="/mechanics/" aria-current={current('/mechanics/')}>All chapters</a>
+              <h2>Tools</h2>
               <a class="finder-link" href="/mechanics/character-sheet/" aria-current={current('/mechanics/character-sheet/')}>
                 Make a Character
               </a>
@@ -115,7 +139,7 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
         }
         {
           wiki.map(({ name, href, entries }) => (
-            <section>
+            <section class:list={{ elsewhere: href !== here }}>
               <h2>
                 <a href={href} aria-current={current(href)}>
                   {name}
@@ -151,7 +175,7 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
       </nav>
       <main id="main"><slot /></main>
     </div>
-    <footer>{site.footer}</footer>
+    <footer><p>{site.footer}</p></footer>
     <script src="../scripts/site.ts"></script>
   </body>
 </html>

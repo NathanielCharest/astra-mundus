@@ -24,15 +24,13 @@ const spells = await allSpells();
 ---
 
 <Layout title={site.name} path="/" description={site.tagline} noMenu>
-  <div class="hero">
-    <div class="hero-words">
-      <h1>{site.name}</h1>
-      <p>{site.tagline}</p>
-      <p class="hero-links">
-        <a href="/world/">Explore the world</a>
-        <a href="/mechanics/">Read the rules</a>
-      </p>
-    </div>
+  <div class="hero" slot="opener">
+    <h1>{site.name}</h1>
+    <p>{site.tagline}</p>
+    <p class="hero-links">
+      <a href="/world/">Explore the world</a>
+      <a href="/mechanics/">Read the rules</a>
+    </p>
     <div class="faces">
       {
         faces.map(({ id, data }) => (

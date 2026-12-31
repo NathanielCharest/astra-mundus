@@ -21,7 +21,9 @@ const status = document.querySelector<HTMLElement>('#search-status')!;
 /** Bring the current chapter into view in the menu, without moving the page. */
 function showCurrent() {
   const here = menu.querySelector<HTMLElement>('[aria-current]');
-  if (here) menu.scrollTop += here.getBoundingClientRect().top - menu.getBoundingClientRect().top - 48;
+  if (!here) return;
+  const top = here.getBoundingClientRect().top - menu.getBoundingClientRect().top;
+  if (top < 0 || top > menu.clientHeight - 96) menu.scrollTop += top - 48;
 }
 
 function openMenu(open: boolean) {
