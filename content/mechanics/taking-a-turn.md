@@ -1,7 +1,7 @@
 ---
 title: Taking a Turn
 subtitle: Two actions and a reaction
-order: 9
+order: 11
 related:
   - attack-rolls
 ---
@@ -22,6 +22,14 @@ On each turn, a player gets two actions and a reaction.
 | 2 actions | Cast a spell with more than one casting element |
 
 These are the basics. A character may learn to do more.
+
+## Move Speed
+
+Your base move speed is 20 feet, plus 5 feet for each point of your Nimbleness modifier.
+
+**Move speed = 20 + 5 × Nimbleness modifier**
+
+A character with a Nimbleness modifier of +4 moves up to 40 feet for each action they spend on it.
 
 ## Reactions
 

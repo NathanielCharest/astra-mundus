@@ -1,7 +1,7 @@
 ---
 title: Mage Feats
 subtitle: For those who stayed on past the basics
-order: 16
+order: 18
 related:
   - magic
   - domain-feats
@@ -65,7 +65,7 @@ Reactions go faster warm. When one of the caster's spells deals heat damage to a
 
 ### Surface Treatment
 
-An evening's work with a brush, a flame and something that should not be inhaled. During each Long Rest, the caster can treat one suit of [armor](/mechanics/armor/). Until the next Long Rest, its hardening against one damage type of their choice is 1 higher, or 2 higher from Transformation level 5. A suit can hold only one treatment at a time.
+An evening's work with a brush, a flame and something that should not be inhaled. As a Crafting activity during a [Long Rest](/mechanics/long-rest/), the caster can treat one suit of [armor](/mechanics/armor/). Until the next Long Rest, its hardening against one damage type of their choice is 1 higher, or 2 higher from Transformation level 5. A suit can hold only one treatment at a time.
 
 ## Thermal
 

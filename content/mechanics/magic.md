@@ -1,7 +1,7 @@
 ---
 title: Magic
 subtitle: Five domains, and an affinity for each
-order: 14
+order: 16
 related:
   - spells
   - force-magic
@@ -41,7 +41,7 @@ Affinities follow the same rules as [Knowledge Bases](/mechanics/knowledge-bases
 | 2 | 3 points |
 | 3 | 6 points |
 
-Level 3 is as high as a new character can go, and an affinity stops at level 5 until Master Level 10, when the limit comes off. After creation, an affinity gains experience by being used, and by being studied during a rest. An [expertise](/mechanics/master-levels/) can also add a level.
+Level 3 is as high as a new character can go, and an affinity stops at level 5 until Master Level 10, when the limit comes off. After creation, an affinity gains experience by being used, and by Practice during a [Long Rest](/mechanics/long-rest/). What a Knowledge Base unlocks at each level, such as Research, belongs to Knowledge Bases alone. An [expertise](/mechanics/master-levels/) can also add a level.
 
 ## Spell Ranks
 
@@ -101,7 +101,7 @@ Every character has a pool of mana. At base, it is their Master Level multiplied
 
 A character at Master Level 3 with an Imagination modifier of +4 has 12 mana. The pool can be empty: an Imagination modifier of zero or lower gives no mana at any level. Some people really are hopeless at it.
 
-At base, mana comes back with a Long Rest.
+All of it comes back with a [Long Rest](/mechanics/long-rest/).
 
 ## Channeling
 

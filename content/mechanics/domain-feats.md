@@ -1,7 +1,7 @@
 ---
 title: Domain Feats
 subtitle: What a mage becomes
-order: 15
+order: 17
 related:
   - magic
   - force-magic
@@ -147,7 +147,7 @@ The caster summons one additional Overmind per Long Rest.
 
 A mage who takes Alchemy learns to put a spell into a crystal and leave it there for later.
 
-During each Long Rest, the caster chooses spells to crystalize, using the mana they have left. They can make as many crystals per Long Rest as their Transformation level.
+As a Crafting activity during a [Long Rest](/mechanics/long-rest/), the caster chooses spells to crystalize, using the mana they have left. They can make as many crystals per Long Rest as their Transformation level.
 
 **Cost to crystalize = the spell's normal mana cost + 1**
 

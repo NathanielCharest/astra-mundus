@@ -1,7 +1,7 @@
 ---
 title: Spells
 subtitle: Something to throw
-order: 17
+order: 19
 related:
   - magic
   - domain-feats
@@ -73,6 +73,14 @@ A thought, narrowed until it has a point. The target takes 2d6 Piercing damage.
 
 **Upcast:** +1d6 for each rank.
 
+### Hollow Bullet
+
+*Rank 1. Incantation or Sigil. Against AC. Brace save against the push.*
+
+There is nothing in it. It is a hole in the air, moving very fast, and it arrives like a mule. The target takes 1d10 Impact damage and makes a Brace save. On a failure, it is pushed 10 feet away from the caster.
+
+**Upcast:** +1d6 damage, and 5 feet farther, for each rank.
+
 ### Stay
 
 *Rank 1. Incantation. Brace save.*
@@ -87,7 +95,13 @@ It works on dogs, and it works on people. The target's move speed is 0 until the
 
 The caster takes hold of something without going over to fetch it. They choose one creature, or one loose object no bigger than a person. While they channel the spell, for up to ten of their turns, they can spend an action to move it 10 feet for each rank of the spell, in any direction, as long as it stays in range.
 
-An unwilling creature makes a Brace save each time, and a success means it does not move. A creature is set down at the end of each move. An object can be left hanging in the air.
+An unwilling creature makes a Brace save each time, and a success means it escapes and does not move.
+
+Lifting is harder than dragging. If a move would raise an unwilling creature more than 10 feet, it also makes an Exertion save when it reaches 10 feet. On a success it escapes, and drops from there.
+
+Whenever a creature escapes, the caster makes a Focus or Insouciance save against DC 15 to keep channeling. If they fail, the spell ends. If they succeed, they can spend another action to try again.
+
+A creature is let go at the end of each move, and [falls](/mechanics/health/) if there is nothing under it. An object can be left hanging in the air.
 
 If the target has been moved more than 20 feet in a single turn when it strikes a solid object or another creature, it takes 1d6 Impact damage for each rank of the spell. A creature it strikes takes the same, unless it gets out of the way with a Reaction save.
 
@@ -265,6 +279,14 @@ The caster lends out what they can see, which is rather more than most people wo
 
 **Upcast:** one more creature for each rank.
 
+### Move With Grace
+
+*Rank 2. Channeling. Self.*
+
+The caster can see where the next step ought to go, and has the manners to put a foot there. While they channel the spell, for up to ten of their turns, they have +2 AC and +1 to attack rolls whenever they are using the Grace [Style](/mechanics/weapon-styles/).
+
+**Upcast:** at rank 4 or higher, the bonuses are +3 AC and +2 to attack rolls.
+
 ### Unravel the Mind
 
 *Rank 3. Channeling. One creature. Focus save, half.*
@@ -418,6 +440,14 @@ Warm air and cold air are introduced, and nobody can see a thing. Fog fills a sp
 Half of the target boils and the other half freezes, and then the two halves even out. It takes 3d6 heat damage and 3d6 cold damage.
 
 **Upcast:** +1d6 heat and +1d6 cold for each rank.
+
+### Bolt of Blue
+
+*Rank 3. Incantation and Sigil. A line 60 feet long and 5 feet wide, starting at the caster. Reaction save, half.*
+
+Lightning is lazy, and always takes the easiest way to where it is going. The caster has just made that everybody in front of them. Every creature in the line takes 5d6 lightning damage.
+
+**Upcast:** +1d6 for each rank.
 
 ### Updraft
 
