@@ -1,7 +1,7 @@
 ---
 title: Weapon Styles
 subtitle: Five ways to hold a weapon
-order: 9
+order: 10
 related:
   - proficiency
   - attack-rolls

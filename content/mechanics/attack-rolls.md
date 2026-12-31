@@ -37,3 +37,5 @@ Some abilities widen a weapon's critical range. With +1 to the range, a natural 
 An attack is rolled against the target's AC, which is 10 plus their Reaction modifier.
 
 **AC = 10 + Reaction**
+
+[Armor](/mechanics/armor/) changes how much of that bonus you keep.
