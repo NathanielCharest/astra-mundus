@@ -1,6 +1,8 @@
 ---
 title: The Imperial Judiciary
 subtitle: Hammer of His Law
+alsoIn:
+  - factions
 image: /lore/imperial-judiciary.png
 caption: Official seal of the Rising Empire's Judiciary.
 affiliations:

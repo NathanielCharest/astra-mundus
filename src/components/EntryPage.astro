@@ -28,6 +28,9 @@ const done = new Set([id]);
 const summary = Astro.slots.has('summary') ? await linkNames(await Astro.slots.render('summary'), done) : '';
 const text = await linkNames(await Astro.slots.render('default'), done);
 const facts = Astro.slots.has('facts') || mentions.length > 0;
+// The Emperor comes up nearly everywhere, so a long list is folded after the first few.
+const first = mentions.length > 9 ? mentions.slice(0, 7) : mentions;
+const rest = mentions.slice(first.length);
 ---
 
 <Layout title={data.title} path={path} description={data.subtitle}>
@@ -61,12 +64,24 @@ const facts = Astro.slots.has('facts') || mentions.length > 0;
               <section>
                 <h2>Also mentioned by</h2>
                 <ul>
-                  {mentions.map(({ title, href }) => (
+                  {first.map(({ title, href }) => (
                     <li>
                       <a href={href}>{title}</a>
                     </li>
                   ))}
                 </ul>
+                {rest.length > 0 && (
+                  <details>
+                    <summary>{rest.length} more</summary>
+                    <ul>
+                    {rest.map(({ title, href }) => (
+                      <li>
+                        <a href={href}>{title}</a>
+                      </li>
+                    ))}
+                    </ul>
+                  </details>
+                )}
               </section>
             )}
           </div>

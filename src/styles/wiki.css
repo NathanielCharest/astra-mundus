@@ -128,6 +128,11 @@
   margin: 0;
   padding: 0;
 }
+.facts details summary {
+  padding: 0.25rem 0;
+  color: var(--link);
+  cursor: pointer;
+}
 .facts li {
   padding: 0.1rem 0;
 }
@@ -559,6 +564,9 @@
   display: block;
   padding: 0.2rem 0;
   text-decoration: none;
+}
+.contents .rest {
+  font-weight: 700;
 }
 .contents li a:hover {
   text-decoration: underline;

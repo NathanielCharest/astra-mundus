@@ -8,6 +8,7 @@ interface Item {
   text: string;
   page?: boolean;
   image?: string;
+  also?: string[];
 }
 
 const root = document.documentElement;
@@ -48,15 +49,36 @@ function load() {
   return items;
 }
 
+/** Whether a word starts with this. "force" is in "enforce", but that is seldom what somebody meant. */
+const starts = (text: string, word: string) => {
+  for (let at = text.indexOf(word); at >= 0; at = text.indexOf(word, at + 1)) if (!/[\p{L}\p{N}]/u.test(text[at - 1] ?? ' ')) return true;
+  return false;
+};
+
 function score(item: Item, query: string, words: string[]) {
-  const title = fold(item.title);
-  const all = `${title} ${fold(item.where)} ${fold(item.text)}`;
+  const names = [item.title, ...(item.also ?? [])].map((name) => fold(name).replace(/^the /, ''));
+  const wanted = query.replace(/^the (?=.)/, '');
+  const text = `${fold(item.where)} ${fold(item.text)}`;
+  const all = `${names.join(' ')} ${text}`;
   if (!words.every((word) => all.includes(word))) return 0;
-  if (title === query) return item.page ? 110 : 100;
-  if (title.startsWith(query)) return 80;
-  if (words.every((word) => title.includes(word))) return 60;
-  const text = fold(item.text);
-  return (text.includes(query) ? 20 : 10) + words.filter((word) => title.includes(word)).length * 10;
+  const page = item.page ? 10 : 0;
+  if (names.includes(wanted)) return 100 + page;
+  if (names.some((name) => name.startsWith(wanted))) return 75 + page;
+  if (names.some((name) => words.every((word) => starts(name, word)))) return 60 + page;
+  const whole = words.every((word) => starts(all, word));
+  return (whole ? 20 : 5) + (text.includes(query) ? 10 : 0) + words.filter((word) => names.some((name) => starts(name, word))).length * 8;
+}
+
+/** Holds back a third result from the same page while other pages still have something to show. */
+function spread<T extends { item: Item }>(found: T[]) {
+  const seen = new Map<string, number>();
+  const late: T[] = [];
+  const first = found.filter((one) => {
+    const page = one.item.href.split('#')[0];
+    seen.set(page, (seen.get(page) ?? 0) + 1);
+    return seen.get(page)! <= 2 || (late.push(one), false);
+  });
+  return [...first, ...late];
 }
 
 /** Whether two words are one or two letters apart, counting swapped neighbors as one. */
@@ -77,7 +99,7 @@ function near(a: string, b: string) {
 
 /** For a search that finds nothing: titles that hold a word like each of the ones typed. */
 function similar(item: Item, words: string[]) {
-  const title = fold(item.title).split(/[^\p{L}\p{N}']+/u);
+  const title = fold([item.title, ...(item.also ?? [])].join(' ')).split(/[^\p{L}\p{N}']+/u);
   return words.every((word) => title.some((other) => other.startsWith(word) || (word.length > 3 && near(word, other))));
 }
 
@@ -163,7 +185,7 @@ async function search() {
     const many = document.createElement('small');
     many.textContent = found.length > most ? `first ${most} of ${found.length}` : String(found.length);
     heading.append(many);
-    parts.push(heading, ...found.slice(0, most).map(({ item }) => result(item, words)));
+    parts.push(heading, ...spread(found).slice(0, most).map(({ item }) => result(item, words)));
     if (name === 'Lore' && !note) {
       const all = document.createElement('a');
       all.className = 'browse';
