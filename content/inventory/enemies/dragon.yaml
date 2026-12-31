@@ -46,14 +46,12 @@ powers:
   - name: Unbreakable Radiance
     when: Always on
     rules: The Dragon's allies within 30 feet have +1 AC and +1 on saving throws. This ends while the Dragon is unconscious.
-    proposed: true
   - name: Echoing Cry
     when: Reaction
     rules: When an ally within 60 feet takes damage, that ally can move 10 feet and make one attack at once.
   - name: Commander's Surge
     when: Once per Long Rest
     rules: This takes no action and lasts for three of the Dragon's turns. The Dragon takes half damage. The first attack each ally makes on each of its turns has advantage, if that ally can see the Dragon.
-    proposed: true
 tactics:
   - Fights in the middle of its company. Unbreakable Radiance is worth more than its fists.
   - Uses Hammer of Form on the strongest enemy each turn and leaves the others to its soldiers.

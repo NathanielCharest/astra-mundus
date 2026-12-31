@@ -72,11 +72,9 @@ powers:
   - name: Calculated Gambit
     when: Once per round
     rules: 'When a creature the Director can see attacks or casts a spell, the Director can act first. This does not use its reaction. It chooses one effect: the creature rolls again and uses the lower result, or the target of a spell has advantage on the save.'
-    proposed: true
   - name: One Step Ahead
     when: Once per round
     rules: At the end of another creature's turn, the Director can take one action.
-    proposed: true
 tactics:
   - Throws a Lazuli Crystal first, then a Mindfog Canister on whoever is stuck. Personal Stock makes both free.
   - Fights one enemy at a time with the rapier. At Studious level 5, one hit in a combo counts as all of them.

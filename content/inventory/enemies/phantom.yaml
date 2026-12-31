@@ -49,7 +49,6 @@ powers:
   - name: Refraction Field
     when: One action
     rules: The Phantom spends 10 Barrier HP. For ten of its turns, nobody can see or hear it while it is in dim light or darkness. This counts as stealth, and it needs no roll. It ends when the Phantom fires a weapon. Spike of Will does not end it.
-    proposed: true
   - name: Long Verdict
     when: Always on
     rules: The Phantom can cast Spike of Will at a target up to 300 feet away.
@@ -62,7 +61,6 @@ powers:
   - name: Warrant of Execution
     when: One scroll, one action
     rules: The scroll names one creature, and a Justice has signed it. The Phantom reads it within 120 feet of that creature. The target makes a Conditioning save against DC 17. It takes 10d6 Impact damage and loses its next turn; on a success, it takes half the damage and loses nothing. The scroll turns to ash.
-    proposed: true
 tactics:
   - Sets up at 100 feet or more, on a wall or a roof, inside the Refraction Field.
   - Reads the Warrant of Execution first, from hiding. Follows it with Breathe Out and one shot.

@@ -59,7 +59,6 @@ powers:
   - name: Shadowstep
     when: Once every three turns
     rules: The Master vanishes and appears in another patch of dim light or darkness that it can see within 30 feet. This takes no action.
-    proposed: true
   - name: Aura of Rot
     when: Always on
     rules: An enemy that starts its turn within 15 feet takes 1d6 necrotic damage. Bright light stops the aura.
@@ -75,11 +74,9 @@ powers:
       One creature within 60 feet makes a Reaction save against DC 20. It takes 12d6 necrotic damage, or half on a success.
 
       A creature this drops to 0 HP is erased. Nothing is left of the body. People forget its name and its face, and they notice only that something is missing. Those who saw it happen remember. Ordinary magic cannot bring it back; the DM decides what could.
-    proposed: true
   - name: World Without Form
     when: Once per Long Rest
     rules: When the Master drops to 0 HP, it comes apart into shadow and has 30 HP. For ten of its turns, it takes half damage, passes through creatures and walls, and can cast only cantrips. At the end of that time, or at 0 HP, it is gone.
-    proposed: true
 tactics:
   - Keeps cultists around it and the lights out. Bright light turns off its aura.
   - Opens with Withering Command, then Come Undone at rank 5 on one of the creatures that failed.

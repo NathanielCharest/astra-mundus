@@ -38,11 +38,9 @@ powers:
   - name: Two Stances
     when: Always on
     rules: The Swordmaster has the benefits of Aggression and Defense at the same time.
-    proposed: true
   - name: Kanpeki
     when: Once per Long Rest
     rules: The perfect form. It takes no action to enter and lasts for three of the Swordmaster's turns. Its critical range grows by 1, and it regains its reaction whenever it parries.
-    proposed: true
 tactics:
   - Lets the enemy come close, and spots every attack with advantage. The parry is where most of its damage comes from.
   - Makes full attack combos with advantage from Aggression level 4 when the target has already used its reaction.
