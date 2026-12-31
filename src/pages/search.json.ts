@@ -67,7 +67,7 @@ export async function GET() {
   }
   for (const { id, title, faction, role, level, description, names } of await allEnemies()) {
     const text = `${faction}. ${role}, Master Level ${level}. ${description} ${names.join(', ')}.`;
-    items.push({ title, where: 'The Bestiary', href: `/mechanics/bestiary/#${id}`, text });
+    items.push({ title, where: 'The Bestiary', href: `/bestiary/#${id}`, text });
   }
   return new Response(JSON.stringify(items), { headers: { 'Content-Type': 'application/json' } });
 }

@@ -15,7 +15,7 @@ const levels = [...new Set(enemies.map(({ level }) => level))].sort((a, b) => a 
 const roles = [...new Set(enemies.map(({ role }) => role))].sort();
 ---
 
-<Layout title="The Bestiary" path="/mechanics/bestiary/">
+<Layout title="The Bestiary" path="/bestiary/">
   <h1>The Bestiary</h1>
   <p class="lead">Every enemy, one card each.</p>
   <form class="filters four" id="filters" data-noun="enemy" data-nouns="enemies">

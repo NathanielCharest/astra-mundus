@@ -1,5 +1,6 @@
 // How the wiki's entries hang together: the menu, the trail above a page, and what mentions what.
 import type { CollectionEntry } from 'astro:content';
+import { allEnemies } from './enemies';
 import { sorted, type Section } from './entries';
 
 export interface Link {
@@ -52,6 +53,11 @@ export async function wikiMenu() {
     { name: 'Factions', href: '/factions/', entries: await flat('factions') },
     { name: 'Characters', href: '/characters/', entries: await flat('characters') },
     { name: 'Lore', href: '/lore/', entries: await flat('lore') },
+    {
+      name: 'Bestiary',
+      href: '/bestiary/',
+      entries: (await allEnemies()).map(({ id, title }) => ({ title, href: `/bestiary/#${id}`, children: [] })),
+    },
   ];
 }
 

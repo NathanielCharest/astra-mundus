@@ -330,7 +330,7 @@
 }
 .contents {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 2.5rem 2rem;
   max-width: 76rem;
   margin: 0 auto;

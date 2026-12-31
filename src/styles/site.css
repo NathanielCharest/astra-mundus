@@ -919,6 +919,16 @@ footer {
     padding-inline: 0.5rem;
   }
 }
+/* Too narrow for the sections and the search side by side. */
+@media (max-width: 58rem) {
+  .sections {
+    display: none;
+  }
+  .rules .other-menu,
+  .menu-home {
+    display: block !important;
+  }
+}
 @media (max-width: 48rem) {
   .sections {
     display: none;

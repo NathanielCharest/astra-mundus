@@ -9,7 +9,7 @@ related:
   - attributes-and-skills
 ---
 
-Every enemy has a card in the [Bestiary](/mechanics/bestiary/). An enemy follows the same rules as a character. It has a Master Level, attributes, skills, Feats and gear, and its numbers are worked out the same way. This chapter is for the DM.
+Every enemy has a card in the [Bestiary](/bestiary/). An enemy follows the same rules as a character. It has a Master Level, attributes, skills, Feats and gear, and its numbers are worked out the same way. This chapter is for the DM.
 
 ## Reading a Card
 
