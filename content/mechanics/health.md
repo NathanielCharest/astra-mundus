@@ -26,6 +26,8 @@ A character at 0 HP or lower is unconscious and bleeding out. At the start of ea
 
 **d20 + Abstain ≥ 11**
 
+A natural 1 always fails, whatever the modifier.
+
 | What happens | Result |
 | --- | --- |
 | Three successes in a row | The bleeding stops. The character is still unconscious |
