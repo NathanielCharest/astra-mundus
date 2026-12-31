@@ -29,7 +29,7 @@ history:
   - title: The Conquest of Tortagrand
     date: -105
     text: >-
-      Tortagrand sought aid from Taa-Msyt, but the Emperor moved faster than the help did. His Gheists and Phantoms infiltrated the capital and disarmed its guard, and He presented Queen Catarina with the Edict of Surrender. Tortagrand became the Sixth Kingdom, nine months after Serraquema.
+      Tortagrand sought aid from Taa-Msyt, but the Emperor moved faster than the help did. His Gheists and Phantoms infiltrated the capital and disarmed its guard. Queen Catarina was shrewd enough to see that her position was impossible, and she surrendered. Tortagrand became the Sixth Kingdom, nine months after Serraquema.
   - title: The Fall of Rayaume Doré
     date: -104
     text: >-
