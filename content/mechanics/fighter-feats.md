@@ -12,7 +12,7 @@ related:
 
 Not everyone who picks a Feat wants to be a mage. These belong to people who would rather settle things with a weapon, and each one builds on the [Weapon Styles](/mechanics/weapon-styles/). A Feat works only while its fighter is using a Style it names.
 
-The first twenty-five are where most fighters begin: five for each Style, and all they ask is level 1 in it. The rest come after.
+The first twenty-five are where most fighters begin: five for each Style, and all they ask is level 1 in it. The rest come after. [For Rogues](#for-rogues), near the end, is for anybody who would rather not be seen doing it.
 
 | Style | Level 1 Feats |
 | --- | --- |
@@ -238,3 +238,43 @@ When the fighter makes a full attack combo in Studious, they may replace one of 
 The parry was only ever half of it. The other half is the pommel, the boot, or the handful of sand.
 
 When the fighter parries in Poise or Defense, the free attack they get from it has advantage.
+
+## For Rogues
+
+Three of these are for the bow, and three are for the knife. They go well with [stealth](/mechanics/taking-a-turn/), and with a friend who does not mind being looked at.
+
+### Loose and Gone
+
+*Requires Poise level 1.*
+
+By the time anyone looks up, it is just a window. Once per turn, after making a ranged attack, the rogue can move up to half their base move speed without spending an action.
+
+### Quiet Shot
+
+*Requires Poise level 1.*
+
+An arrow in the doorframe only proves that somebody owns a bow. When the rogue makes a ranged attack from stealth and misses, the attack does not end the stealth.
+
+### Pinning Shot
+
+*Requires Poise level 2.*
+
+A boot, a hem, the loose part of a sleeve. Once per turn, when the rogue makes a ranged attack with advantage and hits, the target's move speed is halved until the end of its next turn.
+
+### Two Against One
+
+*Requires Grace level 1.*
+
+It is not a fair fight, and a good deal of planning went into that. Once per turn, the rogue has advantage on a melee attack against an enemy who has one of the rogue's allies within 5 feet of it.
+
+### Gone Already
+
+*Requires Grace level 1.*
+
+The clever part of a knife fight is the leaving. Once per turn, when the rogue makes a melee attack with advantage and hits, they can move up to 10 feet without spending an action, at once or at the end of their combo. The target cannot use reactions against them until the start of their next turn.
+
+### Quiet Work
+
+*Requires Grace level 2.*
+
+The first cut is a surprise, and so is the second if it is quick enough. When the rogue starts a full attack combo from stealth, the first two attacks have advantage.
