@@ -6,9 +6,7 @@ import { sorted } from '../../entries';
 const factions = await sorted('factions');
 ---
 
-<Layout title="Factions" path="/factions/">
-  <h1>Factions</h1>
-  <p class="lead">The political, arcane, and martial powers shaping Astra Mundus.</p>
+<Layout title="Factions" path="/factions/" lead="The political, arcane, and martial powers shaping Astra Mundus.">
   <div class="picture-cards">
     {
       factions.map(({ id, data }) => (

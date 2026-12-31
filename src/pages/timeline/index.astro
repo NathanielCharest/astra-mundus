@@ -1,0 +1,74 @@
+---
+// The histories of every place and faction, in one line.
+import Layout from '../../layouts/Layout.astro';
+import { sorted } from '../../entries';
+
+interface Event {
+  title: string;
+  date: string;
+  /** What each page says about it. */
+  tellings: { id: string; source: string; href: string; text: string }[];
+}
+
+const events = new Map<string, Event>();
+const sources: { id: string; title: string }[] = [];
+for (const section of ['factions', 'locations'] as const) {
+  for (const { id, data } of await sorted(section)) {
+    if (data.history.length) sources.push({ id, title: data.title });
+    data.history.forEach(({ title, date, text }, index) => {
+      // Two pages that tell of the same event share its place on the line.
+      const key = `${date} ${title}`;
+      if (!events.has(key)) events.set(key, { title, date, tellings: [] });
+      events.get(key)!.tellings.push({ id, source: data.title, href: `/${section}/${id}/#event-${index + 1}`, text });
+    });
+  }
+}
+/** "-300 to -250" as its first and last year. */
+const years = (date: string) => {
+  const [from, to = from] = date.split(' to ').map(Number);
+  return [from, to];
+};
+const line = [...events.values()].sort((a, b) => {
+  const [[from, to], [otherFrom, otherTo]] = [years(a.date), years(b.date)];
+  return from - otherFrom || to - otherTo;
+});
+---
+
+<Layout title="Timeline" path="/timeline/" lead="The history of the world, in order. The present is year 0.">
+  <form class="filters two" id="filters" data-noun="event">
+    <label>
+      Search the history
+      <input type="search" name="q" placeholder="treaty, Lizardkin, King Luc" autocomplete="off" />
+    </label>
+    <label>
+      Told by
+      <select name="source">
+        <option value="">Anyone</option>
+        {sources.map(({ id, title }) => <option value={id}>{title}</option>)}
+      </select>
+    </label>
+    <p class="count"><span id="count" aria-live="polite">{line.length} events</span> <button type="reset" hidden>Clear filters</button></p>
+  </form>
+  <p class="none" id="none" hidden>No event matches these filters. Try clearing one.</p>
+  <ol class="timeline world-history">
+    {
+      line.map(({ title, date, tellings }) => (
+        <li
+          data-entry
+          data-source={tellings.map(({ id }) => id).join('|')}
+          data-text={[title, date, ...tellings.flatMap(({ source, text }) => [source, text])].join(' ')}
+        >
+          <span class="date">{date.replaceAll('-', '−')}</span>
+          <h2>{title}</h2>
+          {tellings.map(({ source, href, text }) => (
+            <p class="telling">
+              <a href={href}>{source}</a> {text}
+            </p>
+          ))}
+        </li>
+      ))
+    }
+  </ol>
+</Layout>
+
+<script src="../../scripts/finder.ts"></script>

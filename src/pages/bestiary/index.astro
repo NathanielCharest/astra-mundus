@@ -17,9 +17,7 @@ const factions = [...new Set(enemies.map(({ faction }) => faction))].map((name) 
 const smith = locksmith(factions.map(({ name }) => name));
 ---
 
-<Layout title="The Bestiary" path="/bestiary/">
-  <h1>The Bestiary</h1>
-  <p class="lead">Every enemy, one card each.</p>
+<Layout title="The Bestiary" path="/bestiary/" lead="Every enemy, one card each.">
   {
     smith.ready ? (
       <form class="unlock" id="unlock" data-salt={smith.salt} data-rounds={rounds}>

@@ -23,10 +23,7 @@ const filters = [
 ];
 ---
 
-<Layout title={chapter.data.title} path="/mechanics/ingredients/">
-  <p class="crumb">{chapter.data.group}</p>
-  <h1>{chapter.data.title}</h1>
-  <p class="lead">{chapter.data.subtitle}</p>
+<Layout title={chapter.data.title} path="/mechanics/ingredients/" crumb={chapter.data.group} lead={chapter.data.subtitle}>
   <div class="rules-text" set:html={intro} />
   <form class="filters four" id="filters" data-noun="ingredient">
     <label class="wide">

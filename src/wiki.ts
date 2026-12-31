@@ -58,7 +58,7 @@ export async function wikiMenu() {
 }
 
 /** The names of other entries that an entry lists. */
-function named(entry: CollectionEntry<Section>): string[] {
+export function named(entry: CollectionEntry<Section>): string[] {
   const { data } = entry;
   return [
     ...('affiliations' in data ? data.affiliations : []),

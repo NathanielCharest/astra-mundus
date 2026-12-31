@@ -24,7 +24,7 @@ const { Content } = await render(entry);
     </section>
     <Facts heading="Affiliations" names={data.affiliations} />
   </Fragment>
-  <p class="summary">{data.summary}</p>
+  <p class="summary" slot="summary">{data.summary}</p>
   <h2>Biography</h2>
   <Content />
   <Notes text={data.notes} />

@@ -7,10 +7,9 @@ import { site } from '../site';
 import { wikiMenu, type Branch } from '../wiki';
 
 const characters = await sorted('characters');
-// The faces along the top, from the two courts in turn.
-const faces = ['justice-brandt', 'king-julienne', 'judge-celeste', 'lady-babette-du-ble', 'emperor-of-mankind']
-  .flatMap((id) => characters.find((character) => character.id === id) ?? [])
-  .filter(({ data }) => picture(data.portrait, 480));
+// Everybody with a portrait. Each visit shows five of them, picked at random by the script below.
+const faces = characters.filter(({ data }) => picture(data.portrait, 480));
+const shown = 5;
 const menu = await wikiMenu();
 const about: Record<string, string> = {
   Locations: 'Continents, kingdoms and cities.',
@@ -24,16 +23,17 @@ const spells = await allSpells();
 ---
 
 <Layout title={site.name} path="/" description={site.tagline} noMenu>
-  <div class="hero">
-    <div class="hero-words">
-      <h1>{site.name}</h1>
-      <p>{site.tagline}</p>
-      <p class="hero-links">
-        <a href="/world/">Explore the world</a>
-        <a href="/mechanics/">Read the rules</a>
-      </p>
-    </div>
-    <div class="faces">
+  <div class="hero" slot="opener">
+    <h1>{site.name}</h1>
+    <p>{site.tagline}</p>
+    <p class="hero-links">
+      <a href="/explore/">Explore the world</a>
+      <a href="/timeline/">See its history</a>
+      <a href="/mechanics/">Read the rules</a>
+    </p>
+    <div class="faces" data-shown={shown}></div>
+    {/* The browser loads no pictures from in here, only the ones the script takes out. */}
+    <template id="everybody">
       {
         faces.map(({ id, data }) => (
           <a href={`/characters/${id}/`}>
@@ -42,7 +42,16 @@ const spells = await allSpells();
           </a>
         ))
       }
-    </div>
+    </template>
+    <script is:inline>
+      {
+        const row = document.querySelector('.faces');
+        const everybody = [...document.querySelector('#everybody').content.cloneNode(true).children];
+        for (let left = Number(row.dataset.shown); left && everybody.length; left--) {
+          row.append(...everybody.splice(Math.floor(Math.random() * everybody.length), 1));
+        }
+      }
+    </script>
   </div>
   <div class="contents">
     {

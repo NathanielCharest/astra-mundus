@@ -5,21 +5,31 @@ import { allFeats, allSpells, chapterGroups } from '../../rules';
 const groups = await chapterGroups();
 const feats = await allFeats();
 const spells = await allSpells();
+const tools = [
+  ['Make a Character', '/mechanics/character-sheet/', 'Fills in the sheet for you.'],
+  ['Find a Feat', '/mechanics/feats/', `All ${feats.length} Feats.`],
+  ['Find a Spell', '/mechanics/find-a-spell/', `All ${spells.length} spells.`],
+  ['The Armory', '/mechanics/armory/', 'Every weapon and suit of armor.'],
+  ['Alchemy Lab', '/mechanics/alchemy-lab/', 'Rolls your foraging and works out potions.'],
+  ['The Apothecary', '/mechanics/apothecary/', 'Every potion.'],
+  ['The Bestiary', '/bestiary/', 'Every enemy. It needs a password.'],
+];
 ---
 
-<Layout title="Game Mechanics" path="/mechanics/">
-  <h1>Game Mechanics</h1>
-  <p class="lead">The rules of play in Astra Mundus.</p>
-  <p class="tip">
-    New here? Start with <a href="/mechanics/character-creation/">Character Creation</a>.
-    <a href="/mechanics/character-sheet/">Make a Character</a> fills in the sheet for you.
-    <a href="/mechanics/feats/">Find a Feat</a> has all {feats.length} Feats.
-    <a href="/mechanics/find-a-spell/">Find a Spell</a> has all {spells.length} spells.
-    <a href="/mechanics/armory/">The Armory</a> has every weapon and suit of armor. The
-    <a href="/mechanics/alchemy-lab/">Alchemy Lab</a> rolls your foraging and works out potions. The
-    <a href="/mechanics/apothecary/">Apothecary</a> lists every potion.
-    <a href="/bestiary/">The Bestiary</a> has every enemy. It needs a password.
-  </p>
+<Layout title="Game Mechanics" path="/mechanics/" lead="The rules of play in Astra Mundus.">
+  <p>New here? Start with <a href="/mechanics/character-creation/">Character Creation</a>.</p>
+  <ul class="tools">
+    {
+      tools.map(([name, href, about]) => (
+        <li>
+          <a href={href}>
+            <strong>{name}</strong>
+            <span>{about}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
   <div class="overview">
     {
       groups.map(({ name, chapters }) => (

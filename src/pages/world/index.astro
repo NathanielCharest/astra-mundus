@@ -10,9 +10,7 @@ interface Block {
 const blocks: Block[] = parse(source);
 ---
 
-<Layout title="Locations" path="/world/">
-  <h1>Locations</h1>
-  <p class="lead">The continents, the kingdoms on them, and the cities in those.</p>
+<Layout title="Locations" path="/world/" lead="The continents, the kingdoms on them, and the cities in those.">
   {
     blocks.map(({ heading, entries }) => (
       <section class="index-group">

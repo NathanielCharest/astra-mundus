@@ -1,6 +1,12 @@
 ---
 // The frame around every page: the bar with the search, the side menu, and the page itself.
 import '@fontsource-variable/alegreya/wght.css';
+import '@fontsource-variable/alegreya/wght-italic.css';
+import '@fontsource/alegreya-sans/400.css';
+import '@fontsource/alegreya-sans/400-italic.css';
+import '@fontsource/alegreya-sans/700.css';
+import '@fontsource/amarante/latin.css';
+import '@fontsource/amarante/latin-ext.css';
 import '../styles/site.css';
 import '../styles/wiki.css';
 import MenuTree from '../components/MenuTree.astro';
@@ -12,16 +18,22 @@ interface Props {
   title: string;
   /** The path of this page, to mark it in the menus. */
   path: string;
+  /** The line under the title. With it, the page opens with a green band that holds both. */
+  lead?: string;
+  /** A short line above the title. */
+  crumb?: string;
   description?: string;
   /** Leave the side menu out on wide screens. */
   noMenu?: boolean;
 }
-const { title, path, description, noMenu } = Astro.props;
+const { title, path, lead, crumb, description, noMenu } = Astro.props;
 const inRules = path.startsWith('/mechanics/');
 const groups = inRules ? await chapterGroups() : [];
 const wiki = inRules ? [] : await wikiMenu();
 const current = (href: string) => (href === path ? 'page' : undefined);
 const here = path.startsWith('/locations/') ? '/world/' : `/${path.split('/')[1]}/`;
+// Pages about the whole wiki belong to no section, so their menu shows every section.
+const wholeWiki = !site.menu.some(({ href }) => href === here);
 const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}` : site.name;
 ---
 
@@ -56,6 +68,7 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
           type="search"
           id="search"
           placeholder="Search"
+          enterkeyhint="search"
           aria-label="Search the wiki and the rules"
           autocomplete="off"
           spellcheck="false"
@@ -64,13 +77,36 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
         <p class="sr-only" aria-live="polite" id="search-status"></p>
       </div>
     </header>
+    <slot name="opener">
+      {
+        lead && (
+          <header class="opener">
+            <div class="opener-words">
+              {crumb && <p class="crumb">{crumb}</p>}
+              <h1>{title}</h1>
+              <p class="lead">{lead}</p>
+            </div>
+          </header>
+        )
+      }
+    </slot>
     <div class="columns">
       <nav class="menu" id="menu" aria-label={inRules ? 'Rules' : 'Wiki'}>
         <a class="menu-home" href="/" aria-current={current('/')}>Home</a>
         {
+          !inRules && (
+            <>
+              <h2>Explore</h2>
+              <a href="/explore/" aria-current={current('/explore/')}>Browse all the lore</a>
+              <a href="/timeline/" aria-current={current('/timeline/')}>Timeline</a>
+            </>
+          )
+        }
+        {
           inRules && (
             <>
               <a class="overview-link" href="/mechanics/" aria-current={current('/mechanics/')}>All chapters</a>
+              <h2>Tools</h2>
               <a class="finder-link" href="/mechanics/character-sheet/" aria-current={current('/mechanics/character-sheet/')}>
                 Make a Character
               </a>
@@ -115,7 +151,7 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
         }
         {
           wiki.map(({ name, href, entries }) => (
-            <section>
+            <section class:list={{ elsewhere: !wholeWiki && href !== here }}>
               <h2>
                 <a href={href} aria-current={current(href)}>
                   {name}
@@ -130,7 +166,7 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
           <ul>
             {
               (inRules
-                ? site.menu.filter((item) => item.href !== '/mechanics/')
+                ? [{ label: 'Browse all the lore', href: '/explore/' }, { label: 'Timeline', href: '/timeline/' }, ...site.menu.filter((item) => item.href !== '/mechanics/')]
                 : [
                     { label: 'Character Creation', href: '/mechanics/character-creation/' },
                     { label: 'Make a Character', href: '/mechanics/character-sheet/' },
@@ -151,7 +187,7 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
       </nav>
       <main id="main"><slot /></main>
     </div>
-    <footer>{site.footer}</footer>
+    <footer><p>{site.footer}</p></footer>
     <script src="../scripts/site.ts"></script>
   </body>
 </html>

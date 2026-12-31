@@ -1,0 +1,112 @@
+---
+// Everything in the wiki on one page, with filters.
+import Layout from '../../layouts/Layout.astro';
+import { findEntry, sorted } from '../../entries';
+import { picture } from '../../pictures';
+import { plain } from '../../rules';
+import { locationTrail, named } from '../../wiki';
+
+const kinds = [
+  { name: 'Locations', section: 'locations' },
+  { name: 'Factions', section: 'factions' },
+  { name: 'Characters', section: 'characters' },
+  { name: 'Lore', section: 'lore' },
+] as const;
+
+const groups = await Promise.all(
+  kinds.map(async ({ name, section }) => ({
+    name,
+    section,
+    entries: await Promise.all(
+      (await sorted(section)).map(async (entry) => {
+        const { id, data, rendered } = entry;
+        const image = 'portrait' in data ? data.portrait : 'emblem' in data ? data.emblem : 'image' in data ? data.image : 'map' in data ? data.map?.full : undefined;
+        // A place is also tied to the places around it.
+        const around = entry.collection === 'locations' ? (await locationTrail(entry)).map(({ href }) => href.split('/')[2]) : [];
+        return {
+          id,
+          title: data.title,
+          subtitle: data.subtitle,
+          href: `/${section}/${id}/`,
+          image: picture(image, 160),
+          ties: new Set([id, ...named(entry), ...around]),
+          // What a character needs a DC for stays out: only the titles of those sections can be found.
+          text: [
+            data.title,
+            id,
+            data.subtitle,
+            'faction' in data && data.faction,
+            'summary' in data && data.summary,
+            plain(rendered?.html ?? ''),
+            'notes' in data && data.notes,
+            ...('history' in data ? data.history.map(({ title, text }) => `${title} ${text}`) : []),
+            ...('sections' in data ? data.sections.map(({ title }) => title) : []),
+          ]
+            .filter(Boolean)
+            .join(' '),
+        };
+      }),
+    ),
+  })),
+);
+
+// A tie goes both ways, whichever of the two pages names the other.
+const everything = groups.flatMap(({ entries }) => entries);
+for (const one of everything) for (const other of everything) if (other.ties.has(one.id)) one.ties.add(other.id);
+
+// Anything two or more entries are tied to can be chosen, even a place without a page yet.
+const count = new Map<string, number>();
+for (const { ties } of everything) for (const tie of ties) count.set(tie, (count.get(tie) ?? 0) + 1);
+const ties = (
+  await Promise.all(
+    [...count].filter(([, times]) => times > 1).map(async ([value]) => ({ value, title: (await findEntry(value))?.title ?? value })),
+  )
+).sort((a, b) => a.title.replace(/^The /, '').localeCompare(b.title.replace(/^The /, '')));
+---
+
+<Layout title="Explore the World" path="/explore/" lead="Every place, power, person and piece of lore.">
+  <form class="filters" id="filters" data-noun="entry" data-nouns="entries">
+    <label>
+      Name or text
+      <input type="search" name="q" placeholder="weaveglass, dragon, Brandt" autocomplete="off" />
+    </label>
+    <label>
+      Kind
+      <select name="kind">
+        <option value="">Everything</option>
+        {groups.map(({ name }) => <option>{name}</option>)}
+      </select>
+    </label>
+    <label>
+      Tied to
+      <select name="ties">
+        <option value="">Anything</option>
+        {ties.map(({ value, title }) => <option value={value}>{title}</option>)}
+      </select>
+    </label>
+    <p class="count"><span id="count" aria-live="polite">{everything.length} entries</span> <button type="reset" hidden>Clear filters</button></p>
+  </form>
+  <p class="none" id="none" hidden>Nothing matches these filters. Try clearing one.</p>
+  {
+    groups.map(({ name, section, entries }) => (
+      <section class="index-group" data-group>
+        <h2 id={section}>{name}</h2>
+        <ul class="finds">
+          {entries.map(({ title, subtitle, href, image, ties, text }) => (
+            <li data-entry data-kind={name} data-ties={[...ties].join('|')} data-text={text}>
+              <a href={href}>
+                {image ? <img src={image} alt="" loading="lazy" /> : <span class="no-image" aria-hidden="true">{title.replace(/^The /, '')[0]}</span>}
+                <span>
+                  <strong>{title}</strong>
+                  <small>{subtitle}</small>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</Layout>
+
+<script src="../../scripts/finder.ts"></script>
