@@ -183,11 +183,11 @@ Everything is made of something, and what is made can be unmade in the right ord
 
 A small reaction, started somewhere on the target, that gives off more heat than it takes in. The target takes 1d4 heat damage.
 
-### Anneal
+### Thermite
 
 *Cantrip. Material: a pinch of iron filings. Touch.*
 
-The filings are rubbed along a weapon, and the metal takes up a measured dose of heat and holds it. The next hit made with the weapon before the caster's next turn deals an extra 1d4 heat damage.
+The filings are rubbed along a weapon, and they wait there for something to set them off. A good blow will do it. The next hit made with the weapon before the caster's next turn deals an extra 1d4 heat damage.
 
 ### Corrode
 
