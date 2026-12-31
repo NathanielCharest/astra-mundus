@@ -36,14 +36,16 @@ Where a character comes from decides who taught them, and what it cost. Choose o
 | Background | What it gives |
 | --- | --- |
 | Poor | One [Knowledge Base](/mechanics/knowledge-bases/) at level 1, one [Weapon Style](/mechanics/weapon-styles/) at level 1, and one more Feat |
-| Middle Class | One [magic affinity](/mechanics/magic/) at level 1, one Knowledge Base at level 1, and one more [proficiency](/mechanics/proficiency/) in a skill |
+| Middle Class | One [magic affinity](/mechanics/magic/) at level 1, one Knowledge Base at level 1, and [proficiency](/mechanics/proficiency/) in three more skills |
 | Upper Class | Any three Weapon Styles, affinities or Knowledge Bases at level 1; or one at level 2 and another at level 1 |
 
 **Poor.** Time on the streets taught you things that other people never needed to learn. Choose the Knowledge Base and the Style, and say how you came by them. Nobody hands these out, so there is a story in it.
 
-**Middle Class.** You had a general education from the Empire: some letters, some sums, a little magic, and a firm idea of who paid for it.
+**Middle Class.** You had a general education from the Empire: some letters, some sums, a little magic, and a firm idea of who paid for it. It left you passably good at a great many things.
 
 **Upper Class.** You had the best tutors that privilege could find, and they were not permitted to give up on you.
+
+These descriptions are the usual story inside the Empire, and yours does not have to be the usual one. Say who taught you, and where. The shamans have favorite pupils too, and a fishing village can give a child a perfectly good general education without the Empire hearing of it. Keep what the background gives, and tell it your own way.
 
 None of these levels cost any points, and you do not need a good score in the attribute behind them.
 
@@ -64,7 +66,7 @@ If your background already gave you a level in something, you can build on it, a
 
 ## 4. Pick Three Proficiencies
 
-Choose three proficiencies, from Weapon Styles, skills and casting rolls. If you are Middle Class, the extra skill comes on top. Your proficiency bonus starts at +1.
+Choose three proficiencies, from Weapon Styles, skills and casting rolls. If you are Middle Class, the three extra skills come on top, for six in all. Your proficiency bonus starts at +1.
 
 ## 5. Choose a Feat
 
