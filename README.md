@@ -31,7 +31,9 @@ The details go between the `---` lines, and the main text goes below them, with 
 - **The Grand Timeline:** `content/lore/grand-timeline.md` holds the great movements under `eras`, each with its `moments`. An optional `mark`, such as `The Third Kingdom`, shows as a label. The Every Recorded Event page fills itself from the `history` of locations and factions, so keep the dates in both the same.
 - **Events:** each file in `content/events` is one event, with a `date` written like the histories: `-104`, or `-300 to -250`. They are listed in the order they happened. An event does not add itself to the Grand Timeline; there, a moment links to its page with `page: file-name`.
 - **Placeholders:** `stub: true` marks a page as unfinished, and `unwritten` lists what it still needs. The page shows both. When you have written it, delete the two of them.
-- **Other names:** `aliases` lists other names the text uses, such as `King Luc`, so that those become links too.
+- **Other names:** `aliases` lists other names the text uses, such as `King Luc`, so that those become links too, and the search finds them.
+- **Two sections:** `alsoIn: [factions]` (or `[lore]`) also lists an entry in the menu and on the index page of that section. The Imperial Judiciary has its page under Lore and is listed with the factions.
+- **Finding things:** a new entry appears in the menu, the search, Explore and the front page by itself. Long lists fold into groups. A new section needs a line in `kinds` in `src/wiki.ts`.
 - **Portraits** are optional.
 - **Order:** `order` sets the position on index pages. Entries without it come last, alphabetically.
 - **Long text:** after `>-`, keep the text on the next line, indented as in the existing files.

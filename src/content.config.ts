@@ -17,7 +17,7 @@ const base = z.object({
   // Other names for it. The search finds them, and they become links in the text of other pages.
   aliases: refs,
   // Other sections whose menu and index page also list it, such as an order that has its page under Lore.
-  alsoIn: z.array(z.enum(['locations', 'factions', 'characters', 'lore', 'events'])).default([]),
+  alsoIn: z.array(z.enum(['factions', 'lore'])).default([]),
   // Position in index pages. Entries without one come last, alphabetically.
   order: z.number().default(Infinity),
   // A placeholder: the page says so, and lists what is still to be written.

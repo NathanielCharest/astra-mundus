@@ -1,16 +1,16 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import PictureCard from '../../components/PictureCard.astro';
-import { sorted } from '../../entries';
+import { imageOf, listed } from '../../wiki';
 
-const lore = await sorted('lore');
+const lore = await listed('lore');
 ---
 
 <Layout title="Lore" path="/lore/" lead="An index of the recorded knowledge within Astra Mundus.">
   <div class="picture-cards square">
     {
-      lore.map(({ id, data }) => (
-        <PictureCard href={`/lore/${id}/`} title={data.title} subtitle={data.subtitle} image={data.image} />
+      lore.map((entry) => (
+        <PictureCard href={`/${entry.collection}/${entry.id}/`} title={entry.data.title} subtitle={entry.data.subtitle} image={imageOf(entry)} />
       ))
     }
   </div>

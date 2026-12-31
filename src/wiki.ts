@@ -30,7 +30,7 @@ export async function allEntries(): Promise<WikiEntry[]> {
 /** What a section's menu and index page list: its own entries, and the ones of other sections that belong there too. */
 export async function listed(section: WikiSection): Promise<WikiEntry[]> {
   const own = (await sorted(section)) as WikiEntry[];
-  return [...own, ...(await allEntries()).filter(({ data }) => data.alsoIn.includes(section))];
+  return [...own, ...(await allEntries()).filter(({ data }) => (data.alsoIn as string[]).includes(section))];
 }
 
 /** The picture that stands for an entry, if it names one. */
