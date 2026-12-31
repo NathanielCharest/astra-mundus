@@ -8,7 +8,7 @@ Six attributes describe a character. Strength, Dexterity and Constitution belong
 
 | Attribute | Skills |
 | --- | --- |
-| Strength (STR) | Force, Brace, Stability |
+| Strength (STR) | Exertion, Brace, Stability |
 | Dexterity (DEX) | Nimbleness, Reaction, Precision |
 | Constitution (CON) | Insouciance, Conditioning |
 | Abstraction (ABS) | Deconstruction, Imagination |
@@ -46,11 +46,11 @@ Skills can also be raised by themselves. Each skill point goes into one skill an
 
 **Skill modifier = attribute modifier + skill points**
 
-A character with a Strength of 14 and 2 skill points in Brace has a Brace modifier of +6, while their Force and Stability stay at +4.
+A character with a Strength of 14 and 2 skill points in Brace has a Brace modifier of +6, while their Exertion and Stability stay at +4.
 
 ## Strength
 
-**Force** is strength going out: lifting, shoving, breaking down the door.
+**Exertion** is strength going out: lifting, shoving, breaking down the door.
 
 **Brace** is strength staying put: holding the door while someone else tries to break it down.
 

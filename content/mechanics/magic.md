@@ -40,3 +40,16 @@ Affinities follow the same rules as [Knowledge Bases](/mechanics/knowledge-bases
 | 3 | 6 points |
 
 Level 3 is as high as a new character can go, and level 5 is as high as an affinity goes. After creation, an affinity gains experience by being used, and by being studied during a rest.
+
+## Casting Elements
+
+Every spell lists the Casting Elements it is made of. There are four kinds.
+
+| Casting Element | What the caster does |
+| --- | --- |
+| Incantation | Utters the words of the spell |
+| Sigil | Signs a shape with the hands |
+| Material | Uses up a material specific to the spell |
+| Channeling | Holds their focus on the casting |
+
+The spell says whether it needs only one of its listed elements or all of them. Casting with one element takes one action. Casting with more than one takes both actions of a [turn](/mechanics/taking-a-turn/).
