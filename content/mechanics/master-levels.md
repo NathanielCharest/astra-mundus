@@ -33,4 +33,4 @@ A skill point adds +1 to a single skill. No skill can hold more than 5 of them u
 
 ## Expertises
 
-When you take an expertise, add one level to a [Knowledge Base](/mechanics/knowledge-bases/), a [Weapon Style](/mechanics/weapon-styles/) or a [magic affinity](/mechanics/magic/).
+When you take an expertise, add one level to a [Knowledge Base](/mechanics/knowledge-bases/), a [Weapon Style](/mechanics/weapon-styles/) or a [magic affinity](/mechanics/magic/). Before Master Level 10, an expertise cannot take a Knowledge Base above level 3.

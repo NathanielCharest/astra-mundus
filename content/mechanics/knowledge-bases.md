@@ -80,7 +80,21 @@ A Knowledge Base goes up to level 5. Each one has an experience bar, and when th
 
 Every level takes twice the work of the one before it. The beginnings of a subject can be picked up in a season or two; the far end of it takes most people a career.
 
-The bar fills by using the Knowledge Base, and by Study or Research. An [expertise](/mechanics/master-levels/) can also add a level.
+The bar fills by using the Knowledge Base, and by Study or Research. An [expertise](/mechanics/master-levels/) can also add a level, but before Master Level 10 it cannot take a Knowledge Base above level 3. Until then, anything past that has to be earned.
+
+### Changing the Pace
+
+These numbers are the standard, and a DM can change them to suit the campaign. Choose what level 1 costs, and how many times more each level costs than the last.
+
+**Cost of a level = cost of level 1 × ratio, once for each level after the first**
+
+| Campaign | Ratio | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Short | 2 | 50 | 100 | 200 | 400 | 800 |
+| Standard | 2 | 100 | 200 | 400 | 800 | 1,600 |
+| Long | 3 | 100 | 300 | 900 | 2,700 | 8,100 |
+
+The first number sets how quickly a beginner gets anywhere. The ratio sets how far away mastery is.
 
 ## Study
 
