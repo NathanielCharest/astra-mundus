@@ -67,7 +67,7 @@ The Barrier also recharges on a Short Rest.
 
 A mage who takes One With Nature gains a profound, intuitive connection with casting. They no longer need to understand a spell in theory to bring it about.
 
-For Primal spells, they may use Focus in place of Abstraction, whichever they prefer.
+For the casting roll of a Primal spell, they may use Focus in place of whichever skill the spell would call for. If their Focus modifier is higher than their Imagination modifier, it sets their mana pool instead.
 
 ### Primal Level 2
 
@@ -75,7 +75,7 @@ As a reaction, the caster can bend the effect of a healing potion, any other ite
 
 ### Primal Level 3
 
-The caster can add an Incantation to a spell that requires a Sigil, or a Sigil to a spell that requires an Incantation. Doing so raises the DC to resist the spell by up to their Focus modifier.
+The caster can add an Incantation to a spell that requires a Sigil, or a Sigil to a spell that requires an Incantation. Doing so raises the save DC of the spell by up to their Focus modifier.
 
 They can also pay twice a spell's ordinary cost to cast it faster. A spell that would take one action is cast as a reaction, and a spell that would take two actions is cast as one.
 
@@ -91,4 +91,44 @@ As a reaction, the caster can change the number of dice in a healing spell or a 
 
 ### Primal Level 6
 
-During any casting, the caster can spend extra mana to raise the DC to resist the spell, by 1 for each point spent.
+During any casting, the caster can spend extra mana to raise the save DC of the spell, by 1 for each point spent.
+
+## Foresight
+
+*Divination*
+
+A diviner who takes Foresight develops an Overmind. It is a summoned creature that exists within the Weave, and it always shares the caster's position and the caster's control.
+
+- Its HP is equal to the caster's Focus modifier, and only psychic damage can hurt it.
+- If it dies, it revives by itself at the next Long Rest.
+- It has a reaction of its own, which can be used in place of the caster's for any of Foresight's abilities.
+
+As an action, the caster may order the Overmind to strike a creature. The creature makes a Focus saving throw or takes psychic damage.
+
+**Overmind strike = Divination level × d6 psychic damage**
+
+### Divination Level 2
+
+At each Long Rest, the caster rolls a number of d20s, up to their Divination level, and keeps the results. As a reaction, one of these can be substituted for any d20 roll made before their next Long Rest. That d20 is then used up.
+
+### Divination Level 3
+
+The Overmind may channel a spell in place of the caster. If the caster takes damage, the Overmind has to make a Focus saving throw, using the caster's Focus.
+
+While the Overmind is alive, the caster may speak telepathically with any creature within 30 feet that understands a language.
+
+### Divination Level 4
+
+Once per Long Rest, the caster may use a reaction to force a reroll of any die or set of dice.
+
+The caster may also spend both actions, as they would on a full attack combo, to have the Overmind attack every enemy in a 30-foot cone in front of them. Damage is rolled once, and every target makes its own saving throw. They also suffer the psychic damage from this attack.
+
+### Divination Level 5
+
+While the Overmind exists, the caster may use a reaction to make any saving throw with advantage.
+
+As a reaction, the caster may sacrifice the Overmind to completely nullify the damage any one creature has just taken, if the caster is aware of it happening.
+
+### Divination Level 6
+
+The caster summons one additional Overmind per Long Rest.

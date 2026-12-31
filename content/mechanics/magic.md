@@ -71,6 +71,8 @@ The spell says whether it needs only one of its listed elements or all of them. 
 
 Some spells need a casting roll, and some do not. A spell that needs one says what DC the roll is made against.
 
+Some spells can be resisted. The number the target has to reach on their saving throw is the spell's **save DC**, and it is separate from the DC of the casting roll.
+
 The Casting Element decides which skill the caster rolls.
 
 | Casting Element | Skill |
