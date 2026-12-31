@@ -43,7 +43,7 @@ export interface Feat {
 }
 
 export const featUses = ['Damage', 'Accuracy', 'Protection', 'Healing', 'Control', 'Movement', 'Teamwork', 'Utility'];
-export const builds = ['Rogues', 'Tacticians', 'Tanks', 'Berserkers', 'Snipers', 'Tinkerers', 'Healers', 'Black Mages'];
+export const builds = ['Rogues', 'Tacticians', 'Tanks', 'Berserkers', 'Snipers', 'Tinkerers', 'Healers', 'Black Mages', 'Concoctors', 'Bards'];
 export const styles = ['Grace', 'Poise', 'Aggression', 'Defense', 'Studious'];
 export const domains = ['Force', 'Primal', 'Divination', 'Transformation', 'Thermal'];
 export const knowledge = [

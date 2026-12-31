@@ -335,6 +335,16 @@ One creature of the caster's choice, or the caster, has +2 AC while the spell is
 
 *(Something behind your eyes says duck. Do not ask how it got there.)*
 
+### Such a Good Idea
+
+*Rank 1. Control. Incantation. Focus save.*
+
+The caster suggests one thing to a creature that can hear and understand them. It has to be something the creature could do with one action, and it cannot be an attack or anything that would plainly hurt it. On a failed save, the creature spends the first action of its next turn doing it, and thinks it was its own idea.
+
+**Upcast:** one more target for each rank, with the same suggestion.
+
+*(You were already thinking it. I only said it first. I always say it first.)*
+
 ### Shared Nightmare
 
 *Rank 2. Damage. Incantation and Sigil. Every creature within 10 feet of a point the caster can see. Focus save, half.*
@@ -344,6 +354,28 @@ Each creature takes 3d6 psychic damage.
 **Upcast:** +1d6 for each rank.
 
 *(You will all wake up. Something in the dream will wake up with you.)*
+
+### You Know Me
+
+*Rank 2. Control. Incantation and Sigil. 30 feet. Focus save.*
+
+For an hour, the target takes the caster for somebody it knows and likes. It will not attack them, and the caster has advantage on rolls to talk it into things. The spell ends early if the caster or their allies do it any harm. Afterward, it remembers all of it.
+
+A creature that is already fighting the caster has advantage on the save.
+
+**Upcast:** one more target for each rank.
+
+*(You have always known me. I am in all of the pictures.)*
+
+### The Choir Below
+
+*Rank 2. Boost. Channeling. 30 feet.*
+
+While the caster channels the spell, for up to ten of their turns, up to three creatures of their choice have +2 on the first attack roll they make on each of their turns. The caster can be one of them.
+
+**Upcast:** one more creature for each rank.
+
+*(They are singing for you. Do not look for where it is coming from.)*
 
 ### Eyes in the Back
 
@@ -374,6 +406,16 @@ When the spell is cast, and again at the start of each of the caster's turns whi
 **Upcast:** +1d6 each turn for each rank.
 
 *(There is a thread hanging out of your thoughts. Something is pulling the other end.)*
+
+### Wrong Enemy
+
+*Rank 3. Control. Incantation and Sigil. Focus save.*
+
+The caster chooses another creature that the target can see. On a failed save, the target believes, until the end of its next turn, that this is the one it came here to fight. It spends that turn attacking it, and moves toward it if it has to.
+
+**Upcast:** one more target for each rank, with the same creature to attack.
+
+*(It has been wearing your friend all day. You are the only one who noticed.)*
 
 ### The Quiet Room
 
@@ -427,6 +469,16 @@ For ten of the caster's turns, a weapon deals +1 damage on every hit.
 
 *(Add carbon until the edge scratches glass. Record the hardness. Then begin.)*
 
+### Quickset
+
+*Rank 1. Control. Sigil, or Material: a handful of quicklime. Every creature on a patch of ground 10 feet square. Reaction save.*
+
+The ground turns to mud, and then to stone. A creature that fails the save is set in it, and its move speed is 0 until it spends an action to break loose. The patch is rough for an hour afterward, and every foot of movement across it costs two.
+
+**Upcast:** 5 feet more on each side for each rank.
+
+*(Initial set, four seconds. Full cure, eleven. Do not be standing in it for either.)*
+
 ### Slag
 
 *Rank 2. Damage. Incantation and Material: a lump of lead. Reaction save, half.*
@@ -456,6 +508,16 @@ For ten of the caster's turns, the target's move speed is doubled.
 **Upcast:** one more target for each rank.
 
 *(Dose: one bead, applied to the skin. Not by mouth. This has come up.)*
+
+### Aerosol
+
+*Rank 2. Boost and control. Incantation and Material: one dose of a potion. 30 feet.*
+
+The potion becomes a mist, 10 feet around a point the caster can see, and is gone a moment later. Every creature in it, friend or not, is affected as though it had drunk the potion, at one strength lower than it was. A Ubiquitous potion is too weak to use. A Core of Mana does not survive the process, and does nothing.
+
+**Upcast:** 5 feet more in every direction for each rank.
+
+*(Droplets finer than flour. Wind direction noted. Wind direction noted again.)*
 
 ### Total Dissolution
 
