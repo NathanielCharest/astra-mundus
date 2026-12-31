@@ -6,16 +6,32 @@ const none = document.querySelector<HTMLElement>('#none')!;
 
 /** Explains a model number that is not in the Armory, by the rules in the Elite Weaponry chapter. */
 function decode() {
-  const [, letters, digits] = search.value.trim().match(/^(h[a-z])[\s-]?(\d{1,3})$/i) ?? [];
+  const [, letters, digits] = search.value.trim().match(/^([hcd][a-z])[\s-]?(\d{1,3})$/i) ?? [];
   const model = letters && `${letters.toUpperCase()}-${Number(digits)}`;
   decoded.hidden = !model || !!document.getElementById(model.toLowerCase());
   if (decoded.hidden) return;
   none.hidden = true;
   const number = Number(digits);
-  const power = number % 2 === 1;
-  const die = (number - (power ? 1 : 0)) % 8 || 8;
   const [title, line, text] = [...decoded.children] as HTMLElement[];
   title.textContent = model!;
+  if (model![0] !== 'H') {
+    const drilled = model![0] === 'D';
+    const left = number % (drilled ? 5 : 4);
+    const real = number > 0 && (drilled || left > 0);
+    line.textContent = real ? `Not on the register · ${drilled ? 'Drilled' : 'Capacitor'}` : 'Forgery';
+    if (!real) {
+      text.textContent = 'There is no such thing, so this is not a real model number. It is a perfectly good weapon with some paint on it.';
+    } else if (drilled) {
+      const style = ['Studious', 'Grace', 'Poise', 'Aggression', 'Defense'][left];
+      text.textContent = `The number is a real one: it carries a Feat that works in ${style}. The Trade Union says it has never made one.`;
+    } else {
+      const charges = `${4 - left} ${left === 3 ? 'charge' : 'charges'}`;
+      text.textContent = `The number is a real one: it holds a rank ${left} spell, with ${charges} and a save DC of ${11 + left}. The Trade Union says it has never made one.`;
+    }
+    return;
+  }
+  const power = number % 2 === 1;
+  const die = (number - (power ? 1 : 0)) % 8 || 8;
   if (die === 2 || number < 4) {
     line.textContent = 'Forgery';
     text.textContent =

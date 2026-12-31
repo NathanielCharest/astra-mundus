@@ -8,6 +8,8 @@ export interface Gear {
   title: string;
   /** The heading it goes under in the Armory. */
   group: string;
+  /** One of `gearRarities`; spell materials have none. */
+  rarity?: string;
   /** The line under the name. */
   line: string;
   /** Names and values, for the details on the card. Values are HTML. */
@@ -33,6 +35,8 @@ export const gearGroups = [
   'Armor',
   'Spell Materials',
 ];
+
+export const gearRarities = ['Ubiquitous', 'Common', 'Uncommon', 'Rare', 'Very Rare', 'Exquisite', 'Legendary'];
 
 export type Row = Record<string, string>;
 
@@ -86,6 +90,7 @@ export async function allGear(): Promise<Gear[]> {
         id: slug(title),
         title,
         group,
+        rarity: row.Rarity,
         line: [group === 'Two-Handed' ? '' : group, twoHanded ? 'Two-handed' : '', row.Type].filter(Boolean).join(' · '),
         facts: [
           ['Damage', withAverage(row.Damage)],
@@ -111,6 +116,7 @@ export async function allGear(): Promise<Gear[]> {
           id: slug(row.Model),
           title: row.Model,
           group: 'Firearms',
+          rarity: row.Rarity,
           line: `${name} · ${what[0].toUpperCase()}${what.slice(1)}`,
           facts: [
             ['Damage', withAverage(row.Damage)],
@@ -127,14 +133,16 @@ export async function allGear(): Promise<Gear[]> {
           licensed: true,
           href,
         });
-      } else if (row['Made from']) {
-        const from = base.get(row['Made from']);
-        if (!from) throw new Error(`"${row.Weapon}" is made from "${row['Made from']}", which is not in the Weapons chapter.`);
+      } else if (row.Model && row.Nomenclature) {
+        const made = row.Nomenclature.split(', ')[0];
+        const from = base.get(made);
+        if (!from) throw new Error(`"${row.Model}" is made from "${made}", which is not in the Weapons chapter.`);
         gear.push({
-          id: slug(row.Weapon),
-          title: row.Weapon,
+          id: slug(row.Model),
+          title: row.Model,
           group: 'Enchanted Weapons',
-          line: `${row['Made from']} · ${row.Feat ? 'Carries a Feat' : 'Spell capacitor'}`,
+          rarity: row.Rarity,
+          line: row.Nomenclature,
           facts: [
             row.Feat ? ['Feat', `${row.Feat}, in ${row.Style}`] : ['Spell', row.Spell],
             ['Charges', row.Charges ?? ''],
@@ -163,6 +171,7 @@ export async function allGear(): Promise<Gear[]> {
           ...plainArmor,
           id: slug(title),
           title,
+          rarity: row.Rarity,
           line: 'Armor',
           facts: [
             ['Base AC', row['Base AC']],
@@ -176,6 +185,7 @@ export async function allGear(): Promise<Gear[]> {
           ...plainArmor,
           id: 'shield',
           title: 'Shield',
+          rarity: row.Rarity,
           line: 'Off hand',
           facts: [
             ['AC', `${row.AC}, with any armor or none`],
@@ -212,5 +222,14 @@ export async function allGear(): Promise<Gear[]> {
 
   const wrong = gear.find(({ group }) => !gearGroups.includes(group));
   if (wrong) throw new Error(`"${wrong.title}" is under "${wrong.group}", which the Armory does not show.`);
+  for (const { title, group, rarity, licensed } of gear) {
+    if (group === 'Spell Materials') continue;
+    const rank = gearRarities.indexOf(rarity ?? '');
+    if (rank < 0) throw new Error(`"${title}" needs a rarity: ${gearRarities.join(', ')}.`);
+    // Military issue is Rare or above, and everything else is Uncommon or below.
+    if (licensed !== rank >= gearRarities.indexOf('Rare')) {
+      throw new Error(`"${title}" is ${rarity}, but military issue is always Rare or above, and nothing else is.`);
+    }
+  }
   return gear;
 }

@@ -10,7 +10,7 @@ related:
   - imperial-judiciary
 ---
 
-There are [weapons](/mechanics/weapons/) that anybody can buy at a market, and there are weapons that come with paperwork. **Elite weapons** are the second kind. They are firearms, and melee weapons with an enchantment in them.
+There are [weapons](/mechanics/weapons/) that anybody can buy at a market, and there are weapons that come with paperwork. **Elite weapons** are the second kind. They are firearms, and melee weapons with an enchantment in them. All of them are military issue, so none is less than [Rare](/mechanics/weapons/#rarity).
 
 ## The License
 
@@ -31,14 +31,14 @@ Every firearm extends a bow. It has the same [Styles](/mechanics/weapon-styles/)
 
 The ranks of dice go d4, d6, d8, d10, d12.
 
-| Model | Title | Extends | Kind | Damage | Range | Styles |
-| --- | --- | --- | --- | --- | --- | --- |
-| HM-9 | His Mercy 9, pistol | Hand crossbow | Power | 1d8 | 60 feet | Poise, Studious |
-| HW-22 | His Word 22, machine pistol | Hand crossbow | Burst | 1d6 | 60 feet | Poise, Studious |
-| HP-15 | His Patience 15, carbine | Shortbow | Power | 2d6 | 90 feet | Grace, Poise |
-| HH-68 | His Holiness 68, assault rifle | Shortbow | Burst | 2d4 | 90 feet | Grace, Poise |
-| HR-17 | His Reach 17, long arm rifle | Longbow | Power | 2d8 | 150 feet | Poise, Studious |
-| HS-54 | His Sermon 54, machine gun | Longbow | Burst | 2d6 | 150 feet | Poise, Studious |
+| Model | Title | Extends | Kind | Damage | Range | Styles | Rarity |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| HM-9 | His Mercy 9, pistol | Hand crossbow | Power | 1d8 | 60 feet | Poise, Studious | Rare |
+| HW-22 | His Word 22, machine pistol | Hand crossbow | Burst | 1d6 | 60 feet | Poise, Studious | Rare |
+| HP-15 | His Patience 15, carbine | Shortbow | Power | 2d6 | 90 feet | Grace, Poise | Rare |
+| HH-68 | His Holiness 68, assault rifle | Shortbow | Burst | 2d4 | 90 feet | Grace, Poise | Rare |
+| HR-17 | His Reach 17, long arm rifle | Longbow | Power | 2d8 | 150 feet | Poise, Studious | Very Rare |
+| HS-54 | His Sermon 54, machine gun | Longbow | Burst | 2d6 | 150 feet | Poise, Studious | Very Rare |
 
 All of them deal Piercing damage and land a [critical hit](/mechanics/attack-rolls/#critical-hits) on a natural 20. The HM-9 and the HW-22 are one-handed, and the rest take two. Somebody with an HW-22 in each hand still gets only 1 more attack.
 
@@ -71,16 +71,18 @@ It works the other way around for a DM who wants a new one. Take any multiple of
 
 An enchanted weapon is an ordinary melee weapon with one more thing in it. It keeps its usual damage, type, critical range and Styles. What is added is either a Feat or a spell capacitor, and never both.
 
+The Military writes them down backward, with the weapon first and what was done to it after: *Halberd, Drilled, Model 14*. Everybody else says DH-14.
+
 ### Weapons With a Feat
 
-The weapon has practiced, so that its owner does not have to. While a character is fighting with it, in a Style that the Feat works in, they have the Feat. They do not need the level it usually requires. Somebody who already has the Feat gets nothing more out of it.
+These are called drilled weapons. The weapon has practiced, so that its owner does not have to. While a character is fighting with it, in a Style that the Feat works in, they have the Feat. They do not need the level it usually requires. Somebody who already has the Feat gets nothing more out of it.
 
-| Weapon | Made from | Feat | Style |
-| --- | --- | --- | --- |
-| Doorkeeper | Halberd | [Hold the Door](/mechanics/fighter-feats/#hold-the-door) | Defense |
-| Old Grudge | Greataxe | [Blood in the Water](/mechanics/fighter-feats/#blood-in-the-water) | Aggression |
-| Second Opinion | Rapier | [Second Reading](/mechanics/fighter-feats/#second-reading) | Studious |
-| Short Goodbye | Dagger | [Last Word](/mechanics/fighter-feats/#last-word) | Grace |
+| Model | Nomenclature | Feat | Style | Rarity |
+| --- | --- | --- | --- | --- |
+| DH-14 | Halberd, Drilled, Model 14 | [Hold the Door](/mechanics/fighter-feats/#hold-the-door) | Defense | Rare |
+| DG-23 | Greataxe, Drilled, Model 23 | [Blood in the Water](/mechanics/fighter-feats/#blood-in-the-water) | Aggression | Rare |
+| DR-30 | Rapier, Drilled, Model 30 | [Second Reading](/mechanics/fighter-feats/#second-reading) | Studious | Rare |
+| DK-41 | Dagger, Drilled, Model 41 | [Last Word](/mechanics/fighter-feats/#last-word) | Grace | Rare |
 
 ### Weapons With a Spell Capacitor
 
@@ -103,13 +105,35 @@ Nobody has built a capacitor that will hold more than rank 3, or nobody has regi
 
 Each use spends a charge. Charges are put back during a [Long Rest](/mechanics/long-rest/), and it does not take an activity. Anybody holding the weapon can do it with mana they have left, before the rest gives it back, and each charge costs the spell's normal mana. They do not need to know the spell. Someone without any mana can take the weapon to a Trade Union workshop, and pay.
 
-| Weapon | Made from | Spell | Charges |
-| --- | --- | --- | --- |
-| Closing Remarks | Judge's Gavel | [Hollow Bullet](/mechanics/spells/#hollow-bullet), rank 1 | 3 |
-| Live Wire | Longsword | [Arc](/mechanics/spells/#arc), rank 1 | 3 |
-| Bedside Manner | Mace | [Poultice](/mechanics/spells/#poultice), rank 1 | 3 |
-| Cold Welcome | Spear | [Winter's Breath](/mechanics/spells/#winters-breath), rank 2 | 2 |
+| Model | Nomenclature | Spell | Charges | Rarity |
+| --- | --- | --- | --- | --- |
+| CG-21 | Judge's Gavel, Capacitor, Model 21 | [Hollow Bullet](/mechanics/spells/#hollow-bullet), rank 1 | 3 | Rare |
+| CL-33 | Longsword, Capacitor, Model 33 | [Arc](/mechanics/spells/#arc), rank 1 | 3 | Rare |
+| CM-45 | Mace, Capacitor, Model 45 | [Poultice](/mechanics/spells/#poultice), rank 1 | 3 | Rare |
+| CS-14 | Spear, Capacitor, Model 14 | [Winter's Breath](/mechanics/spells/#winters-breath), rank 2 | 2 | Very Rare |
 
-Bedside Manner is for field surgeons. It is used on its own, on a friend; nobody recommends the other way.
+The CM-45 is for field surgeons. It is used on its own, on a friend; nobody recommends the other way.
 
 A mage with the [Alchemy](/mechanics/domain-feats/#alchemy) Feat can also put a spell into a weapon for a day, from Transformation level 4. That is not a capacitor, and no license covers it. The Trade Union has raised this with the Military more than once.
+
+### Reading an Enchanted Model Number
+
+The first letter is **D** for drilled or **C** for capacitor, and the second is short for the weapon. The number works the way it does on a firearm, but with a different thing to divide by.
+
+**Drilled.** Divide by 5, and the remainder is the Style that the Feat works in.
+
+| Remainder | Style |
+| --- | --- |
+| 1 | Grace |
+| 2 | Poise |
+| 3 | Aggression |
+| 4 | Defense |
+| 0 | Studious |
+
+**Capacitor.** Divide by 4, and the remainder is the rank of the spell. Take it from 4 to get the charges. A CS-14 is 3 fours with 2 left over, so the spell is rank 2, with 2 charges. Nothing is ever left with a remainder of 0, because nothing holds a rank 4.
+
+## Titled Weapons
+
+A weapon with a name of its own is **Exquisite** or **Legendary**. There is one of each. Nobody issued it, it has no model number, and the Trade Union could not build another one if the Emperor asked.
+
+His Reach is a title too, but there are racks of those. A titled weapon got its name from something it did.

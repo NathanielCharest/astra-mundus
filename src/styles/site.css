@@ -478,9 +478,6 @@ footer {
 .card.knowledge {
   --domain: #8a3d72;
 }
-.card.elite {
-  --domain: #8a6a00;
-}
 .card.decoded {
   margin-top: 1rem;
   border-style: dashed;
@@ -508,6 +505,9 @@ footer {
 }
 .card.common {
   --domain: #3f7d3a;
+}
+.card.uncommon {
+  --domain: #0f766e;
 }
 .card.rare {
   --domain: #1d5fa8;
