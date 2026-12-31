@@ -1,0 +1,42 @@
+name: ATU Mercenary
+faction: Arcanist Trade Union
+rank: 1
+level: 3
+role: Skirmisher
+description: Hired security for the Trade Union's caravans, warehouses and teleportation circles. Everything they carry is licensed, numbered and charged to their account.
+scores:
+  strength: 13
+  dexterity: 14
+  constitution: 14
+  abstraction: 11
+  memory: 10
+  willpower: 12
+skills:
+  - Precision 2
+  - Perception 1
+  - Nimbleness 1
+training:
+  - Grace 2
+  - Industrial 1
+proficient:
+  - Grace
+  - Reaction
+  - Conditioning
+armor: Medium
+main: CC-26
+spare: Shortbow
+feats:
+  - Between Blows
+  - Two Against One
+carries:
+  - name: Thunder Crystal
+    count: 2
+  - name: Lazuli Arrow
+    count: 3
+  - name: Focus Crystal
+tactics:
+  - Opens at range. Throws a Thunder Crystal at any group, and shoots a Lazuli Arrow at anyone running.
+  - Up close, makes a full attack combo with the CC-26. Between Blows swaps one attack for the second Thunder Crystal, if no ally is near the target.
+  - Releases Fan the Flames when two or more enemies are in the cone.
+  - Saves the Focus Crystal for the turn that should end the fight.
+  - Fights for pay. Leaves when half the team is down, or when someone makes a better offer.

@@ -1,0 +1,5 @@
+name: Thunder Crystal
+kind: Thrown
+rarity: Rare
+license: true
+effect: Throw it up to 30 feet as an action. It is used up. Every creature within 10 feet of where it lands makes a Conditioning save against DC 13. It takes 2d6 Impact damage and cannot hear until the end of its next turn; on a success, it takes half the damage and can still hear.

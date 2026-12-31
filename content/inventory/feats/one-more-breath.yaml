@@ -1,0 +1,10 @@
+name: One More Breath
+section: General
+uses:
+  - Protection
+when: Once per Long Rest
+suits:
+  - Berserkers
+  - Tanks
+rules: Once per [Long Rest](/mechanics/long-rest/), when damage drops the character to 0 HP or lower, they make an Insouciance saving throw against DC 11. On a success, they have 1 HP instead.
+flavor: The knees bend. They do not touch the floor.

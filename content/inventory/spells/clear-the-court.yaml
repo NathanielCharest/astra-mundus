@@ -1,0 +1,15 @@
+name: Clear the Court
+domain: Force
+rank: 2
+uses:
+  - Damage
+  - Control
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+target: A cone 15 feet long, starting at the caster
+save: Brace save, half
+rules: Every creature in the cone takes 2d6 Impact damage and is pushed 10 feet away from the caster. On a successful save, it takes half the damage and is not pushed.
+upcast: +1d6 for each rank.
+flavor: '"This hearing is closed to the public." Judge Celeste'

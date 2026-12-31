@@ -1,0 +1,105 @@
+---
+import type { Enemy } from '../enemies';
+
+interface Props {
+  enemy: Enemy;
+}
+const { enemy } = Astro.props;
+const known = [
+  { label: 'Feats', items: enemy.feats },
+  { label: 'Spells', items: enemy.spells },
+  { label: 'Carries', items: enemy.gear },
+].filter(({ items }) => items.length);
+---
+
+<div class="card enemy">
+  <h3 id={enemy.id}>{enemy.title}</h3>
+  <p class="card-line">
+    Master Level {enemy.level} · {enemy.role} ·{' '}
+    {enemy.factionHref ? <a href={enemy.factionHref}>{enemy.faction}</a> : enemy.faction}
+  </p>
+  <p class="about">{enemy.description}</p>
+  <dl>
+    {
+      enemy.facts.map(([name, value]) => (
+        <div>
+          <dt>{name}</dt>
+          <dd>{value}</dd>
+        </div>
+      ))
+    }
+  </dl>
+
+  <h4>Attacks</h4>
+  <ul class="attacks">
+    {
+      enemy.attacks.map(({ title, href, bonus, style, damage, range, critical }) => (
+        <li>
+          <strong>{href ? <a href={href}>{title}</a> : title}</strong> {bonus} to hit, {damage}<span>{[style, range, critical && `critical on ${critical}`].filter(Boolean).join(', ')}</span>
+        </li>
+      ))
+    }
+    {
+      enemy.combo && (
+        <li>
+          <strong>Full attack combo</strong> {enemy.combo}
+        </li>
+      )
+    }
+  </ul>
+
+  <h4>Skills</h4>
+  <table class="skills">
+    <tbody>
+      {
+        enemy.scores.map(({ name, score, skills }) => (
+          <tr>
+            <th scope="row">
+              {name} <span>{score}</span>
+            </th>
+            {skills.map(({ name, total, proficient }) => (
+              <td class:list={{ proficient }}>
+                {name} <b>{total}</b>
+              </td>
+            ))}
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+
+  <h4>How It Fights</h4>
+  <ul class="tactics">{enemy.tactics.map((line) => <li>{line}</li>)}</ul>
+
+  {
+    known.map(({ label, items }) => (
+      <>
+        <h4>{label}</h4>
+        <ul class="known">
+          {items.map(({ title, href, note }) => (
+            <li>
+              {href ? <a href={href}>{title}</a> : title}
+              {note && <span> {note}</span>}
+            </li>
+          ))}
+        </ul>
+      </>
+    ))
+  }
+  <details>
+    <summary>Full rules for all of these</summary>
+    <div class="rules-text">
+      {
+        known.flatMap(({ items }) => items).filter(({ html }) => html).map(({ title, note, html }) => (
+          <section>
+            <h5>
+              {title}
+              {note && <span> {note}</span>}
+            </h5>
+            <Fragment set:html={html} />
+          </section>
+        ))
+      }
+    </div>
+  </details>
+</div>

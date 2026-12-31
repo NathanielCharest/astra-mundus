@@ -1,0 +1,5 @@
+name: Judicial Manacles
+kind: Restraint
+rarity: Rare
+license: true
+effect: Locking them on takes an action, and the target must be willing, unconscious or unable to move. The wearer cannot attack with a weapon or cast with a Sigil. Breaking them takes an action and an Exertion roll against DC 17. Picking the lock takes an action and a Precision roll, plus Industrial, against DC 15.

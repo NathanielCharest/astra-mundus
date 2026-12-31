@@ -1,0 +1,11 @@
+name: Close Ranks
+section: Defense
+requires: Defense level 1
+uses:
+  - Protection
+  - Teamwork
+when: Always on
+suits:
+  - Tanks
+rules: The fighter has +1 AC while a conscious ally is within 5 feet of them.
+flavor: Left foot beside his right foot.

@@ -20,6 +20,8 @@ A license names one person and one weapon. Soldiers carry theirs under their uni
 
 Having an elite weapon without the right license is a serious crime. It does not matter how the character got it. The [Judiciary](/lore/imperial-judiciary/) treats it as an act of rebellion.
 
+Some military items, such as grenades and restraints, also need a license. [The Armory](/mechanics/armory/?license=Required) marks them.
+
 The DM decides how a character can get a license.
 
 ## Firearms

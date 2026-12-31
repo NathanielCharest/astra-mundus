@@ -1,0 +1,5 @@
+name: Lazuli Arrow
+kind: Ammunition
+rarity: Rare
+license: true
+effect: An arrow for any bow. It is used up when it is shot. On a hit, it deals an extra 1d6 cold damage, and the target makes a Brace save against DC 13. On a failure, frost holds it; its move speed is 0 until the end of its next turn.

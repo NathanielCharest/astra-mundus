@@ -615,6 +615,85 @@ footer {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
+/* The Bestiary */
+.cards.enemies {
+  grid-template-columns: minmax(0, 1fr);
+}
+.card.enemy {
+  --domain: #7a1f2b;
+}
+.enemy .card-line a {
+  color: inherit;
+}
+.enemy .about {
+  margin: 0 0 0.8rem;
+}
+.enemy h4 {
+  margin: 0.9rem 0 0.25rem;
+  font-size: 0.95rem;
+}
+.enemy ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+}
+.enemy li {
+  margin-bottom: 0.25rem;
+}
+.enemy .tactics {
+  padding-left: 1.1rem;
+  list-style: disc;
+}
+.enemy :is(.attacks, .known, h5) span {
+  color: var(--muted);
+  font-weight: 400;
+}
+.enemy .attacks span::before {
+  content: ' · ';
+}
+.enemy .known {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1.25rem;
+}
+.enemy dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
+  column-gap: 1.5rem;
+}
+.enemy .skills {
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.skills :is(th, td) {
+  padding: 0.15rem 1rem 0.15rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+.skills th {
+  white-space: nowrap;
+}
+.skills th span {
+  margin-left: 0.3rem;
+  font-weight: 400;
+}
+.skills .proficient {
+  text-decoration: underline dotted;
+  text-underline-offset: 0.2em;
+}
+.enemy details {
+  margin-top: 0.9rem;
+}
+.enemy h5 {
+  margin: 1rem 0 0.2rem;
+  font-size: 0.95rem;
+}
+.enemy details h4 {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
 /* The character maker */
 .shelf {
   display: flex;
@@ -899,6 +978,14 @@ footer {
   .filters,
   .filters.four {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .skills tr {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .skills th {
+    flex-basis: 100%;
+    padding-top: 0.4rem;
   }
 }
 

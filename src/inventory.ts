@@ -20,6 +20,10 @@ const number = z.coerce.number();
 const several = <T extends readonly [string, ...string[]]>(names: T) => z.array(z.enum(names));
 const dice = words.regex(/^\d+d\d+$/, 'must be dice, such as 1d6');
 const named = z.object({ name: words });
+const score = number.int().min(1);
+/** Lines such as "Grace 2". */
+const counted = z.array(words.regex(/^[A-Z][a-z]+( [A-Z][a-z]+)? \d+$/, 'must be a name and a number, such as "Grace 2"')).default([]);
+const names = z.array(words).default([]);
 
 const schemas = {
   weapons: named.extend({
@@ -98,6 +102,36 @@ const schemas = {
     suits: z.array(words).default([]),
     rules: words,
     flavor: some,
+  }),
+  enemies: named.extend({
+    faction: words,
+    /** Its place in the faction, from the lowest. */
+    rank: number.default(1),
+    /** Master Level. */
+    level: number.int().min(1).max(20),
+    role: words,
+    description: words,
+    scores: z.object({
+      strength: score,
+      dexterity: score,
+      constitution: score,
+      abstraction: score,
+      memory: score,
+      willpower: score,
+    }),
+    /** Skill points, on top of the attribute. */
+    skills: counted,
+    /** Levels in Styles, affinities and Knowledge Bases. */
+    training: counted,
+    proficient: names,
+    armor: some,
+    main: some,
+    off: some,
+    spare: some,
+    feats: names,
+    spells: names,
+    carries: z.array(z.object({ name: words, strength: some, count: number.int().min(1).default(1) })).default([]),
+    tactics: names,
   }),
 };
 

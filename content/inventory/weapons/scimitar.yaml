@@ -1,0 +1,9 @@
+name: Scimitar
+group: One-Handed
+damage: 1d6
+type: Slashing
+criticalOn: 19–20
+styles:
+  - Grace
+  - Aggression
+rarity: Uncommon

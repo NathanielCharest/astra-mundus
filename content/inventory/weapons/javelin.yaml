@@ -1,0 +1,10 @@
+name: Javelin
+group: Ranged
+damage: 1d6
+type: Piercing
+range: 30
+criticalOn: "20"
+styles:
+  - Poise
+  - Defense
+rarity: Common

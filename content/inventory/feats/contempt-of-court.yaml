@@ -1,0 +1,14 @@
+name: Contempt of Court
+section: Force
+requires: Force level 2
+uses:
+  - Damage
+  - Control
+when: Once per turn
+suits:
+  - Tanks
+rules: |-
+  Once per turn, when the caster hits with a melee weapon, they can spend 1 mana or 5 [Barrier](/mechanics/domain-feats/#barrier) HP. The target makes a Brace saving throw. On a failure, it takes an extra 1d6 Impact damage and is pushed back 10 feet.
+
+  **Save DC = 10 + Stability modifier**
+flavor: The gavel falls. So does the accused.

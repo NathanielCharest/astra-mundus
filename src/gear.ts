@@ -57,7 +57,7 @@ export function rowsOf(html: string): Row[] {
   });
 }
 
-const slug = (text: string) =>
+export const slug = (text: string) =>
   text
     .toLowerCase()
     .replace(/['\u2019]/g, '')

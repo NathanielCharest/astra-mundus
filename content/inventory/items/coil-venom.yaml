@@ -1,0 +1,4 @@
+name: Coil Venom
+kind: Poison
+rarity: Uncommon
+effect: One dose goes on a weapon as an action. The next creature hit with that weapon makes a Conditioning save against DC 12. On a failure, its move speed is halved until the end of its next turn.
