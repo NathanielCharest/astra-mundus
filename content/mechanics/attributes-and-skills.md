@@ -4,24 +4,24 @@ subtitle: Three of the body, three of the mind
 order: 2
 ---
 
-Six attributes describe a character. Strength, Dexterity and Constitution belong to the body; Abstraction, Memory and Willpower belong to the mind. Each one governs two skills, and weighs heavily on both.
+Six attributes describe a character. Strength, Dexterity and Constitution belong to the body; Abstraction, Memory and Willpower belong to the mind. Each one governs two or three skills, and weighs heavily on all of them.
 
 | Attribute | Skills |
 | --- | --- |
-| Strength (STR) | Force, Brace |
-| Dexterity (DEX) | Nimbleness, Reaction |
+| Strength (STR) | Force, Brace, Stability |
+| Dexterity (DEX) | Nimbleness, Reaction, Precision |
 | Constitution (CON) | Insouciance, Conditioning |
 | Abstraction (ABS) | Deconstruction, Imagination |
 | Memory (MEM) | Working Recall, Long Recall |
-| Willpower (WIL) | Focus, Abstain |
+| Willpower (WIL) | Focus, Abstain, Perception |
 
-The skills are faculties, and none of them is a trade. There is no skill for picking locks. There is Nimbleness for the fingers, Deconstruction for the mechanism, and Focus for the guard coming up the stairs; which one you roll depends on how you go about it.
+The skills are faculties, and none of them is a trade. There is no skill for picking locks. There is Precision for the fingers, Deconstruction for the mechanism, and Focus for the guard coming up the stairs; which one you roll depends on how you go about it.
 
 ## Scores and Modifiers
 
 Attribute scores are measured against everybody else. Across the whole population they follow a bell curve centered on 10, and every four points is one standard deviation. Most people sit near the middle. The further a score is from 10, the fewer people share it.
 
-The modifier is the score minus 10, and it applies to both of the attribute's skills. Each point is one more face of the d20, so each point is worth 5%.
+The modifier is the score minus 10, and it applies to every skill the attribute governs. Each point is one more face of the d20, so each point is worth 5%.
 
 | Score | Modifier | Higher than | Success at DC 11 |
 | --- | --- | --- | --- |
@@ -44,11 +44,15 @@ Odd scores work the same way: a 13 gives +3, and succeeds 65% of the time at DC 
 
 **Brace** is strength staying put: holding the door while someone else tries to break it down.
 
+**Stability** is strength keeping its balance: a sure footing on a moving deck, a heavy load carried level.
+
 ## Dexterity
 
-**Nimbleness** is movement you chose: climbing, balancing, slipping a hand into a pocket and out again.
+**Nimbleness** is movement you chose: climbing, vaulting, slipping through the gate as it closes.
 
 **Reaction** is movement you did not have time to choose: ducking, catching, drawing first.
+
+**Precision** is movement that has to be exact: threading the needle, working the lock, lifting a purse without troubling its owner.
 
 ## Constitution
 
@@ -72,4 +76,6 @@ Odd scores work the same way: a 13 gives +3, and succeeds 65% of the time at DC 
 
 **Focus** is holding on to a thing while the world tries to pull you off it.
 
-**Abstain** is refusing a thing you want. It answers temptation, provocation and the well-made offer, and it is seldom the easier of the two.
+**Abstain** is refusing a thing you want. It answers temptation, provocation and the well-made offer, and it is seldom the easier choice.
+
+**Perception** is attention, paid on purpose: the footstep under the rain, the wire across the doorway, the face that does not belong in the crowd.
