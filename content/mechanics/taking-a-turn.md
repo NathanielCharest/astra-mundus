@@ -31,8 +31,22 @@ A reaction happens outside your own turn. There are two ways to use one.
 
 **Unprepared.** If you have spotted an attack, you can parry it or dodge it without preparing.
 
-## Parry and Dodge
+## Spotting
 
-A **parry** is performed with a melee weapon. It allows you a free attack on the attack you defended against.
+Entering spotting means giving up an action to watch for what is coming. While you are in it, roll Perception whenever someone attacks you. If you meet or beat their attack roll, the attack is **spotted**.
 
-A **dodge** adds your Nimbleness modifier to your AC.
+You can do this as many times as you are attacked, but only against the first attack each enemy makes in a round.
+
+## Parry
+
+A parry is performed with a melee weapon. Roll your Stability plus your proficiency bonus against the attack roll. If you meet it or beat it, the attack is blocked and you get a free attack in return. The free attack is a reactive one, so it uses Perception.
+
+**d20 + Stability + proficiency bonus ≥ attack roll**
+
+## Dodge
+
+A dodge adds your Nimbleness modifier to your AC. It always adds at least 1, however low the modifier goes.
+
+## Full Attack Combo
+
+A full attack combo takes both of your actions. It is at least two attacks with the main hand and one with the off hand. The number of attacks can increase as a character levels.
