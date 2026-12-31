@@ -8,9 +8,9 @@ Everything in Astra Mundus that might go wrong goes through the same die. The d2
 
 ## Rolling the d20
 
-When a character tries something and the outcome is in doubt, the player rolls a d20 and adds the modifier that fits the attempt. The total is measured against a Difficulty Class, or DC. Meet it or beat it, and the attempt succeeds.
+When a character tries something and the outcome is in doubt, the player rolls a d20 and adds the modifier that fits the attempt. The total is measured against a Difficulty Class, or DC, which says how hard the thing is to do. The base DC is 10.
 
-**d20 + modifier ≥ DC**
+**d20 + modifier, against the DC**
 
 If there is no doubt, there is no roll.
 

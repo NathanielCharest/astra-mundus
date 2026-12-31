@@ -17,6 +17,27 @@ Six attributes describe a character. Strength, Dexterity and Constitution belong
 
 The skills are faculties, and none of them is a trade. There is no skill for picking locks. There is Nimbleness for the fingers, Deconstruction for the mechanism, and Focus for the guard coming up the stairs; which one you roll depends on how you go about it.
 
+## Scores and Modifiers
+
+Attribute scores are measured against everybody else. Across the whole population they follow a bell curve centered on 10, and every four points is one standard deviation. Most people sit near the middle. The further a score is from 10, the fewer people share it.
+
+The modifier is the score minus 10, and it applies to both of the attribute's skills. Each point is one more face of the d20, so each point is worth 5%.
+
+| Score | Modifier | Higher than |
+| --- | --- | --- |
+| 2 | −8 | about 2% of people |
+| 4 | −6 | about 7% |
+| 6 | −4 | about 16% |
+| 8 | −2 | about 31% |
+| 10 | +0 | half |
+| 12 | +2 | about 69% |
+| 14 | +4 | about 84% |
+| 16 | +6 | about 93% |
+| 18 | +8 | about 98% |
+| 20 | +10 | more than 99% |
+
+Odd scores work the same way: a 13 gives +3.
+
 ## Strength
 
 **Force** is strength going out: lifting, shoving, breaking down the door.
