@@ -12,13 +12,23 @@ An attack is rolled on the d20, like anything else that might go wrong. The kind
 
 | Attack | Skill |
 | --- | --- |
-| Melee weapons | Stability (STR) |
-| Ranged weapons | Precision (DEX) |
+| Melee weapons, with no Style | Stability (STR) |
+| Ranged weapons, with no Style | Precision (DEX) |
 | Reactive attacks | Perception (WIL) |
 
-The first two are general rules, and some weapons will be exceptions.
+When you fight in a [Weapon Style](/mechanics/weapon-styles/), the Style decides the skill for the first two.
 
-A melee weapon wants Stability because a blow is only as good as the footing under it. A ranged weapon wants Precision because the shot cannot be corrected once it has left. A reactive attack wants Perception because the opening has to be seen before it can be taken.
+| Style | Melee attack | Ranged attack |
+| --- | --- | --- |
+| Grace, Poise | Precision (DEX) | Precision (DEX) |
+| Aggression, Defense | Stability (STR) | Precision (DEX) |
+| Studious | Deconstruction (ABS) | Deconstruction (ABS) |
+
+A ranged weapon never uses Strength. Where a Style would call for it, roll Precision instead.
+
+These are general rules, and some weapons will be exceptions.
+
+Left to itself, a melee weapon wants Stability because a blow is only as good as the footing under it. A ranged weapon wants Precision because the shot cannot be corrected once it has left. A reactive attack wants Perception because the opening has to be seen before it can be taken.
 
 ## Base Attack Bonus
 

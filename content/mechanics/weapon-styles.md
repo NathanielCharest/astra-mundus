@@ -18,6 +18,8 @@ There are five Weapon Styles. Each is associated with an attribute, and every [w
 | Defense | Strength (STR) |
 | Studious | Abstraction (ABS) |
 
+The attribute also decides what you roll to hit. A melee attack made in a Style uses a skill of the Style's attribute: Precision for Dexterity, Stability for Strength, and Deconstruction for Abstraction. [Attack Rolls](/mechanics/attack-rolls/) has the full table, ranged weapons included.
+
 At the start of your turn, you can change the Style you are using, if your weapon supports it.
 
 ## Starting Styles
@@ -45,7 +47,7 @@ At levels 2, 4 and 5, the Styles go their own ways.
 ## Grace
 
 - **Level 2:** Add 1 attack to your weapon combos.
-- **Level 4:** Add 1 to the critical range of your weapon during attack combos.
+- **Level 4:** Add 1 to the critical range of your weapon during attack combos. This stacks with a weapon that already has a wider range.
 - **Level 5:** All of your attacks have +1 to their critical range, and attack combos have +3.
 
 ## Poise
