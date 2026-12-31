@@ -30,7 +30,7 @@ Every spell has a card. The top line gives its rank and what it is for: damage, 
 
 - **Elements.** "Or" means any one of them will do, and the spell takes one action. "And" means all of them, and the spell takes both actions.
 - **Against AC.** The caster makes a casting roll against the target's [AC](/mechanics/armor/). If it meets or beats the AC, the spell hits. A natural 20 is a [critical hit](/mechanics/attack-rolls/), and doubles the spell's damage dice.
-- **Saves.** The target makes the saving throw named. The save DC is 10 + the modifier of the skill the caster uses for the spell. "Half" means a successful save halves the damage, rounded down; otherwise a successful save avoids the spell entirely.
+- **Saves.** The target makes the saving throw named. The [save DC](/mechanics/magic/#save-dc) is 8 + the caster's Imagination modifier, plus their proficiency bonus if they are proficient in casting rolls. "Half" means a successful save halves the damage, rounded down; otherwise a successful save avoids the spell entirely.
 - **Range.** A spell reaches 60 feet unless it says otherwise. "Touch" means the caster has to be able to put a hand on the target.
 - **Healing.** A spell cannot take a creature above its full HP. Healing also stops a creature from [bleeding out](/mechanics/health/).
 - **Stacking.** Two spells that add to the same number, such as AC or damage, do not add together. Use whichever bonus is higher.

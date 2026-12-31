@@ -77,8 +77,6 @@ The spell says whether it needs only one of its listed elements or all of them. 
 
 Some spells need a casting roll, and some do not. A spell that needs one says what DC the roll is made against.
 
-Some spells can be resisted. The number the target has to reach on their saving throw is the spell's **save DC**, and it is separate from the DC of the casting roll. Unless a spell says otherwise, its save DC is 10 + the modifier of the skill used to cast it.
-
 The Casting Element decides which skill the caster rolls.
 
 | Casting Element | Skill |
@@ -93,6 +91,16 @@ A spell that needs all of its elements uses whichever of their skills the caster
 **d20 + skill modifier + affinity level + proficiency bonus**
 
 The affinity is the one for the spell's domain. The proficiency bonus applies if the caster is proficient in casting rolls.
+
+## Save DC
+
+Some spells can be resisted. The number the target has to reach on their saving throw is the caster's **save DC**. It is separate from the DC of a casting roll, and it is the same whichever Casting Element the spell uses.
+
+**Save DC = 8 + Imagination modifier + proficiency bonus**
+
+The proficiency bonus counts only if the caster chose casting rolls as one of their [proficiencies](/mechanics/proficiency/). A few Feats have a save DC of their own, and say so.
+
+A caster at Master Level 1 with an Imagination modifier of +3 has a save DC of 12 if they are proficient, and 11 if they are not. At Master Level 5, the proficient one has 13.
 
 ## Mana
 

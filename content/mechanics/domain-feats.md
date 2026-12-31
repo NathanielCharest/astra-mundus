@@ -75,7 +75,7 @@ The Barrier also recharges on a Short Rest, and there is no longer a limit on th
 
 A mage who takes One With Nature gains a profound, intuitive connection with casting. They no longer need to understand a spell in theory to bring it about.
 
-For the casting roll of a Primal spell, they may use Focus in place of whichever skill the spell would call for. If their Willpower reserve is higher than their Abstraction reserve, it sets their mana pool instead.
+For the casting roll of a Primal spell, they may use Focus in place of whichever skill the spell would call for. They may also use Focus in place of Imagination for the [save DC](/mechanics/magic/#save-dc) of their Primal spells. If their Willpower reserve is higher than their Abstraction reserve, it sets their mana pool instead.
 
 ### Primal Level 2
 
@@ -115,7 +115,9 @@ The caster may spend both actions and 1 mana to order the Overmind to strike a c
 
 **Overmind strike = Divination level × d4 psychic damage**
 
-**Save DC = 10 + the caster's Focus modifier**
+**Save DC = 8 + the caster's Focus modifier + proficiency bonus**
+
+As with a spell's [save DC](/mechanics/magic/#save-dc), the proficiency bonus counts only if the caster is proficient in casting rolls.
 
 ### Divination Level 2
 
