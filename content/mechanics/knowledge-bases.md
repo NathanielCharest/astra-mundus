@@ -32,7 +32,11 @@ A character who has no Knowledge Base for the attempt rolls on the attribute alo
 
 ## Choosing Them
 
-At character creation, choose a number of Knowledge Bases equal to your Memory modifier. Each one starts at level 1. If the modifier is zero or lower, you start with none.
+At character creation, you have points to spend on Knowledge Bases equal to your Memory modifier. If the modifier is zero or lower, Memory gives you none.
+
+One point buys a Knowledge Base at level 1. You can also spend more to start one at level 2 or level 3, which is as high as a new character can go.
+
+A character with a Memory of 17 has seven points. They may have given their whole life to the arcane, or they may have picked up a little of everything; the points are the same, and the lives are not.
 
 ## Leveling Them
 
