@@ -30,7 +30,7 @@ Weapons deal **Piercing**, **Slashing** or **Impact** damage. The type matters m
 
 Most weapons land a [critical hit](/mechanics/attack-rolls/) only on a natural 20. A few are keen enough to do it on a 19 as well.
 
-Some Styles also widen the critical range. In general the two do not add together: use whichever range is wider. Grace at level 4 is the exception, and stacks with the weapon. In a Grace attack combo at that level, a Rapier lands its critical hits on anything from 18 up.
+Some Styles also widen the critical range. In general the two do not add together: use whichever range is wider. Grace at level 4 is the exception, and stacks with the weapon. In a Grace attack combo at that level, a Rapier lands its critical hits on anything from 18 up. Level 5 does not stack, so the same combo then crits from 17 up.
 
 ## Masterwork
 
