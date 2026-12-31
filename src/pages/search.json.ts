@@ -19,13 +19,14 @@ interface Item {
 
 export async function GET() {
   const items: Item[] = [];
-  const sections = { locations: 'Location', factions: 'Faction', characters: 'Character', lore: 'Lore' } as const;
-  for (const section of ['locations', 'factions', 'characters', 'lore'] as const) {
+  const sections = { locations: 'Location', factions: 'Faction', characters: 'Character', lore: 'Lore', events: 'Event' } as const;
+  for (const section of ['locations', 'factions', 'characters', 'lore', 'events'] as const) {
     for (const { id, data, rendered } of await sorted(section)) {
       const image = 'portrait' in data ? data.portrait : 'emblem' in data ? data.emblem : 'image' in data ? data.image : undefined;
       const href = `/${section}/${id}/`;
       const text = [
         data.subtitle,
+        data.aliases.join(', '),
         'summary' in data ? data.summary : '',
         plain(rendered?.html ?? ''),
         'notes' in data ? data.notes : '',

@@ -2,6 +2,7 @@
 // The page of one wiki entry: the title and its picture, the text, and a panel of facts beside it.
 import type { CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
+import Stub from './Stub.astro';
 import { sorted, type Section } from '../entries';
 import { picture } from '../pictures';
 import { linkNames } from '../links';
@@ -73,7 +74,10 @@ const facts = Astro.slots.has('facts') || mentions.length > 0;
         </aside>
       )
     }
-    <article class="prose" set:html={text} />
+    <article class="prose">
+      <Fragment set:html={text} />
+      {data.stub && <Stub unwritten={data.unwritten} />}
+    </article>
   </div>
   <nav class="chapter-links" aria-label="More entries">
     {previous && <a href={`/${collection}/${previous.id}/`}>← {previous.data.title}</a>}

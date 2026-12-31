@@ -52,6 +52,7 @@ export async function wikiMenu() {
     { name: 'Factions', href: '/factions/', entries: await flat('factions') },
     { name: 'Characters', href: '/characters/', entries: await flat('characters') },
     { name: 'Lore', href: '/lore/', entries: await flat('lore') },
+    { name: 'Events', href: '/events/', entries: await flat('events') },
     // Its entries are locked, so the menu does not name them.
     { name: 'Bestiary', href: '/bestiary/', entries: [] },
   ];
@@ -74,7 +75,7 @@ export function named(entry: CollectionEntry<Section>): string[] {
 export async function mentionedBy(entry: CollectionEntry<Section>): Promise<Link[]> {
   const own = named(entry);
   const found: Link[] = [];
-  for (const section of ['characters', 'factions', 'locations', 'lore', 'mechanics'] as const) {
+  for (const section of ['characters', 'factions', 'locations', 'lore', 'events', 'mechanics'] as const) {
     for (const other of await sorted(section)) {
       if (other.id !== entry.id && named(other).includes(entry.id) && !own.includes(other.id)) {
         found.push({ title: other.data.title, href: `/${section}/${other.id}/` });

@@ -11,6 +11,7 @@ const kinds = [
   { name: 'Factions', section: 'factions' },
   { name: 'Characters', section: 'characters' },
   { name: 'Lore', section: 'lore' },
+  { name: 'Events', section: 'events' },
 ] as const;
 
 const groups = await Promise.all(
@@ -35,6 +36,7 @@ const groups = await Promise.all(
             data.title,
             id,
             data.subtitle,
+            ...data.aliases,
             'faction' in data && data.faction,
             'summary' in data && data.summary,
             plain(rendered?.html ?? ''),

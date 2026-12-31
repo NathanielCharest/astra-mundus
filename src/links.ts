@@ -16,12 +16,12 @@ interface Name {
 
 async function allNames(): Promise<Name[]> {
   const names: Name[] = [];
-  for (const section of ['locations', 'factions', 'characters', 'lore'] as const) {
+  for (const section of ['locations', 'factions', 'characters', 'lore', 'events'] as const) {
     for (const { id, data } of await sorted(section)) {
       const short = data.title.replace(/^The /, '');
       // The common spelling of a name like Zhǐyuán zhī Jìng is the name of its file.
       const common = !id.includes('-') && id !== fold(data.title) ? [id[0].toUpperCase() + id.slice(1)] : [];
-      for (const name of [short, ...common, ...(alsoCalled[id] ?? [])]) names.push({ name, id, href: `/${section}/${id}/` });
+      for (const name of [short, ...common, ...data.aliases, ...(alsoCalled[id] ?? [])]) names.push({ name, id, href: `/${section}/${id}/` });
     }
   }
   // Longer names first, so "Emperor of Mankind" wins over "Emperor".

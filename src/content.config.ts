@@ -16,6 +16,11 @@ const base = z.object({
   subtitle: z.string(),
   // Position in index pages. Entries without one come last, alphabetically.
   order: z.number().default(Infinity),
+  // Other names the text uses for this entry.
+  aliases: refs,
+  // A placeholder: the page says so, and lists what is still to be written.
+  stub: z.boolean().default(false),
+  unwritten: refs,
 });
 
 const history = z
@@ -28,7 +33,7 @@ export const collections = {
     schema: tidy(
       base.extend({
         faction: z.string(),
-        portrait: z.string(),
+        portrait: z.string().optional(),
         affiliations: refs,
         summary: z.string(),
         notes: z.string().optional(),
@@ -44,6 +49,17 @@ export const collections = {
         contains: refs,
         notes: z.string().optional(),
         history,
+      }),
+    ),
+  }),
+  events: defineCollection({
+    loader: entries('events'),
+    schema: tidy(
+      base.extend({
+        // One year or a span, such as -104 or -300 to -250. The present is 0.
+        date: z.coerce.string().regex(/^-?\d+( to -?\d+)?$/),
+        mark: z.string().optional(),
+        affiliations: refs,
       }),
     ),
   }),
@@ -74,7 +90,7 @@ export const collections = {
               date: z.coerce.string(),
               text: z.string(),
               moments: z
-                .array(z.object({ title: z.string(), date: z.coerce.string(), text: z.string(), mark: z.string().optional() }))
+                .array(z.object({ title: z.string(), date: z.coerce.string(), text: z.string(), mark: z.string().optional(), page: z.string().optional() }))
                 .default([]),
             }),
           )
