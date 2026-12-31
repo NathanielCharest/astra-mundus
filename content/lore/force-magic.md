@@ -10,7 +10,7 @@ sections:
   - title: The Theory of Edicts
     dc: 14
     text: >-
-      An Edict is a command, and should not be confused with a spell. It is a grammatical structure of reality, spoken aloud, and it affects the Weave with the clarity and weight of a divine law. It needs no components and no incantation; it asks only for force of will and command of language. The Emperor is the first and greatest speaker of Edicts.
+      An Edict is a command, and should not be confused with a spell. It is a grammatical structure of reality, spoken aloud, and it affects the Weave with the clarity and weight of a divine law. It needs no components and no incantation; it asks only for force of will and command of language. The Emperor is the first and greatest speaker of Edicts, and only one that He has written can cover an entire region.
   - title: Imperial Doctrine
     dc: 16
     text: >-

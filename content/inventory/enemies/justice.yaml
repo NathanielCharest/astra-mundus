@@ -72,7 +72,7 @@ powers:
   - name: Edicts of the Emperor
     when: Three per Long Rest, one action each
     rules: |-
-      The Justice carries three laws in the Emperor's hand. Each one works like a Judge's Edict. It covers 500 feet for an hour and binds everyone, the Justice included. It must forbid one act that a person can choose not to do.
+      The Justice carries three laws, and borrows a shred of the Emperor's power to enact each one. Each one works like a Judge's Edict. It covers 500 feet for an hour and binds everyone, the Justice included. It must forbid one act that a person can choose not to do.
 
       The first time each turn that a creature breaks a law, it makes a Focus save against DC 22. It takes 6d6 psychic damage and loses one action on its next turn; on a success, it takes half the damage and loses nothing. A creature that breaks two laws with one act makes one save.
 tactics:
