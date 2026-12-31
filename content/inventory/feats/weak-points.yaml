@@ -7,5 +7,5 @@ uses:
 when: Once per turn
 suits:
   - Tacticians
-rules: Once per turn, when an attack made in Studious or Grace hits, add the fighter's Abstraction modifier to the damage.
+rules: Once per turn, when an attack made in Studious or Grace hits, add the fighter's Abstraction modifier to the damage. In Studious, this is in addition to the modifier that the attack already adds.
 flavor: A strap, a seam, the gap under the arm.

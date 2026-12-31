@@ -19,7 +19,7 @@ There are five Weapon Styles. Each one belongs to an attribute. Every [weapon](/
 | Defense | Strength (STR) |
 | Studious | Abstraction (ABS) |
 
-The attribute also decides what you roll to hit in melee. Dexterity Styles use Precision; Strength Styles use Stability; Studious uses Deconstruction. [Attack Rolls](/mechanics/attack-rolls/) has the full table, including ranged weapons.
+The attribute also decides what you roll to hit in melee. Dexterity Styles use Precision; Strength Styles use Stability; Studious uses Deconstruction. The attribute's modifier is also added to the [damage](/mechanics/attack-rolls/#damage) of a hit, except with the off hand. [Attack Rolls](/mechanics/attack-rolls/) has the full tables, including ranged weapons.
 
 You can change your Style at the start of your turn, if your weapon supports the new one.
 

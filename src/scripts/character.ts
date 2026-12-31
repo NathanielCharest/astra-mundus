@@ -427,12 +427,13 @@ function showSheet(sheet: Sheet) {
       el('div', {}, el('dt', {}, 'Wearing'), el('dd', {}, [mine.armor || 'No armor', sheet.shield && 'a shield'].filter(Boolean).join(' and ')))),
     ...(sheet.attacks.length
       ? [el('h3', {}, 'Attacks'),
-          table(['Weapon', 'Attack', 'Combo', 'Damage'], sheet.attacks.map(({ weapon, style, bonus, combo, comboBonus }) => [
+          table(['Weapon', 'Attack', 'Combo', 'Damage'], sheet.attacks.map(({ weapon, style, bonus, combo, comboBonus, damageBonus }) => [
             el('span', {}, weapon.title, el('small', {}, [style || 'No Style', weapon.ranged && weapon.range].filter(Boolean).join(', '))),
             signed(bonus),
             `${combo} at ${signed(comboBonus)}`,
-            el('span', {}, weapon.damage, el('small', {}, `${weapon.type}, critical on ${weapon.critical}`)),
-          ]))]
+            el('span', {}, `${weapon.damage}${damageBonus ? ` ${damageBonus < 0 ? '\u2212' : '+'} ${Math.abs(damageBonus)}` : ''}`, el('small', {}, `${weapon.type}, critical on ${weapon.critical}`)),
+          ])),
+          ...(mine.off && mine.off !== 'Shield' ? [el('p', { className: 'hint' }, 'The damage includes your attribute modifier. Off-hand attacks do not add it.')] : [])]
       : []),
     ...(caster
       ? [el('h3', {}, 'Casting rolls'),

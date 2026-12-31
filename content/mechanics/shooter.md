@@ -87,7 +87,7 @@ The Sniper has no mana, but cantrips do not need any. [Step Back](/mechanics/spe
 | AC | 11 | 12 | 10 | 10 |
 | Attack bonus | +4 | +7 | +6 in a combo | +10 in a combo |
 | Attacks in a usual turn | 1 | 1 | 3 | 3 |
-| Damage in a usual turn | 10 | 17 | 14 | 15 |
+| Damage in a usual turn | 12 | 20 | 17 | 21 |
 | Mana | 0 | 0 | 4 | 35 |
 | Save DC of Special Delivery | — | — | 13 | 15 |
 | Perception | +2 | +4 | +2 | +3 |
@@ -97,7 +97,7 @@ Damage is against AC 11 at level 1 and AC 13 at level 5. The Sniper takes one sh
 
 ## How a Turn Goes
 
-**Sniper.** Aim with Breathe Out, then shoot. At level 5, the attack is +7 with advantage. It hits AC 13 more than nine times in ten, for 5d6 damage. Before they have Breathe Out, use the other action to spot or move. If there is time before the fight, hide first. If an enemy gets close, use Step Back.
+**Sniper.** Aim with Breathe Out, then shoot. At level 5, the attack is +7 with advantage. It hits AC 13 more than nine times in ten, for 5d6 + 3 damage. Before they have Breathe Out, use the other action to spot or move. If there is time before the fight, hide first. If an enemy gets close, use Step Back.
 
 **Tinkerer.** Make a full attack combo: two shots from one hand and one from the other. Studious at level 2 adds Perception to every roll. On a hit, use Special Delivery. Glue slows an enemy who is running at an ally; Flash weakens an enemy who is already close. Use Call the Shot on the last attack, so a miss costs less.
 
