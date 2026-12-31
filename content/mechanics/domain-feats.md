@@ -22,6 +22,8 @@ At the end of each Long Rest, the Barrier gives temporary HP.
 
 The Barrier can be recharged as an action, at 5 HP for each point of mana spent. One recharge can spend no more mana than the caster's Force level.
 
+The Barrier can never hold more HP than a Long Rest gives it, however it is restored.
+
 ### Force Level 2
 
 The caster's Imagination now strengthens the Barrier.

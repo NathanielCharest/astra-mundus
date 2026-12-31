@@ -29,9 +29,9 @@ A discipline is a Weapon Style, a magic affinity or a Knowledge Base. The penalt
 
 | Severity | Penalty | Treatment DC | Treatment gauge |
 | --- | --- | --- | --- |
-| Minor | -1 | 11 | 2 |
-| Serious | -2 | 14 | 4 |
-| Grave | -4 | 17 | 6 |
+| Minor | -1 | 11 | 5 |
+| Serious | -2 | 14 | 12 |
+| Grave | -4 | 17 | 25 |
 
 A Grave one can ask for more than patience. The DM can set a condition that has to be met before treatment does any good: a special facility, a [Long Term Project](/mechanics/knowledge-bases/) that has to be finished first, or something else that suits the harm.
 
@@ -50,6 +50,8 @@ An attempt at treatment is a Deconstruction roll, against the DC of the Injury o
 Each success fills one point of the gauge. When the gauge is full, the Injury or Trauma is gone, and its penalty with it. A failed attempt costs nothing but the attempt.
 
 Treatment happens during a [Long Rest](/mechanics/long-rest/). Every character gets one attempt for free, and two more if they spend an activity on it. A character can treat themselves.
+
+It goes much faster with company. Four people who all sit down to it, one of them a good healer, will usually see off a Minor harm in a night, a Serious one in three, and a Grave one in eight. Somebody alone in a rented room should expect to be there for a while.
 
 ## Two Examples
 

@@ -48,7 +48,17 @@ A new character's scores come from the dice, and [Character Creation](/mechanics
 
 Skills can also be raised by themselves. Each skill point goes into one skill and adds +1 to it, on top of what the attribute gives. A skill can take up to 5 points this way until Master Level 10, when that limit comes off too.
 
-A new character starts with one skill point for each point of Willpower above 10, for the training they have already put themselves through. More come with [Master Levels](/mechanics/master-levels/).
+A new character also has some training behind them already. They get 1 point to spend for each point of Willpower above 10, and at creation each +1 in the same skill costs more than the last.
+
+| Bonus in one skill | Total cost at creation |
+| --- | --- |
+| +1 | 1 |
+| +2 | 3 |
+| +3 | 6 |
+| +4 | 10 |
+| +5 | 15 |
+
+The skill points that come with [Master Levels](/mechanics/master-levels/) are always worth +1 each.
 
 **Skill modifier = attribute modifier + skill points**
 
@@ -66,7 +76,7 @@ A few things are measured in reserves:
 
 | What | Which reserve |
 | --- | --- |
-| [Starting points](/mechanics/character-creation/) for Styles, affinities and Knowledge Bases, and starting skill points | The attribute's |
+| [Starting points](/mechanics/character-creation/) for Styles, affinities and Knowledge Bases, and starting training in skills | The attribute's |
 | [HP](/mechanics/health/) dice | Constitution |
 | [Mana](/mechanics/magic/) | Abstraction |
 | Dice for [Study, Practice and Train](/mechanics/long-rest/) | Working Recall, Imagination, or the Style's skill |
