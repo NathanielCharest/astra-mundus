@@ -32,7 +32,7 @@ Magic has five domains, and a character can have an affinity for any of them. An
 
 ## Affinity Levels
 
-Affinities follow the same rules as [Knowledge Bases](/mechanics/knowledge-bases/), with Abstraction in the place of Memory. At character creation, you have points to spend on affinities equal to your Abstraction modifier. If the modifier is zero or lower, Abstraction gives you none.
+Affinities follow the same rules as [Knowledge Bases](/mechanics/knowledge-bases/), with Abstraction in the place of Memory. At character creation, you have points to spend on affinities equal to your Abstraction modifier. If the modifier is zero or lower, Abstraction gives you none. The same points also pay for the Studious [Weapon Style](/mechanics/weapon-styles/).
 
 | Starting level | Total cost |
 | --- | --- |

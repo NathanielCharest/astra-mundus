@@ -5,6 +5,7 @@ order: 6
 related:
   - attributes-and-skills
   - proficiency
+  - weapon-styles
 ---
 
 An attack is rolled on the d20, like anything else that might go wrong. The kind of attack decides the skill.
@@ -24,6 +25,12 @@ A melee weapon wants Stability because a blow is only as good as the footing und
 The base attack bonus is the relevant skill plus the proficiency bonus.
 
 **Base attack bonus = skill modifier + proficiency bonus**
+
+## Critical Hits
+
+A natural 20 on an attack roll is a critical hit, and it doubles the damage dice.
+
+Some abilities widen a weapon's critical range. With +1 to the range, a natural 19 is a critical hit as well; with +3, anything from 17 up.
 
 ## AC
 
