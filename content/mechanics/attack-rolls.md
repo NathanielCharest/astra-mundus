@@ -27,6 +27,8 @@ When you fight in a [Weapon Style](/mechanics/weapon-styles/), the Style decides
 
 A ranged weapon never uses Strength. Where a Style would call for it, roll Precision instead.
 
+How far a weapon reaches is listed with the [weapon](/mechanics/weapons/#range).
+
 These are general rules, and some weapons will be exceptions.
 
 Left to itself, a melee weapon wants Stability because a blow is only as good as the footing under it. A ranged weapon wants Precision because the shot cannot be corrected once it has left. A reactive attack wants Perception because the opening has to be seen before it can be taken.

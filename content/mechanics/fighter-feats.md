@@ -108,7 +108,7 @@ While the fighter is in spotting, and an enemy moves to within reach of their me
 
 ### Measured Strike
 
-*Requires Poise level 1. Damage. Once per turn. For Rogues.*
+*Requires Poise level 1. Damage. Once per turn. For Rogues and Snipers.*
 
 Once per turn, on a turn when the fighter does not make a full attack combo, a single attack that hits deals an extra 2d6 damage.
 
@@ -124,7 +124,7 @@ Once per round, when a melee attack misses the fighter, the attacker takes 1d4 d
 
 ### Loose and Gone
 
-*Requires Poise level 1. Movement. Once per turn. For Rogues.*
+*Requires Poise level 1. Movement. Once per turn. For Rogues and Snipers.*
 
 Once per turn, after making a ranged attack, the rogue can move up to half their base move speed without spending an action.
 
@@ -132,19 +132,43 @@ Once per turn, after making a ranged attack, the rogue can move up to half their
 
 ### Quiet Shot
 
-*Requires Poise level 1. Utility. Always on. For Rogues.*
+*Requires Poise level 1. Utility. Always on. For Rogues and Snipers.*
 
 When the rogue makes a ranged attack from stealth and misses, the attack does not end the stealth.
 
 *(An arrow in the doorframe only proves that somebody owns a bow.)*
 
+### Breathe Out
+
+*Requires Poise level 1. Accuracy. One action. For Snipers.*
+
+The fighter spends an action to take aim at one creature they can see. Their next ranged attack against it, before the end of their next turn, has advantage. If they move first, the aim is lost.
+
+*(The shot goes between one heartbeat and the next, and there is more room in there than people think.)*
+
+### A Long Way Off
+
+*Requires Poise level 1. Damage. Once per turn. For Snipers.*
+
+Once per turn, when a ranged weapon attack hits a creature at least 60 feet away, it deals an extra 1d6 damage.
+
+*(Nobody ducks for a thing they have not heard yet.)*
+
 ### Pinning Shot
 
-*Requires Poise level 2. Control. Once per turn. For Rogues.*
+*Requires Poise level 2. Control. Once per turn. For Rogues and Snipers.*
 
 Once per turn, when the rogue makes a ranged attack with advantage and hits, the target's move speed is halved until the end of its next turn.
 
 *(A boot, a hem, the loose part of a sleeve.)*
+
+### Through the Gap
+
+*Requires Poise level 2. Accuracy. Once per turn. For Snipers.*
+
+Once per turn, before making a ranged attack, the fighter can pick out the place that is not covered. The attack ignores the target's [shield](/mechanics/armor/#shields) and any hardening its armor has.
+
+*(Every suit of armor has to let its owner look out.)*
 
 ## Aggression
 
@@ -375,6 +399,38 @@ Once per turn, when the fighter hits a creature they already hit on an earlier t
 Once per turn, after rolling damage for an attack, the fighter can change one of the weapon's damage dice to its highest number.
 
 *(Everything breaks somewhere first.)*
+
+### Call the Shot
+
+*Requires Studious level 1. Damage. Once per turn. For Tinkerers.*
+
+Once per turn, before making a ranged attack, the fighter can say out loud what it is going to hit. If the attack hits, it deals an extra 1d6 damage. If it misses, the fighter has -2 on attack rolls until the end of their next turn.
+
+*(Third button from the top. No, the top.)*
+
+### Bank Shot
+
+*Requires Studious level 1. Utility. Once per turn. For Tinkerers.*
+
+Once per turn, the fighter can bounce a ranged attack off something solid within 10 feet of the target. It can reach a target around a corner, if the fighter knows where they are, and it cannot be spotted.
+
+*(The wall was always going to be there. It seemed a shame not to include it.)*
+
+### Special Delivery
+
+*Requires Studious level 1 and Transformation level 1. Damage and Control. Once per turn. For Tinkerers.*
+
+Once per turn, when a ranged weapon attack hits, the fighter can spend 1 mana to have had something in the tip of it. They choose what it was.
+
+| Delivery | What it does |
+| --- | --- |
+| Fire | An extra 1d4 heat damage, or 2d4 from Transformation level 3 |
+| Glue | The target makes a Brace saving throw, or its move speed is halved until the end of its next turn |
+| Flash | The target makes a Reaction saving throw, or it has -2 on attack rolls until the end of its next turn |
+
+**Save DC = 10 + Deconstruction modifier**
+
+*(They are labeled. The labels have been wrong before.)*
 
 ### Take the Leg
 

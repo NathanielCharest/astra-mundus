@@ -16,7 +16,7 @@ Some Feats come out of a [Knowledge Base](/mechanics/knowledge-bases/). There ar
 
 ### Eyelines
 
-*Requires Kinesthetic level 1. Movement. One action. For Rogues.*
+*Requires Kinesthetic level 1. Movement. One action. For Rogues and Snipers.*
 
 The character keeps track of their enemies' sight lines in combat. They can enter [stealth](/mechanics/taking-a-turn/) as a single action, if they can reasonably claim to be outside their enemies' vision.
 
