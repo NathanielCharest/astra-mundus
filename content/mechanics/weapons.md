@@ -30,7 +30,7 @@ Weapons deal **Piercing**, **Slashing** or **Impact** damage. The type matters m
 
 Most weapons land a [critical hit](/mechanics/attack-rolls/) only on a natural 20. A few are keen enough to do it on a 19 as well.
 
-Some Styles also widen the critical range. The two do not add together: use whichever range is wider. A Rapier used with Grace at level 4 still lands its critical hits on 19 and 20.
+Some Styles also widen the critical range. In general the two do not add together: use whichever range is wider. Grace at level 4 is the exception, and stacks with the weapon. In a Grace attack combo at that level, a Rapier lands its critical hits on anything from 18 up. Level 5 does not stack, so the same combo then crits from 17 up.
 
 ## Masterwork
 
@@ -44,11 +44,11 @@ These are conventional weapons to start from, and the DM can add to them or chan
 
 | Weapon | Damage | Type | Critical on | Styles |
 | --- | --- | --- | --- | --- |
-| Dagger | 1d4 | Piercing | 19–20 | Grace, Studious |
+| Dagger | 1d4 | Piercing | 19–20 | Grace, Poise, Studious |
 | Hatchet | 1d4 | Slashing | 20 | Grace, Aggression |
 | Club | 1d4 | Impact | 20 | Aggression, Defense |
 | Shortsword | 1d6 | Piercing | 20 | Grace, Poise |
-| Rapier | 1d6 | Piercing | 19–20 | Grace, Studious |
+| Rapier | 1d6 | Piercing | 19–20 | Grace, Poise, Studious |
 | Mace | 1d6 | Impact | 20 | Aggression, Defense |
 | Spear | 1d6 | Piercing | 20 | Poise, Defense |
 | Longsword | 1d6 | Slashing | 20 | All five |

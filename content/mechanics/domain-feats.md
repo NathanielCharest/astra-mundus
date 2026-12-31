@@ -1,7 +1,7 @@
 ---
 title: Domain Feats
 subtitle: What a mage becomes
-order: 13
+order: 14
 related:
   - magic
   - force-magic
@@ -208,18 +208,22 @@ The caster may cast any spell for one less point of mana if they spend both acti
 
 ### Thermal Level 2
 
-Once per combat round, when the caster damages an enemy with cold, they may use a reaction to roll an Imagination check against DC 18. If it succeeds, they recover 1 point of mana. The reaction is spent either way.
+Once per combat round, when the caster damages an enemy with cold from a spell that cost them mana, they may use a reaction to roll an Imagination check against DC 18. If it succeeds, they recover 1 point of mana. The reaction is spent either way.
 
 ### Thermal Level 3
 
 Whenever the caster casts a spell, they may use a reaction to cast a Thermal spell immediately after it. The Thermal spell's mana cost has to be equal to or less than the first spell's, and it is paid as normal.
 
+Two spells that close together do not always come apart cleanly, and the second can **backfire**. When the caster casts a spell with this reaction, they make a Focus saving throw. On a failure, they take half the damage they rolled for that spell.
+
+**Backfire DC = 10 + the spell's ordinary mana cost**
+
 Heat and cold also begin to answer each other. When the caster deals damage of one kind to a single target within 10 feet, they may use a reaction to deal half as much again of the other. The caster takes the extra damage too.
 
 | Damage dealt | Extra damage |
 | --- | --- |
-| Fire | Half as much, as cold |
-| Cold | Half as much, as fire |
+| Heat | Half as much, as cold |
+| Cold | Half as much, as heat |
 
 ### Thermal Level 4
 
@@ -231,4 +235,4 @@ When the caster casts a Thermal spell as a reaction, they may regain the reactio
 
 ### Thermal Level 6
 
-Once per Long Rest, when the caster casts a Thermal spell, they may cast another as a reaction without spending mana. The free spell's ordinary mana cost has to be equal to or less than the first spell's.
+Once per Long Rest, when the caster casts a Thermal spell, they may cast another as a reaction without spending mana. The free spell's ordinary mana cost has to be equal to or less than the first spell's, and it can backfire like any other.
