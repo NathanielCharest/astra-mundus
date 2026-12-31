@@ -64,11 +64,13 @@ export const collections = {
     loader: entries('mechanics'),
     schema: base.extend({
       // The heading this chapter sits under in the rules menu.
-      group: z.enum(['Characters', 'Combat', 'Health and Rest', 'Magic', 'Feats', 'Example Builds']),
+      group: z.enum(['Characters', 'Combat', 'Health and Rest', 'Magic', 'Crafting', 'Feats', 'Example Builds']),
       // For chapters of Feats: the heading level (2 or 3) that starts each Feat.
       featHeading: z.number().optional(),
       // For chapters of spells: the heading level that starts each spell.
       spellHeading: z.number().optional(),
+      // For the chapter of ingredients: the heading level that starts each ingredient.
+      ingredientHeading: z.number().optional(),
       related: refs,
     }),
   }),

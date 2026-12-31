@@ -1,0 +1,108 @@
+---
+// The Ingredients chapter, as cards with filters.
+import Layout from '../../layouts/Layout.astro';
+import { alchemy, biomes, fields, fill, uses } from '../../alchemy';
+import { findEntry } from '../../entries';
+import { plain } from '../../rules';
+import { getEntry } from 'astro:content';
+
+const chapter = (await getEntry('mechanics', 'ingredients'))!;
+const intro = chapter.rendered!.html.split(/(?=<h2 )/)[0];
+const related = await Promise.all(chapter.data.related.map(async (name) => (await findEntry(name))!));
+const { ingredients, strengths, cores, uses: adds } = await alchemy();
+const groups = strengths.map((strength, rarity) => ({
+  strength,
+  id: strength.name.toLowerCase().replaceAll(' ', '-'),
+  ingredients: ingredients.filter((ingredient) => ingredient.rarity === rarity),
+}));
+const filters = [
+  { label: 'Core', name: 'core', any: 'Any Core', options: Object.keys(cores).sort() },
+  { label: 'Use', name: 'use', any: 'Any Use', options: uses },
+  { label: 'Biome', name: 'biome', any: 'Anywhere', options: biomes },
+  { label: 'Knowledge', name: 'field', any: 'Any kind', options: fields },
+];
+---
+
+<Layout title={chapter.data.title} path="/mechanics/ingredients/">
+  <p class="crumb">{chapter.data.group}</p>
+  <h1>{chapter.data.title}</h1>
+  <p class="lead">{chapter.data.subtitle}</p>
+  <div class="rules-text" set:html={intro} />
+  <form class="filters four" id="filters" data-noun="ingredient">
+    <label class="wide">
+      Name or effect
+      <input type="search" name="q" placeholder="honey, heat, hardening" autocomplete="off" />
+    </label>
+    {
+      filters.map(({ label, name, any, options }) => (
+        <label>
+          {label}
+          <select name={name}>
+            <option value="">{any}</option>
+            {options.map((option) => (
+              <option>{option}</option>
+            ))}
+          </select>
+        </label>
+      ))
+    }
+    <p class="count"><span id="count" aria-live="polite">{ingredients.length} ingredients</span> <button type="reset" hidden>Clear filters</button></p>
+  </form>
+  <p class="none" id="none" hidden>No ingredient matches all of that. Try clearing a filter.</p>
+  <nav class="jumps" aria-label="Jump to">
+    {groups.map(({ strength, id }) => <a href={`#${id}`}>{strength.name}</a>)}
+  </nav>
+  {
+    groups.map(({ strength, id, ingredients }) => (
+      <section data-group>
+        <h2 id={id}>{strength.name}</h2>
+        <div class="cards">
+          {ingredients.map((item) => (
+            <article
+              data-entry
+              data-core={item.core}
+              data-use={item.use}
+              data-biome={item.biomes.join('|')}
+              data-field={item.field}
+              data-text={plain(
+                `${item.title} ${strength.name} ${item.field} ${item.use} ${item.core} ${item.biomes.join(' ')} ${cores[item.core]}`,
+              ).toLowerCase()}
+            >
+              <div class={`card ${id}`}>
+                <h3 id={item.id}>{item.title}</h3>
+                <p class="card-line">
+                  {strength.name} · {item.core}
+                </p>
+                <dl>
+                  <div>
+                    <dt>Knowledge</dt>
+                    <dd>{item.field}</dd>
+                  </div>
+                  <div>
+                    <dt>Found in</dt>
+                    <dd>{item.biomes.join(', ')}</dd>
+                  </div>
+                </dl>
+                <div class="rules-text">
+                  <p>
+                    <strong>As a Core:</strong> <Fragment set:html={fill(cores[item.core], strength)} />.
+                  </p>
+                  <p>
+                    <strong>As a Reagent, {item.use}:</strong> <Fragment set:html={adds[item.use].adds} />.
+                  </p>
+                </div>
+                <p class="flavor">(<Fragment set:html={item.flavor} />)</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))
+  }
+  <p class="related">
+    <strong>Related:</strong>{' '}
+    {related.map(({ title, href }, index) => <>{index > 0 && ' · '}<a href={href}>{title}</a></>)}
+  </p>
+</Layout>
+
+<script src="../../scripts/finder.ts"></script>

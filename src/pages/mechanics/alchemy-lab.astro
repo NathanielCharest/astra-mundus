@@ -1,0 +1,43 @@
+---
+// Two tools: one goes foraging, and one works out a recipe. The rules they use are read from the Potions chapter.
+import Layout from '../../layouts/Layout.astro';
+import { alchemy, biomes, fields, uses } from '../../alchemy';
+
+const data = await alchemy();
+---
+
+<Layout title="Alchemy Lab" path="/mechanics/alchemy-lab/">
+  <h1>Alchemy Lab</h1>
+  <p class="lead">Find something, and see what it turns into.</p>
+  <p class="tip">
+    The rules are in <a href="/mechanics/potions/">Potions</a>, and everything on the shelf is in{' '}
+    <a href="/mechanics/ingredients/">Ingredients</a>.
+  </p>
+  <noscript><p>The Lab needs JavaScript. The rules work just as well with dice.</p></noscript>
+
+  <h2 id="forage">Go Foraging</h2>
+  <form class="filters four" id="forage-form">
+    <label>Biome <select name="biome">{biomes.map((biome) => <option>{biome}</option>)}</select></label>
+    <label>Knowledge <select name="field">{fields.map((field) => <option>{field}</option>)}</select></label>
+    <label>Your bonus <input type="number" name="bonus" placeholder="0" min="-5" max="40" /></label>
+    <label>Your d20 <input type="number" name="roll" placeholder="Roll for me" min="1" max="20" /></label>
+    <p class="wide hint">The bonus is Perception + your Knowledge Base level, and proficiency if you have it.</p>
+    <p class="count"><button class="go">Forage</button> <button type="button" id="copy" hidden>Copy the list</button></p>
+  </form>
+  <div id="found" aria-live="polite"></div>
+
+  <h2 id="bench">The Bench</h2>
+  <form class="filters four" id="bench-form">
+    <label class="wide">Built on <select name="core"></select></label>
+    {uses.map((use) => <label>{use} <select name={use.toLowerCase()} /></label>)}
+    <label>Your bonus <input type="number" name="skill" placeholder="0" min="-5" max="40" /></label>
+    <p class="wide hint">
+      The bonus is Deconstruction + the Knowledge Base for the Core, and proficiency if you have it. Only Reagents rare enough for
+      the Core are listed.
+    </p>
+  </form>
+  <div class="card potion" id="potion" aria-live="polite"></div>
+  <script is:inline type="application/json" id="alchemy" set:html={JSON.stringify(data).replaceAll('</', '<\\/')} />
+</Layout>
+
+<script src="../../scripts/alchemy.ts"></script>

@@ -30,7 +30,8 @@ There is time for **two activities** in a Long Rest.
 | Practice | Adds experience to a [magic affinity](/mechanics/magic/), or works toward trading a [Memorized spell](/mechanics/magic/#memorized-spells) |
 | Train | Adds experience to a [Weapon Style](/mechanics/weapon-styles/) |
 | Treatment | Two more attempts to treat an Injury or Trauma, the character's own or another's |
-| Crafting | Potion synthesis or smithing |
+| Forage | Looks for [ingredients](/mechanics/potions/#foraging) nearby |
+| Crafting | [Potion synthesis](/mechanics/potions/#brewing) or smithing |
 | Assist | Helps with a party member's Long Term Project |
 | Invention | Sets a new [Long Term Project](/mechanics/knowledge-bases/), from Knowledge Base level 3 |
 
