@@ -5,6 +5,7 @@ order: 9
 related:
   - force-magic
   - master-levels
+  - attributes-and-skills
 ---
 
 Magic has five domains, and a character can have an affinity for any of them. An affinity lets you cast spells from its domain. Each domain also has a Feat of its own; if you have chosen that Feat, every level of the affinity makes it stronger.
@@ -53,3 +54,34 @@ Every spell lists the Casting Elements it is made of. There are four kinds.
 | Channeling | Holds their focus on the casting |
 
 The spell says whether it needs only one of its listed elements or all of them. Casting with one element takes one action. Casting with more than one takes both actions of a [turn](/mechanics/taking-a-turn/).
+
+## Casting Rolls
+
+The Casting Element decides which skill the caster rolls.
+
+| Casting Element | Skill |
+| --- | --- |
+| Incantation | Working Recall (MEM) |
+| Sigil | Precision (DEX) |
+| Material | Deconstruction (ABS) |
+| Channeling | Focus (WIL) |
+
+A spell that needs all of its elements uses whichever of their skills the caster is best at.
+
+**d20 + skill modifier + affinity level + proficiency bonus**
+
+The affinity is the one for the spell's domain. The proficiency bonus applies if the caster is proficient in casting rolls.
+
+## Mana
+
+Every character has a pool of mana. At base, it is their Master Level multiplied by their Imagination modifier.
+
+**Mana = Master Level × Imagination modifier**
+
+A character at Master Level 3 with an Imagination modifier of +4 has 12 mana.
+
+## Channeling
+
+A caster can have only one channeled spell at a time.
+
+Damage can interrupt a channeled spell, and so can certain special actions and spells. In general, the caster defends against the interruption with a Focus or an Insouciance roll.
