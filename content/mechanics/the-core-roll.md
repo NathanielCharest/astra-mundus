@@ -5,17 +5,18 @@ order: 1
 related:
   - attributes-and-skills
   - knowledge-bases
+  - proficiency
 ---
 
 Everything in Astra Mundus that might go wrong goes through the same die. The d20 sits at the center of the game, and the smaller dice answer to it.
 
 ## Rolling the d20
 
-When a character tries something and the outcome is in doubt, the player rolls a d20 and adds what the character brings to the attempt: the modifier of the attribute behind it, and the level of a Knowledge Base if one applies. The total is measured against a Difficulty Class, or DC, which says how hard the thing is to do. Meet it or beat it, and the attempt succeeds.
+When a character tries something and the outcome is in doubt, the player rolls a d20 and adds what the character brings to the attempt: the modifier of the attribute behind it, the level of a Knowledge Base if one applies, and the proficiency bonus if the character is proficient. The total is measured against a Difficulty Class, or DC, which says how hard the thing is to do. Meet it or beat it, and the attempt succeeds.
 
-**d20 + attribute modifier + Knowledge Base level ≥ DC**
+**d20 + attribute modifier + Knowledge Base level + proficiency bonus ≥ DC**
 
-The base DC is 11. Against it, a person of perfectly average ability and no particular knowledge succeeds half the time.
+The base DC is 11. Against it, a person of perfectly average ability and no particular training succeeds half the time.
 
 If there is no doubt, there is no roll.
 

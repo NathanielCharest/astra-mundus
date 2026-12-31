@@ -1,7 +1,7 @@
 ---
 title: Health
 subtitle: How much you can take
-order: 5
+order: 6
 related:
   - attributes-and-skills
 ---

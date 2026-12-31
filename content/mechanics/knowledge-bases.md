@@ -22,7 +22,9 @@ There are seven.
 
 The skill says how a character goes about something, and the Knowledge Base says what they understand about it. When a Knowledge Base applies to the attempt, its level is added to the attribute modifier.
 
-**d20 + attribute modifier + Knowledge Base level ≥ DC**
+**d20 + attribute modifier + Knowledge Base level + proficiency bonus ≥ DC**
+
+[Proficiency](/mechanics/proficiency/) has its own chapter, and only counts for a character who has it.
 
 The same skill turns to different work depending on what stands behind it. Deconstruction with Industrial opens a lock; with Arcane, it unpicks a spell; with Psychological, it finds the crack in somebody's story.
 

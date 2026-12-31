@@ -1,9 +1,10 @@
 ---
 title: Attack Rolls
 subtitle: Which skill does the hitting
-order: 4
+order: 5
 related:
   - attributes-and-skills
+  - proficiency
 ---
 
 An attack is rolled on the d20, like anything else that might go wrong. The kind of attack decides the skill.

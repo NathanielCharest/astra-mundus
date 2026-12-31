@@ -1,7 +1,7 @@
 ---
 title: Taking a Turn
 subtitle: Two actions and a reaction
-order: 6
+order: 7
 related:
   - attack-rolls
 ---
@@ -29,11 +29,11 @@ A reaction happens outside your own turn. There are two ways to use one.
 
 **Prepared.** Spend an action on your turn to prepare a reaction. It can then be any action, taken at another moment in the turn order, up until your next turn.
 
-**Unprepared.** If you have spotted an attack, you can parry it or dodge it without preparing.
+**Unprepared.** If you have spotted an attack, you can parry it or dodge it without preparing. Only a melee attack can be parried.
 
 ## Spotting
 
-Entering spotting means giving up an action to watch for what is coming. While you are in it, roll Perception whenever someone attacks you. If you meet or beat their attack roll, the attack is **spotted**. Your proficiency bonus does not normally apply to this roll.
+Entering spotting means giving up an action to watch for what is coming. While you are in it, roll Perception whenever someone attacks you. If you meet or beat their attack roll, the attack is **spotted**. At base, your proficiency bonus does not apply to this roll.
 
 **d20 + Perception ≥ attack roll**
 
@@ -41,11 +41,11 @@ You can do this as many times as you are attacked, but only against the first at
 
 ## Parry
 
-A parry answers a spotted attack, and it is performed with a melee weapon. There is no second roll: the attack is blocked, and you get a free attack in return. The free attack is a reactive one, so it uses Perception.
+A parry answers a spotted attack, and it is performed with a melee weapon. You cannot parry a ranged attack. There is no second roll: the attack is blocked, and you get a free attack in return. The free attack is a reactive one, so it uses Perception.
 
 ## Dodge
 
-A dodge adds your Nimbleness modifier to your AC. It always adds at least 1, however low the modifier goes.
+A dodge adds your Nimbleness modifier to your AC. It always adds at least 1, however low the modifier goes. Unlike a parry, it works against ranged attacks.
 
 ## Full Attack Combo
 
