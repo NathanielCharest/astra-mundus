@@ -23,3 +23,9 @@ A melee weapon wants Stability because a blow is only as good as the footing und
 The base attack bonus is the relevant skill plus the proficiency bonus.
 
 **Base attack bonus = skill + proficiency bonus**
+
+## AC
+
+An attack is rolled against the target's AC, which is 10 plus their Reaction.
+
+**AC = 10 + Reaction**
