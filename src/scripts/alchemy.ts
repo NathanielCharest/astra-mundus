@@ -1,5 +1,6 @@
 // The Alchemy Lab: foraging and brewing, by the numbers in the Potions chapter.
 import type { Alchemy, Ingredient } from '../alchemy';
+import { potionName } from '../potion-name';
 
 const data: Alchemy = JSON.parse(document.querySelector('#alchemy')!.textContent!);
 const { ingredients, strengths, cores, uses, finds, rarities } = data;
@@ -124,12 +125,6 @@ function shelve(core: Ingredient, use: string, wanted: string) {
   return byId(select.value);
 }
 
-function name(strength: string, kinds: string[]) {
-  if (kinds.length === 1 && kinds[0] === 'Poison') return `${strength} Poison`;
-  if (kinds.length === 1 && kinds[0] === 'Volatile') return `${strength} Volatile Potion`;
-  return `${strength} Potion of ${kinds.join(' and ')}`;
-}
-
 function brew(wanted?: URLSearchParams) {
   const core = byId(control(bench, 'core').value) ?? ingredients[0];
   const reagents = Object.keys(uses).flatMap(
@@ -169,7 +164,7 @@ function brew(wanted?: URLSearchParams) {
     text.append(make('p', 'It is already Legendary, so the Augmentation only makes it harder to brew.'));
   }
   potion.replaceChildren(
-    make('h3', name(strength.name, kinds)),
+    make('h3', `${strength.name} ${potionName(kinds)}`),
     make('p', [core, ...reagents].map((item) => item.title).join(' + '), 'card-line'),
     details,
     text,

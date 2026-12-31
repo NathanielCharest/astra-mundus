@@ -521,6 +521,20 @@ footer {
 .card.legendary {
   --domain: #c2410c;
 }
+.card .brews {
+  display: table;
+  width: 100%;
+  margin: 0;
+  font-size: 0.9rem;
+}
+.brews :is(th, td) {
+  padding: 0.35rem 0.75rem 0.35rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+.brews a {
+  display: block;
+}
 .potion {
   margin-top: 1rem;
 }

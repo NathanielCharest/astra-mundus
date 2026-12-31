@@ -10,7 +10,7 @@ related:
   - knowledge-bases
 ---
 
-A potion is one ingredient that knows what it wants to be, and up to four others that help. This chapter covers finding them and brewing them. The [Alchemy Lab](/mechanics/alchemy-lab/) does the arithmetic, and can go foraging for you.
+A potion is one ingredient that knows what it wants to be, and up to four others that help. This chapter covers finding them and brewing them. The [Alchemy Lab](/mechanics/alchemy-lab/) does the arithmetic, and can go foraging for you. The [Apothecary](/mechanics/apothecary/) has every potion on its shelves, and what each one is brewed from.
 
 ## Ingredients
 
@@ -120,23 +120,23 @@ The strength of the potion fills in the numbers.
 
 The words in italics are the ones to look up.
 
-| Core | What it does |
-| --- | --- |
-| Healing | The drinker regains *dice* HP |
-| Mana | The drinker regains *dice* mana, up to their usual maximum |
-| Antidote | It ends one poison or disease in the drinker, if that is no stronger than the potion |
-| Poison | Whoever takes it is dealt *dice* poison damage, or half on a Conditioning save against DC *save* |
-| Volatile | It can be thrown up to 30 feet as an action, and deals *dice* heat damage to every creature within 5 feet of where it lands, or half on a Reaction save against DC *save* |
-| Attribute | The drinker adds *bonus* to every roll with the skills of that attribute, for *time* |
-| Swiftness | The drinker's move speed is 10 feet higher, for *time* |
-| Stoneskin | The drinker has a hardening of *bonus* against Piercing, Slashing and Impact damage, for *time* |
-| Quiet | The drinker makes no sound, and has advantage on rolls to enter stealth, for *time* |
-| Climbing | The drinker can walk on walls and ceilings at their usual speed, for *time* |
-| Flight | The drinker gains Flight, at their usual move speed, for a number of turns equal to *dice* |
-| Night Sight | The drinker sees in the dark as though it were day, for *time* |
-| Water Breathing | The drinker can breathe water as well as air, for *time* |
-| Loose Tongue | For *time*, the drinker has to make a Focus save against DC *save* each time they want to tell a lie |
-| Sleep | Whoever drinks it makes a Conditioning save against DC *save*, or sleeps for *time*. Any damage wakes them |
+| Core | What it does | Shelf |
+| --- | --- | --- |
+| Healing | The drinker regains *dice* HP | Remedies |
+| Mana | The drinker regains *dice* mana, up to their usual maximum | Remedies |
+| Antidote | It ends one poison or disease in the drinker, if that is no stronger than the potion | Remedies |
+| Attribute | The drinker adds *bonus* to every roll with the skills of that attribute, for *time* | Boosts |
+| Swiftness | The drinker's move speed is 10 feet higher, for *time* | Getting Around |
+| Stoneskin | The drinker has a hardening of *bonus* against Piercing, Slashing and Impact damage, for *time* | Boosts |
+| Quiet | The drinker makes no sound, and has advantage on rolls to enter stealth, for *time* | Getting Around |
+| Climbing | The drinker can walk on walls and ceilings at their usual speed, for *time* | Getting Around |
+| Flight | The drinker gains Flight, at their usual move speed, for a number of turns equal to *dice* | Getting Around |
+| Night Sight | The drinker sees in the dark as though it were day, for *time* | Getting Around |
+| Water Breathing | The drinker can breathe water as well as air, for *time* | Getting Around |
+| Poison | Whoever takes it is dealt *dice* poison damage, or half on a Conditioning save against DC *save* | Under the Counter |
+| Volatile | It can be thrown up to 30 feet as an action, and deals *dice* heat damage to every creature within 5 feet of where it lands, or half on a Reaction save against DC *save* | Under the Counter |
+| Loose Tongue | For *time*, the drinker has to make a Focus save against DC *save* each time they want to tell a lie | Under the Counter |
+| Sleep | Whoever drinks it makes a Conditioning save against DC *save*, or sleeps for *time*. Any damage wakes them | Under the Counter |
 
 Nothing below Very Rare has a Core of Mana. If it were easy to pick up off the ground, somebody would have paved it.
 
