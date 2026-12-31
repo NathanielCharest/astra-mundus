@@ -5,6 +5,7 @@ order: 4
 related:
   - attributes-and-skills
   - attack-rolls
+  - master-levels
 ---
 
 A character can be proficient in three kinds of thing:
