@@ -49,4 +49,4 @@ A dodge adds your Reaction modifier to your AC, on top of the Nimbleness already
 
 ## Full Attack Combo
 
-A full attack combo takes both of your actions. It is at least two attacks with the main hand and one with the off hand. The number of attacks can increase as a character levels a [Weapon Style](/mechanics/weapon-styles/).
+A full attack combo takes both of your actions. At base, it is two attacks with the main hand and one with the off hand. With a two-handed weapon, it is two attacks. The number of attacks can increase as a character levels a [Weapon Style](/mechanics/weapon-styles/).

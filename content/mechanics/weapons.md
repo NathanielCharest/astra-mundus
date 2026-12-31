@@ -57,6 +57,8 @@ The Longsword is special. It is the one conventional weapon that allows every St
 
 ### Two-Handed
 
+A two-handed weapon leaves no off hand, so its full attack combo starts at two attacks.
+
 | Weapon | Damage | Type | Critical on | Styles |
 | --- | --- | --- | --- | --- |
 | Quarterstaff | 2d4 | Impact | 20 | Poise, Defense, Studious |
