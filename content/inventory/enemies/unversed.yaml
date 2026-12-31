@@ -3,7 +3,7 @@ faction: Cult of Apep
 rank: 1
 level: 1
 role: Skirmisher
-description: The lowest rank of the Cult of Apep. They have not been taught any of the cult's magic. They have been given two blades, some venom, and a glass ampoule set between the ribs. They expect to use it.
+description: The lowest rank of the Cult of Apep. Most of them came in tired, and somebody was kind to them. They have been told that the world was a mistake and that it will be over soon. They believe the second part. They have two blades, some venom, and a glass ampoule set between the ribs. They expect to use it.
 scores:
   strength: 9
   dexterity: 14
@@ -37,4 +37,4 @@ tactics:
   - Drinks the Potion of Stoneskin before the fight, if there is time.
   - Puts Coil Venom on the sickle with Quick Dose, then makes a full attack combo. A slowed target cannot get clear of the ampoule.
   - At 4 HP or less, or after One More Breath, it moves next to as many enemies as it can and breaks the Rib Ampoule. This takes its whole turn.
-  - Never surrenders. It can be stopped by dropping it to 0 HP before its turn comes, or by staying more than 10 feet away.
+  - Never surrenders. It is frightened until the ampoule is in its hand, and then it is relieved. It can be stopped by dropping it to 0 HP before its turn comes, or by staying more than 10 feet away.

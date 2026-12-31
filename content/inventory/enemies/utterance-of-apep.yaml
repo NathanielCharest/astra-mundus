@@ -3,7 +3,7 @@ faction: Cult of Apep
 rank: 8
 level: 7
 role: Support
-description: The cult's healer. An Utterance decides what is allowed to mend and what is not.
+description: The cult's healer. To an Utterance, a wound is the world letting go of someone, and healing only makes them stay. It heals the cult because the work is not finished. It is sorry each time.
 scores:
   strength: 16
   dexterity: 10
@@ -63,5 +63,5 @@ powers:
 tactics:
   - Stays in the middle of the fight, so that Aura of Withering covers the enemy's front line.
   - Heals the cult with Green Rain. Shepherd and Thorns then protect the one that matters most.
-  - Keeps its reaction for Unraveling Vitality. The party's healer learns to stop.
+  - Keeps its reaction for Unraveling Vitality. It asks the party's healer, gently, why they keep doing this to people.
   - Uses Command of Pain on whoever is about to break through.

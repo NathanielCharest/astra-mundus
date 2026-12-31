@@ -4,7 +4,7 @@ rank: 12
 level: 20
 role: Leader
 boss: 5
-description: What the cult has been praying to, or a piece of it small enough to fit. It is as large as a house. It does not hate anyone. It is only finishing something.
+description: What was there before the gods made anything, or a piece of it small enough to fit. It is as large as a house, and mostly it is an absence of that size. It does not hate the world. It does not believe in the world. Where it has passed, there is emptiness and shadow, and no sign that this was ever otherwise.
 scores:
   strength: 26
   dexterity: 18
@@ -97,4 +97,4 @@ tactics:
   - Starts with Voice of the Void. Then alternates Unmake Reality with the Maws of the Coil.
   - Uses Out of Turn after three different enemies every round, and saves one use for a caster.
   - Swallows the light once in each of the first three rounds. The third time is permanent.
-  - Ignores anyone who runs. Follows anyone who prays.
+  - Ignores anyone who runs. Follows anyone who prays, because somebody might answer.

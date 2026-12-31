@@ -3,7 +3,7 @@ faction: Cult of Apep
 rank: 4
 level: 3
 role: Shooter
-description: A hunter who has changed what they hunt. The arrows are thin and black, and one is usually enough to slow a horse.
+description: A hunter who has changed what they hunt. They used to thank the animal. Now they apologize to it, for having been made at all. The arrows are thin and black, and one is usually enough to slow a horse.
 scores:
   strength: 9
   dexterity: 17
@@ -40,4 +40,4 @@ tactics:
   - Shoots from hiding with Coil Venom on the arrow. A slowed target is easier for everyone.
   - Looks for a target that is already held or slowed, for Cruel Precision.
   - Enters stealth again after each volley, if there is cover.
-  - Has no ampoule, and does not stay to be caught.
+  - Has no ampoule, and does not stay to be caught. It wants the quiet at the end, but it is not in a hurry yet.

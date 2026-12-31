@@ -3,7 +3,7 @@ faction: Cult of Apep
 rank: 5
 level: 3
 role: Mage
-description: The first rank allowed to hold the magic. They have learned that everything is held together by something, and how to find where it is tied.
+description: The first rank allowed to hold the magic, and the first to be told why. The gods made the world, and they should not have. Before it there was emptiness and shadow, and nothing in it was ever hurt. An Initiate has just understood this and wants very much to share it.
 scores:
   strength: 10
   dexterity: 12
@@ -51,4 +51,4 @@ tactics:
   - Casts Everything Rots on a group, even when an Unversed is in it.
   - Uses Spoil on a target that is about to be healed.
   - Finishes the weakest enemy itself, for Fed by Endings.
-  - Will talk if captured. It believes that explaining is a kindness.
+  - Will talk if captured. It believes that explaining is a kindness, and it is hurt when nobody is comforted.
