@@ -3,7 +3,7 @@ faction: Cult of Apep
 rank: 9
 level: 7
 role: Shooter
-description: The cult's executioner. A Fang needs one arrow to hold a target still and one more to finish.
+description: The cult's executioner. A Fang does not think of it as killing. It is correcting an error, one at a time, and it regrets that there are so many. It needs one arrow to hold a target still and one more to finish.
 scores:
   strength: 11
   dexterity: 20
@@ -58,4 +58,4 @@ tactics:
   - Shoots from the dark with Fang Venom on the first arrow of a combo. The others get Cruel Precision.
   - Uses the Entropic Arrow when three enemies stand in a line.
   - Shadowsteps when it is found, and shoots with advantage from the new place.
-  - Goes after a held target with the dagger only when nobody else is close.
+  - Goes after a held target with the dagger only when nobody else is close. It covers their eyes first.

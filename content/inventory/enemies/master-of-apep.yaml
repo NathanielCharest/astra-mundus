@@ -3,7 +3,7 @@ faction: Cult of Apep
 rank: 10
 level: 10
 role: Mage
-description: A Master leads a whole circle of the cult and has read the last page of its scripture. In dim light, its edges do not hold still.
+description: A Master leads a whole circle of the cult and has read the last page of its scripture. The page is blank. A Master no longer hopes for the emptiness, because it can already see it, through people and walls and the sky. In dim light, its own edges do not hold still.
 scores:
   strength: 10
   dexterity: 16
@@ -84,5 +84,5 @@ tactics:
   - Keeps cultists around it and the lights out. Bright light turns off its aura.
   - Opens with Withering Command, then Come Undone at rank 5 on one of the creatures that failed.
   - Every spell of rank 3 or higher also feeds the cultists through Living Entropy.
-  - Saves Unmake Entirely for somebody the party loves, and says the name first.
+  - 'Saves Unmake Entirely for somebody the party loves, and says the name first. It means this as the greatest gift it has: never to have been made.'
   - It has to be beaten twice. World Without Form leaves it weak, but not harmless.

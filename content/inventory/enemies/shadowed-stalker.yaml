@@ -3,7 +3,7 @@ faction: Cult of Apep
 rank: 2
 level: 2
 role: Skirmisher
-description: An Unversed who lived long enough to be taught something. It still has the ampoule, and by now it has stopped thinking about it.
+description: An Unversed who lived long enough to be taught something. It has learned to sit in the dark without a lamp and to like it there. It still has the ampoule, and by now it has stopped thinking about it.
 scores:
   strength: 10
   dexterity: 16
@@ -41,3 +41,4 @@ tactics:
   - Puts Coil Venom on a sickle with Quick Dose, then makes a full attack combo.
   - Slips between enemies with Shadowcoil Reflexes so that they stand close together.
   - Breaks the Rib Ampoule at 5 HP or less, if two enemies are near.
+  - Does not talk about the gods. If asked, it says that it sleeps better now.

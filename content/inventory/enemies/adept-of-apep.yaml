@@ -3,7 +3,7 @@ faction: Cult of Apep
 rank: 7
 level: 7
 role: Mage
-description: An Adept has undone a person and watched it happen. It did not upset them. That was the test.
+description: An Adept has undone a person and watched it happen. It looked for the thing that was lost, and found that nothing was. It has no more doubts, and it has stopped using its own name.
 scores:
   strength: 9
   dexterity: 14
@@ -60,6 +60,6 @@ powers:
     proposed: true
 tactics:
   - Marks the toughest enemy with Evil Eye, then casts Come Undone on them.
-  - Uses Expendable Pawns on a cultist who is about to fall anyway.
+  - Uses Expendable Pawns on a cultist who is about to fall anyway. It thanks them. They thank it back.
   - Moves with Shadowstep whenever a fighter reaches it.
   - Casts Look Away and leaves when it runs out of cultists.

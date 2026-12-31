@@ -3,7 +3,7 @@ faction: Cult of Apep
 rank: 11
 level: 10
 role: Leader
-description: The cult's general, in plate the color of old blood. Cultists who die near a Curse are not wasted.
+description: The cult's general, in plate the color of old blood. A Curse has forgiven the gods for the world. It carries their mistake back to them, one city at a time, and it is in no doubt that they would thank it. Cultists who die near a Curse are not wasted.
 scores:
   strength: 20
   dexterity: 12
@@ -72,6 +72,6 @@ powers:
 tactics:
   - Leads from the front, with at least four cultists inside Shadow Host.
   - Makes full attack combos with advantage from Aggression level 4. The Bite adds necrotic damage, and Slow to Mend does not apply to it.
-  - Takes something from every cultist that falls, with Death as Discipline.
+  - Takes something from every cultist that falls, with Death as Discipline. It knows all their names, and stops using each one as it goes.
   - Uses Crush the Light when it is surrounded, and Shadow Coronation at half HP.
-  - The cultists scatter when it falls.
+  - The lower ranks scatter when it falls, because they still want something. The higher ones put down their weapons and wait.

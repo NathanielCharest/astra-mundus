@@ -3,7 +3,7 @@ faction: Cult of Apep
 rank: 6
 level: 4
 role: Support
-description: A preacher with a scythe. The sermon never stops, not even in a fight, and it is hard to think near it.
+description: A preacher with a scythe. The sermon is a list of everything that has ever been made, and after each thing it says that it was not needed. It never stops, not even in a fight, and it is hard to think near it.
 scores:
   strength: 15
   dexterity: 11
@@ -52,4 +52,4 @@ tactics:
   - Walks at the front so that the sermon reaches the casters.
   - Starts with Chant of Ruin when three enemies are within 20 feet.
   - Then uses the scythe, with Coil Venom on it. A target that fails the save cannot leave the sermon.
-  - Mends the other cultists with Poultice only if they can still fight.
+  - Mends the other cultists with Poultice only if they can still fight. It sits with the rest for a moment and tells them they are nearly there.
