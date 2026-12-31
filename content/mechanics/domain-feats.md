@@ -115,7 +115,9 @@ The caster may spend both actions and 1 mana to order the Overmind to strike a c
 
 **Overmind strike = Divination level × d4 psychic damage**
 
-**Save DC = 10 + the caster's Focus modifier**
+**Save DC = 8 + the caster's Focus modifier + proficiency bonus**
+
+As with a spell's [save DC](/mechanics/magic/#save-dc), the proficiency bonus counts only if the caster is proficient in casting rolls.
 
 ### Divination Level 2
 
