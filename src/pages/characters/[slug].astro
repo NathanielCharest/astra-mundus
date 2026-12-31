@@ -15,7 +15,7 @@ const { Content } = await render(entry);
 <EntryPage
   entry={entry}
   trail={[{ title: 'Characters', href: '/characters/' }]}
-  image={{ path: data.portrait, alt: `Portrait of ${data.title}` }}
+  image={data.portrait ? { path: data.portrait, alt: `Portrait of ${data.title}` } : undefined}
 >
   <Fragment slot="facts">
     <section>

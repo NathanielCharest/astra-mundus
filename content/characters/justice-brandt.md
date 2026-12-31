@@ -6,6 +6,7 @@ faction: Rising Empire
 portrait: /characters/brandt.png
 affiliations:
   - imperial-judiciary
+  - imperium-militaris
   - serraquema
   - rayaume-dore
   - Amaranthine

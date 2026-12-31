@@ -1,7 +1,9 @@
 ---
+import { findEntry } from '../entries';
+
 // The great movements of a timeline, with a list to jump between them and the moments inside each.
 interface Props {
-  eras: { title: string; date: string; text: string; moments: { title: string; date: string; text: string; mark?: string }[] }[];
+  eras: { title: string; date: string; text: string; moments: { title: string; date: string; text: string; mark?: string; page?: string }[] }[];
 }
 const { eras } = Astro.props;
 /** Years with a real minus sign, and the present by name when an era runs up to it. */
@@ -29,14 +31,17 @@ const years = (date: string) => date.replace(/ to 0$/, ' to today').replaceAll('
           <h2>{title}</h2>
           {text.split('\n').filter(Boolean).map((paragraph) => <p>{paragraph}</p>)}
           <ol class="timeline">
-            {moments.map((moment) => (
+            {moments.map(async (moment) => {
+              const page = moment.page && (await findEntry(moment.page));
+              return (
               <li>
                 <span class="date">{moment.date === '0' ? 'Today' : years(moment.date)}</span>
                 {moment.mark && <span class="mark">{moment.mark}</span>}
-                <h3>{moment.title}</h3>
+                <h3>{page ? <a href={page.href}>{moment.title}</a> : moment.title}</h3>
                 <p>{moment.text}</p>
               </li>
-            ))}
+              );
+            })}
           </ol>
         </section>
       ))}

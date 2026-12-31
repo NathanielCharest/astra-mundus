@@ -1,0 +1,22 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { sorted } from '../../entries';
+
+const events = await sorted('events');
+---
+
+<Layout title="Events" path="/events/" lead="The moments that made the Empire, in order. The present is year 0.">
+  <ol class="timeline world-history">
+    {
+      events.map(({ id, data }) => (
+        <li>
+          <span class="date">{data.date.replaceAll('-', '−')}</span>
+          <h2>
+            <a href={`/events/${id}/`}>{data.title}</a>
+          </h2>
+          <p>{data.subtitle}</p>
+        </li>
+      ))
+    }
+  </ol>
+</Layout>

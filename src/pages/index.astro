@@ -11,11 +11,14 @@ const characters = await sorted('characters');
 const faces = characters.filter(({ data }) => picture(data.portrait, 480));
 const shown = 5;
 const menu = await wikiMenu();
+/** The front page lists the start of each section, and links to the rest. */
+const most = 8;
 const about: Record<string, string> = {
   Locations: 'Continents, kingdoms and cities.',
   Factions: 'Who runs things, and who would like to.',
   Characters: 'Kings, Judges, Banns, and the Emperor.',
   Lore: 'What is known, and what it takes to know it.',
+  Events: 'The moments that made the Empire.',
   Bestiary: 'Who the party might have to fight. Locked.',
 };
 const feats = await allFeats();
@@ -55,25 +58,35 @@ const spells = await allSpells();
   </div>
   <div class="contents">
     {
-      menu.map(({ name, href, entries }) => (
-        <section>
-          <h2>
-            <a href={href}>{name}</a>
-          </h2>
-          <p>{about[name]}</p>
-          <ul>
-            {entries
-              .flatMap(function all(entry): Branch[] {
-                return [entry, ...entry.children.flatMap(all)];
-              })
-              .map((entry) => (
+      menu.map(({ name, href, count, groups }) => {
+        const entries = groups.flatMap(({ entries }) => entries).flatMap(function all(entry): Branch[] {
+          return [entry, ...entry.children.flatMap(all)];
+        });
+        // One or two left over are not worth a link of their own.
+        const shown = count > most + 2 ? entries.slice(0, most) : entries;
+        return (
+          <section>
+            <h2>
+              <a href={href}>{name}</a>
+            </h2>
+            <p>{about[name]}</p>
+            <ul>
+              {shown.map((entry) => (
                 <li>
                   <a href={entry.href}>{entry.title}</a>
                 </li>
               ))}
-          </ul>
-        </section>
-      ))
+              {shown.length < count && (
+                <li>
+                  <a class="rest" href={href}>
+                    All {count} {name.toLowerCase()}
+                  </a>
+                </li>
+              )}
+            </ul>
+          </section>
+        );
+      })
     }
     <section>
       <h2>

@@ -1,0 +1,13 @@
+---
+// The note at the end of a placeholder, with what is still to be written.
+interface Props {
+  unwritten: string[];
+}
+const { unwritten } = Astro.props;
+---
+
+<section class="stub">
+  <h2>Still to be written</h2>
+  <p>This page is a placeholder. It holds only what the rest of the wiki already says.</p>
+  {unwritten.length > 0 && <ul>{unwritten.map((line) => <li>{line}</li>)}</ul>}
+</section>

@@ -267,6 +267,62 @@ mark {
 .menu ul ul:not(.topics) {
   margin-left: 0.8rem;
 }
+/* A section of the wiki that opens and closes */
+.menu details {
+  margin-top: 0.35rem;
+}
+.menu summary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 5px;
+  cursor: pointer;
+  list-style: none;
+}
+.menu summary::-webkit-details-marker {
+  display: none;
+}
+.menu summary::after {
+  content: '';
+  flex: none;
+  align-self: center;
+  width: 0.4rem;
+  height: 0.4rem;
+  margin: 0 0.3rem 0 auto;
+  border: solid var(--link);
+  border-width: 0 2px 2px 0;
+  transform: rotate(-45deg);
+}
+.menu [open] > summary::after {
+  transform: rotate(45deg);
+}
+.menu summary:hover {
+  background: var(--soft);
+}
+.menu summary small {
+  color: var(--muted);
+}
+.menu .shelf-menu > summary,
+.menu .lone {
+  font: 400 1.2rem/1.3 var(--display);
+  color: var(--link);
+}
+.menu .lone {
+  margin-top: 0.35rem;
+}
+.menu .lone[aria-current] {
+  color: #fff;
+}
+.menu details details {
+  margin: 0.1rem 0 0;
+}
+.menu details details summary {
+  font-weight: 700;
+}
+.menu details details ul {
+  margin-left: 0.8rem;
+}
 .menu h2 a {
   margin: 0 -0.6rem;
   color: inherit;
@@ -287,7 +343,6 @@ mark {
   color: var(--muted);
 }
 .rules .other-menu,
-.elsewhere,
 .menu-home {
   display: none !important;
 }
@@ -1068,8 +1123,7 @@ main > form > h2,
     display: none;
   }
   .rules .other-menu,
-  .elsewhere,
-  .menu-home {
+    .menu-home {
     display: block !important;
   }
 }
@@ -1078,8 +1132,7 @@ main > form > h2,
     display: none;
   }
   .rules .other-menu,
-  .elsewhere,
-  .menu-home {
+    .menu-home {
     display: block !important;
   }
   .columns {
@@ -1136,7 +1189,7 @@ main > form > h2,
   .menu {
     font-size: 1rem;
   }
-  .menu a {
+  .menu :is(a, summary) {
     padding: 0.5rem 0.6rem;
   }
   .filters,

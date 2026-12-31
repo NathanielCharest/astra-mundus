@@ -4,6 +4,7 @@ import { sorted } from '../entries';
 import { allGear } from '../gear';
 import { picture } from '../pictures';
 import { plain, sectionsOf } from '../rules';
+import { imageOf, kinds, type WikiEntry } from '../wiki';
 
 interface Item {
   title: string;
@@ -15,14 +16,15 @@ interface Item {
   page?: boolean;
   /** A small picture to show beside it. */
   image?: string;
+  /** Other names for it. */
+  also?: string[];
 }
 
 export async function GET() {
   const items: Item[] = [];
-  const sections = { locations: 'Location', factions: 'Faction', characters: 'Character', lore: 'Lore' } as const;
-  for (const section of ['locations', 'factions', 'characters', 'lore'] as const) {
-    for (const { id, data, rendered } of await sorted(section)) {
-      const image = 'portrait' in data ? data.portrait : 'emblem' in data ? data.emblem : 'image' in data ? data.image : undefined;
+  for (const { section, one } of kinds) {
+    for (const entry of (await sorted(section)) as WikiEntry[]) {
+      const { id, data, rendered } = entry;
       const href = `/${section}/${id}/`;
       const text = [
         data.subtitle,
@@ -30,7 +32,15 @@ export async function GET() {
         plain(rendered?.html ?? ''),
         'notes' in data ? data.notes : '',
       ];
-      items.push({ title: data.title, where: sections[section], href, text: text.filter(Boolean).join(' '), page: true, image: picture(image, 160) });
+      items.push({
+        title: data.title,
+        where: 'date' in data ? `${one}, ${data.date.replaceAll('-', '−')}` : one,
+        href,
+        text: text.filter(Boolean).join(' '),
+        page: true,
+        also: data.aliases.length ? data.aliases : undefined,
+        image: picture(imageOf(entry), 160),
+      });
       if ('history' in data) {
         data.history.forEach(({ title, text }, index) =>
           items.push({ title, where: data.title, href: `${href}#event-${index + 1}`, text }),
@@ -79,7 +89,7 @@ export async function GET() {
     items.push({ title, where: 'The Apothecary', href: `/mechanics/apothecary/#${id}`, text: plain(`${effect}. Brewed on ${from}.`) });
   }
   items.push(
-    { title: 'Browse all the lore', where: 'Wiki', href: '/explore/', text: 'Every place, faction, person and piece of lore, with filters.', page: true },
+    { title: 'Browse all the lore', where: 'Wiki', href: '/explore/', text: 'Every place, faction, person, event and piece of lore, with filters.', page: true },
     { title: 'Every Recorded Event', where: 'Wiki', href: '/timeline/', text: 'A timeline of all the dated events in the wiki, with filters.', page: true },
   );
   // The Bestiary is locked, so the search only knows that it exists.

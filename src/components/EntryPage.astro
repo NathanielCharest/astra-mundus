@@ -2,6 +2,7 @@
 // The page of one wiki entry: the title and its picture, the text, and a panel of facts beside it.
 import type { CollectionEntry } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
+import Stub from './Stub.astro';
 import { sorted, type Section } from '../entries';
 import { picture } from '../pictures';
 import { linkNames } from '../links';
@@ -27,7 +28,12 @@ const next = entries[position + 1];
 const done = new Set([id]);
 const summary = Astro.slots.has('summary') ? await linkNames(await Astro.slots.render('summary'), done) : '';
 const text = await linkNames(await Astro.slots.render('default'), done);
-const facts = Astro.slots.has('facts') || mentions.length > 0;
+// The slot can be there with every list in it empty.
+const listed = Astro.slots.has('facts') && (await Astro.slots.render('facts')).trim() !== '';
+const facts = listed || mentions.length > 0;
+// The Emperor comes up nearly everywhere, so a long list is folded after the first few.
+const first = mentions.length > 9 ? mentions.slice(0, 7) : mentions;
+const rest = mentions.slice(first.length);
 ---
 
 <Layout title={data.title} path={path} description={data.subtitle}>
@@ -61,19 +67,34 @@ const facts = Astro.slots.has('facts') || mentions.length > 0;
               <section>
                 <h2>Also mentioned by</h2>
                 <ul>
-                  {mentions.map(({ title, href }) => (
+                  {first.map(({ title, href }) => (
                     <li>
                       <a href={href}>{title}</a>
                     </li>
                   ))}
                 </ul>
+                {rest.length > 0 && (
+                  <details>
+                    <summary>{rest.length} more</summary>
+                    <ul>
+                    {rest.map(({ title, href }) => (
+                      <li>
+                        <a href={href}>{title}</a>
+                      </li>
+                    ))}
+                    </ul>
+                  </details>
+                )}
               </section>
             )}
           </div>
         </aside>
       )
     }
-    <article class="prose" set:html={text} />
+    <article class="prose">
+      <Fragment set:html={text} />
+      {data.stub && <Stub unwritten={data.unwritten} />}
+    </article>
   </div>
   <nav class="chapter-links" aria-label="More entries">
     {previous && <a href={`/${collection}/${previous.id}/`}>← {previous.data.title}</a>}

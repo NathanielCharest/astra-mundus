@@ -1,16 +1,16 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import PictureCard from '../../components/PictureCard.astro';
-import { sorted } from '../../entries';
+import { imageOf, listed } from '../../wiki';
 
-const factions = await sorted('factions');
+const factions = await listed('factions');
 ---
 
 <Layout title="Factions" path="/factions/" lead="The political, arcane, and martial powers shaping Astra Mundus.">
   <div class="picture-cards">
     {
-      factions.map(({ id, data }) => (
-        <PictureCard href={`/factions/${id}/`} title={data.title} subtitle={data.subtitle} image={data.emblem} />
+      factions.map((entry) => (
+        <PictureCard href={`/${entry.collection}/${entry.id}/`} title={entry.data.title} subtitle={entry.data.subtitle} image={imageOf(entry)} />
       ))
     }
   </div>

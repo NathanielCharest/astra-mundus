@@ -4,23 +4,19 @@ import Layout from '../../layouts/Layout.astro';
 import { findEntry, sorted } from '../../entries';
 import { picture } from '../../pictures';
 import { plain } from '../../rules';
-import { locationTrail, named } from '../../wiki';
+import { openText } from '../../links';
+import { allEntries, imageOf, kinds, locationTrail, named, type WikiEntry } from '../../wiki';
 
-const kinds = [
-  { name: 'Locations', section: 'locations' },
-  { name: 'Factions', section: 'factions' },
-  { name: 'Characters', section: 'characters' },
-  { name: 'Lore', section: 'lore' },
-] as const;
+/** Characters name their faction the way it is written, not by its file. */
+const byTitle = new Map((await allEntries()).map(({ id, data }) => [data.title.replace(/^The /, ''), id]));
 
 const groups = await Promise.all(
   kinds.map(async ({ name, section }) => ({
     name,
     section,
     entries: await Promise.all(
-      (await sorted(section)).map(async (entry) => {
-        const { id, data, rendered } = entry;
-        const image = 'portrait' in data ? data.portrait : 'emblem' in data ? data.emblem : 'image' in data ? data.image : 'map' in data ? data.map?.full : undefined;
+      ((await sorted(section)) as WikiEntry[]).map(async (entry) => {
+        const { id, data } = entry;
         // A place is also tied to the places around it.
         const around = entry.collection === 'locations' ? (await locationTrail(entry)).map(({ href }) => href.split('/')[2]) : [];
         return {
@@ -28,18 +24,17 @@ const groups = await Promise.all(
           title: data.title,
           subtitle: data.subtitle,
           href: `/${section}/${id}/`,
-          image: picture(image, 160),
-          ties: new Set([id, ...named(entry), ...around]),
+          image: picture(imageOf(entry), 160),
+          ties: new Set([id, ...named(entry), ...around, ...('faction' in data ? [byTitle.get(data.faction) ?? data.faction] : [])]),
           // What a character needs a DC for stays out: only the titles of those sections can be found.
+          state: data.stub ? 'Placeholder' : 'Written',
           text: [
             data.title,
             id,
             data.subtitle,
             'faction' in data && data.faction,
-            'summary' in data && data.summary,
-            plain(rendered?.html ?? ''),
-            'notes' in data && data.notes,
-            ...('history' in data ? data.history.map(({ title, text }) => `${title} ${text}`) : []),
+            ...data.aliases,
+            plain(openText(entry)),
             ...('sections' in data ? data.sections.map(({ title }) => title) : []),
           ]
             .filter(Boolean)
@@ -57,15 +52,23 @@ for (const one of everything) for (const other of everything) if (other.ties.has
 // Anything two or more entries are tied to can be chosen, even a place without a page yet.
 const count = new Map<string, number>();
 for (const { ties } of everything) for (const tie of ties) count.set(tie, (count.get(tie) ?? 0) + 1);
-const ties = (
-  await Promise.all(
-    [...count].filter(([, times]) => times > 1).map(async ([value]) => ({ value, title: (await findEntry(value))?.title ?? value })),
-  )
-).sort((a, b) => a.title.replace(/^The /, '').localeCompare(b.title.replace(/^The /, '')));
+const ties = await Promise.all(
+  [...count]
+    .filter(([, times]) => times > 1)
+    .map(async ([value]) => {
+      const entry = await findEntry(value);
+      return { value, title: entry?.title ?? value, kind: kinds.find(({ section }) => entry?.href.startsWith(`/${section}/`))?.name ?? 'No page yet' };
+    }),
+);
+const bare = (title: string) => title.replace(/^The /, '');
+// The choices are sorted under headings, because one long list is slow to look through.
+const tieGroups = [...kinds.map(({ name }) => name), 'No page yet']
+  .map((kind) => ({ kind, ties: ties.filter((tie) => tie.kind === kind).sort((a, b) => bare(a.title).localeCompare(bare(b.title))) }))
+  .filter(({ ties }) => ties.length);
 ---
 
-<Layout title="Explore the World" path="/explore/" lead="Every place, power, person and piece of lore.">
-  <form class="filters" id="filters" data-noun="entry" data-nouns="entries">
+<Layout title="Explore the World" path="/explore/" lead="Every place, power, person, event and piece of lore.">
+  <form class="filters four" id="filters" data-noun="entry" data-nouns="entries">
     <label>
       Name or text
       <input type="search" name="q" placeholder="weaveglass, dragon, Brandt" autocomplete="off" />
@@ -81,9 +84,23 @@ const ties = (
       Tied to
       <select name="ties">
         <option value="">Anything</option>
-        {ties.map(({ value, title }) => <option value={value}>{title}</option>)}
+        {tieGroups.map(({ kind, ties }) => (
+          <optgroup label={kind}>
+            {ties.map(({ value, title }) => <option value={value}>{title}</option>)}
+          </optgroup>
+        ))}
       </select>
     </label>
+    {everything.some(({ state }) => state === 'Placeholder') && (
+      <label>
+        Page
+        <select name="state">
+          <option value="">Any page</option>
+          <option value="Written">Written</option>
+          <option value="Placeholder">Still a placeholder</option>
+        </select>
+      </label>
+    )}
     <p class="count"><span id="count" aria-live="polite">{everything.length} entries</span> <button type="reset" hidden>Clear filters</button></p>
   </form>
   <p class="none" id="none" hidden>Nothing matches these filters. Try clearing one.</p>
@@ -92,8 +109,8 @@ const ties = (
       <section class="index-group" data-group>
         <h2 id={section}>{name}</h2>
         <ul class="finds">
-          {entries.map(({ title, subtitle, href, image, ties, text }) => (
-            <li data-entry data-kind={name} data-ties={[...ties].join('|')} data-text={text}>
+          {entries.map(({ title, subtitle, href, image, ties, text, state }) => (
+            <li data-entry data-kind={name} data-state={state} data-ties={[...ties].join('|')} data-text={text}>
               <a href={href}>
                 {image ? <img src={image} alt="" loading="lazy" /> : <span class="no-image" aria-hidden="true">{title.replace(/^The /, '')[0]}</span>}
                 <span>
