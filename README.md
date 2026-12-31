@@ -81,6 +81,22 @@ Links to a spell or a Feat use its name, so renaming one breaks the links that c
 
 **The character maker.** `/mechanics/character-sheet/` and the Bestiary read their Feats, spells, weapons and armor from the inventories. The rules behind them (costs, HP, mana, AC, attack rolls, what each level gives) are written out in `src/character.ts`. If one of those rules changes in a chapter, change it there too. Characters are kept in the player's own browser, and never on the site.
 
+## Passwords
+
+The Bestiary is locked. The build scrambles each faction's cards, and the right password opens them in the reader's browser. The passwords are in an Actions secret named `WIKI_PASSWORDS`, one on each line:
+
+```
+DM: a long phrase only the DM knows
+Name of a Faction: a long phrase the players can earn
+```
+
+- The `DM` line is required, and opens everything. A faction with no line opens only with the DM's password.
+- A password needs at least 12 characters. A phrase of four or more unrelated words is much safer than a short one, because anybody can download the page and guess as often as they like. Capitals and extra spaces make no difference.
+- After changing the secret, run **Publish to Neocities** again. Old passwords stop working on the new page, but nobody can be made to forget what they have read.
+- Without the secret, the page shows no enemies at all.
+- An item with `secret: true` stays out of the Armory and the search, and shows only on the cards that carry it. Feats, spells and weapons are always public.
+- This only locks the website. Whoever can open this repository can read everything in it, so the repository has to be private for the lock to mean anything.
+
 ## Building
 
 With [Node.js](https://nodejs.org) 22.23.4 or later:

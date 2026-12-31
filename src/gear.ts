@@ -18,6 +18,8 @@ export interface Gear {
   styles: string[];
   type: string;
   licensed: boolean;
+  /** Only for the Bestiary. */
+  secret?: boolean;
   /** What the Feat or spells on the card do, so that a search can find it by that. */
   effect?: string;
   /** Where the rules for it are. Items have no chapter. */
@@ -71,7 +73,10 @@ function withAverage(dice: string) {
 
 const readStyles = (text: string) => (/all five/i.test(text) ? styles : styles.filter((style) => text.includes(style)));
 
-export async function allGear(): Promise<Gear[]> {
+/** Everything anybody may see. */
+export const allGear = async () => (await allGearAndSecrets()).filter(({ secret }) => !secret);
+
+export async function allGearAndSecrets(): Promise<Gear[]> {
   const chapters = await sorted('mechanics');
   const sections = (id: string) => sectionsOf(chapters.find((chapter) => chapter.id === id)!);
   const gear: Gear[] = [];
@@ -213,7 +218,7 @@ export async function allGear(): Promise<Gear[]> {
     }
   }
 
-  for (const { name, kind, rarity, license, effect } of inventory('items')) {
+  for (const { name, kind, rarity, license, secret, effect } of inventory('items')) {
     const escaped = effect.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
     gear.push({
       id: slug(name),
@@ -228,6 +233,7 @@ export async function allGear(): Promise<Gear[]> {
       styles: [],
       type: '',
       licensed: license,
+      secret,
     });
   }
 

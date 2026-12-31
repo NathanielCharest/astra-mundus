@@ -1,6 +1,5 @@
 // Everything the search looks through: one item for each wiki entry, and one for each heading.
 import { alchemy, potions } from '../alchemy';
-import { allEnemies } from '../enemies';
 import { sorted } from '../entries';
 import { allGear } from '../gear';
 import { plain, sectionsOf } from '../rules';
@@ -65,9 +64,7 @@ export async function GET() {
     const from = brews.flatMap(({ from }) => from.map(({ title }) => title)).join(', ');
     items.push({ title, where: 'The Apothecary', href: `/mechanics/apothecary/#${id}`, text: plain(`${effect}. Brewed on ${from}.`) });
   }
-  for (const { id, title, faction, role, level, description, names } of await allEnemies()) {
-    const text = `${faction}. ${role}, Master Level ${level}. ${description} ${names.join(', ')}.`;
-    items.push({ title, where: 'The Bestiary', href: `/bestiary/#${id}`, text });
-  }
+  // The Bestiary is locked, so the search only knows that it exists.
+  items.push({ title: 'The Bestiary', where: 'Wiki', href: '/bestiary/', text: 'Every enemy, one card each. Locked.', page: true });
   return new Response(JSON.stringify(items), { headers: { 'Content-Type': 'application/json' } });
 }

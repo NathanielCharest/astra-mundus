@@ -290,6 +290,10 @@ content:
           - name: license
             label: Needs a license
             type: boolean
+          - name: secret
+            label: Secret
+            type: boolean
+            description: "Only shown on the locked cards of the enemies that carry it."
           - name: effect
             label: What it does
             type: text
@@ -530,7 +534,7 @@ content:
           - name: faction
             label: Faction
             type: string
-            description: "Such as Cult of Apep. Enemies with the same faction go together."
+            description: "Such as Cult of Apep. Enemies with the same faction go together, behind the same password."
             required: true
           - name: rank
             label: Place in the faction
