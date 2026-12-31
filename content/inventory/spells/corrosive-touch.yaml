@@ -6,7 +6,7 @@ uses:
   - Control
 elements:
   - Incantation
-smite: true
+reaction: Smite
 rules: |-
   The creature takes 2d4 necrotic damage, and its AC is 1 lower for ten rounds.
 

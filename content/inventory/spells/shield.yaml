@@ -1,0 +1,12 @@
+name: Shield
+domain: Force
+rank: 1
+uses:
+  - Protection
+elements:
+  - Channeling
+reaction: Shield
+range: Self
+rules: A telekinetic bubble surrounds the caster and turns attacks aside. The caster has +4 AC, starting with the attack that triggered the spell. This lasts while they channel it, for up to ten of their turns.
+upcast: the bonus is +5 AC at rank 3 and +6 AC at rank 5.
+flavor: '"His hand is before you. Strike it, if you dare." Oath of the Judicial Academy'

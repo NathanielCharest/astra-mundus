@@ -15,7 +15,7 @@ const filters = [
     options: ranks.map((rank) => [String(rank), rank ? `Rank ${rank}` : 'Cantrip']),
   },
   { label: 'Good for', name: 'use', any: 'Anything', options: uses.map((name) => [name, name]) },
-  { label: 'Casting', name: 'element', any: 'Any element', options: [...elements, 'Smite'].map((name) => [name, name]) },
+  { label: 'Casting', name: 'element', any: 'Any element', options: [...elements, 'Smite', 'Shield'].map((name) => [name, name]) },
 ];
 ---
 
@@ -50,14 +50,14 @@ const filters = [
           data-domain={spell.domain}
           data-rank={spell.rank}
           data-use={spell.uses.join('|')}
-          data-element={[...spell.elements, ...(spell.smite ? ['Smite'] : [])].join('|')}
+          data-element={[...spell.elements, ...(spell.reaction ? [spell.reaction] : [])].join('|')}
           data-text={[
             spell.title,
             spell.domain,
             spell.rank ? `rank ${spell.rank}` : 'cantrip',
             ...spell.uses,
             spell.casting,
-            spell.smite ? 'smite reaction' : '',
+            spell.reaction && `${spell.reaction} reaction`,
             spell.range,
             spell.target,
             spell.attack ? 'against AC' : '',

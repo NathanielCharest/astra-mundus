@@ -1,0 +1,18 @@
+name: Drain
+domain: Thermal
+rank: 1
+uses:
+  - Damage
+  - Protection
+elements:
+  - Incantation
+reaction: Shield
+target: Every creature within 5 feet, including the caster
+rules: |-
+  Bitter cold surrounds the caster. Every creature within 5 feet takes 1d4 cold damage, including the caster. Roll once for all of them.
+
+  Add up the damage that every creature took. For every 4 points, the caster regains 1 mana, up to the mana they spent on the spell.
+
+  If this drops the attacker to 0 HP, the attack does not happen.
+upcast: +1d4 for each rank.
+flavor: Give me all of it. The warmth, the breath, the swing you were so sure of.

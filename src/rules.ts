@@ -70,8 +70,8 @@ export interface Spell {
   elements: string[];
   casting: string;
   actions: number;
-  /** Whether it is cast as a reaction to a melee hit. */
-  smite: boolean;
+  /** Smite if it is cast as a reaction to a melee hit, or Shield if to being attacked. */
+  reaction: string;
   range: string;
   target: string;
   /** Whether it is rolled against AC, and the saving throw it allows. */
@@ -239,7 +239,7 @@ function readSpell(section: RuleSection, domain: string): Spell {
     elements: [],
     casting: '',
     actions: 1,
-    smite: false,
+    reaction: '',
     range: '',
     target: '',
     attack: false,
@@ -256,10 +256,10 @@ function readSpell(section: RuleSection, domain: string): Spell {
     const named = (names: string[]) => names.filter((name) => new RegExp(`\\b${name}\\b`, 'i').test(part));
     if (part === 'Cantrip') spell.rank = 0;
     else if (/^Rank \d$/.test(part)) spell.rank = Number(part.slice(5));
-    else if (part === 'Smite') spell.smite = true;
+    else if (part === 'Smite' || part === 'Shield') spell.reaction = part;
     else if (part === 'Against AC') spell.attack = true;
     else if (/^\w+ save\b/.test(part)) spell.save = part;
-    else if (/^(\d+ feet|Touch|Self|Within .* of the caster)$/.test(part)) spell.range = part;
+    else if (/^(\d+ feet|Touch|Self|Any distance|Within .* of the caster)$/.test(part)) spell.range = part;
     else if (named(elements).length) {
       spell.elements = named(elements);
       spell.casting = part;
@@ -273,7 +273,7 @@ function readSpell(section: RuleSection, domain: string): Spell {
   if (!spell.casting) throw problem('needs a Casting Element');
   spell.mana = manaCosts[spell.rank];
   spell.spontaneous = spell.rank ? 13 + 2 * spell.rank : 0;
-  if (spell.smite) {
+  if (spell.reaction === 'Smite') {
     spell.range = 'Melee';
     spell.target ||= 'The creature just hit';
   }

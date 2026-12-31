@@ -5,7 +5,7 @@ uses:
   - Damage
 elements:
   - Incantation
-smite: true
+reaction: Smite
 rules: The creature takes 2d6 heat damage.
 upcast: +1d6 for each rank.
 flavor: All of it, down the arm, through the steel, and out.

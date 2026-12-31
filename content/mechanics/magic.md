@@ -115,7 +115,7 @@ Every spell lists its Casting Elements. There are four kinds.
 | Material | Uses up a material specific to the spell |
 | Channeling | Holds their focus on the casting |
 
-The spell says whether it needs one of its listed elements or all of them. Casting with one element takes one action. Casting with more than one takes both actions of a [turn](/mechanics/taking-a-turn/). A [smite](/mechanics/spells/#smites) takes a reaction instead.
+The spell says whether it needs one of its listed elements or all of them. Casting with one element takes one action. Casting with more than one takes both actions of a [turn](/mechanics/taking-a-turn/). A [smite](/mechanics/spells/#smites) or a [Shield spell](/mechanics/spells/#shields) takes a reaction instead.
 
 ## Casting Rolls
 

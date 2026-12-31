@@ -6,7 +6,7 @@ uses:
   - Control
 elements:
   - Incantation
-smite: true
+reaction: Smite
 rules: |-
   The creature takes 1d6 psychic damage. The caster can also leave a mark on it, which lasts until the caster's next [Long Rest](/mechanics/long-rest/).
 

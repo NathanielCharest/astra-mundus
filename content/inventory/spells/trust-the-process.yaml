@@ -1,0 +1,12 @@
+name: Trust The Process
+domain: Transformation
+rank: 1
+uses:
+  - Protection
+elements:
+  - Incantation
+reaction: Shield
+range: Self
+rules: The [armor](/mechanics/armor/) the caster is wearing has a hardening of 2 against Piercing, Slashing and Impact damage until the start of their next turn. If it already has hardening against one of those types, use the higher value.
+upcast: +1 hardening for each rank.
+flavor: '"Work hardening occurs under load. Load confirmed."'

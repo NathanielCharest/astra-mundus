@@ -1,0 +1,12 @@
+name: Twist
+domain: Divination
+rank: 1
+uses:
+  - Protection
+elements:
+  - Incantation
+reaction: Shield
+range: Self
+rules: The caster rolls a d4. If the attack hits, that number is subtracted from every damage die rolled for it. A die cannot go below 0.
+upcast: the caster rolls a d6 at rank 3 and a d8 at rank 5.
+flavor: It hit you. Then it had always hit you a little less than that.

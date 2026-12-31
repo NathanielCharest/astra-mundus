@@ -36,6 +36,7 @@ Every spell has a card. The top line gives its rank and purpose: damage, healing
 - **Healing.** A spell cannot raise a creature above its full HP. Healing also stops a creature from [bleeding out](/mechanics/health/).
 - **Stacking.** Two spells that add to the same number, such as AC or damage, do not stack. Use the higher bonus.
 - **Smite.** The spell is cast as a reaction to a melee hit. See [Smites](#smites).
+- **Shield.** The spell is cast as a reaction to being attacked. See [Shields](#shields).
 
 ## Smites
 
@@ -52,11 +53,30 @@ A smite is a ranked spell that the caster adds to a melee attack. Each domain ha
 When the caster hits a creature with a melee weapon, they can use their [reaction](/mechanics/taking-a-turn/#reactions) to cast a smite on it. They decide after they see that the attack hit, and before they roll damage. A smite can be cast during the caster's own turn, even in the middle of a full attack combo.
 
 - **It always lands.** The attack has already hit, so the smite needs no casting roll. Only Kinetic Strike allows a saving throw, against the launch.
-- **It is separate from the weapon's damage.** A critical hit does not double the smite's dice, and the [attribute modifier](/mechanics/attack-rolls/#damage) is not added to them.
+- **Critical hits count.** If the attack is a [critical hit](/mechanics/attack-rolls/#critical-hits), the smite's damage dice are doubled too. The [attribute modifier](/mechanics/attack-rolls/#damage) is not added to a smite.
 - **It follows the usual rules for spells.** It costs mana, can be upcast, and grows with Master Level. If it is not [Readied or Memorized](/mechanics/magic/#readied-spells), it takes the Spontaneous check. On a failure, the caster loses the reaction but keeps the mana.
 - **In a weapon.** A smite held in a [spell capacitor](/mechanics/elite-weaponry/#weapons-with-a-spell-capacitor) can only be released on a hit.
 
-A caster who smites on their own turn has no reaction left to parry or dodge with until their next turn.
+A caster who smites on their own turn has no reaction left to parry, dodge or cast a [Shield spell](#shields) with until their next turn, unless they have more than one.
+
+## Shields
+
+A Shield spell is a ranked spell that the caster uses to defend themselves. Each domain has one at rank 1.
+
+| Domain | Shield spell |
+| --- | --- |
+| Force | [Shield](#shield) |
+| Primal | [Poppet](#poppet) |
+| Divination | [Twist](#twist) |
+| Transformation | [Trust The Process](#trust-the-process) |
+| Thermal | [Drain](#drain) |
+
+When the caster is attacked, they can use their [reaction](/mechanics/taking-a-turn/#reactions) to cast one. They decide before the attack roll is made. It works against any attack roll, including a spell made against AC.
+
+- **It follows the usual rules for spells.** It costs mana, can be upcast, and takes the Spontaneous check if it is not [Readied or Memorized](/mechanics/magic/#readied-spells). On a failure, the caster loses the reaction but keeps the mana.
+- **It does not need spotting.** It also uses the reaction that a [parry or a dodge](/mechanics/taking-a-turn/#parry) would need.
+- **The mana is spent either way.** If the attack misses, the spell has still been cast.
+- **It is not a shield you carry.** The +2 AC from a [shield](/mechanics/armor/#shields) in the off hand still counts.
 
 ## Cantrips
 

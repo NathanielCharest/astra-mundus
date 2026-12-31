@@ -40,7 +40,7 @@ A reaction usually happens outside your turn. There are two kinds.
 
 **Unprepared.** If you have spotted an attack, you can parry it or dodge it without preparing. Only a melee attack can be parried.
 
-Some Feats and spells have reactions of their own, and some of those work during your turn. A [smite](/mechanics/spells/#smites) is a spell cast as a reaction when your melee attack hits.
+Some Feats and spells have reactions of their own, and some of those work during your turn. A [smite](/mechanics/spells/#smites) is a spell cast as a reaction when your melee attack hits. A [Shield spell](/mechanics/spells/#shields) is cast as a reaction when you are attacked.
 
 ## Spotting
 
