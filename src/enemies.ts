@@ -186,12 +186,12 @@ export async function allEnemies(): Promise<Enemy[]> {
         role: enemy.role,
         description: enemy.description,
         facts: facts.filter(([, value]) => value),
-        attacks: attacks.map(({ weapon, bonus, style }) => ({
+        attacks: attacks.map(({ weapon, bonus, style, damageBonus }) => ({
           title: weapon.title,
           href: hrefOf(weapon.title),
           bonus: signed(bonus),
           style,
-          damage: `${weapon.damage} ${weapon.type}`,
+          damage: `${weapon.damage}${damageBonus ? ` ${damageBonus < 0 ? '−' : '+'} ${Math.abs(damageBonus)}` : ''} ${weapon.type}`,
           range: weapon.range,
           critical: weapon.critical === '20' ? '' : weapon.critical,
         })),

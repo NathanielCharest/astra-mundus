@@ -216,6 +216,8 @@ export interface Attack {
   bonus: number;
   combo: number;
   comboBonus: number;
+  /** What a hit adds to the weapon's dice. The off hand adds nothing. */
+  damageBonus: number;
 }
 
 /** Everything that follows from the choices, and what is wrong or missing. */
@@ -403,7 +405,7 @@ export function work(character: Character, book: Book) {
   const off = weapon(character.off);
   if (main?.twoHanded && character.off) wrong.push(`${main.title} takes both hands, so there is nothing to hold in the other one.`);
   if (off?.twoHanded) wrong.push(`${off.title} takes both hands, so it cannot go in the off hand.`);
-  const attacksWith = (item: BookWeapon, offHand: boolean): Attack[] => {
+  const attacksWith = (item: BookWeapon, offHand: boolean, held = false): Attack[] => {
     const known = item.styles.filter((style) => trained[style] > 0);
     return (known.length ? known : ['']).map((style) => {
       const skill =
@@ -416,13 +418,14 @@ export function work(character: Character, book: Book) {
         bonus,
         combo: 2 + (offHand ? 1 : 0) + (at >= 3 ? 1 : 0) + (at >= 6 ? 1 : 0) + (style === 'Grace' && at >= 2 ? 1 : 0) + (item.burst ? 1 : 0),
         comboBonus: bonus + (style === 'Studious' && at >= 2 ? modifiers.Perception : 0),
+        damageBonus: held ? 0 : modifier(worn[attributeOf(skill)]),
       };
     });
   };
   const carried = weapon(character.spare);
   const attacks = [
     ...(main ? attacksWith(main, !main.twoHanded && !!off) : []),
-    ...(off && off !== main ? attacksWith(off, !!main && !main.twoHanded) : []),
+    ...(off && off !== main ? attacksWith(off, !!main && !main.twoHanded, !!main && !main.twoHanded) : []),
     ...(carried && carried !== main && carried !== off ? attacksWith(carried, false) : []),
   ];
 
