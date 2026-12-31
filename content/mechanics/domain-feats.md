@@ -18,11 +18,15 @@ A mage who takes Barrier learns to wrap themselves in protective metamaterial. I
 
 At the end of each Long Rest, the Barrier gives temporary HP.
 
-**Barrier HP = Force level × 5 + Imagination modifier**
+**Barrier HP = Force level × 5**
 
 The Barrier can be recharged as an action, at 5 HP for each point of mana spent.
 
 ### Force Level 2
+
+The caster's Imagination now strengthens the Barrier.
+
+**Barrier HP = Force level × 5 + Imagination modifier**
 
 The Barrier can be **detonated** against an enemy within 5 feet. Decide how much Barrier HP to spend. For every 5 HP spent on a target, the detonation launches them back 5 feet and deals 1 point of Force damage. The target resists with a Brace saving throw, and the DC is the Barrier HP spent on them.
 
@@ -87,7 +91,7 @@ The Totem may be consumed as a Material element of any spell the caster casts, a
 
 ### Primal Level 5
 
-As a reaction, the caster can change the number of dice in a healing spell or a necrotic damage effect by their Focus modifier. They have to be conscious and aware that the spell is being cast.
+As a reaction, the caster can change the number of dice in a healing spell or a necrotic damage effect by up to their Focus modifier. At most, this doubles the number of dice. They have to be conscious and aware that the spell is being cast.
 
 ### Primal Level 6
 
