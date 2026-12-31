@@ -47,7 +47,7 @@ A character who knows enough can also work one into a weapon themselves, as a [L
 
 ## Example Weapons
 
-These are conventional weapons to start from, and the DM can add to them or change them.
+These are conventional weapons to start from, and the DM can add to them or change them. Firearms and enchanted weapons need a license, and have [a chapter of their own](/mechanics/elite-weaponry/).
 
 ### One-Handed
 

@@ -119,4 +119,5 @@ These two will hit what they aim at. These are places where a different choice w
 - [Through the Gap](/mechanics/fighter-feats/#through-the-gap) and [Pinning Shot](/mechanics/fighter-feats/#pinning-shot), for a Sniper whose targets have shields, or legs.
 - The Tinkerer has 35 mana at level 5 and spends 1 a turn. That is a great deal of mana to be carrying about.
 - The [Transformation spells](/mechanics/spells/#transformation) that go on a weapon do not mind what kind of weapon it is.
+- The army has better things than longbows, and keeps a list of who has them. See [Elite Weaponry](/mechanics/elite-weaponry/).
 - Neither of them has made anything yet. Industrial goes a long way with a workshop and a [Long Term Project](/mechanics/knowledge-bases/#long-term-projects).
