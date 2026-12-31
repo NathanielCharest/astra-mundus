@@ -81,6 +81,18 @@ It works on dogs, and it works on people. The target's move speed is 0 until the
 
 **Upcast:** one more target for each rank.
 
+### Telekinesis
+
+*Rank 1. Channeling. Brace save.*
+
+The caster takes hold of something without going over to fetch it. They choose one creature, or one loose object no bigger than a person. While they channel the spell, for up to ten of their turns, they can spend an action to move it 10 feet for each rank of the spell, in any direction, as long as it stays in range.
+
+An unwilling creature makes a Brace save each time, and a success means it does not move. A creature is set down at the end of each move. An object can be left hanging in the air.
+
+If the target has been moved more than 20 feet in a single turn when it strikes a solid object or another creature, it takes 1d6 Impact damage for each rank of the spell. A creature it strikes takes the same, unless it gets out of the way with a Reaction save.
+
+**Upcast:** 10 feet farther for each action, and +1d6 damage, for each rank.
+
 ### Shear
 
 *Rank 2. Incantation and Sigil. A line 30 feet long and 5 feet wide, starting at the caster. Reaction save, half.*

@@ -31,7 +31,7 @@ The blow carries on past the end of the blade. The caster's melee weapon attacks
 
 ### Hard Landing
 
-Being pushed is rarely the painful part. When the caster pushes or launches a creature and something solid stops it early, the creature takes 1d6 Impact damage for every full 10 feet it had left to go, up to 3d6. If the something solid is another creature, that one takes the same damage.
+Being pushed is rarely the painful part. When the caster pushes or launches a creature and something solid stops it early, the creature takes 1d6 Impact damage for every full 10 feet it had left to go, up to 3d6. If the something solid is another creature, that one takes the same damage. Telekinesis does its own damage when something is stopped, and this does not add to it.
 
 ## Primal
 
