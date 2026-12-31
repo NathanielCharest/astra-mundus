@@ -26,6 +26,12 @@ A weapon that rolls 2d12 is getting into legendary territory.
 
 Weapons deal **Piercing**, **Slashing** or **Impact** damage. The type matters most against [armor](/mechanics/armor/) with hardening, which only works on the types it names.
 
+## Critical Range
+
+Most weapons land a [critical hit](/mechanics/attack-rolls/) only on a natural 20. A few are keen enough to do it on a 19 as well.
+
+Some Styles also widen the critical range. The two do not add together: use whichever range is wider. A Rapier used with Grace at level 4 still lands its critical hits on 19 and 20.
+
 ## Masterwork
 
 A weapon can have a masterwork bonus, depending on its rarity and quality. A fine weapon can have up to +3. A bonus of +4 or +5 is legendary.
@@ -36,41 +42,41 @@ These are conventional weapons to start from, and the DM can add to them or chan
 
 ### One-Handed
 
-| Weapon | Damage | Type | Styles |
-| --- | --- | --- | --- |
-| Dagger | 1d4 | Piercing | Grace, Studious |
-| Hatchet | 1d4 | Slashing | Grace, Aggression |
-| Club | 1d4 | Impact | Aggression, Defense |
-| Shortsword | 1d6 | Piercing | Grace, Poise |
-| Rapier | 1d6 | Piercing | Grace, Poise, Studious |
-| Mace | 1d6 | Impact | Aggression, Defense |
-| Spear | 1d6 | Piercing | Poise, Defense |
-| Longsword | 1d6 | Slashing | All five |
+| Weapon | Damage | Type | Critical on | Styles |
+| --- | --- | --- | --- | --- |
+| Dagger | 1d4 | Piercing | 19–20 | Grace, Studious |
+| Hatchet | 1d4 | Slashing | 20 | Grace, Aggression |
+| Club | 1d4 | Impact | 20 | Aggression, Defense |
+| Shortsword | 1d6 | Piercing | 20 | Grace, Poise |
+| Rapier | 1d6 | Piercing | 19–20 | Grace, Studious |
+| Mace | 1d6 | Impact | 20 | Aggression, Defense |
+| Spear | 1d6 | Piercing | 20 | Poise, Defense |
+| Longsword | 1d6 | Slashing | 20 | All five |
 
 The Longsword is special. It is the one conventional weapon that allows every Style.
 
 ### Two-Handed
 
-| Weapon | Damage | Type | Styles |
-| --- | --- | --- | --- |
-| Quarterstaff | 2d4 | Impact | Poise, Defense, Studious |
-| Halberd | 2d6 | Slashing | Poise, Defense |
-| Greatsword | 2d6 | Slashing | Aggression, Defense |
-| Maul | 2d6 | Impact | Aggression |
-| Greataxe | 1d12 | Slashing | Aggression |
+| Weapon | Damage | Type | Critical on | Styles |
+| --- | --- | --- | --- | --- |
+| Quarterstaff | 2d4 | Impact | 20 | Poise, Defense, Studious |
+| Halberd | 2d6 | Slashing | 20 | Poise, Defense |
+| Greatsword | 2d6 | Slashing | 20 | Aggression, Defense |
+| Maul | 2d6 | Impact | 20 | Aggression |
+| Greataxe | 1d12 | Slashing | 19–20 | Aggression |
 
 ### Ranged
 
-| Weapon | Damage | Type | Styles |
-| --- | --- | --- | --- |
-| Throwing knife | 1d4 | Piercing | Grace, Poise |
-| Hand crossbow | 1d6 | Piercing | Poise, Studious |
-| Shortbow (two-handed) | 2d4 | Piercing | Grace, Poise |
-| Longbow (two-handed) | 2d6 | Piercing | Poise, Studious |
+| Weapon | Damage | Type | Critical on | Styles |
+| --- | --- | --- | --- | --- |
+| Throwing knife | 1d4 | Piercing | 20 | Grace, Poise |
+| Hand crossbow | 1d6 | Piercing | 20 | Poise, Studious |
+| Shortbow (two-handed) | 2d4 | Piercing | 20 | Grace, Poise |
+| Longbow (two-handed) | 2d6 | Piercing | 20 | Poise, Studious |
 
 ### Exotic
 
-| Weapon | Damage | Type | Styles |
-| --- | --- | --- | --- |
-| War fan | 1d8 | Slashing | Grace, Defense |
-| Judge's Gavel | 1d8 | Impact | Aggression, Defense, Studious |
+| Weapon | Damage | Type | Critical on | Styles |
+| --- | --- | --- | --- | --- |
+| War fan | 1d8 | Slashing | 20 | Grace, Defense |
+| Judge's Gavel | 1d8 | Impact | 20 | Aggression, Defense, Studious |
