@@ -218,8 +218,8 @@ Heat and cold also begin to answer each other. When the caster deals damage of o
 
 | Damage dealt | Extra damage |
 | --- | --- |
-| Fire | Half as much, as cold |
-| Cold | Half as much, as fire |
+| Heat | Half as much, as cold |
+| Cold | Half as much, as heat |
 
 ### Thermal Level 4
 

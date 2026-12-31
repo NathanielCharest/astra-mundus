@@ -3,6 +3,7 @@ title: Magic
 subtitle: Five domains, and an affinity for each
 order: 12
 related:
+  - spells
   - force-magic
   - master-levels
   - attributes-and-skills
@@ -56,6 +57,8 @@ Spells come in five ranks. To cast a spell, you need an affinity level in its do
 
 Some Feats lower what a spell costs. No discount can take a spell below 1 mana.
 
+Below the ranks are cantrips, which cost no mana at all. A ranked spell can also be **upcast**, which means casting it at a higher rank for more effect. [Spells](/mechanics/spells/) covers both, and lists the first spells of each domain.
+
 ## Casting Elements
 
 Every spell lists the Casting Elements it is made of. There are four kinds.
@@ -73,7 +76,7 @@ The spell says whether it needs only one of its listed elements or all of them. 
 
 Some spells need a casting roll, and some do not. A spell that needs one says what DC the roll is made against.
 
-Some spells can be resisted. The number the target has to reach on their saving throw is the spell's **save DC**, and it is separate from the DC of the casting roll.
+Some spells can be resisted. The number the target has to reach on their saving throw is the spell's **save DC**, and it is separate from the DC of the casting roll. Unless a spell says otherwise, its save DC is 10 + the modifier of the skill used to cast it.
 
 The Casting Element decides which skill the caster rolls.
 
