@@ -407,3 +407,45 @@ body {
 .biography p + p {
   margin-top: 1.75em;
 }
+
+/* Game Mechanics chapters, which may hold headings, lists and tables. */
+.mechanic-detail {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+.rules-text {
+  overflow-x: auto;
+}
+.rules-text > :first-child {
+  margin-top: 0;
+}
+.rules-text table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+.rules-text th,
+.rules-text td {
+  border: 1px solid #ddd2b9;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+.rules-text th {
+  background-color: #f1e9dc;
+  color: #5a3e1b;
+}
+.chapter-links {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.chapter-links a {
+  color: #333;
+}
+.chapter-links .next-chapter {
+  margin-left: auto;
+  text-align: right;
+}

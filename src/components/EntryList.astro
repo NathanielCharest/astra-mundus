@@ -1,0 +1,58 @@
+---
+// A plain index of entries: linked titles with their subtitles.
+import { sorted, type Section } from '../entries';
+
+interface Props {
+  section: Section;
+}
+const { section } = Astro.props;
+const entries = await sorted(section);
+---
+
+<div class="entry-list">
+  <ul>
+    {
+      entries.map(({ id, data }) => (
+        <li>
+          <a href={`/${section}/${id}/`}><strong>{data.title}</strong></a>{' '}
+          <span class="entry-subtitle">– {data.subtitle}</span>
+        </li>
+      ))
+    }
+  </ul>
+  {entries.length === 0 && <p class="entry-list-empty">Nothing has been written here yet.</p>}
+</div>
+
+<style>
+  .entry-list {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  .entry-list ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  .entry-list li {
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+  }
+  .entry-list a {
+    text-decoration: none;
+    color: #2e2e2e;
+    font-weight: 700;
+  }
+  .entry-list a:hover {
+    text-decoration: underline;
+  }
+  .entry-subtitle {
+    font-style: italic;
+    color: #666;
+    margin-left: 0.5rem;
+  }
+  .entry-list-empty {
+    text-align: center;
+    font-style: italic;
+    color: #666;
+  }
+</style>

@@ -1,0 +1,91 @@
+---
+title: Attributes and Skills
+subtitle: Three of the body, three of the mind
+order: 2
+---
+
+Six attributes describe a character. Strength, Dexterity and Constitution belong to the body; Abstraction, Memory and Willpower belong to the mind. Each one governs two or three skills, and weighs heavily on all of them.
+
+| Attribute | Skills |
+| --- | --- |
+| Strength (STR) | Exertion, Brace, Stability |
+| Dexterity (DEX) | Nimbleness, Reaction, Precision |
+| Constitution (CON) | Insouciance, Conditioning |
+| Abstraction (ABS) | Deconstruction, Imagination |
+| Memory (MEM) | Working Recall, Long Recall |
+| Willpower (WIL) | Focus, Abstain, Perception |
+
+The skills are faculties, and none of them is a trade. There is no skill for picking locks. There is Precision for the fingers, Deconstruction for the mechanism, and Focus for the guard coming up the stairs; which one you roll depends on how you go about it.
+
+## Scores and Modifiers
+
+Attribute scores are measured against everybody else. Across the whole population they follow a bell curve centered on 10, and every four points is one standard deviation. Most people sit near the middle. The further a score is from 10, the fewer people share it.
+
+The modifier is the score minus 10, and it applies to every skill the attribute governs. Each point is one more face of the d20, so each point is worth 5%.
+
+| Score | Modifier | Higher than | Success at DC 11 |
+| --- | --- | --- | --- |
+| 2 | −8 | about 2% of people | 10% |
+| 4 | −6 | about 7% | 20% |
+| 6 | −4 | about 16% | 30% |
+| 8 | −2 | about 31% | 40% |
+| 10 | +0 | half | 50% |
+| 12 | +2 | about 69% | 60% |
+| 14 | +4 | about 84% | 70% |
+| 16 | +6 | about 93% | 80% |
+| 18 | +8 | about 98% | 90% |
+| 20 | +10 | more than 99% | 100% |
+
+Odd scores work the same way: a 13 gives +3, and succeeds 65% of the time at DC 11.
+
+Attributes cap at 20 until Master Level 10, when the limit comes off.
+
+## Skill Points
+
+Skills can also be raised by themselves. Each skill point goes into one skill and adds +1 to it, on top of what the attribute gives. A skill can take up to 5 points this way until Master Level 10, when that limit comes off too.
+
+**Skill modifier = attribute modifier + skill points**
+
+A character with a Strength of 14 and 2 skill points in Brace has a Brace modifier of +6, while their Exertion and Stability stay at +4.
+
+## Strength
+
+**Exertion** is strength going out: lifting, shoving, breaking down the door.
+
+**Brace** is strength staying put: holding the door while someone else tries to break it down.
+
+**Stability** is strength keeping its balance: a sure footing on a moving deck, a heavy load carried level, a sword swung without being dragged along after it.
+
+## Dexterity
+
+**Nimbleness** is movement you chose: climbing, vaulting, slipping through the gate as it closes.
+
+**Reaction** is movement you did not have time to choose: ducking, catching, drawing first.
+
+**Precision** is movement that has to be exact: threading the needle, working the lock, putting the arrow where you meant it to go.
+
+## Constitution
+
+**Insouciance** is the body declining to be impressed. Pain, cold, exhaustion and bad drink all make their case, and you carry on as you were.
+
+**Conditioning** is what the body has been trained to bear: the long march, the held breath, the tenth hour of work.
+
+## Abstraction
+
+**Deconstruction** takes a thing apart to see how it works, whether the thing is a lock, an argument or a spell.
+
+**Imagination** puts together what was not there before: a plan, a forgery, a guess at what the other side is thinking.
+
+## Memory
+
+**Working Recall** is what you can hold in your head at once: the guard rotation, the terms of the deal, the four things everybody just shouted.
+
+**Long Recall** is what you have kept: histories, languages, faces, and the name of the man who sold you out ten years ago.
+
+## Willpower
+
+**Focus** is holding on to a thing while the world tries to pull you off it.
+
+**Abstain** is refusing a thing you want. It answers temptation, provocation and the well-made offer, and it is seldom the easier choice.
+
+**Perception** is attention, paid on purpose: the footstep under the rain, the wire across the doorway, the moment an opponent drops their guard.

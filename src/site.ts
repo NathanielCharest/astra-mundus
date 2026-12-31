@@ -6,6 +6,7 @@ export const site = {
     { label: '⚔️ Factions', href: '/factions/' },
     { label: '🧙 Characters', href: '/characters/' },
     { label: '📚 Lore', href: '/lore/' },
+    { label: '🎲 Game Mechanics', href: '/mechanics/' },
   ],
   footer: 'Thanks Sable!',
 };

@@ -4,7 +4,7 @@ The source of the Astra Mundus wiki. The writing lives in `content/`, and [Astro
 
 | To change | Edit |
 | --- | --- |
-| A character, location, faction or lore entry | its file in `content/characters`, `content/locations`, `content/factions` or `content/lore` |
+| A character, location, faction, lore or game mechanics entry | its file in `content/characters`, `content/locations`, `content/factions`, `content/lore` or `content/mechanics` |
 | The Locations overview page | `content/world.yaml` |
 | The menu, site name or footer | `src/site.ts` |
 | Colors, fonts and spacing | `src/styles/global.css` |
@@ -20,6 +20,28 @@ The details go between the `---` lines, and the main text goes below them, with 
 - **Pictures:** put the file in `public/characters`, for example, and refer to it as `/characters/name.png`.
 - **Order:** `order` sets the position on index pages. Entries without it come last, alphabetically.
 - **Long text:** after `>-`, keep the text on the next line, indented as in the existing files.
+
+### Game mechanics
+
+Each file in `content/mechanics` is one chapter of the rules. It needs a title and subtitle, and `order` sets its place in the reading order. The rules go below the second `---` in [Markdown](https://www.markdownguide.org/basic-syntax/), so they can use headings, lists and tables. A chapter with two or more `##` headings gets its own table of contents. `related` is optional and lists other entries by file name.
+
+```md
+---
+title: Name of the mechanic
+subtitle: A short description for the index
+order: 1
+related:
+  - force-magic
+---
+
+The rules, in plain paragraphs.
+
+## A heading
+
+| Column | Column |
+| --- | --- |
+| Cell | Cell |
+```
 
 ## Building
 
