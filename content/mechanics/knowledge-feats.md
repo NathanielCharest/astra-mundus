@@ -50,7 +50,7 @@ The hands go up, the vowel comes out long, and the character is already telling 
 
 The same book that says where to put the stitches says where they would do no good. Once per turn, when the character attacks a humanoid enemy with advantage, using a slashing or piercing weapon, a hit deals extra damage.
 
-**Extra damage = 2d6 for each level of Anatomical**
+**Extra damage = 1d6 for each level of Anatomical**
 
 As with other Feats, a critical hit does not double these dice.
 
