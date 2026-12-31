@@ -193,3 +193,38 @@ The caster may also cast any spell that requires only a Material element as a re
 ### Transformation Level 6
 
 The caster can crystalize three more spells per Long Rest.
+
+## Entropy Manipulation
+
+*Thermal*
+
+Casting magic disturbs the Weave, and the disturbance throws off eddies and currents of raw energy. A mage who takes Entropy Manipulation learns to feel them, and then to use them.
+
+The caster may cast any spell for one less point of mana if they spend both actions on it, as they would on a full attack combo, and perform all of its Casting Elements.
+
+### Thermal Level 2
+
+Once per combat round, when the caster damages an enemy with cold, they may use a reaction to roll an Imagination check against DC 18. If it succeeds, they recover 1 point of mana. The reaction is spent either way.
+
+### Thermal Level 3
+
+Whenever the caster casts a spell, they may use a reaction to cast a Thermal spell immediately after it. The Thermal spell's mana cost has to be equal to or less than the first spell's.
+
+Heat and cold also begin to answer each other. When the caster deals damage of one kind to a single target within 10 feet, they may use a reaction to deal half as much again of the other. The caster takes the extra damage too.
+
+| Damage dealt | Extra damage |
+| --- | --- |
+| Fire | Half as much, as cold |
+| Cold | Half as much, as fire |
+
+### Thermal Level 4
+
+The DC of the Imagination check to recover mana falls to 15.
+
+### Thermal Level 5
+
+When the caster casts a Thermal spell as a reaction, they may regain the reaction. This can happen once per round.
+
+### Thermal Level 6
+
+Once per Long Rest, when the caster casts a Thermal spell, they may cast another as a reaction without spending mana. The free spell's ordinary mana cost has to be equal to or less than the first spell's.
