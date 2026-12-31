@@ -11,11 +11,11 @@ notes: >-
   The Snowbound Throne is far away, but the legacy of the Rising Empire looms across the whole continent. Even the most peaceful groves remember the tremors beneath Neomonde.
 history:
   - title: Settlement of the Southern Tribes
-    date: -750
+    date: '-750'
     text: >-
       Human refugees from Zhiyuanjing, weary of Elven oppression, sailed south and settled Sarushima-Ko. The Lizardkin clans gave them a cautious blessing, and they founded the Southern Kingdom of Humanity along the shore of a great inland lake.
   - title: The Rise of King Luc the Conqueror
-    date: -222
+    date: '-222'
     text: >-
       Under King Luc the Southern Kingdom grew to dominate all of Sarushima-Ko. The Lizardkin tribes were displaced, coerced, or broken. Luc divided the realm between his three sons: Jean received the north (Rayaume Doré), Conor the southwest (Serraquema), and Fabrice the east (Tortagrand).
   - title: The Emperor’s Dormancy
@@ -27,11 +27,11 @@ history:
     text: >-
       The invisible fleet landed on Serraquema’s coast. It was a peaceful mountain kingdom, and it fell swiftly to the Imperium Militaris; the Queen surrendered after less than two years. Serraquema became the Fifth Kingdom of Mankind.
   - title: The Conquest of Tortagrand
-    date: -105
+    date: '-105'
     text: >-
       Tortagrand sought aid from Taa-Msyt, but the Emperor moved faster than the help did. His Gheists and Phantoms infiltrated the capital and disarmed its guard. Queen Catarina was shrewd enough to see that her position was impossible, and she surrendered. Tortagrand became the Sixth Kingdom, nine months after Serraquema.
   - title: The Fall of Rayaume Doré
-    date: -104
+    date: '-104'
     text: >-
       King Gérard fought a guerrilla resistance alongside Lizardkin and druids, and it ravaged the Imperial supply lines. In response the Emperor issued the Edict of Absolution. Justice Brandt read it before the gates of Neomonde, and a divine quake leveled the city. Within a year the Emperor was received in Amaranthine, and Rayaume Doré became the Seventh Kingdom of Mankind.
 ---

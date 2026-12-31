@@ -1094,6 +1094,10 @@ content:
                     label: Label
                     type: string
                     description: "Such as The Third Kingdom. Leave it empty for none."
+                  - name: page
+                    label: Page
+                    type: string
+                    description: "The file name of the event's own page, such as fall-of-neomonde. Leave it empty for none."
                   - name: text
                     label: Text
                     type: text

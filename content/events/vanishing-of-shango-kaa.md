@@ -1,7 +1,7 @@
 ---
 title: The Vanishing of Shango-Kaa
 subtitle: The Year the Dragon Was Gone
-date: -300
+date: '-300'
 stub: true
 unwritten:
   - "What happened to the dragon"

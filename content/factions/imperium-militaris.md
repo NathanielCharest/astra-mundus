@@ -7,15 +7,15 @@ aliases:
 emblem: /factions/imperium-militaris.png
 history:
   - title: The Militarum Is Established
-    date: -170
+    date: '-170'
     text: >-
       The Emperor withdrew to the Snowbound Throne and began to build His bureaucracy. The Militarum was formally established as part of it. His soldiers had conquered four kingdoms by then, and now there was an office to say so.
   - title: The Imperial Landing
-    date: -108
+    date: '-108'
     text: >-
       The navy put an army ashore on the western coast of Serraquema, from ships that nobody had seen coming. The Imperium Militaris surrounded the mountain cities swiftly. The Queen surrendered in less than two years, and the capital was never burned.
   - title: The Fall of Neomonde
-    date: -104
+    date: '-104'
     text: >-
       In Rayaume Doré the army met an enemy that would not stand still for it. Guerilla fighters struck from the jungle; disease and sabotage ruined the supply lines. It was an Edict that broke the resistance in the end, and not the army.
 ---

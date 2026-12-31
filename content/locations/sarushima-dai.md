@@ -24,7 +24,7 @@ history:
     text: >-
       Volnyr sent weapons and resources to aid Sulin and trusted the Shield Mountains to protect it. But the Emperor turned south instead and broke through the icy fjords. After eleven years of siege He forced King Cauric to surrender, and Volnyr became the Third Kingdom.
   - title: The Forest Surrender
-    date: -239
+    date: '-239'
     text: >-
       Sulin's warriors were ready to fight. The Edict of Slumber sapped their strength before they could, and by the time they recovered Volnyr had already fallen. The United Chiefs surrendered to preserve their lands, and so the Fourth Kingdom was born.
 ---

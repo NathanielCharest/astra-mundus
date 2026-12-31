@@ -17,7 +17,7 @@ history:
     text: >-
       The Emperor of Mankind, born of both elf and man, emerged in the highlands of Unkai-Mikuni. It was a realm of fractured tribes and bitter winters. With strength, charisma, and a power over the Weave unseen in recorded history, He forged those tribes into a singular will. This was the true beginning of the Rising Empire.
   - title: The March South Begins
-    date: -300
+    date: '-300'
     text: >-
       With Unkai-Mikuni unified beneath His banner, the Emperor of Mankind declared war upon Zhǐyuán zhī Jìng. The elves called it barbarism. In truth it was momentum. His armies surged from the frostlands like fire through dry grass, and the force-magic they carried would tear effortlessly through elven spells and wards. So began the fifty-year war that would forge the Second Kingdom.
 ---

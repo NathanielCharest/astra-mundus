@@ -1,7 +1,7 @@
 ---
 title: The Raising of Shang'lek
 subtitle: A City for a Dragon
-date: -700
+date: '-700'
 stub: true
 unwritten:
   - "How the bargain with the dragon was made"

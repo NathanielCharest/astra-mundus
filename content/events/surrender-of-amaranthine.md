@@ -1,7 +1,7 @@
 ---
 title: The Surrender of Amaranthine
 subtitle: The Last Kingdom
-date: -103
+date: '-103'
 mark: The Seventh Kingdom
 stub: true
 unwritten:

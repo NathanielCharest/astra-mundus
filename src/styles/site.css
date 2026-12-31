@@ -379,6 +379,17 @@ h1 {
   font-size: 1.2rem;
   line-height: 1.4;
 }
+/* Links to the editor. Only somebody with access to the repository can open them. */
+.edit-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  margin: -1.25rem 0 0.75rem;
+  font: 1rem/1.4 var(--sans);
+}
+.edit-links a {
+  padding: 0.35rem 0;
+}
 .tip {
   padding: 0.75rem 1rem;
   background: var(--soft);
@@ -1141,6 +1152,9 @@ main > form > h2,
   main {
     padding: 1.25rem 1rem 3rem;
   }
+  .edit-links {
+    margin-top: -0.75rem;
+  }
   h1 {
     font-size: 2.4rem;
   }
@@ -1214,6 +1228,7 @@ main > form > h2,
   .filters,
   .js .filters,
   .tip,
+  .edit-links,
   .jumps,
   .chapter-links,
   .maker > :not(.sheet),

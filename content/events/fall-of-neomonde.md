@@ -1,7 +1,7 @@
 ---
 title: The Fall of Neomonde
 subtitle: The Day the Edict of Absolution Was Read
-date: -104
+date: '-104'
 stub: true
 unwritten:
   - "How many people were in the city"

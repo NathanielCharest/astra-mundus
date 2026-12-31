@@ -1,7 +1,7 @@
 ---
 title: The Division of the Southern Kingdom
 subtitle: One Kingdom Becomes Three
-date: -222
+date: '-222'
 stub: true
 unwritten:
   - "Whether the brothers were content with their shares"

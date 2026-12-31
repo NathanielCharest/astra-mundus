@@ -6,6 +6,10 @@ The source of the Astra Mundus wiki. The writing lives in `content/`, and [Astro
 
 [Pages CMS](https://app.pagescms.org) shows everything here as forms. Sign in with GitHub and open this repository. Pick an inventory, tap an entry, change it and save. Each save goes to the `main` branch, so it is published. The forms are described in `.pages.yml`.
 
+Each wiki page has a link to its own form near the top, such as **Edit this page**. A page that gathers many things, such as Find a Feat, links to the list of them instead. Anybody can see the links, but the forms only open for somebody who has access to this repository. `src/edit.ts` decides where each link goes, so a new section or inventory needs a line there and a form in `.pages.yml`.
+
+A form does not save if a value is of the wrong kind. When you edit by hand, put a single year in quotes, as in `date: '-104'`, because the forms expect text there.
+
 ## Where things are
 
 | To change | Edit |
