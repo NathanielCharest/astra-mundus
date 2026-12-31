@@ -8,7 +8,7 @@ related:
   - taking-a-turn
 ---
 
-There are five Weapon Styles. Each is associated with an attribute, and every weapon is marked with the Styles it can be used with.
+There are five Weapon Styles. Each is associated with an attribute, and every [weapon](/mechanics/weapons/) is marked with the Styles it can be used with.
 
 | Style | Attribute |
 | --- | --- |

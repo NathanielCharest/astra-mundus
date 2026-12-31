@@ -1,7 +1,7 @@
 ---
 title: Magic
 subtitle: Five domains, and an affinity for each
-order: 11
+order: 12
 related:
   - force-magic
   - master-levels

@@ -45,7 +45,7 @@ A parry answers a spotted attack, and it is performed with a melee weapon. You c
 
 ## Dodge
 
-A dodge adds your Nimbleness modifier to your AC. It always adds at least 1, however low the modifier goes. Unlike a parry, it works against ranged attacks.
+A dodge adds your Reaction modifier to your AC, on top of the Nimbleness already in it. It always adds at least 1, however low the modifier goes. Unlike a parry, it works against ranged attacks.
 
 ## Full Attack Combo
 
