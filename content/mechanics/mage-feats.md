@@ -55,7 +55,7 @@ Once the diviner has been inside a mind, its next move is not much of a secret. 
 
 ### Word of Warning
 
-"Left," says the diviner, and their friend goes left. When an ally within 60 feet is attacked, the caster can use a reaction to make the spotting check for them. If it succeeds, the attack is spotted, and the ally can use their own reaction to parry or dodge it.
+"Left," says the diviner, and their friend goes left. When an ally within 60 feet is attacked, the caster can use a reaction to make the spotting check for them. If the ally means to dodge, they add the ally's Reaction modifier to the roll. If it succeeds, the attack is spotted, and the ally can use their own reaction to parry or dodge it.
 
 ## Transformation
 

@@ -53,7 +53,11 @@ A parry answers a spotted attack, and it is performed with a melee weapon. You c
 
 ## Dodge
 
-A dodge adds your Reaction modifier to your AC, on top of the Nimbleness already in it. It always adds at least 1, however low the modifier goes. Unlike a parry, it works against ranged attacks.
+A dodge is for getting out of the way entirely. Say that you mean to dodge before you roll to spot the attack, and add your Reaction modifier to the roll.
+
+**d20 + Perception + Reaction ≥ attack roll**
+
+If you spot the attack, it misses, and the dodge has used your reaction. If you do not, you keep the reaction, but you cannot fall back on a parry against that attack. Unlike a parry, a dodge works against ranged attacks; it does not hit anybody back.
 
 ## Full Attack Combo
 

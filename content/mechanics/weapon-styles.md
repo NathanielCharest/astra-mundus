@@ -54,7 +54,7 @@ At levels 2, 4 and 5, the Styles go their own ways.
 
 - **Level 2:** If you use an attack combo during your turn, you may make one spotting check with advantage before your next turn.
 - **Level 4:** Make all spotting checks with advantage.
-- **Level 5:** You can dodge any attack without spotting it.
+- **Level 5:** You can dodge any attack without spotting it. There is no roll, and the attack misses. It still takes your reaction.
 
 ## Aggression
 

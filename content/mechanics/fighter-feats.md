@@ -56,7 +56,7 @@ Everybody watches the first blade, and that is what it is for. The fighter can g
 
 *Requires Poise level 1.*
 
-A missed swing leaves its owner standing somewhere they did not mean to be. When the fighter dodges an attack and it misses, their next attack against that attacker, before the end of their next turn, has advantage.
+A missed swing leaves its owner standing somewhere they did not mean to be. When the fighter dodges an attack, their next attack against that attacker, before the end of their next turn, has advantage.
 
 ## The Long Look
 
