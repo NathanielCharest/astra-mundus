@@ -1,0 +1,10 @@
+name: Scythe
+group: Two-Handed
+twoHanded: true
+damage: 2d4
+type: Slashing
+criticalOn: 19–20
+styles:
+  - Poise
+  - Aggression
+rarity: Common

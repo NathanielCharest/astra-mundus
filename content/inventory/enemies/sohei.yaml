@@ -1,0 +1,60 @@
+name: Sohei
+faction: Imperium Militaris
+rank: 7
+level: 12
+role: Leader
+description: A warrior monk who has mastered the sword, the bow and the open hand. There are very few of them. Each one answers to a general or to nobody.
+scores:
+  strength: 20
+  dexterity: 22
+  constitution: 17
+  abstraction: 12
+  memory: 12
+  willpower: 20
+skills:
+  - Precision 4
+  - Perception 3
+  - Nimbleness 2
+  - Focus 1
+training:
+  - Grace 6
+  - Poise 4
+  - Kinesthetic 4
+  - Cultural 1
+proficient:
+  - Grace
+  - Poise
+  - Perception
+  - Focus
+armor: Light
+main: Longsword
+'off': Fist
+spare: Longbow
+feats:
+  - One After Another
+  - Open Them Up
+  - Last Word
+  - On Cue
+  - Light Feet
+  - Turn Aside
+  - Quick Hands
+carries:
+  - name: Potion of Healing
+    strength: Very Rare
+powers:
+  - name: The Three Disciplines
+    when: Always on
+    rules: The Sohei can change weapons between any two attacks of a combo without an action, and it can use the longbow within a combo. Its fists and its sword deal an extra 1d6 Impact damage.
+  - name: Ki Echo
+    when: Reaction
+    rules: When a melee attack misses the Sohei, the attacker rolls the same attack again against another creature within its reach. The Sohei chooses which.
+  - name: Mantra Imperialis
+    when: Once per Long Rest
+    rules: This takes no action and lasts for three of the Sohei's turns. The Sohei takes half damage. Its allies within 30 feet have +2 on saving throws, and gain 5 temporary HP at the start of each of their turns.
+    proposed: true
+tactics:
+  - Opens with the longbow, then crosses the field in one turn.
+  - Makes a full attack combo every turn. The first two hits lower the target's AC, and the rest use it.
+  - Uses its reaction for On Cue when an ally is fighting, and for Ki Echo when it is surrounded.
+  - Speaks the Mantra Imperialis when its allies are in danger, not when it is.
+  - Offers terms once, before the fight. They are fair terms.

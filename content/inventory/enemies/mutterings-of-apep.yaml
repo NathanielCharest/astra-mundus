@@ -1,0 +1,55 @@
+name: Mutterings of Apep
+faction: Cult of Apep
+rank: 6
+level: 4
+role: Support
+description: A preacher with a scythe. The sermon never stops, not even in a fight, and it is hard to think near it.
+scores:
+  strength: 15
+  dexterity: 11
+  constitution: 14
+  abstraction: 12
+  memory: 11
+  willpower: 16
+skills:
+  - Focus 2
+  - Stability 1
+training:
+  - Primal 2
+  - Aggression 2
+  - Natural 1
+proficient:
+  - Casting rolls
+  - Aggression
+  - Focus
+armor: Medium
+main: Scythe
+feats:
+  - One With Nature
+  - Slow to Mend
+  - Quick Dose
+spells:
+  - Spoil
+  - Rot Bloom
+  - Poultice
+  - Everything Rots
+carries:
+  - name: Coil Venom
+    count: 3
+  - name: Potion of Healing
+    strength: Common
+powers:
+  - name: Touched by the Coil
+    when: Always on
+    rules: Takes half damage from necrotic and poison damage. A poison has no other effect on it.
+  - name: Sermon of the Void
+    when: Always on
+    rules: Enemies within 10 feet who can hear the Mutterings have -2 on Focus saving throws and on Conditioning saving throws against poison.
+  - name: Chant of Ruin
+    when: Once per Short Rest, both actions
+    rules: Every enemy within 20 feet makes a Focus save against DC 14. On a failure, it takes 3d6 psychic damage and has -2 on attack rolls until the end of its next turn.
+tactics:
+  - Walks at the front so that the sermon reaches the casters.
+  - Starts with Chant of Ruin when three enemies are within 20 feet.
+  - Then uses the scythe, with Coil Venom on it. A target that fails the save cannot leave the sermon.
+  - Mends the other cultists with Poultice only if they can still fight.

@@ -1,0 +1,50 @@
+name: Drake
+faction: Imperium Militaris
+rank: 4
+level: 6
+role: Defender
+description: A heavy fighter in steel gauntlets. One Drake can hold a gate, or open it.
+scores:
+  strength: 19
+  dexterity: 13
+  constitution: 16
+  abstraction: 10
+  memory: 10
+  willpower: 14
+skills:
+  - Stability 3
+  - Brace 2
+training:
+  - Aggression 3
+  - Defense 1
+  - Kinesthetic 1
+  - Anatomical 1
+proficient:
+  - Aggression
+  - Brace
+  - Conditioning
+armor: Heavy
+main: DG-43
+'off': Gauntlet
+feats:
+  - Body Blow
+  - By the Wrist
+  - No Such Wall
+  - Keep Coming
+carries:
+  - name: Field Stimulant
+powers:
+  - name: Crushing Grip
+    when: Once per turn
+    rules: When the Drake hits a creature, it can grab the target's weapon or shield. The target makes an Exertion save against DC 17. On a failure, the item is wrenched aside; it cannot be used until the end of the target's next turn.
+  - name: Interrupting Slam
+    when: Reaction
+    rules: When a creature within 5 feet starts a full attack combo, the Drake makes one attack against it. If the attack hits, the combo has one attack fewer.
+  - name: Martial Presence
+    when: Always on
+    rules: Enemies within 10 feet of the Drake cannot use reactions against its allies.
+tactics:
+  - Walks through whatever is in the way. No Such Wall ignores one push or slow each round.
+  - Uses Shoulder First from the DG-43 to break up a line, then Crushing Grip on the most dangerous weapon.
+  - Injects the Field Stimulant when several enemies turn on it at once.
+  - Stays until its squad is out, then leaves last.

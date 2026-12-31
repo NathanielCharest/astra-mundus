@@ -1,0 +1,12 @@
+name: Look Away
+domain: Divination
+rank: 2
+uses:
+  - Protection
+  - Utility
+elements:
+  - Channeling
+range: Self
+rules: Nobody can see the caster or what they carry while they channel the spell, for up to ten of their turns. Attack rolls against them have disadvantage. A creature can still hear them, and can roll Perception against their Nimbleness roll to know where they are. The spell ends when the caster attacks or casts another spell.
+upcast: one more willing creature within 10 feet for each rank. The spell ends for everyone at the same time.
+flavor: You saw something at the edge of the room. It would prefer that you had not.

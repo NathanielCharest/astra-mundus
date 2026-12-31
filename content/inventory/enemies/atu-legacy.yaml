@@ -1,0 +1,62 @@
+name: ATU Legacy
+faction: Arcanist Trade Union
+rank: 8
+level: 11
+role: Shooter
+description: An elf from a family that has guarded the Trade Union's vaults for generations. The bow is older than the contract.
+scores:
+  strength: 14
+  dexterity: 22
+  constitution: 16
+  abstraction: 14
+  memory: 12
+  willpower: 17
+skills:
+  - Precision 4
+  - Nimbleness 2
+  - Perception 3
+training:
+  - Poise 5
+  - Grace 4
+  - Industrial 2
+  - Kinesthetic 2
+proficient:
+  - Poise
+  - Grace
+  - Perception
+  - Nimbleness
+armor: Light
+main: Longbow
+spare: CC-29
+feats:
+  - Breathe Out
+  - One Breath, One Shot
+  - A Long Way Off
+  - Quick Hands
+  - Loose and Gone
+  - Through the Gap
+  - On Cue
+carries:
+  - name: Lazuli Arrow
+    count: 4
+  - name: Flash Crystal
+  - name: Crystal of Accelerant
+  - name: Crystal of Fogbank
+  - name: Potion of Healing
+    strength: Very Rare
+powers:
+  - name: Bow of Lineage
+    when: Once per turn
+    rules: The bow remembers every hand that has held it. An attack with it that hits deals an extra 2d6 Impact damage. The bow works this way only for the Legacy's own family.
+  - name: Evade Step
+    when: Once every three turns
+    rules: The Legacy moves up to 30 feet without an action, and nobody can use reactions against the move. It has +2 AC until the start of its next turn.
+  - name: Legacy of Grace
+    when: Once per round
+    rules: The Legacy can take +2 AC against one attack after seeing the roll. This does not use its reaction. It also never takes damage from a fall.
+tactics:
+  - Stands still and shoots for as long as it can. Uses Lazuli Arrows on anyone who runs at it.
+  - At level 5, Poise dodges one attack each round with no roll. It keeps its reaction for that.
+  - Draws the CC-29 with Quick Hands when somebody arrives, and releases Arc from it.
+  - Uses the Crystal of Accelerant on the first turn if there is time, and Evade Step to get clear.
+  - Fights for its family's name. It can be shamed, but not bought.

@@ -1,0 +1,54 @@
+name: Shadowed Alchemist
+faction: Cult of Apep
+rank: 3
+level: 3
+role: Support
+description: The one who fills the ampoules. Shadowed Alchemists work with their sleeves rolled down, because of what is under them.
+scores:
+  strength: 9
+  dexterity: 15
+  constitution: 13
+  abstraction: 14
+  memory: 11
+  willpower: 11
+skills:
+  - Deconstruction 2
+  - Imagination 1
+  - Precision 1
+training:
+  - Transformation 2
+  - Grace 1
+  - Natural 2
+proficient:
+  - Casting rolls
+  - Grace
+  - Conditioning
+armor: Light
+main: Dagger
+'off': Dagger
+feats:
+  - One for the Pot
+  - Between Blows
+  - Quick Dose
+spells:
+  - Exotherm
+  - Corrode
+  - Quickset
+carries:
+  - name: Voidrot Flask
+    count: 2
+  - name: Coil Venom
+    count: 2
+  - name: Crystal of Fogbank
+  - name: Rib Ampoule
+  - name: Potion of Healing
+    strength: Common
+powers:
+  - name: Last Breath
+    when: Once
+    rules: When the Alchemist drops to 0 HP, its Rib Ampoule breaks by itself.
+tactics:
+  - Throws a Voidrot Flask at whoever the healer is standing beside. Nobody in it can be healed for a turn.
+  - Casts Quickset under enemies who have bunched together, then throws the second flask.
+  - Uses the Crystal of Fogbank to let the others get close.
+  - Runs into the middle when it is badly hurt. It does not need to survive for Last Breath to work.

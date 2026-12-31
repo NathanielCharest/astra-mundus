@@ -1,0 +1,74 @@
+name: Judge
+faction: Imperial Judiciary
+rank: 4
+level: 11
+role: Leader
+description: The authority over a whole province. A Judge can set a law aloud and see it obeyed before the echo fades.
+scores:
+  strength: 18
+  dexterity: 12
+  constitution: 16
+  abstraction: 20
+  memory: 14
+  willpower: 18
+skills:
+  - Imagination 4
+  - Stability 2
+  - Brace 2
+  - Focus 2
+training:
+  - Force 6
+  - Defense 4
+  - Cultural 3
+proficient:
+  - Casting rolls
+  - Defense
+  - Brace
+  - Focus
+armor: Heavy
+main: CG-35
+feats:
+  - Barrier
+  - Contempt of Court
+  - Hard Landing
+  - Due Notice
+  - Long Arm
+  - Letter of the Law
+  - Never Play Fair
+spells:
+  - Rebuke
+  - Step Back
+  - Garnish
+  - Stay
+  - Overruled
+  - Strike It From the Record
+  - Clear the Court
+  - Thus Far
+  - Kneel
+  - Grip
+carries:
+  - name: Judicial Manacles
+  - name: Potion of Healing
+    strength: Rare
+powers:
+  - name: Inverted Barrier
+    when: Twice per Long Rest, both actions
+    rules: |-
+      The Judge turns a Barrier inside out around one creature within 60 feet. The target makes a Brace save against DC 20. It takes 8d6 Impact damage and is held; on a success, it takes half the damage and is not held.
+
+      A held creature cannot move, and takes 2d6 Impact damage at the start of each of its turns. It can spend an action to make the save again. The shell also breaks if it takes 20 damage from outside.
+  - name: Imperial Edict
+    when: Once per Long Rest, one action
+    rules: |-
+      The Judge reads one law aloud. It covers 500 feet around that place for a day, and it binds everyone, the Judge included. The law must forbid one act that a person can choose not to do. Everyone in the area knows it.
+
+      The first time each turn that a creature breaks the law, it makes a Focus save against DC 20. It takes 6d6 psychic damage and loses one action on its next turn; on a success, it takes half the damage and loses nothing.
+
+      Examples: Nobody may cast a spell without the court's permission. Nobody may heal an enemy of the Empire. Nobody may move more than 20 feet in a turn.
+    proposed: true
+tactics:
+  - Reads the Edict before the fight, and chooses the law that hurts the enemy's plan most. Its own side has been drilled to obey it.
+  - Puts the Inverted Barrier on one enemy and fights the others.
+  - Saves the reaction for Overruled. Casts Kneel at rank 5 when nobody else is casting.
+  - Uses the Barrier's Flight to leave a bad position. Restores the whole Barrier with one action.
+  - Does not chase. The Edict will still be there tomorrow.

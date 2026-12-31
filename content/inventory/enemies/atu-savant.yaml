@@ -1,0 +1,75 @@
+name: ATU Savant
+faction: Arcanist Trade Union
+rank: 6
+level: 9
+role: Mage
+description: A research mage on loan from the laboratories. The robes are sewn with crystals, and most of the crystals are experimental.
+scores:
+  strength: 9
+  dexterity: 14
+  constitution: 14
+  abstraction: 20
+  memory: 16
+  willpower: 13
+skills:
+  - Imagination 3
+  - Working Recall 2
+  - Focus 2
+training:
+  - Thermal 5
+  - Transformation 3
+  - Arcane 3
+  - Industrial 2
+proficient:
+  - Casting rolls
+  - Focus
+  - Reaction
+  - Conditioning
+armor: Light
+main: Quarterstaff
+feats:
+  - Entropy Manipulation
+  - Alchemy
+  - Thermal Shock
+  - Controlled Burn
+  - Catalyst
+  - Heat Sink
+spells:
+  - Flicker
+  - Exotherm
+  - Arc
+  - Flashfire
+  - Fogbank
+  - Bolt of Blue
+  - Heat Death
+  - Slag
+  - Passivation
+carries:
+  - name: Thunder Crystal
+    count: 2
+  - name: Potion of Mana
+    strength: Very Rare
+  - name: Potion of Healing
+    strength: Rare
+powers:
+  - name: Crystal Surge
+    when: Once every three turns, one action
+    rules: |-
+      The Savant overcharges the crystals in its robes and chooses one effect.
+
+      Overload Field: every enemy within 20 feet makes a Reaction save against DC 19. On a failure, it takes 4d6 lightning damage and its move speed is 0 until the end of its next turn.
+
+      Crystal Pulse: every ally within 30 feet has +2 AC and +2 on saving throws until the start of the Savant's next turn.
+  - name: Gaseous Failsafe
+    when: Once per Long Rest
+    rules: |-
+      When the Savant drops to a quarter of its HP or less, and is still above 0, its robes react by themselves. Every other creature within 10 feet makes a Conditioning save against DC 19. It takes 6d6 poison damage and cannot see until the end of its next turn; on a success, it takes half the damage and can still see.
+
+      The Savant turns to gas until the end of its next turn. It cannot attack, cast or be damaged, and it can pass through any gap.
+    proposed: true
+tactics:
+  - Opens with Flashfire at the highest rank it can pay for, then Bolt of Blue as a reaction.
+  - Alternates heat and cold on one target for Thermal Shock.
+  - Uses Overload Field when enemies get close, and Crystal Pulse when the Mercenaries are holding a line.
+  - At a quarter of its HP the Gaseous Failsafe goes off by itself. It then leaves through a window, or a keyhole.
+  - Takes notes during the fight. It would like the bodies, if nobody needs them.

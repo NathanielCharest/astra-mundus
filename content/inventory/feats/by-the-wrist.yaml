@@ -1,0 +1,16 @@
+name: By the Wrist
+section: Defense
+requires: level 2 in Aggression or Defense
+worksIn: Aggression or Defense
+uses:
+  - Protection
+  - Control
+when: Reaction
+suits:
+  - Berserkers
+  - Tanks
+rules: |-
+  When a melee weapon attack hits the fighter and they have a free hand, they can use a reaction to reduce the damage by 1d6 + their Defense or Aggression level. If this reduces the damage to 0, the attacker drops the weapon.
+
+  A hand that only holds a Fist or a Gauntlet is free.
+flavor: They let go before the bone does.

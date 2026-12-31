@@ -1,0 +1,63 @@
+name: Gheist
+faction: Imperial Judiciary
+rank: 6
+level: 7
+role: Skirmisher
+description: An operative who does not exist, from a branch of the Judiciary that does not exist. Gheists listen, steal and take people out of locked rooms.
+scores:
+  strength: 12
+  dexterity: 18
+  constitution: 13
+  abstraction: 15
+  memory: 11
+  willpower: 15
+skills:
+  - Nimbleness 3
+  - Precision 2
+  - Imagination 1
+  - Perception 1
+training:
+  - Force 3
+  - Grace 3
+  - Kinesthetic 1
+  - Anatomical 2
+  - Psychological 1
+proficient:
+  - Grace
+  - Nimbleness
+  - Casting rolls
+  - Reaction
+armor: Light
+main: Shortsword
+'off': Dagger
+feats:
+  - Barrier
+  - Eyelines
+  - Mortal Attack
+  - Quiet Work
+  - Gone Already
+spells:
+  - Step Back
+  - Stay
+  - Spike of Will
+  - Give It Here
+carries:
+  - name: Potion of Quiet
+    strength: Rare
+powers:
+  - name: Displacement Field
+    when: One action
+    rules: The Gheist spends 10 Barrier HP. For ten of its turns, nobody can see or hear it while it is in dim light or darkness. This counts as stealth, and it needs no roll. It ends when the Gheist attacks or casts a spell.
+    proposed: true
+  - name: Flash Concussor
+    when: Once per Short Rest, one action
+    rules: Every creature within 10 feet makes a Conditioning save against DC 13. On a failure, it cannot see or hear until the end of its next turn; it has disadvantage on attack rolls and cannot use reactions.
+  - name: No Such Person
+    when: Once per Long Rest
+    rules: When the Gheist drops to a quarter of its HP or less, it can spend all of its remaining Barrier HP. It moves at once, up to twice its move speed, and nobody can use reactions against the move.
+tactics:
+  - Watches for days before it acts. Attacks only when the target is alone or asleep.
+  - Starts from Displacement Field or stealth with a full attack combo. Quiet Work and Mortal Attack do most of their work on that turn.
+  - Uses the Flash Concussor when two or more enemies are close, then leaves or finishes the target.
+  - Never stays for a fair fight. No Such Person is for leaving.
+  - Carries nothing with a name or a seal on it.
