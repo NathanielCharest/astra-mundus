@@ -125,7 +125,7 @@ Ordering the Overmind to strike now takes one action instead of both.
 
 Once per Long Rest, the caster may use a reaction to force a reroll of any die or set of dice.
 
-The caster may also spend both actions, as they would on a full attack combo, to have the Overmind attack every enemy in a 30-foot cone in front of them. Damage is rolled once, and every target makes its own saving throw. They also suffer the psychic damage from this attack.
+The caster may also spend both actions, as they would on a full attack combo, to have the Overmind attack every enemy in a 30-foot cone in front of them. Damage is rolled once, and every target makes its own saving throw. The caster also suffers the psychic damage from this attack. A diviner has to be cautious with what they let loose.
 
 ### Divination Level 5
 
@@ -136,3 +136,50 @@ As a reaction, the caster may sacrifice the Overmind to completely nullify the d
 ### Divination Level 6
 
 The caster summons one additional Overmind per Long Rest.
+
+## Alchemy
+
+*Transformation*
+
+A mage who takes Alchemy learns to put a spell into a crystal and leave it there for later.
+
+During each Long Rest, the caster chooses spells to crystalize, using the mana they have left. They can make as many crystals per Long Rest as their Transformation level.
+
+**Cost to crystalize = 1 + the spell's rank, in mana**
+
+A crystalized spell works as a spell scroll of that spell. It disintegrates one lunar day after it is made.
+
+### Transformation Level 2
+
+The caster adds their Imagination modifier to any alchemy or potion making they perform.
+
+### Transformation Level 3
+
+Crystalized spells last two lunar days.
+
+When crafting a batch of potions, the caster may substitute any ingredient for another of equal value.
+
+### Transformation Level 4
+
+The caster may crystalize into weapons and armor instead of crystals, in one of two ways.
+
+**Mana into a weapon.** Spend mana, up to the caster's Transformation level. The weapon's attack rolls are increased by the mana spent for one lunar day.
+
+**A spell into a weapon or armor.** A spell in a weapon can be consumed at the end of any full attack combo made with it. A spell in armor can be consumed as a reaction when the armor is struck.
+
+### Transformation Level 5
+
+The caster can spend mana to turn any material into another.
+
+| Into | Amount per point of mana |
+| --- | --- |
+| Alchemic gold | 10 grams |
+| Another material of comparable or lesser value | 1 gram |
+
+The DM sets what a given trader will pay for the gold.
+
+The caster may also cast any spell that requires only a Material element as a reaction.
+
+### Transformation Level 6
+
+The caster can crystalize three more spells per Long Rest.
