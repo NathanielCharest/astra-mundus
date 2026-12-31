@@ -1,6 +1,7 @@
 // Reads the ingredients and the potion rules out of their chapters, for the cards and the Alchemy Lab.
 import { sorted } from './entries';
 import { rowsOf, type Row } from './gear';
+import { potionName } from './potion-name';
 import { plain, sectionsOf } from './rules';
 
 export const uses = ['Solvation', 'Augmentation', 'Attenuation', 'Combination'];
@@ -36,6 +37,8 @@ export interface Alchemy {
   strengths: Strength[];
   /** What each Core does, with the words to fill in marked by <em>. */
   cores: Record<string, string>;
+  /** The shelf that each Core's potion is on in the Apothecary. */
+  shelves: Record<string, string>;
   /** What each Use adds, and how it changes the DC. */
   uses: Record<string, { adds: string; dc: number }>;
   /** The lowest Forage roll for each number of finds, from 1. */
@@ -71,9 +74,13 @@ export async function alchemy(): Promise<Alchemy> {
   }));
 
   const cores: Record<string, string> = {};
-  for (const { Core, 'What it does': text } of having('Core', 'What it does')) {
-    if (Core !== 'Attribute') cores[Core] = text;
-    else for (const name of attributes) cores[name] = text.replace('the skills of that attribute', `${name} skills`);
+  const shelves: Record<string, string> = {};
+  for (const { Core, 'What it does': text, Shelf } of having('Core', 'What it does')) {
+    if (!Shelf) throw new Error(`The Core "${Core}" needs a Shelf, for the Apothecary.`);
+    for (const name of Core === 'Attribute' ? attributes : [Core]) {
+      cores[name] = text.replace('the skills of that attribute', `${name} skills`);
+      shelves[name] = Shelf;
+    }
   }
 
   const ingredients: Ingredient[] = [];
@@ -115,6 +122,7 @@ export async function alchemy(): Promise<Alchemy> {
     ingredients,
     strengths,
     cores,
+    shelves,
     uses: Object.fromEntries(
       having('Use', 'What it adds').map((row) => [row.Use, { adds: row['What it adds'], dc: Number(row['Brewing DC']) }]),
     ),
@@ -127,5 +135,51 @@ export async function alchemy(): Promise<Alchemy> {
 export function fill(effect: string, strength: Strength) {
   return effect.replace(/<em>(dice|bonus|time|save)<\/em>/g, (_, name: 'dice' | 'bonus' | 'time' | 'save') => {
     return `<strong>${strength[name]}</strong>`;
+  });
+}
+
+export interface Potion {
+  id: string;
+  core: string;
+  title: string;
+  shelf: string;
+  /** What it does, from the weakest that can be brewed to the strongest. HTML. */
+  effect: string;
+  /** Each strength it can be brewed at. */
+  brews: { strength: Strength; numbers: string; from: { title: string; href: string }[] }[];
+}
+
+type Word = 'dice' | 'bonus' | 'time' | 'save';
+
+/** Every potion with one Core, for the Apothecary. */
+export function potions({ ingredients, strengths, cores, shelves }: Alchemy): Potion[] {
+  return Object.entries(cores).map(([core, text]) => {
+    const words = [...text.matchAll(/<em>(dice|bonus|time|save)<\/em>/g)].map(([, word]) => word as Word);
+    const built = (rarity: number) => ingredients.filter((item) => item.core === core && item.rarity === rarity);
+    const brews = strengths.flatMap((strength, rarity) => {
+      const lab = '/mechanics/alchemy-lab/?core=';
+      let from = built(rarity).map(({ id, title }) => ({ title, href: `${lab}${id}#bench` }));
+      if (!from.length) {
+        // Nothing is this rare, but Augmentation can bring something weaker up to it.
+        from = built(rarity - 1).flatMap(({ id, title, rarity: lowest }) => {
+          const reagent = ingredients.find((item) => item.use === 'Augmentation' && item.rarity >= lowest && item.id !== id);
+          return reagent ? [{ title: `${title}, augmented`, href: `${lab}${id}&augmentation=${reagent.id}#bench` }] : [];
+        });
+      }
+      const show = { dice: strength.dice, bonus: `+${strength.bonus}`, time: strength.time, save: `DC ${strength.save}` };
+      return from.length ? [{ strength, numbers: words.map((word) => show[word]).join(', '), from }] : [];
+    });
+    if (!brews.length) throw new Error(`No ingredient has a Core of "${core}", so the Apothecary has nothing to put on the shelf.`);
+    const [weakest, strongest] = [brews[0].strength, brews.at(-1)!.strength];
+    return {
+      id: core.toLowerCase().replaceAll(' ', '-'),
+      core,
+      title: potionName([core]),
+      shelf: shelves[core],
+      effect: text.replace(/<em>(dice|bonus|time|save)<\/em>/g, (_, word: Word) =>
+        weakest[word] === strongest[word] ? weakest[word] : `${weakest[word]} to ${strongest[word]}`,
+      ),
+      brews,
+    };
   });
 }

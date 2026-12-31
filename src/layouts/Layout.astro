@@ -77,6 +77,7 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
               </a>
               <a class="finder-link" href="/mechanics/armory/" aria-current={current('/mechanics/armory/')}>The Armory</a>
               <a class="finder-link" href="/mechanics/alchemy-lab/" aria-current={current('/mechanics/alchemy-lab/')}>Alchemy Lab</a>
+              <a class="finder-link" href="/mechanics/apothecary/" aria-current={current('/mechanics/apothecary/')}>The Apothecary</a>
             </>
           )
         }
@@ -133,6 +134,7 @@ const area = inRules && path !== '/mechanics/' ? `Game Mechanics · ${site.name}
                     { label: 'Find a Spell', href: '/mechanics/find-a-spell/' },
                     { label: 'The Armory', href: '/mechanics/armory/' },
                     { label: 'Alchemy Lab', href: '/mechanics/alchemy-lab/' },
+                    { label: 'The Apothecary', href: '/mechanics/apothecary/' },
                   ]
               ).map(({ label, href }) => (
                 <li>

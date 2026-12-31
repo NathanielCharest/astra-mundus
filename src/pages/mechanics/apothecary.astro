@@ -1,0 +1,105 @@
+---
+// Every potion as a card: what it does at each strength, and what it is brewed from.
+import Layout from '../../layouts/Layout.astro';
+import { alchemy, potions } from '../../alchemy';
+import { plain } from '../../rules';
+
+const data = await alchemy();
+const stock = potions(data);
+const shelves = [...new Set(stock.map(({ shelf }) => shelf))].map((name) => ({
+  name,
+  id: `shelf-${name.toLowerCase().replaceAll(' ', '-')}`,
+  potions: stock.filter(({ shelf }) => shelf === name),
+}));
+const filters = [
+  { label: 'Shelf', name: 'shelf', any: 'Every shelf', options: shelves.map(({ name }) => name) },
+  { label: 'Strength', name: 'strength', any: 'Any strength', options: data.strengths.map(({ name }) => name) },
+];
+---
+
+<Layout title="The Apothecary" path="/mechanics/apothecary/">
+  <h1>The Apothecary</h1>
+  <p class="lead">Every potion on the shelf, and what is in it. Please do not shake the jars.</p>
+  <form class="filters" id="filters" data-noun="potion">
+    <label>
+      Name or ingredient
+      <input type="search" name="q" placeholder="heal, flight, moonwort" autocomplete="off" />
+    </label>
+    {
+      filters.map(({ label, name, any, options }) => (
+        <label>
+          {label}
+          <select name={name}>
+            <option value="">{any}</option>
+            {options.map((option) => (
+              <option>{option}</option>
+            ))}
+          </select>
+        </label>
+      ))
+    }
+    <p class="count"><span id="count" aria-live="polite">{stock.length} potions</span> <button type="reset" hidden>Clear filters</button></p>
+  </form>
+  <p class="none" id="none" hidden>Nothing on the shelves matches all of that. Try clearing a filter.</p>
+  <nav class="jumps" aria-label="Jump to">
+    {shelves.map(({ name, id }) => <a href={`#${id}`}>{name}</a>)}
+  </nav>
+  <p class="tip">
+    Drinking a potion takes one action, and only one of each kind works at a time. The rest of the rules are in{' '}
+    <a href="/mechanics/potions/">Potions</a>. Choose what a potion is brewed on to open the recipe in the{' '}
+    <a href="/mechanics/alchemy-lab/">Alchemy Lab</a>, where Combination can put two of these in one bottle.
+  </p>
+  {
+    shelves.map(({ name, id, potions }) => (
+      <section data-group>
+        <h2 id={id}>{name}</h2>
+        <div class="cards">
+          {potions.map((potion) => (
+            <article
+              data-entry
+              data-shelf={potion.shelf}
+              data-strength={potion.brews.map(({ strength }) => strength.name).join('|')}
+              data-text={plain(
+                `${potion.title} ${potion.shelf} ${potion.effect} ${potion.brews.flatMap(({ from }) => from.map(({ title }) => title)).join(' ')}`,
+              ).toLowerCase()}
+            >
+              <div class="card">
+                <h3 id={potion.id}>{potion.title}</h3>
+                <div class="rules-text">
+                  <p>
+                    <Fragment set:html={potion.effect} />.
+                  </p>
+                </div>
+                <table class="brews">
+                  <thead>
+                    <tr>
+                      <th>Strength</th>
+                      {potion.brews[0].numbers && <th>Effect</th>}
+                      <th>Brewed on</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {potion.brews.map(({ strength, numbers, from }) => (
+                      <tr data-strength={strength.name}>
+                        <td>{strength.name}</td>
+                        {numbers && <td>{numbers}</td>}
+                        <td>
+                          {from.map(({ title, href }) => (
+                            <a href={href}>{title}</a>
+                          ))}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))
+  }
+</Layout>
+
+<script src="../../scripts/finder.ts"></script>
+<script src="../../scripts/apothecary.ts"></script>
