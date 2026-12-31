@@ -326,6 +326,18 @@ Everything here can go into a [potion](/mechanics/potions/), either as the Core 
 
 *(The fire read it last. The words are still in there, somewhere between the ash and the smell.)*
 
+### Humming Lotus
+
+*Natural. Attenuation. Core: Mana. Jungle and Wetland.*
+
+*(It holds one note, all night. Mages stop to listen, and cannot tell you afterward how long they stood there.)*
+
+### Moonmilk
+
+*Arcane. Solvation. Core: Mana. Mountains and Ruins.*
+
+*(It seeps out of the rock where somebody started a spell and never finished it. It tastes like chalk, and then like an idea.)*
+
 ## Exquisite
 
 ### Ghost Orchid
@@ -370,6 +382,18 @@ Everything here can go into a [potion](/mechanics/potions/), either as the Core 
 
 *(From the lake at Neomonde, where nothing rings any more. It comes up in the net like something that wants to be asked.)*
 
+### Weaver's Silk
+
+*Arcane. Combination. Core: Mana. Forest and Ruins.*
+
+*(This spider gave up on barns, and builds in the Weave. You can only see the web when you are very tired.)*
+
+### Capacitor Salt
+
+*Industrial. Augmentation. Core: Mana. City.*
+
+*(Scraped out of a spell capacitor that somebody filled too many times. The Trade Union would like it back.)*
+
 ## Legendary
 
 ### Shed Dragon Scale
@@ -413,3 +437,9 @@ Everything here can go into a [potion](/mechanics/potions/), either as the Core 
 *Arcane. Attenuation. Core: Abstraction. Tundra.*
 
 *(From before anyone had a word for it. It melts if you name it.)*
+
+### Knot in the Weave
+
+*Arcane. Attenuation. Core: Mana. Jungle and Mountains.*
+
+*(It got tangled a long time ago, and nobody ever came to see about it. Do not pull on the loose end.)*

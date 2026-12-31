@@ -123,6 +123,7 @@ The words in italics are the ones to look up.
 | Core | What it does |
 | --- | --- |
 | Healing | The drinker regains *dice* HP |
+| Mana | The drinker regains *dice* mana, up to their usual maximum |
 | Antidote | It ends one poison or disease in the drinker, if that is no stronger than the potion |
 | Poison | Whoever takes it is dealt *dice* poison damage, or half on a Conditioning save against DC *save* |
 | Volatile | It can be thrown up to 30 feet as an action, and deals *dice* heat damage to every creature within 5 feet of where it lands, or half on a Reaction save against DC *save* |
@@ -137,13 +138,15 @@ The words in italics are the ones to look up.
 | Loose Tongue | For *time*, the drinker has to make a Focus save against DC *save* each time they want to tell a lie |
 | Sleep | Whoever drinks it makes a Conditioning save against DC *save*, or sleeps for *time*. Any damage wakes them |
 
+Nothing below Very Rare has a Core of Mana. If it were easy to pick up off the ground, somebody would have paved it.
+
 The attribute Cores are named for their attribute: Strength, Dexterity, Constitution, Abstraction, Memory and Willpower.
 
 ## Using One
 
 Drinking a potion takes [one action](/mechanics/taking-a-turn/), and so does pouring one into somebody who cannot drink it themselves.
 
-A character can have one potion of each Core working at a time. Another of the same kind takes the place of the first. Healing and Antidote are over at once, so they never get in the way.
+A character can have one potion of each Core working at a time. Another of the same kind takes the place of the first. Healing, Mana and Antidote are over at once, so they never get in the way.
 
 **Poison** does not have to be drunk. It takes an action to put a dose on a weapon, and the next hit with that weapon delivers it.
 
