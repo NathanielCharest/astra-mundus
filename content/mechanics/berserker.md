@@ -91,7 +91,7 @@ Both builds depend on Aggression at level 2. It gives advantage on their attacks
 | Readied spells | 0 | 4 | 0 | 0 |
 | Attack bonus | +4 | +6 | +4 | +6 |
 | Attacks in a combo | 2 | 2 | 2 | 3 |
-| Damage from a combo, with advantage | 14 | 21 | 17 | 25 |
+| Damage from a combo, with advantage | 18 | 27 | 21 | 33 |
 | Death check | +1 | +2 | +3 | +5 |
 | Move speed | 25 feet | 30 feet | 20 feet | 25 feet |
 

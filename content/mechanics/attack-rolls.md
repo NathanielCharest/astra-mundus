@@ -1,6 +1,6 @@
 ---
 title: Attack Rolls
-subtitle: Rolling to hit
+subtitle: Rolling to hit, and the damage of a hit
 order: 7
 group: Combat
 related:
@@ -37,9 +37,29 @@ The base attack bonus is the relevant skill plus the proficiency bonus, if you a
 
 **Base attack bonus = skill modifier + proficiency bonus**
 
+## Damage
+
+An attack that hits deals the weapon's damage dice plus an attribute modifier. The [Style](/mechanics/weapon-styles/) decides the attribute.
+
+**Damage = weapon dice + attribute modifier**
+
+| Style | Melee attack | Ranged attack |
+| --- | --- | --- |
+| Grace, Poise | Dexterity | Dexterity |
+| Aggression, Defense | Strength | Dexterity |
+| Studious | Abstraction | Abstraction |
+| No Style | Strength | Dexterity |
+
+For example, a fighter with a Strength of 16 has a modifier of +3. A mace used in Aggression deals 1d6 + 3 damage.
+
+- **Only the attribute counts.** Skill points and proficiency do not add to damage.
+- **Off-hand attacks do not add the modifier.** They deal only their dice, unless something says otherwise.
+- **A negative modifier lowers the damage.** A hit always deals at least 1.
+- **Spells do not add it.** That includes a spell released from a weapon.
+
 ## Critical Hits
 
-A natural 20 on an attack roll is a critical hit. It doubles the damage dice. A casting roll made against a target's AC can also be a critical hit.
+A natural 20 on an attack roll is a critical hit. It doubles the damage dice, but not the modifier. A casting roll made against a target's AC can also be a critical hit.
 
 Some [weapons](/mechanics/weapons/) have a wider critical range. Some abilities widen it too. With +1 to the range, a 19 is also a critical hit; with +3, anything from 17 up is.
 

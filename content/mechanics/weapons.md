@@ -21,6 +21,8 @@ Every weapon has a damage die, a damage type and a rarity. It also lists the [We
 | Two-handed | Double dice, such as 2d4 or 2d6 |
 | Greataxe | 1d12 |
 
+A hit also adds the [modifier](/mechanics/attack-rolls/#damage) of the Style's attribute, except with the off hand.
+
 A weapon that rolls 2d12 would be close to legendary.
 
 ## Damage Types

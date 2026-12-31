@@ -15,7 +15,7 @@ Every enemy has a card in the [Bestiary](/bestiary/). The cards are locked with 
 
 - **Top line.** The enemy's Master Level, its role and its faction. A **Defender** holds a position and protects others. A **Skirmisher** moves and strikes.
 - **HP.** The average, then the dice. Use the average, or roll.
-- **Attacks.** Each weapon has its bonus to hit and its damage. The full attack combo takes both actions, as [usual](/mechanics/taking-a-turn/#full-attack-combo).
+- **Attacks.** Each weapon has its bonus to hit and its damage, with the attribute modifier already added. The full attack combo takes both actions, as [usual](/mechanics/taking-a-turn/#full-attack-combo).
 - **Skills.** Every skill, with proficiency already added. An underline marks the skills it is proficient in. Take the proficiency bonus off Perception when the enemy is [spotting](/mechanics/taking-a-turn/#spotting).
 - **How It Fights.** What the enemy does first, what it saves for later, and when it gives up.
 - **Full rules.** Open this for the text of every Feat, spell and item on the card.

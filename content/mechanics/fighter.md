@@ -86,7 +86,7 @@ Studious at level 2 adds Perception to every attack roll in a combo. This makes 
 | AC, with Planted | — | — | 16 | 19 |
 | Attack bonus in a combo | +6 | +9 | +4 | +6 |
 | Attacks in a combo | 3 | 4 | 2 | 4 |
-| Damage from a combo | 9 | 12 | 5 | 10 |
+| Damage from a combo | 12 | 20 | 8 | 16 |
 | Save DC of their Feats | 13 | 14 | 13 | 14 |
 | Perception | +2 | +3 | +2 | +4 |
 | Move speed | 20 feet | 20 feet | 20 feet | 20 feet |

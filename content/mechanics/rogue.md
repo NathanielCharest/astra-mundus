@@ -87,13 +87,13 @@ Nimbleness is the skill for hiding. Eyelines lets them hide with one action inst
 
 ## How a Turn Goes
 
-**Bow.** Hide with one action and shoot with the other. A hit from hiding deals 2d4 for the bow, 2d6 for Measured Strike and 2d6 for Mortal Attack. Loose and Gone then moves them up to 20 feet to new cover. Against AC 13, this averages about 15 damage a turn.
+**Bow.** Hide with one action and shoot with the other. A hit from hiding deals 2d4 + 3 for the bow, 2d6 for Measured Strike and 2d6 for Mortal Attack. Loose and Gone then moves them up to 20 feet to new cover. Against AC 13, this averages about 18 damage a turn.
 
-**Knives.** Wait for an ally to engage first. Then make a full attack combo, with three rapier attacks and one dagger attack. Two Against One gives one attack advantage, which triggers Mortal Attack. Against AC 13, this averages about 18 damage a turn. Gone Already then moves them 10 feet away.
+**Knives.** Wait for an ally to engage first. Then make a full attack combo, with three rapier attacks and one dagger attack. Two Against One gives one attack advantage, which triggers Mortal Attack. Against AC 13, this averages about 25 damage a turn. Gone Already then moves them 10 feet away.
 
 ## Where It Struggles
 
-- **Alone.** Without an ally beside the target, the Knives lose their advantage and drop to about 10 damage a turn.
+- **Alone.** Without an ally beside the target, the Knives lose their advantage and drop to about 17 damage a turn.
 - **In the open.** The Bow needs cover to hide.
 - **Against non-humanoids.** Mortal Attack only works on humanoids.
 - **When cornered.** AC 12 is low, and nothing in this build helps them [dodge](/mechanics/taking-a-turn/#dodge).

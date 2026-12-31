@@ -112,5 +112,5 @@ The player's first four dice are 6, 5, 3 and 1. They drop the 1, for a total of 
 - **Proficiencies.** Grace, Perception and Abstain.
 - **Feats.** Main Gauche, plus Light Feet for being Poor.
 - **Numbers.** 3 + 2d4 HP, for an average of 8. AC 11 with no armor. No mana. A move speed of 35 feet.
-- **Weapons.** A rapier, and a dagger in the off hand. Their attack bonus in Grace is +4. That is 2 for Dexterity, 1 for training in Precision, and 1 for proficiency.
+- **Weapons.** A rapier, and a dagger in the off hand. Their attack bonus in Grace is +4. That is 2 for Dexterity, 1 for training in Precision, and 1 for proficiency. The rapier deals 1d6 + 2 damage; the dagger deals 1d4, because it is in the off hand.
 
