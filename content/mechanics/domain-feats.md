@@ -145,7 +145,15 @@ A mage who takes Alchemy learns to put a spell into a crystal and leave it there
 
 During each Long Rest, the caster chooses spells to crystalize, using the mana they have left. They can make as many crystals per Long Rest as their Transformation level.
 
-**Cost to crystalize = 1 + the spell's rank, in mana**
+**Cost to crystalize = the spell's normal mana cost + 1**
+
+| Spell rank | Cost to crystalize | From Transformation level 5 |
+| --- | --- | --- |
+| 1 | 2 | 1 |
+| 2 | 4 | 2 |
+| 3 | 7 | 4 |
+| 4 | 11 | 6 |
+| 5 | 16 | 8 |
 
 A crystalized spell works as a spell scroll of that spell, and anyone can use it, magic or no magic. It disintegrates one lunar day after it is made.
 
@@ -168,6 +176,8 @@ The caster may crystalize into weapons and armor instead of crystals, in one of 
 **A spell into a weapon or armor.** A spell in a weapon can be consumed at the end of any full attack combo made with it. A spell in armor can be consumed as a reaction when the armor is struck.
 
 ### Transformation Level 5
+
+Crystalizing a spell costs half as much mana, rounded up.
 
 The caster can spend mana to turn any material into another.
 
