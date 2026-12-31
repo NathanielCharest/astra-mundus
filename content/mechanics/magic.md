@@ -5,9 +5,10 @@ order: 9
 related:
   - force-magic
   - master-levels
+  - attributes-and-skills
 ---
 
-Magic has five domains, and a character can have an affinity for any of them. An affinity lets you cast spells from its domain. Each domain also has a Feat of its own; if you have chosen that Feat, every level of the affinity makes it stronger.
+Magic has five domains, and a character can have an affinity for any of them. An affinity lets you cast spells from its domain. Each domain also has a Feat of its own; if you have chosen that Feat, every level of the affinity makes it stronger. [Domain Feats](/mechanics/domain-feats/) describes them.
 
 | Domain | Feat |
 | --- | --- |
@@ -39,7 +40,21 @@ Affinities follow the same rules as [Knowledge Bases](/mechanics/knowledge-bases
 | 2 | 3 points |
 | 3 | 6 points |
 
-Level 3 is as high as a new character can go, and level 5 is as high as an affinity goes. After creation, an affinity gains experience by being used, and by being studied during a rest.
+Level 3 is as high as a new character can go, and an affinity stops at level 5 until Master Level 10, when the limit comes off. After creation, an affinity gains experience by being used, and by being studied during a rest.
+
+## Spell Ranks
+
+Spells come in five ranks. To cast a spell, you need an affinity level in its domain at least as high as its rank, and enough mana to pay for it.
+
+| Rank | Affinity level needed | Mana cost |
+| --- | --- | --- |
+| 1 | 1 | 1 |
+| 2 | 2 | 3 |
+| 3 | 3 | 6 |
+| 4 | 4 | 10 |
+| 5 | 5 | 15 |
+
+Some Feats lower what a spell costs. No discount can take a spell below 1 mana.
 
 ## Casting Elements
 
@@ -53,3 +68,40 @@ Every spell lists the Casting Elements it is made of. There are four kinds.
 | Channeling | Holds their focus on the casting |
 
 The spell says whether it needs only one of its listed elements or all of them. Casting with one element takes one action. Casting with more than one takes both actions of a [turn](/mechanics/taking-a-turn/).
+
+## Casting Rolls
+
+Some spells need a casting roll, and some do not. A spell that needs one says what DC the roll is made against.
+
+Some spells can be resisted. The number the target has to reach on their saving throw is the spell's **save DC**, and it is separate from the DC of the casting roll.
+
+The Casting Element decides which skill the caster rolls.
+
+| Casting Element | Skill |
+| --- | --- |
+| Incantation | Working Recall (MEM) |
+| Sigil | Precision (DEX) |
+| Material | Deconstruction (ABS) |
+| Channeling | Focus (WIL) |
+
+A spell that needs all of its elements uses whichever of their skills the caster is best at.
+
+**d20 + skill modifier + affinity level + proficiency bonus**
+
+The affinity is the one for the spell's domain. The proficiency bonus applies if the caster is proficient in casting rolls.
+
+## Mana
+
+Every character has a pool of mana. At base, it is their Master Level multiplied by their Imagination modifier.
+
+**Mana = Master Level × Imagination modifier**
+
+A character at Master Level 3 with an Imagination modifier of +4 has 12 mana. The pool can be empty: an Imagination modifier of zero or lower gives no mana at any level. Some people really are hopeless at it.
+
+At base, mana comes back with a Long Rest.
+
+## Channeling
+
+A caster can have only one channeled spell at a time. An expert diviner can go further: their [Overmind](/mechanics/domain-feats/) can channel a second.
+
+Damage can interrupt a channeled spell, and so can certain special actions and spells. In general, the caster defends against the interruption with a Focus or an Insouciance roll. When the interruption is damage, the DC is 10 plus the damage taken.
