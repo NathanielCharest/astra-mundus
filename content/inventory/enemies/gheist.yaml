@@ -43,7 +43,7 @@ spells:
   - Disarm
 carries:
   - name: Potion of Quiet
-    strength: Rare
+    strength: Uncommon
 powers:
   - name: Displacement Field
     when: One action

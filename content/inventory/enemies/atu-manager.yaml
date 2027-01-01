@@ -53,7 +53,7 @@ carries:
   - name: Mist Crystal
     count: 2
   - name: Potion of Healing
-    strength: Exquisite
+    strength: Very Rare
 powers:
   - name: Disintegrating Spectacles
     when: Once every other turn, one action
@@ -65,5 +65,5 @@ tactics:
   - Has read the file on every member of the party, and says so.
   - Channels Borrowed Hands on the strongest fighter. The Overminds channel The Quiet Room and Unravel the Mind.
   - Uses the Disintegrating Spectacles whenever they are ready, on whoever is most hurt.
-  - Injects the Command Stimulant when the fight turns, and drinks the Exquisite Potion of Healing at a third of its HP.
+  - Injects the Command Stimulant when the fight turns, and drinks the Very Rare Potion of Healing at a third of its HP.
   - Offers a job to anyone who impresses it. The offer is real.

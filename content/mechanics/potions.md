@@ -16,7 +16,7 @@ A potion is made from one main ingredient and up to four others. This chapter co
 
 Every [ingredient](/mechanics/ingredients/) has five traits.
 
-- **Rarity.** Ubiquitous, Common, Rare, Very Rare, Exquisite or Legendary.
+- **Rarity.** Ubiquitous, Common, Uncommon, Rare, Very Rare, Exquisite or Legendary.
 - **Core.** What the potion does if this is its main ingredient.
 - **Use.** What the ingredient does when added to another potion: Solvation, Augmentation, Attenuation or Combination.
 - **Biome.** Where it is found.
@@ -26,7 +26,7 @@ There are three ways to get ingredients.
 
 **Forage.** Search for them during a Long Rest.
 
-**Buy.** Any market sells Ubiquitous and Common ingredients. A city apothecary sells Rare ones. Very Rare ones must be ordered through the right contact. Exquisite and Legendary ones are not for sale. The DM sets the prices.
+**Buy.** Any market sells Ubiquitous and Common ingredients. A city apothecary sells Uncommon ones. Rare and Very Rare ones must be ordered through the right contact. Exquisite and Legendary ones are not for sale. The DM sets the prices.
 
 **Acquire.** Harvest them, receive them as a gift, or find them while exploring. Most Exquisite and Legendary ingredients come this way.
 
@@ -52,14 +52,20 @@ Then roll a d100 for each ingredient and add the Forage roll. This decides its r
 | --- | --- |
 | 60 or less | Ubiquitous |
 | 61 to 90 | Common |
-| 91 to 110 | Rare |
-| 111 to 122 | Very Rare |
-| 123 to 129 | Exquisite |
-| 130 or more | Legendary |
+| 91 to 110 | Uncommon |
+| 111 to 122 | Rare |
+| 123 to 129 | Very Rare |
+| 130 or more | Exquisite |
 
-A Legendary ingredient takes a Forage roll of at least 30.
+An Exquisite ingredient takes a Forage roll of at least 30.
 
 The biome, the Knowledge Base and the rarity give a short list of ingredients. The DM chooses from the list or rolls. If the list is empty, use the next rarity down.
+
+### Legendary Finds
+
+No Forage roll is high enough for a Legendary ingredient. Each time a character forages, there is a chance of 1 in 5,000 that they also find one. Their skill does not change it.
+
+Roll a d100. On a 99 or 100, roll it again. If the second roll is 100, they find the Legendary ingredient of the Knowledge Base they chose. It can turn up in any biome.
 
 ## The Recipe
 
@@ -70,7 +76,7 @@ Then add **Reagents**. Each one does what its Use says. Ignore its Core, unless 
 | Use | What it adds | Brewing DC |
 | --- | --- | --- |
 | Solvation | The potion makes 4 doses instead of 2 | +2 |
-| Augmentation | The potion is one strength higher, up to Legendary | +2 |
+| Augmentation | The potion is one strength higher, up to Exquisite | +2 |
 | Attenuation | The potion is easier to brew | -4 |
 | Combination | The potion also gains the Reagent's Core, at the potion's strength | +2 |
 
@@ -96,10 +102,11 @@ The rarity of the Core ingredient sets the DC, before any Augmentation. Each Rea
 | --- | --- |
 | Ubiquitous | 9 |
 | Common | 11 |
-| Rare | 14 |
-| Very Rare | 17 |
-| Exquisite | 20 |
-| Legendary | 23 |
+| Uncommon | 14 |
+| Rare | 17 |
+| Very Rare | 20 |
+| Exquisite | 23 |
+| Legendary | 30 |
 
 If the roll fails, there is no potion and the Reagents are lost. The Core ingredient can be used again. If the roll misses by 5 or more, the Core ingredient and the pot are lost too.
 
@@ -113,10 +120,11 @@ The potion's strength sets its numbers.
 | --- | --- | --- | --- | --- |
 | Ubiquitous | 1d4 | 1 | five turns | 11 |
 | Common | 2d4 | 1 | ten turns | 12 |
-| Rare | 4d4 | 2 | an hour | 13 |
-| Very Rare | 6d4 | 2 | three hours | 14 |
-| Exquisite | 9d4 | 3 | a day | 15 |
-| Legendary | 12d4 | 4 | a week | 16 |
+| Uncommon | 4d4 | 2 | an hour | 13 |
+| Rare | 6d4 | 2 | three hours | 14 |
+| Very Rare | 9d4 | 3 | a day | 15 |
+| Exquisite | 12d4 | 4 | a week | 16 |
+| Legendary | 20d4 | 5 | a year | 18 |
 
 Look up the words in italics in the table above.
 
@@ -138,7 +146,7 @@ Look up the words in italics in the table above.
 | Loose Tongue | For *time*, the drinker must make a Focus save against DC *save* each time they try to lie | Under the Counter |
 | Sleep | The drinker makes a Conditioning save against DC *save*. On a failure, they sleep for *time*. Any damage wakes them | Under the Counter |
 
-Nothing below Very Rare has a Core of Mana.
+Nothing below Very Rare has a Core of Mana. Only a Legendary Core makes a Legendary potion.
 
 The attribute Cores are named for their attribute: Strength, Dexterity, Constitution, Abstraction, Memory and Willpower.
 
@@ -152,8 +160,8 @@ A character can have one potion of each Core active at a time. A second one repl
 
 ## An Example
 
-A healer has Moonwort, which is Rare and has a Core of Healing. On its own, it makes 2 doses of a Rare potion at DC 14. Each dose restores 4d4 HP.
+A healer has Moonwort, which is Uncommon and has a Core of Healing. On its own, it makes 2 doses of an Uncommon potion at DC 14. Each dose restores 4d4 HP.
 
-They add Glass Frog Slime for Solvation, and Widow Cap for Attenuation. Both are Rare, so both work. The potion now makes 4 doses, and the DC is 14 + 2 - 4 = 12.
+They add Glass Frog Slime for Solvation, and Widow Cap for Attenuation. Both are Uncommon, so both work. The potion now makes 4 doses, and the DC is 14 + 2 - 4 = 12.
 
 Widow Cap has a Core of Poison, but a Reagent's Core does not count here. The potion is safe to drink.

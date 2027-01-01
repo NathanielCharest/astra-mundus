@@ -45,7 +45,7 @@ spells:
   - Look Away
 carries:
   - name: Potion of Healing
-    strength: Rare
+    strength: Uncommon
 powers:
   - name: Touched by the Coil
     when: Always on

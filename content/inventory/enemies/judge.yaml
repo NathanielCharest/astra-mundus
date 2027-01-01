@@ -49,7 +49,7 @@ spells:
 carries:
   - name: Judicial Manacles
   - name: Potion of Healing
-    strength: Rare
+    strength: Uncommon
 powers:
   - name: Inverted Barrier
     when: Twice per Long Rest, both actions

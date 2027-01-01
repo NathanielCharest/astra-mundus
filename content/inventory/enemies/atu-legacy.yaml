@@ -43,7 +43,7 @@ carries:
   - name: Crystal of Accelerant
   - name: Crystal of Fogbank
   - name: Potion of Healing
-    strength: Very Rare
+    strength: Rare
 powers:
   - name: Bow of Lineage
     when: Once per turn

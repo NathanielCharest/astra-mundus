@@ -3,7 +3,8 @@ import type { Alchemy, Ingredient } from '../alchemy';
 import { potionName } from '../potion-name';
 
 const data: Alchemy = JSON.parse(document.querySelector('#alchemy')!.textContent!);
-const { ingredients, strengths, cores, uses, finds, rarities } = data;
+const { ingredients, strengths, cores, uses, finds, rarities, legendary } = data;
+const top = strengths.length - 1;
 const die = (sides: number) => 1 + Math.floor(Math.random() * sides);
 /** The last step of a ladder that a total reaches. The first step has no lower limit. */
 const step = (ladder: (number | null)[], total: number) => ladder.filter((lowest) => lowest === null || total >= lowest).length - 1;
@@ -53,6 +54,11 @@ function goForaging() {
     const choices = here.filter((item) => item.rarity === best);
     const item = choices[die(choices.length) - 1];
     haul.set(item, (haul.get(item) ?? 0) + 1);
+  }
+  // Something Legendary comes on top of the rest, whatever the roll and the biome.
+  if (die(legendary) === 1) {
+    const legends = ingredients.filter((item) => item.field === field && item.rarity === top);
+    haul.set(legends[die(legends.length) - 1], 1);
   }
   const sorted = [...haul].sort(([a], [b]) => b.rarity - a.rarity);
   const cards = make('div', '', 'cards');
@@ -131,7 +137,7 @@ function brew(wanted?: URLSearchParams) {
     (use) => shelve(core, use, wanted ? (wanted.get(slug(use)) ?? '') : control(bench, slug(use)).value) ?? [],
   );
   const has = (use: string) => reagents.find((item) => item.use === use);
-  const rank = Math.min(core.rarity + (has('Augmentation') ? 1 : 0), strengths.length - 1);
+  const rank = Math.max(core.rarity, Math.min(core.rarity + (has('Augmentation') ? 1 : 0), top - 1));
   const strength = strengths[rank];
   const kinds = [core.core, has('Combination')?.core ?? []].flat();
   const dc = reagents.reduce((sum, item) => sum + uses[item.use].dc, strengths[core.rarity].dc);
@@ -161,7 +167,7 @@ function brew(wanted?: URLSearchParams) {
     text.append(line);
   }
   if (has('Augmentation') && rank === core.rarity) {
-    text.append(make('p', 'This potion is already Legendary. Augmentation only makes it harder to brew.'));
+    text.append(make('p', `This potion is already ${strength.name}. Augmentation only makes it harder to brew.`));
   }
   potion.replaceChildren(
     make('h3', `${strength.name} ${potionName(kinds)}`),

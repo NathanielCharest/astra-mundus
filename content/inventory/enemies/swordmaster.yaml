@@ -33,7 +33,7 @@ feats:
   - One After Another
 carries:
   - name: Potion of Healing
-    strength: Rare
+    strength: Uncommon
 powers:
   - name: Two Stances
     when: Always on

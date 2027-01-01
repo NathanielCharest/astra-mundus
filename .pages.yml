@@ -325,7 +325,7 @@ content:
             type: select
             required: true
             options:
-              values: ["Ubiquitous", "Common", "Rare", "Very Rare", "Exquisite", "Legendary"]
+              values: ["Ubiquitous", "Common", "Uncommon", "Rare", "Very Rare", "Exquisite", "Legendary"]
           - name: knowledge
             label: Knowledge Base
             type: select
@@ -665,7 +665,7 @@ content:
                 type: select
                 description: "Only for a potion."
                 options:
-                  values: ["Ubiquitous", "Common", "Rare", "Very Rare", "Exquisite", "Legendary"]
+                  values: ["Ubiquitous", "Common", "Uncommon", "Rare", "Very Rare", "Exquisite", "Legendary"]
               - name: count
                 label: How many
                 type: number
