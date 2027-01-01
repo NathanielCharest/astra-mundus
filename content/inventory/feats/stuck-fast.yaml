@@ -1,0 +1,13 @@
+name: Stuck Fast
+section: Primal
+requires: Primal level 1
+uses:
+  - Control
+when: Once per turn
+suits:
+  - Berserkers
+rules: |-
+  Once per turn, when the character hits a creature with a Fist or a Gauntlet, they can spend 1 mana. The creature makes a Brace saving throw. On a failure, it is stuck to them. Its move speed is 0 until the end of its next turn, or until it spends an action to pull free. The character cannot move away from it either, but they can let go at any time.
+
+  **Save DC = 10 + Stability modifier**
+flavor: It is sap, mostly.
