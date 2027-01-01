@@ -15,7 +15,9 @@
     "@fontsource-variable/alegreya": "^6.0.2",
     "@fontsource/alegreya-sans": "^5.3.1",
     "@fontsource/amarante": "^5.3.1",
+    "@pdf-lib/fontkit": "^1.1.1",
     "astro": "^7.5.5",
+    "pdf-lib": "^1.17.1",
     "sharp": "^0.35.6",
     "yaml": "^2.9.1"
   },

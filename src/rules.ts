@@ -91,8 +91,8 @@ export const uses = ['Damage', 'Healing', 'Control', 'Protection', 'Boost', 'Uti
 export const elements = ['Incantation', 'Sigil', 'Material', 'Channeling'];
 const manaCosts = [0, 1, 3, 6, 10, 15];
 // The Master Levels at which spells gain dice. Channeled spells roll every turn, so they gain fewer.
-const growthLevels = [5, 9, 13, 17];
-const channeledLevels = [9, 17];
+export const growthLevels = [5, 9, 13, 17];
+export const channeledLevels = [9, 17];
 
 const entities: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", '#x27': "'" };
 

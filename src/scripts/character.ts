@@ -2,7 +2,7 @@
 // Characters are kept in this browser, and nothing is sent anywhere.
 import {
   attributes, backgrounds, blank, castingRolls, clean, cost, featSlots, giftSlots, maxLevel, modifier, reward, skills,
-  skillsOf, work, type Book, type Character, type Sheet,
+  skillsOf, work, type Book, type BookFeat, type Character, type Sheet,
 } from '../character';
 import { el, type Child } from './element';
 import { explained, hideTerm, term, terms, watchTerms } from './terms';
@@ -455,13 +455,51 @@ function showSheet(sheet: Sheet) {
           ...sheet.feats.map(({ feat }) =>
             el('div', { className: 'feat-line' },
               el('h4', {}, el('a', { href: feat.href }, feat.title), el('small', {}, [feat.label, feat.when].filter(Boolean).join(' \u00b7 '))),
-              el('div', { className: 'rules-text', innerHTML: feat.html }),
+              el('div', { className: 'rules-text', innerHTML: featText(feat, sheet) }),
               feat.save && el('p', {}, `Save DC = ${feat.save}`)))]
       : []),
     ...(['carrying', 'notes'] as const).flatMap((name) =>
       mine[name].trim() ? [el('h3', {}, name === 'carrying' ? 'Carrying' : 'Notes'), el('p', { className: 'written' }, mine[name])] : []),
   );
 }
+
+/** The text of a Feat, with what its levels add up to the one the character has. */
+const featText = (feat: BookFeat, sheet: Sheet) =>
+  feat.html + feat.more.split(/(?=<h4>)/).filter((part) => {
+    const [, name, level] = part.match(/^<h4>(\w+) Level (\d)<\/h4>/) ?? [];
+    return !name || sheet.trained[name] >= Number(level);
+  }).join('');
+
+// The PDF sheet. What draws it is large, so it only loads when somebody asks for it.
+
+let drawing = false;
+async function pdf(kind: 'download' | 'print' | 'blank') {
+  if (drawing) return;
+  drawing = true;
+  // A browser only opens a tab for a click, so the tab opens before the sheet is ready.
+  const tab = kind === 'print' ? window.open('', '_blank') : null;
+  say('Drawing the sheet.');
+  try {
+    const { makePdf } = await import('./sheet-pdf');
+    const sheet = work(mine, book);
+    const made = kind === 'blank' ? undefined : { character: mine, sheet };
+    const bytes = await makePdf(made, book, (feat) => featText(feat, sheet), ({ title }) => terms[`spell ${title}`]?.text ?? '', kind === 'print');
+    const url = URL.createObjectURL(new Blob([bytes as Uint8Array<ArrayBuffer>], { type: 'application/pdf' }));
+    if (tab) tab.location.href = url;
+    else {
+      const name = kind === 'blank' ? 'Blank character sheet' : (mine.name || 'Unnamed').replace(/[\\/:*?"<>|]/g, '');
+      el('a', { href: url, download: `${name}.pdf` }).click();
+    }
+    setTimeout(() => URL.revokeObjectURL(url), 600000);
+    say(tab ? 'The sheet is in a new tab.' : 'Saved the sheet. Its buttons work in Chrome, Firefox and Adobe Acrobat Reader on a computer.');
+  } catch (error) {
+    console.error(error);
+    tab?.close();
+    say('The sheet could not be drawn. Reload the page and try again.');
+  }
+  drawing = false;
+}
+const pdfButtons = () => [button('Get the PDF sheet', () => pdf('download')), button('Print', () => pdf('print'))];
 
 // The top of the page
 
@@ -478,7 +516,7 @@ function showShelf() {
         say('Kept in this browser.');
         look('make');
       }, { className: 'go' }),
-      button('Print', () => window.print()),
+      ...pdfButtons(),
     );
     return;
   }
@@ -506,7 +544,8 @@ function showShelf() {
         say('This browser could not copy the link.');
       }
     }),
-    button('Print', () => window.print()),
+    ...pdfButtons(),
+    button('Blank sheet', () => pdf('blank')),
     removing
       ? button(`Really delete ${mine.name || 'Unnamed'}?`, () => {
           removing = false;
