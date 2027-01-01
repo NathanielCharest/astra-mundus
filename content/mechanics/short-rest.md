@@ -36,6 +36,7 @@ The party chooses one character to do the activity. It works the same way as dur
 
 - A failed [Counter Action](/mechanics/counter-actions/) can be tried again.
 - From Force level 6, the [Barrier](/mechanics/domain-feats/#barrier) recharges.
+- Uses of [Rage](/mechanics/fighter-feats/#rage) come back.
 - Anything marked "once per Short Rest" can be used again.
 
 A Short Rest does not restore [mana](/mechanics/magic/#mana).
