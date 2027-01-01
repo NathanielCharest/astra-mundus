@@ -1,0 +1,15 @@
+name: Live Wire
+domain: Thermal
+rank: 1
+uses:
+  - Protection
+  - Damage
+elements:
+  - Sigil
+range: Touch
+rules: |-
+  One willing creature's armor or clothes hold a charge for ten of the caster's turns. The first creature to hit it with a melee attack takes 2d6 lightning damage, and the spell ends.
+
+  The caster can have only one of these spells in place at a time.
+upcast: +1d6 for each rank.
+flavor: Leave the anger in the metal and walk away calm. Somebody will find it.

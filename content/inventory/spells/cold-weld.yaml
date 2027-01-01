@@ -1,0 +1,17 @@
+name: Cold Weld
+domain: Transformation
+rank: 1
+uses:
+  - Utility
+elements:
+  - Sigil
+  - Material
+allElements: true
+material: a scrap of the same material
+range: Touch
+rules: |-
+  The caster repairs one break in an object, or joins two objects where they touch. The repair is permanent, and the join is as strong as the material around it. The break or the join can be up to 5 feet long.
+
+  On a suit of [armor](/mechanics/armor/), the spell can restore 1 point of Base AC that [Corrosive Touch](/mechanics/spells/#corrosive-touch) took away.
+upcast: 5 feet longer, or 1 more point of Base AC, for each rank.
+flavor: Clean both faces. Bring them together. Without an oxide layer, the metal cannot tell them apart.

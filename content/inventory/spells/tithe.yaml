@@ -1,0 +1,12 @@
+name: Tithe
+domain: Primal
+rank: 1
+uses:
+  - Damage
+  - Healing
+elements:
+  - Sigil
+save: Conditioning save, half
+rules: The target takes 2d4 necrotic damage. One other creature of the caster's choice within 30 feet of it regains HP equal to half the damage dealt, rounded down. On a successful save, the target takes half the damage.
+upcast: +1d4 for each rank.
+flavor: Some of yours, for some of theirs. That is all mercy has ever been.

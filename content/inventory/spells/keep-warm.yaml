@@ -1,0 +1,13 @@
+name: Keep Warm
+domain: Thermal
+rank: 1
+uses:
+  - Utility
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+range: 30 feet
+rules: Up to six creatures within 30 feet stay comfortable for eight hours. Hot and cold weather cannot harm them. Their clothes stay dry, and they can sleep in snow without a fire.
+upcast: two more creatures for each rank.
+flavor: One warm thought, held all night, for everyone. Do not let it flare. Do not let it go out.

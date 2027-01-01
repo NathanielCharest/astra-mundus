@@ -1,0 +1,17 @@
+name: Reforge
+domain: Transformation
+rank: 1
+uses:
+  - Utility
+  - Boost
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+range: Touch
+rules: |-
+  The caster turns one nonliving object of up to 20 pounds into another object of the same weight or less, for an hour. It can become a different material. It can become a weapon, a shield, a suit of armor or a tool, but not one that is enchanted or [masterwork](/mechanics/weapons/#masterwork). It has no moving parts.
+
+  The spell does not work on enchanted objects, or on anything an unwilling creature is wearing or holding.
+upcast: 20 pounds more for each rank.
+flavor: Input, one iron skillet. Output, one short sword. Mass conserved. Dinner postponed.

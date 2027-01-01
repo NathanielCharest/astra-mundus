@@ -1,0 +1,16 @@
+name: Leave One Open
+domain: Divination
+rank: 1
+uses:
+  - Utility
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+range: 30 feet
+rules: |-
+  The caster leaves an unseen eye on a surface within range. It stays there for an hour. During that time, they can spend an action to see and hear from it until the start of their next turn, from any distance. They cannot see or hear around their own body while they do.
+
+  A creature that searches the surface rolls Perception against the caster's [save DC](/mechanics/magic/#save-dc). If it finds the eye, it can close it.
+upcast: one more eye for each rank, each on its own surface.
+flavor: Do not lean on that wall. It is trying to see.

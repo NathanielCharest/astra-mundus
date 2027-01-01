@@ -1,0 +1,11 @@
+name: Swarm
+domain: Primal
+rank: 1
+uses:
+  - Control
+elements:
+  - Channeling
+save: Insouciance save
+rules: Biting flies cover the target while the caster channels the spell, for up to three of their turns. While they do, the target has -2 on every d20 roll. It makes the save again at the end of each of its turns; a success ends the spell.
+upcast: one more target for each rank.
+flavor: They only want the wet parts. The eyes, mostly. Hold still for them.

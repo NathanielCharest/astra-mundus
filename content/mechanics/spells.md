@@ -106,6 +106,19 @@ Each domain has five. Its **signature** cantrip shows what the domain does best.
 | 13 to 16 | 4d4 |
 | 17 and up | 5d4 |
 
+## Rank 1 Spells
+
+Each domain has seven rank 1 spells. Its **signature** spell shows what the domain does best.
+
+| | Force | Primal | Divination | Transformation | Thermal |
+| --- | --- | --- | --- | --- | --- |
+| Offense | [Spike of Will](#spike-of-will) | [Rot Bloom](#rot-bloom) | [Ill Omen](#ill-omen) | [Corrode](#corrode) | [Arc](#arc) |
+| Utility | [Telekinesis](#telekinesis) | [Little Tongues](#little-tongues) | [Leave One Open](#leave-one-open) | [Cold Weld](#cold-weld) | [Keep Warm](#keep-warm) |
+| Signature | [Hollow Bullet](#hollow-bullet) | [Tithe](#tithe) | [Not That One](#not-that-one) | [Reforge](#reforge) | [Hold Nothing Back](#hold-nothing-back) |
+| Support | [Stay](#stay), [Reclaim](#reclaim) | [Poultice](#poultice), [Swarm](#swarm) | [Small Warnings](#small-warnings), [Such a Good Idea](#such-a-good-idea) | [Carbide Edge](#carbide-edge), [Quickset](#quickset) | [Live Wire](#live-wire), [Thin Ice](#thin-ice) |
+| [Smite](#smites) | [Kinetic Strike](#kinetic-strike) | [Vampirism](#vampirism) | [Twisting Smite](#twisting-smite) | [Corrosive Touch](#corrosive-touch) | [Burning Smite](#burning-smite) |
+| [Shield](#shields) | [Shield](#shield) | [Poppet](#poppet) | [Twist](#twist) | [Trust The Process](#trust-the-process) | [Drain](#drain) |
+
 ## Upcasting
 
 A caster can cast a spell at a higher rank. They pay the mana cost of the higher rank and need the affinity level for it. Every ranked spell lists what it gains for each rank above its own. An upcast spell counts as a spell of the higher rank.
