@@ -26,11 +26,11 @@ Some Feats and Styles add more options.
 
 ## Move Speed
 
-Your base move speed is 20 feet, plus 5 feet for each point of your Nimbleness modifier. It never goes below 20.
+Your base move speed is 30 feet, plus 5 feet for each point of your Nimbleness modifier. It never goes below 30.
 
-**Move speed = 20 + 5 × Nimbleness modifier**
+**Move speed = 30 + 5 × Nimbleness modifier**
 
-A character with a Nimbleness modifier of +2 moves up to 30 feet per action.
+A character with a Nimbleness modifier of +2 moves up to 40 feet per action.
 
 ## Reactions
 

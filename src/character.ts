@@ -447,7 +447,7 @@ export function work(character: Character, book: Book) {
   return {
     start, scores, worn, gift, starting, trained, pools, skillPoints, modifiers, totals, proficiency, proficient, most,
     meets, feats, hp: character.hp || averageHp, averageHp, hpDice, mana, saveDc, casting, known, ready, memorized,
-    readiedLimit, memorizedLimit, attacks, ac, shield, speed: 20 + 5 * Math.max(0, nimbleness), wrong, todo,
+    readiedLimit, memorizedLimit, attacks, ac, shield, speed: 30 + 5 * Math.max(0, nimbleness), wrong, todo,
   };
 }
 export type Sheet = ReturnType<typeof work>;
