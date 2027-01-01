@@ -1,0 +1,16 @@
+name: Jurisdiction
+domain: Force
+rank: 0
+uses:
+  - Damage
+  - Control
+elements:
+  - Sigil
+range: 30 feet
+target: A space 10 feet square
+save: Brace save
+rules: |-
+  The caster marks the space until the start of their next turn. The first enemy to enter or leave it makes the save, even if something pushed it. On a failure, it takes 1d4 Impact damage, stops where it is, and cannot move again that turn. The mark is then used up.
+
+  The caster can have only one space marked at a time.
+flavor: '"There is a line. You have crossed it. The rest is procedure." Judge Moran'

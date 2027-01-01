@@ -61,6 +61,7 @@ The Sniper shoots with Dexterity and spots with Willpower. The Tinkerer fights i
 | Weapons | A longbow | Two hand crossbows |
 | Range | 150 feet | 60 feet |
 | Armor | Light | Light |
+| [Cantrips](/mechanics/spells/#cantrips) | Step Back, Sustained | Exotherm, Thermite, Assay |
 
 ### Spells
 

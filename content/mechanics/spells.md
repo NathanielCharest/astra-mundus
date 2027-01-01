@@ -80,13 +80,23 @@ When the caster is attacked, they can use their [reaction](/mechanics/taking-a-t
 
 ## Cantrips
 
-A cantrip costs no mana and has no rank. It never needs a check and does not have to be [Readied](/mechanics/magic/#readied-spells). It cannot be upcast. Instead, its damage dice grow with the caster's [Master Level](/mechanics/master-levels/).
+A cantrip costs no mana and has no rank. It never needs a check and does not have to be [Readied](/mechanics/magic/#readied-spells). It cannot be upcast. Instead, its damage or healing dice grow with the caster's [Master Level](/mechanics/master-levels/).
 
 A caster chooses which cantrips they can cast. The limit is separate for each domain.
 
 **Most cantrips from a domain = affinity level in that domain**
 
-For example, a caster with Primal 2 and Thermal 1 chooses two Primal cantrips and one Thermal cantrip. They can swap any of them at each [Long Rest](/mechanics/long-rest/). Swapping does not take an activity. A caster cannot cast a cantrip they have not chosen.
+For example, a caster with Primal 2 and Thermal 1 chooses two Primal cantrips and one Thermal cantrip. Each new affinity level allows one more. They can swap any of them at each [Long Rest](/mechanics/long-rest/). Swapping does not take an activity. A caster cannot cast a cantrip they have not chosen.
+
+Each domain has five. Its **signature** cantrip shows what the domain does best.
+
+| Domain | Offense | Defense | Utility | Signature | Support |
+| --- | --- | --- | --- | --- | --- |
+| Force | [Rebuke](#rebuke) | [Sustained](#sustained) | [Exhibit A](#exhibit-a) | [Jurisdiction](#jurisdiction) | [Step Back](#step-back) |
+| Primal | [Stormspark](#stormspark), [Spoil](#spoil) | [Ask the Roots](#ask-the-roots) | [Ask the Roots](#ask-the-roots) | [Take Mine](#take-mine) | [Rimefoot](#rimefoot) |
+| Divination | [Whisper of Doubt](#whisper-of-doubt) | [Read the Blow](#read-the-blow) | [Who Held You](#who-held-you) | [It Already Happened](#it-already-happened) | [Look Behind You](#look-behind-you) |
+| Transformation | [Exotherm](#exotherm) | [Mill Scale](#mill-scale) | [Assay](#assay) | [Phase Change](#phase-change) | [Thermite](#thermite) |
+| Thermal | [Flicker](#flicker) | [Heat Haze](#heat-haze) | [Hearth](#hearth) | [Open the Furnace](#open-the-furnace) | [Draw the Heat](#draw-the-heat) |
 
 | Master Level | Cantrip dice |
 | --- | --- |

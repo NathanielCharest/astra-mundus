@@ -1,0 +1,10 @@
+name: Heat Haze
+domain: Thermal
+rank: 0
+uses:
+  - Protection
+elements:
+  - Sigil
+range: Self
+rules: Attack rolls against the caster from more than 5 feet away are 2 lower until the start of the caster's next turn. This does not stack with itself.
+flavor: Let it rise off the skin. Breathe slowly. Give them nothing steady to aim at.

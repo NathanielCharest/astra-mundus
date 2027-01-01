@@ -1,0 +1,10 @@
+name: Open the Furnace
+domain: Thermal
+rank: 0
+uses:
+  - Damage
+elements:
+  - Incantation
+againstAC: true
+rules: The target takes 1d4 heat damage and 1d4 cold damage. If the spell hits, the caster takes half of the total as heat damage, rounded down.
+flavor: Open the door and let it all out. Hold on. Some of it always comes back.

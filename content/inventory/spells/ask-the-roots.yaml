@@ -1,0 +1,15 @@
+name: Ask the Roots
+domain: Primal
+rank: 0
+uses:
+  - Protection
+  - Utility
+elements:
+  - Incantation
+range: 30 feet
+rules: |-
+  Roots and briars grow, and the caster chooses what they do:
+
+  - **Guard.** They cover one willing creature, which has +1 AC until the start of the caster's next turn. This does not stack with itself.
+  - **Serve.** They fill a space 5 feet square for an hour. They can be a handhold, a bed, a rope or a screen to hide behind.
+flavor: Only for a little while, old mother. Hold them the way you hold the hill.

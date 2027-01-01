@@ -71,7 +71,7 @@ Each of them also chooses [cantrips](/mechanics/spells/#cantrips), up to their a
 | | Concoctor | Bard |
 | --- | --- | --- |
 | Transformation | Exotherm, Thermite | None |
-| Divination | None | Whisper of Doubt, Read the Blow |
+| Divination | None | Whisper of Doubt, It Already Happened |
 | Primal | Rimefoot | Spoil |
 | Thermal | Hearth | Flicker |
 

@@ -1,0 +1,11 @@
+name: Mill Scale
+domain: Transformation
+rank: 0
+uses:
+  - Protection
+elements:
+  - Material
+material: a pinch of rust
+range: Touch
+rules: The target's armor or clothes have a hardening of 1 against Piercing, Slashing and Impact damage until the start of the caster's next turn. If they already have hardening against one of those types, use the higher value.
+flavor: Surface oxide, thinner than paper. Flakes under load. Reapply on schedule.

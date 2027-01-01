@@ -293,7 +293,7 @@ function readSpell(section: RuleSection, domain: string): Spell {
     if (!dice.length) throw problem('is for Damage, but names no damage dice');
   }
   const die = spell.rank === 0 && words.match(/\b1(d\d+)\b.*\bdamage\b/)?.[1];
-  if (die) spell.growth = growthLevels.map((level, index) => `${index + 2}${die} at ${level}`).join(', ');
+  if (die) spell.growth = growthLevels.map((level, index) => `${index + 2}${die}${spell.damage.includes(' and ') ? ' of each' : ''} at ${level}`).join(', ');
   if (spell.uses.includes('Healing')) spell.healing = words.match(/(\d+d\d+) HP/)?.[0] ?? '';
   if (spell.rank > 0 && /\d+d\d+/.test(words)) spell.growth = rankedGrowth(spell);
   return spell;
