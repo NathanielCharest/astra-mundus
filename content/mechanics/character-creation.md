@@ -91,7 +91,7 @@ You get one Feat at Master Level 1. A Poor character gets a second one. Attribut
 | [Save DC](/mechanics/magic/#save-dc) for spells | 8 + Imagination modifier, plus your proficiency bonus if you are proficient in casting rolls |
 | [Readied spells](/mechanics/magic/#readied-spells) | Master Level + Working Recall modifier |
 | [Memorized spells](/mechanics/magic/#memorized-spells) | One for each affinity level, up to your Long Recall modifier |
-| [Move speed](/mechanics/taking-a-turn/) | 20 feet + 5 feet for each point of your Nimbleness modifier, with a minimum of 20 |
+| [Move speed](/mechanics/taking-a-turn/) | 30 feet + 5 feet for each point of your Nimbleness modifier, with a minimum of 30 |
 
 ## 7. Choose Weapons
 
@@ -111,6 +111,6 @@ The player's first four dice are 6, 5, 3 and 1. They drop the 1, for a total of 
 - **Points.** Dexterity gives 4; three buy Grace at level 2, and one buys Poise at level 1. Memory gives 1, which buys Cultural at level 1. Strength and Abstraction give nothing. Willpower gives 3, which buy +1 each in Precision, Nimbleness and Perception.
 - **Proficiencies.** Grace, Perception and Abstain.
 - **Feats.** Main Gauche, plus Light Feet for being Poor.
-- **Numbers.** 3 + 2d4 HP, for an average of 8. AC 11 with no armor. No mana. A move speed of 35 feet.
+- **Numbers.** 3 + 2d4 HP, for an average of 8. AC 11 with no armor. No mana. A move speed of 45 feet.
 - **Weapons.** A rapier, and a dagger in the off hand. Their attack bonus in Grace is +4. That is 2 for Dexterity, 1 for training in Precision, and 1 for proficiency. The rapier deals 1d6 + 2 damage; the dagger deals 1d4, because it is in the off hand.
 

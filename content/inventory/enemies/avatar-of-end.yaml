@@ -51,7 +51,7 @@ spells:
 powers:
   - name: The Coil Itself
     when: Always on
-    rules: Takes no necrotic or poison damage, and half damage from weapons that have no enchantment. Its hide counts as heavy armor. It moves up to 40 feet and has Flight.
+    rules: Takes no necrotic or poison damage, and half damage from weapons that have no enchantment. Its hide counts as heavy armor. It moves up to 50 feet and has Flight.
   - name: Maws of the Coil
     when: One action
     rules: One attack against a creature within 15 feet, with +17 to hit. It deals 6d8 necrotic damage, and the jaws hold the target. A held creature cannot move and takes 4d6 necrotic damage at the start of each of its turns. It can spend an action on an Exertion roll against DC 22 to get free. The Avatar can hold two creatures.
