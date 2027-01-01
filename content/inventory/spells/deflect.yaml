@@ -1,4 +1,4 @@
-name: Sustained
+name: Deflect
 domain: Force
 rank: 0
 uses:
@@ -8,4 +8,4 @@ elements:
 range: 30 feet
 target: The caster or one other creature
 rules: The next attack roll made against the target before the start of the caster's next turn is 2 lower. Casting this again on the same target does not add to it.
-flavor: '"The objection is sustained. Strike the blow from the record." Judge Celeste'
+flavor: '"Do not dodge. It wastes a step." Judge Celeste'

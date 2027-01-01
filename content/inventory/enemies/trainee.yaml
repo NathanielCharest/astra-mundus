@@ -32,10 +32,10 @@ feats:
 spells:
   - Rebuke
   - Step Back
-  - Garnish
+  - Reclaim
   - Stay
 tactics:
   - Stays beside a Bailiff and does as it is told.
-  - States the charge for Due Notice, then casts Garnish to hurt a target and mend its own Barrier.
+  - States the charge for Due Notice, then casts Reclaim to hurt a target and mend its own Barrier.
   - Detonates 10 HP of the Barrier when somebody gets too close.
   - Casts Stay on a runner. Runs for help when its Barrier is gone.

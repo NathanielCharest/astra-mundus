@@ -60,13 +60,13 @@ The Paladin needs Strength for armor and attacks, then Constitution for HP. The 
 | Feats | [Oath](/mechanics/mage-feats/#oath) | [Barrier](/mechanics/domain-feats/#barrier) |
 | Weapons | A longsword and a shield | An [HH-68](/mechanics/elite-weaponry/#firearms) |
 | Armor | Medium | Light |
-| Readied spells | Green Rain, Draw It Out | Garnish, Carbide Edge |
+| Readied spells | Green Rain, Draw It Out | Reclaim, Carbide Edge |
 | Memorized spells | [Drain](/mechanics/spells/#drain); and Burning Smite, from Oath | Shield |
 | [Cantrips](/mechanics/spells/#cantrips) | Stormspark, Spoil, Rimefoot, Flicker | Rebuke, Step Back, Thermite |
 
 The HH-68 is a burst weapon, so it adds an attack to a combo. Grace at level 2 adds another. The rifle needs a [license](/mechanics/elite-weaponry/#the-license); the Kinetic Soldier carries it under their unit's. If the DM does not allow one yet, use a shortbow. It has the same damage and range, and 1 less attack in a combo.
 
-[Garnish](/mechanics/spells/#garnish) restores the Barrier.
+[Reclaim](/mechanics/spells/#reclaim) restores the Barrier.
 
 ### The Code
 
@@ -93,7 +93,7 @@ A Code should be clear enough that both of you can tell when it is broken. If th
 - **Armor for the Paladin:** heavy, as soon as they can afford it. It needs a Strength of 16, which they have had since level 1.
 - **Armor for the Kinetic Soldier:** none. Light armor no longer helps, because it limits their Nimbleness bonus.
 - **Readied spell for the Paladin:** [Vigil](/mechanics/spells/#vigil), for a long fight.
-- **Readied spell for the Kinetic Soldier:** [Thus Far](/mechanics/spells/#thus-far), a wall to stop a charge.
+- **Readied spell for the Kinetic Soldier:** [Barricade](/mechanics/spells/#barricade), a wall to stop a charge.
 
 ## Level 4
 

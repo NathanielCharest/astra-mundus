@@ -143,6 +143,14 @@ export const blank = (id: string): Character => ({
   notes: '',
 });
 
+/** Spells that were renamed, so a saved character keeps them. */
+const renamed: Record<string, string> = {
+  Garnish: 'Reclaim',
+  'Give It Here': 'Disarm',
+  'Strike It From the Record': 'Nullify',
+  'Thus Far': 'Barricade',
+};
+
 /** Makes a character out of anything, such as a link somebody else made, and drops whatever does not belong. */
 export function clean(raw: unknown, id: string): Character {
   const from = (raw && typeof raw === 'object' ? raw : {}) as Record<string, unknown>;
@@ -150,6 +158,7 @@ export function clean(raw: unknown, id: string): Character {
   const whole = (value: unknown, least: number, most: number, other: number) =>
     typeof value === 'number' && Number.isFinite(value) ? Math.min(most, Math.max(least, Math.trunc(value))) : other;
   const list = (value: unknown, most = 40) => (Array.isArray(value) ? value.slice(0, most).map((item) => text(item)) : []);
+  const spells = (value: unknown) => [...new Set(list(value).map((title) => renamed[title] ?? title))];
   const entries = (value: unknown) =>
     value && typeof value === 'object' && !Array.isArray(value) ? Object.entries(value).slice(0, 60) : [];
   const counts = (value: unknown, most: number) =>
@@ -184,9 +193,9 @@ export function clean(raw: unknown, id: string): Character {
         return [text(key), { attribute: text(given.attribute), skills: list(given.skills, 2), expertise: text(given.expertise) }];
       }),
     ),
-    cantrips: [...new Set(list(from.cantrips))],
-    ready: [...new Set(list(from.ready))],
-    memorized: [...new Set(list(from.memorized))],
+    cantrips: spells(from.cantrips),
+    ready: spells(from.ready),
+    memorized: spells(from.memorized),
     armor: text(from.armor),
     main: text(from.main),
     off: text(from.off),

@@ -1,4 +1,4 @@
-name: Exhibit A
+name: Remote Hand
 domain: Force
 rank: 0
 uses:
@@ -7,4 +7,4 @@ elements:
   - Sigil
 range: 30 feet
 rules: One loose object of up to 10 pounds moves up to 30 feet, to a place the caster can see. It can push a door, pull a lever or carry a lamp. It cannot hit anyone hard enough to hurt them. The spell does not move an object that somebody is wearing or holding.
-flavor: '"Let the record show that nobody touched it." Judge Galbraith'
+flavor: '"Walking over there would take nine seconds." Judge Galbraith'

@@ -92,7 +92,7 @@ Each domain has five. Its **signature** cantrip shows what the domain does best.
 
 | Domain | Offense | Defense | Utility | Signature | Support |
 | --- | --- | --- | --- | --- | --- |
-| Force | [Rebuke](#rebuke) | [Sustained](#sustained) | [Exhibit A](#exhibit-a) | [Jurisdiction](#jurisdiction) | [Step Back](#step-back) |
+| Force | [Rebuke](#rebuke) | [Deflect](#deflect) | [Remote Hand](#remote-hand) | [Cordon](#cordon) | [Step Back](#step-back) |
 | Primal | [Stormspark](#stormspark), [Spoil](#spoil) | [Ask the Roots](#ask-the-roots) | [Ask the Roots](#ask-the-roots) | [Take Mine](#take-mine) | [Rimefoot](#rimefoot) |
 | Divination | [Whisper of Doubt](#whisper-of-doubt) | [Read the Blow](#read-the-blow) | [Who Held You](#who-held-you) | [It Already Happened](#it-already-happened) | [Look Behind You](#look-behind-you) |
 | Transformation | [Exotherm](#exotherm) | [Mill Scale](#mill-scale) | [Assay](#assay) | [Phase Change](#phase-change) | [Thermite](#thermite) |
