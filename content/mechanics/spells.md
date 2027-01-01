@@ -71,6 +71,8 @@ A Shield spell is a ranked spell that the caster uses to defend themselves. Each
 | Transformation | [Trust The Process](#trust-the-process) |
 | Thermal | [Drain](#drain) |
 
+Thermal has a second, [Cold Shoulder](#cold-shoulder), at rank 3.
+
 When the caster is attacked, they can use their [reaction](/mechanics/taking-a-turn/#reactions) to cast one. They decide before the attack roll is made. It works against any attack roll, including a spell made against AC.
 
 - **It follows the usual rules for spells.** It costs mana, can be upcast, and takes the Spontaneous check if it is not [Readied or Memorized](/mechanics/magic/#readied-spells). On a failure, the caster loses the reaction but keeps the mana.
@@ -139,8 +141,8 @@ Each domain has five rank 3 spells.
 | --- | --- | --- | --- | --- | --- |
 | Offense | [Kneel](#kneel) | [Call the Storm](#call-the-storm) | [Unravel the Mind](#unravel-the-mind) | [Total Dissolution](#total-dissolution) | [Bolt of Blue](#bolt-of-blue) |
 | Defense | [Ceasefire](#ceasefire) | [Not Yet](#not-yet) | [The Quiet Room](#the-quiet-room) | [Sacrificial Layer](#sacrificial-layer) | [Cold Shoulder](#cold-shoulder) |
-| Utility | [Transport](#transport) | [Root Road](#root-road) | [The Open Eye](#the-open-eye) | [Vapor Phase](#vapor-phase) | [Updraft](#updraft) |
-| Signature | [Grip](#grip) | [Even Trade](#even-trade) | [Two Endings](#two-endings) | [Double Displacement](#double-displacement) | [Hold It In](#hold-it-in) |
+| Utility | [Airborne](#airborne) | [Make a Way](#make-a-way) | [The Open Eye](#the-open-eye) | [Vapor Phase](#vapor-phase) | [Updraft](#updraft) |
+| Signature | [Grip](#grip) | [Even Trade](#even-trade) | [Two Endings](#two-endings) | [Double Displacement](#double-displacement) | [Convergence](#convergence) |
 | More | [Summary Judgment](#summary-judgment) | [Vigil](#vigil) | [Wrong Enemy](#wrong-enemy) | [Accelerant](#accelerant) | [Heat Death](#heat-death) |
 
 ## Upcasting

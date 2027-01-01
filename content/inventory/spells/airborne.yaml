@@ -1,0 +1,15 @@
+name: Airborne
+domain: Force
+rank: 3
+uses:
+  - Utility
+  - Boost
+elements:
+  - Channeling
+range: Self
+rules: |-
+  The caster gains Flight, at their usual move speed. This lasts while they channel the spell, for up to ten of their turns.
+
+  At higher ranks, the caster also chooses other willing creatures within 30 feet. Each of them gains Flight at its own move speed for as long as the spell lasts. When the spell ends, everyone it holds up is set down gently.
+upcast: two more creatures for each rank.
+flavor: '"The wall was noted. The unit proceeded over it." Judge Galbraith'
