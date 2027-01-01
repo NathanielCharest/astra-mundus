@@ -19,7 +19,7 @@ X is the character's current Constitution [reserve](/mechanics/attributes-and-sk
 
 A character created with a Constitution reserve of 4 starts with 3 + 4d4 base HP, for an average of 13. Each later Master Level gives them 4d4 + 1, for an average of 11. A character with a reserve of 1 or lower starts with 3 + 1d4 and gains 1d4 + 1 each Master Level.
 
-A [Long Rest](/mechanics/long-rest/) restores a character to full HP. An [Injury or a Trauma](/mechanics/injury-and-trauma/) takes longer.
+A [Long Rest](/mechanics/long-rest/) restores a character to full HP. A [Short Rest](/mechanics/short-rest/) restores some. An [Injury or a Trauma](/mechanics/injury-and-trauma/) takes longer.
 
 ## Falling
 

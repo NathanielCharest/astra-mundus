@@ -180,7 +180,7 @@ function cast(doc, row) {
 // HP, Barrier and mana
 
 /** Remembers the numbers, for Undo. */
-var tracked = ['hp', 'mana', 'barrier', 'channeling', 'good1', 'good2', 'good3', 'bad1', 'bad2', 'bad3', 'act1', 'act2', 'react', 'spotting'];
+var tracked = ['hp', 'mana', 'barrier', 'channeling', 'good1', 'good2', 'good3', 'bad1', 'bad2', 'bad3', 'act1', 'act2', 'react', 'spotting', 'short1', 'short2'];
 function keep(doc) {
   before = {};
   for (var i = 0; i < tracked.length; i++) before[tracked[i]] = str(doc, tracked[i]);
@@ -290,6 +290,34 @@ function deathCheck(doc) {
   }
   say(doc, text);
 }
+/** Heals at most twice between Long Rests. From Force 6, it also fills the Barrier. */
+function shortRest(doc) {
+  keep(doc);
+  put(doc, 'channeling', '');
+  tick(doc, 'act1', false);
+  tick(doc, 'act2', false);
+  tick(doc, 'react', false);
+  tick(doc, 'spotting', false);
+  var text = 'Short Rest. ';
+  if (ticked(doc, 'short1') && ticked(doc, 'short2')) text += 'The healing is used up until a Long Rest.';
+  else {
+    var roll = dice(str(doc, 'short_dice'), 1);
+    if (!roll.rolled || roll.total <= 0) text += 'No dice to heal with.';
+    else {
+      tick(doc, ticked(doc, 'short1') ? 'short2' : 'short1', true);
+      var was = num(doc, 'hp');
+      var now = Math.max(was, Math.min(num(doc, 'hp_max') || was + roll.total, was + roll.total));
+      put(doc, 'hp', now);
+      clearChecks(doc);
+      text += 'Healed ' + (now - was) + '. HP ' + now + '\n' + roll.shown;
+    }
+  }
+  if (num(doc, 'lvl_Force') >= 6 && num(doc, 'barrier_max') > num(doc, 'barrier')) {
+    put(doc, 'barrier', num(doc, 'barrier_max'));
+    text += '\nThe Barrier is full.';
+  }
+  say(doc, text);
+}
 function longRest(doc) {
   keep(doc);
   put(doc, 'hp', str(doc, 'hp_max'));
@@ -301,5 +329,7 @@ function longRest(doc) {
   tick(doc, 'act2', false);
   tick(doc, 'react', false);
   tick(doc, 'spotting', false);
+  tick(doc, 'short1', false);
+  tick(doc, 'short2', false);
   say(doc, 'Long Rest. HP, mana and Barrier are full.\nChoose two activities, and your Readied spells.');
 }

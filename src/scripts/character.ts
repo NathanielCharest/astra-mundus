@@ -439,6 +439,9 @@ function showSheet(sheet: Sheet) {
         el('ul', {}, ...skillsOf[name].map((skill) =>
           el('li', {}, el('span', {}, term(skill), sheet.proficient.includes(skill) && ' \u2022'), el('span', {}, signed(sheet.totals[skill])))))))),
     el('p', { className: 'hint' }, `A dot marks a proficiency. The bonus is already counted. Spotting does not use it; roll ${signed(sheet.modifiers.Perception)} to spot.`),
+    el('p', { className: 'hint' }, sheet.modifiers.Insouciance > 0
+      ? `A Short Rest heals ${sheet.modifiers.Insouciance}d8 HP, twice between Long Rests.`
+      : 'A Short Rest does not heal, because the Insouciance modifier is not above 0.'),
     el('dl', { className: 'learned' },
       ...([['[Weapon Styles|Weapon Style]', book.styles], ['[Affinities|Affinity]', book.domains], ['[Knowledge Bases|Knowledge Base]', book.knowledge]] as [string, string[]][]).map(
         ([name, tracks]) => el('div', {}, el('dt', {}, ...explained(name)), el('dd', {}, ...levelsOf(tracks)))),
