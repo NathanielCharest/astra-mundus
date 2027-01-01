@@ -55,8 +55,8 @@ function goForaging() {
     const item = choices[die(choices.length) - 1];
     haul.set(item, (haul.get(item) ?? 0) + 1);
   }
-  // Something Legendary comes on top of the rest, whatever the roll and the biome.
-  if (die(legendary) === 1) {
+  // Something Legendary comes on top of the rest, whatever the biome. Each point of the bonus adds the base rate again.
+  if (die(legendary) <= 1 + Math.max(0, bonus)) {
     const legends = ingredients.filter((item) => item.field === field && item.rarity === top);
     haul.set(legends[die(legends.length) - 1], 1);
   }

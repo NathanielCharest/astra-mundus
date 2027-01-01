@@ -45,7 +45,7 @@ export interface Alchemy {
   finds: number[];
   /** The lowest d100 total for each rarity, except Legendary. */
   rarities: number[];
-  /** Foraging finds something Legendary once in this many tries. */
+  /** With no bonus, foraging finds something Legendary once in this many tries. */
   legendary: number;
 }
 

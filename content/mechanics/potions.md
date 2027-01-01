@@ -63,9 +63,19 @@ The biome, the Knowledge Base and the rarity give a short list of ingredients. T
 
 ### Legendary Finds
 
-No Forage roll is high enough for a Legendary ingredient. Each time a character forages, there is a chance of 1 in 5,000 that they also find one. Their skill does not change it.
+No Forage roll is high enough for a Legendary ingredient. Instead, each time a character forages, they make one more roll for it.
 
-Roll a d100. On a 99 or 100, roll it again. If the second roll is 100, they find the Legendary ingredient of the Knowledge Base they chose. It can turn up in any biome.
+Roll a d100. On a 99 or 100, roll it again and add the Forage bonus: Perception, the Knowledge Base level and any proficiency bonus. If the total is 100 or more, they also find the Legendary ingredient of the Knowledge Base they chose. It can turn up in any biome. A second roll of 100 always succeeds.
+
+The base rate is 1 in 5,000. Each +1 of the bonus adds the same chance again.
+
+| Forage bonus | Chance on each trip |
+| --- | --- |
+| +0 or less | 1 in 5,000 |
+| +4 | 1 in 1,000 |
+| +8 | 1 in 556 |
+| +12 | 1 in 385 |
+| +15 | 1 in 313 |
 
 ## The Recipe
 
