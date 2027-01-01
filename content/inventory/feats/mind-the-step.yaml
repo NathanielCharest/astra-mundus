@@ -1,0 +1,18 @@
+name: Mind the Step
+section: Industrial
+requires: Industrial level 1
+uses:
+  - Damage
+  - Control
+when: One action
+suits:
+  - Tinkerers
+rules: |-
+  The character spends an action to set a trap on a 5-foot square of ground within reach. The next creature to enter the square springs it, even if it was pushed there. That creature makes a Reaction saving throw. On a failure, it takes damage and its move ends in the square. The damage is Piercing or Impact; the character chooses when they set the trap.
+
+  **Trap damage = 1d6 for each level of Industrial**
+
+  **Save DC = 10 + Deconstruction modifier**
+
+  The character can have one trap set for each level of Industrial. A trap lasts until it is sprung or until their next [Long Rest](/mechanics/long-rest/). They can step over it safely, and so can anyone they warn. An enemy who saw them set it knows where it is. Any other creature that searches for it rolls Perception against the save DC.
+flavor: The third stair has always been like that.

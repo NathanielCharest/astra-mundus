@@ -1,0 +1,10 @@
+name: Put It Back
+section: Industrial
+requires: Industrial level 2 and Force level 1
+uses:
+  - Utility
+when: Reaction
+suits:
+  - Tinkerers
+rules: When one of the character's traps from [Mind the Step](/mechanics/knowledge-feats/#mind-the-step) is sprung within 30 feet of them, they can use a reaction and 1 mana to set it again in the same square. The creature that sprang it has to leave the square and enter it again to spring it again.
+flavor: Nobody ever sees it happen.

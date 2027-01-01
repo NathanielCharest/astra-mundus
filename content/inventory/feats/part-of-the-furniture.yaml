@@ -1,0 +1,10 @@
+name: Part of the Furniture
+section: Kinesthetic
+requires: Kinesthetic level 1
+uses:
+  - Utility
+when: One action
+suits:
+  - Rogues
+rules: The character gets inside, under or behind an ordinary object big enough to cover them, and holds still. This counts as entering [stealth](/mechanics/taking-a-turn/#stealth) with one action, and they have advantage on the Nimbleness roll. They cannot do it while an enemy is watching them. The object can be in plain view without ending the stealth. The stealth ends if they attack or move, or if somebody opens or moves the object.
+flavor: There were four chairs this morning.
