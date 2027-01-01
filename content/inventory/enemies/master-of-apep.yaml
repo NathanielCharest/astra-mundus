@@ -51,7 +51,7 @@ carries:
   - name: Potion of Mana
     strength: Very Rare
   - name: Potion of Healing
-    strength: Very Rare
+    strength: Rare
 powers:
   - name: Touched by the Coil
     when: Always on

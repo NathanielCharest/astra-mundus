@@ -36,7 +36,7 @@ carries:
   - name: Mindfog Canister
     count: 2
   - name: Potion of Healing
-    strength: Rare
+    strength: Uncommon
 powers:
   - name: Panic
     when: Once per turn

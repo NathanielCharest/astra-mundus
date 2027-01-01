@@ -33,9 +33,9 @@ feats:
   - Through the Gap
 carries:
   - name: Potion of Swiftness
-    strength: Rare
+    strength: Uncommon
   - name: Potion of Healing
-    strength: Rare
+    strength: Uncommon
 powers:
   - name: Ranged Reversal
     when: Reaction

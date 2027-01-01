@@ -57,11 +57,13 @@ Every weapon and every suit of [armor](/mechanics/armor/) has a rarity.
 
 Military issue is always Rare or above. Anything else made for sale is Uncommon or below. [Elite Weaponry](/mechanics/elite-weaponry/) covers military issue and [titled weapons](/mechanics/elite-weaponry/#titled-weapons).
 
+[Crafting](/mechanics/long-rest/#crafting) and ordinary [Long Term Projects](/mechanics/knowledge-bases/) cannot make anything Legendary. The one exception is a [potion](/mechanics/potions/) brewed on a Legendary ingredient.
+
 ## Masterwork
 
 A weapon can have a masterwork bonus, based on its rarity and quality. Add the bonus to attack rolls and damage. A fine weapon can have up to +3. A bonus of +4 or +5 is legendary.
 
-A character can also add a masterwork bonus to a weapon as a [Long Term Project](/mechanics/knowledge-bases/).
+A character can also add a masterwork bonus to a weapon as a [Long Term Project](/mechanics/knowledge-bases/), up to +3.
 
 ## Example Weapons
 

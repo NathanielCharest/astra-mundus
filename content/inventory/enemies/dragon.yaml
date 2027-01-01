@@ -37,7 +37,7 @@ feats:
   - Not Finished
 carries:
   - name: Potion of Healing
-    strength: Very Rare
+    strength: Rare
   - name: Field Stimulant
 powers:
   - name: Hammer of Form

@@ -47,7 +47,7 @@ carries:
   - name: Fang Venom
     count: 1
   - name: Potion of Healing
-    strength: Very Rare
+    strength: Rare
 powers:
   - name: Touched by the Coil
     when: Always on

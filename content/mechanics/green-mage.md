@@ -125,7 +125,7 @@ These rolls matter most for each build:
 | [Forage roll](/mechanics/potions/#foraging), with Natural | +6 | +8 |
 | [Brewing roll](/mechanics/potions/#brewing), on a Natural Core | +9 | +15 |
 | Chance to brew on a Common Core | 95% | 100% |
-| Chance to brew on a Rare Core | 80% | 100% |
+| Chance to brew on an Uncommon Core | 80% | 100% |
 
 | Bard | Level 1 | Level 5 |
 | --- | --- | --- |
@@ -134,7 +134,7 @@ These rolls matter most for each build:
 
 ## Between Fights
 
-**Concoctor.** The Concoctor gets two activities in a [Long Rest](/mechanics/long-rest/). They can forage, brew, or put spells into crystals. Most nights, forage first and then brew the best result. This gives two doses a night. Use ingredients with a Core of Healing first. Save Rare ingredients until there is a second one to use as a Reagent. Outside a city, forage with Natural; inside one, try Arcane. The [Alchemy Lab](/mechanics/alchemy-lab/) shows which ingredients work together.
+**Concoctor.** The Concoctor gets two activities in a [Long Rest](/mechanics/long-rest/). They can forage, brew, or put spells into crystals. Most nights, forage first and then brew the best result. This gives two doses a night. Use ingredients with a Core of Healing first. Save Uncommon ingredients until there is a second one to use as a Reagent. Outside a city, forage with Natural; inside one, try Arcane. The [Alchemy Lab](/mechanics/alchemy-lab/) shows which ingredients work together.
 
 **Bard.** The Bard does much of their work outside of combat. They talk to officials, innkeepers and guards, and they know the local customs. Spend one activity on Study every Long Rest to raise Cultural.
 

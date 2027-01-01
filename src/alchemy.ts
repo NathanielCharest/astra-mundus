@@ -43,8 +43,10 @@ export interface Alchemy {
   uses: Record<string, { adds: string; dc: number }>;
   /** The lowest Forage roll for each number of finds, from 1. */
   finds: number[];
-  /** The lowest d100 total for each rarity. */
+  /** The lowest d100 total for each rarity, except Legendary. */
   rarities: number[];
+  /** With no bonus, foraging finds something Legendary once in this many tries. */
+  legendary: number;
 }
 
 async function chapter(id: string) {
@@ -57,7 +59,10 @@ async function chapter(id: string) {
 const lowest = (range: string) => (/or less/.test(range) ? -Infinity : Number(range.match(/\d+/)?.[0]));
 
 export async function alchemy(): Promise<Alchemy> {
-  const rows = (await chapter('potions')).flatMap(({ html }) => rowsOf(html));
+  const sections = await chapter('potions');
+  const rows = sections.flatMap(({ html }) => rowsOf(html));
+  const legendary = Number(sections.find(({ title }) => title === 'Legendary Finds')?.html.match(/1 in ([\d,]+)/)?.[1].replaceAll(',', ''));
+  if (!legendary) throw new Error('The Potions chapter needs a section called Legendary Finds, with a chance such as "1 in 10,000".');
   const having = (...names: string[]) => {
     const found = rows.filter((row) => names.every((name) => name in row));
     if (!found.length) throw new Error(`The Potions chapter needs a table with the columns ${names.join(' and ')}.`);
@@ -118,9 +123,13 @@ export async function alchemy(): Promise<Alchemy> {
     if (bare) throw new Error(`"${title}" is ${field} and found in ${bare}, which has no Ubiquitous ${field} ingredient yet.`);
   }
 
+  const without = fields.find((field) => !ingredients.some((item) => item.field === field && item.rarity === strengths.length - 1));
+  if (without) throw new Error(`Foraging can find a Legendary ingredient with ${without}, but there is none yet.`);
+
   return {
     ingredients,
     strengths,
+    legendary,
     cores,
     shelves,
     uses: Object.fromEntries(
@@ -160,7 +169,8 @@ export function potions({ ingredients, strengths, cores, shelves }: Alchemy): Po
       const lab = '/mechanics/alchemy-lab/?core=';
       let from = built(rarity).map(({ id, title }) => ({ title, href: `${lab}${id}#bench` }));
       if (!from.length) {
-        // Nothing is this rare, but Augmentation can bring something weaker up to it.
+        // Nothing is this rare, but Augmentation can bring something weaker up to it. It cannot make a potion Legendary.
+        if (rarity === strengths.length - 1) return [];
         from = built(rarity - 1).flatMap(({ id, title, rarity: lowest }) => {
           const reagent = ingredients.find((item) => item.use === 'Augmentation' && item.rarity >= lowest && item.id !== id);
           return reagent ? [{ title: `${title}, augmented`, href: `${lab}${id}&augmentation=${reagent.id}#bench` }] : [];

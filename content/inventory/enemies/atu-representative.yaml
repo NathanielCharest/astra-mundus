@@ -46,7 +46,7 @@ carries:
   - name: Potion of Healing
     strength: Common
   - name: Potion of Loose Tongue
-    strength: Rare
+    strength: Uncommon
 tactics:
   - Prefers to talk. Uses You Know Me before the conversation, and The Right Word during it.
   - If it comes to a fight, casts Wrong Enemy on the strongest one.

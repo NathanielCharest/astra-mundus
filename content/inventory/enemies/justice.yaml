@@ -52,7 +52,7 @@ spells:
 carries:
   - name: Judicial Manacles
   - name: Potion of Healing
-    strength: Exquisite
+    strength: Very Rare
 powers:
   - name: The Court Is in Session
     when: Twice per round

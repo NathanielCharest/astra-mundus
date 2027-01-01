@@ -61,7 +61,7 @@ carries:
   - name: Crystal of Updraft
   - name: Focus Crystal
   - name: Potion of Healing
-    strength: Exquisite
+    strength: Very Rare
 powers:
   - name: Personal Stock
     when: Once per turn

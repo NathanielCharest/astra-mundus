@@ -50,7 +50,7 @@ carries:
   - name: Potion of Mana
     strength: Very Rare
   - name: Potion of Healing
-    strength: Rare
+    strength: Uncommon
 powers:
   - name: Crystal Surge
     when: Once every three turns, one action

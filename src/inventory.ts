@@ -11,7 +11,6 @@ const styles = ['Grace', 'Poise', 'Aggression', 'Defense', 'Studious'] as const;
 const domains = ['Force', 'Primal', 'Divination', 'Transformation', 'Thermal'] as const;
 const knowledge = ['Kinesthetic', 'Natural', 'Cultural', 'Arcane', 'Anatomical', 'Industrial', 'Psychological'] as const;
 const rarities = ['Ubiquitous', 'Common', 'Uncommon', 'Rare', 'Very Rare', 'Exquisite', 'Legendary'] as const;
-const potionRarities = ['Ubiquitous', 'Common', 'Rare', 'Very Rare', 'Exquisite', 'Legendary'] as const;
 const feats = [...styles, 'More Than One Style', ...domains, ...knowledge, 'General'] as const;
 
 const words = z.coerce.string().trim();
@@ -66,7 +65,7 @@ const schemas = {
     effect: words,
   }),
   ingredients: named.extend({
-    rarity: z.enum(potionRarities),
+    rarity: z.enum(rarities),
     knowledge: z.enum(['Natural', 'Arcane', 'Industrial']),
     use: z.enum(['Solvation', 'Augmentation', 'Attenuation', 'Combination']),
     core: words,
@@ -400,7 +399,7 @@ function fillIn(text: string, depth: number) {
     if (kind === 'firearms') return firearmTable();
     if (kind === 'enchanted-weapons') return enchantedTable(one(['Drilled', 'Capacitor']));
     if (kind === 'armor') return armorTable();
-    if (kind === 'ingredients') return ingredientCards(one(potionRarities), heading).join('\n\n');
+    if (kind === 'ingredients') return ingredientCards(one(rarities), heading).join('\n\n');
     if (kind === 'spells') return spellCards(one(domains), heading).join('\n\n');
     if (kind === 'feats') return featCards(one(feats), heading).join('\n\n');
     throw new Error(`"${line}" names an inventory that does not exist.`);

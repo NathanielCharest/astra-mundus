@@ -20,6 +20,10 @@ Any of these can go into a [potion](/mechanics/potions/). An ingredient can be t
 
 {{ ingredients: Common }}
 
+## Uncommon
+
+{{ ingredients: Uncommon }}
+
 ## Rare
 
 {{ ingredients: Rare }}
