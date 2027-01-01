@@ -1,0 +1,13 @@
+name: Bark and Bone
+domain: Primal
+rank: 2
+uses:
+  - Protection
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+range: Within 10 feet of the caster
+rules: Living bark covers the caster and each ally of their choice within 10 feet. Each of them gains 5 temporary HP, which lasts for an hour. A creature that already has temporary HP keeps the higher number.
+upcast: 3 more temporary HP for each rank.
+flavor: Stand close, all of you. The old tree has lost limbs before. It knows how to take a blow for you.

@@ -1,0 +1,14 @@
+name: Toadstool Ring
+domain: Primal
+rank: 2
+uses:
+  - Damage
+  - Healing
+elements:
+  - Channeling
+rules: |-
+  A ring of toadstools grows around a space up to 20 feet across. At the start of each of the caster's turns while they channel the spell, every enemy in the ring takes 1d4 necrotic damage. One ally in the ring, or the caster, regains the number rolled as HP, if at least one enemy took damage. This takes no action.
+
+  The ring does not move. It lasts for up to five of the caster's turns.
+upcast: +1d4 each turn for each rank.
+flavor: Stay in the ring and be mended. Stay in the ring and be meat. It can tell which one you are.

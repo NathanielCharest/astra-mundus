@@ -1,0 +1,23 @@
+name: Controlled Mutation
+domain: Transformation
+rank: 2
+uses:
+  - Boost
+  - Utility
+elements:
+  - Incantation
+  - Material
+allElements: true
+material: a scale, claw or feather
+range: Touch
+rules: |-
+  One willing creature's body changes for an hour. The caster chooses one change:
+
+  - **Plated.** Its skin has a hardening of 1 against Piercing, Slashing and Impact damage. This does not add to hardening from armor; use the higher value.
+  - **Sprung.** Its move speed is 10 feet higher, and it can jump 20 feet in any direction as part of a move.
+  - **Clawed.** Its Fists roll a d8 for damage, and deal Slashing damage.
+  - **Gilled.** It can breathe and see under water, and swim at its usual move speed.
+
+  A creature can have only one of these spells on it at a time.
+upcast: one more change on the same creature for each rank.
+flavor: Subject consents. Subject has read the list. Subject would like to know if the gills close.

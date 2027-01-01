@@ -1,0 +1,16 @@
+name: Sublimate
+domain: Transformation
+rank: 2
+uses:
+  - Utility
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+range: Touch
+rules: |-
+  A section of stone, wood or metal turns to vapor for ten minutes and leaves a hole. The section can be up to 5 feet square and 5 feet deep. It then becomes solid again. Anyone still in the hole is pushed out on the nearest side, unharmed.
+
+  The spell does not work on enchanted objects, or on anything an unwilling creature is wearing or holding.
+upcast: 5 feet deeper for each rank.
+flavor: Solid to vapor, no liquid phase. Ten minutes at room temperature. Do not inhale the door.
