@@ -22,14 +22,14 @@ This guide builds two white mages from the same scores. They cast most of the sa
 
 ### Scores
 
-This guide uses modest scores: 14, 13, 12, 10, 9 and 8. Most players will roll a little better and have more points to spend. The number in brackets is the modifier.
+The dice for this guide gave 17, 17, 16, 13, 13 and 10. The reroll turned the 10 into a 14. This is an exceptional set. Most players will have lower scores and should follow the order, not the numbers. The number in brackets is the modifier.
 
 | | STR | DEX | CON | ABS | MEM | WIL |
 | --- | --- | --- | --- | --- | --- | --- |
-| Cleric | 8 (−1) | 9 (−1) | 12 (+1) | 14 (+2) | 10 (+0) | 13 (+1) |
-| Druid | 8 (−1) | 12 (+1) | 13 (+1) | 9 (−1) | 10 (+0) | 14 (+2) |
+| Cleric | 13 (+1) | 13 (+1) | 16 (+3) | 17 (+3) | 14 (+2) | 17 (+3) |
+| Druid | 13 (+1) | 16 (+3) | 17 (+3) | 13 (+1) | 14 (+2) | 17 (+3) |
 
-The Cleric puts Abstraction first. It pays for affinities and mana. The Druid puts Willpower first; a Feat lets it do most of the same work.
+The Cleric puts Abstraction first. It pays for affinities and mana. The Druid puts Willpower first; a Feat lets it do most of the same work. With lower scores, keep those two choices and put Constitution next.
 
 ### Background
 
@@ -38,69 +38,89 @@ The Cleric puts Abstraction first. It pays for affinities and mana. The Druid pu
 
 ### Points
 
-- **Cleric.** Abstraction gives 4 points. Two raise Primal to level 2; one buys Divination at level 1, which the clergy practices; one buys the Studious [Style](/mechanics/weapon-styles/) at level 1. Willpower gives 3, which buy +2 in Imagination.
-- **Druid.** Dexterity gives 2 points, which buy Poise and Grace at level 1. Willpower gives 4: three buy +2 in Focus, and one buys +1 in Perception. Abstraction gives nothing.
+- **Cleric.**
+  - Abstraction gives 7 points. Five raise Primal to level 3. One buys Divination at level 1, which the clergy practices; one buys the Studious [Style](/mechanics/weapon-styles/) at level 1.
+  - Memory gives 4. Two raise Anatomical to level 2; the others buy Cultural and Psychological at level 1.
+  - Willpower gives 7, which buy +2 in Imagination, +2 in Focus and +1 in Insouciance.
+  - Strength and Dexterity give 3 each, which buy Defense and Poise at level 2.
+- **Druid.**
+  - Abstraction gives 3 points, which raise Primal to level 3.
+  - Dexterity gives 6, which buy Poise at level 3. Strength gives 3, which buy Defense at level 2.
+  - Memory gives 4. Two raise Natural to level 2; the others buy Anatomical and Kinesthetic at level 1.
+  - Willpower gives 7, which buy +2 in Focus, +2 in Perception and +1 in Nimbleness.
 
 ### The Two Paths
 
 | | Cleric | Druid |
 | --- | --- | --- |
-| Affinities | Primal 2, Divination 1 | Primal 2 |
+| Affinities | Primal 3, Divination 1 | Primal 3 |
 | Proficiencies | Casting rolls, Focus, Deconstruction, Insouciance, Perception, Long Recall | Casting rolls, Focus, Poise |
 | Feat | [From Across the Room](/mechanics/mage-feats/#from-across-the-room) | [One With Nature](/mechanics/domain-feats/#one-with-nature) |
 | Weapon | A quarterstaff | A quarterstaff |
-| Armor | Light | Light |
+| Armor | Medium | Light |
 
 Both builds need proficiency in casting rolls. It also raises your [save DC](/mechanics/magic/#save-dc).
 
-The Druid depends on One With Nature. It lets them use Focus for casting rolls and for the save DC of Primal spells. It also lets Willpower set their mana pool. Without it, this Druid would have no mana.
+The Druid depends on One With Nature. It lets them use Focus for casting rolls and for the save DC of Primal spells. It also lets Willpower set their mana pool. That gives this Druid more than twice the mana they would have without it.
+
+The Cleric has enough Strength for medium armor. The Druid is quick, so light armor protects them better.
 
 ### Spells
 
-Each of them has one [Readied spell](/mechanics/magic/#readied-spells) at level 1. Choose Poultice. Every later level adds another. Neither has enough Memory for [Memorized spells](/mechanics/magic/#memorized-spells).
+Each of them has three [Readied spells](/mechanics/magic/#readied-spells) at level 1, and room for two [Memorized spells](/mechanics/magic/#memorized-spells). Every later level adds one Readied spell.
 
-Cantrips do not need to be Readied. Any other spell is [spontaneous](/mechanics/magic/#spontaneous-casting) and takes an Imagination check. The Cleric rolls +4 and casts a rank 1 spell half the time. The Druid rolls −1 and should avoid it.
+| | Cleric | Druid |
+| --- | --- | --- |
+| Memorized | Poultice, Small Warnings | Poultice, Green Rain |
+| Readied | Green Rain, Draw It Out, Vigil | Draw It Out, Winter's Breath, Vigil |
+
+Both start with 7 mana. Vigil costs 6, so save it for the worst fight of the day.
+
+Cantrips do not need to be Readied. Any other spell is [spontaneous](/mechanics/magic/#spontaneous-casting) and takes an Imagination check. The Cleric rolls +5 and casts a rank 1 spell more than half the time. The Druid rolls +1 and should avoid it.
 
 ## Level 2
 
-- **Attribute point:** Abstraction to 15 for the Cleric, Willpower to 15 for the Druid. This adds mana at once.
+- **Attribute point:** Abstraction to 18 for the Cleric, Willpower to 18 for the Druid. This adds mana at once, and the modifier goes up to +4.
 - **Skill points:** Focus and Deconstruction for the Cleric, Nimbleness and Insouciance for the Druid.
-- **Readied spell:** Green Rain, for both.
+- **Readied spell:** Not Yet, for both.
 
 ## Level 3
 
-- **Attribute point:** Abstraction to 16, or Willpower to 16. The modifier goes up to +3.
+- **Attribute point:** Willpower to 18 for the Cleric, Constitution to 18 for the Druid.
 - **Feat for the Cleric:** [Read the Wound](/mechanics/mage-feats/#read-the-wound), for stronger healing.
-- **Feat for the Druid:** [Living Medicine](/mechanics/mage-feats/#living-medicine), to give every ally a poultice to carry.
-- **Readied spell:** Small Warnings for the Cleric, Winter's Breath for the Druid.
+- **Feat for the Druid:** [Living Medicine](/mechanics/mage-feats/#living-medicine), to give the party three poultices to carry.
+- **Readied spell for the Cleric:** Winter's Breath.
+- **Readied spell for the Druid:** [Poppet](/mechanics/spells/#poppet). The Druid stands close to the fight, and this makes an attacker share the damage.
 
 ## Level 4
 
-- **Attribute point:** Willpower to 14 for the Cleric, Constitution to 14 for the Druid.
-- **Expertise:** Primal, to level 3. This opens rank 3 spells, including Vigil and Not Yet.
-- **Readied spell:** Vigil, for both.
+- **Attribute point:** Constitution to 17 for the Cleric, Willpower to 19 for the Druid.
+- **Expertise for the Cleric:** Divination, to level 2. It opens spells that protect and help several allies.
+- **Expertise for the Druid:** Primal, to level 4. One With Nature can now create a Totem, and Living Medicine makes a fourth poultice.
+- **Readied spell:** Eyes in the Back for the Cleric, Call the Storm for the Druid.
 
 ## Level 5
 
-- **Attribute point:** Constitution to 13 for the Cleric, Dexterity to 13 for the Druid.
+- **Attribute point:** Constitution to 18 for the Cleric, Willpower to 20 for the Druid.
 - **Proficiency:** the bonus goes up to +2.
 - **Spells:** most ranked spells now [roll an extra rank's dice](/mechanics/spells/#growing-with-the-caster) for free. A rank 1 Poultice heals 3d4.
 - **Feat for the Cleric:** [Shepherd](/mechanics/mage-feats/#shepherd), to protect the allies they heal.
 - **Feat for the Druid:** [Thorns](/mechanics/mage-feats/#thorns), to punish enemies who hit the allies they heal.
-- **Readied spell:** Draw It Out for the Cleric, Not Yet for the Druid.
+- **Readied spell:** The Choir Below for the Cleric, Everything Rots for the Druid.
 
 ## The Numbers
 
 | | Cleric, level 1 | Cleric, level 5 | Druid, level 1 | Druid, level 5 |
 | --- | --- | --- | --- | --- |
-| HP, on average | 8 | 34 | 10 | 49 |
-| AC, in light armor | 10 | 10 | 10 | 10 |
-| Mana | 4 | 30 | 4 | 30 |
-| Save DC | 13 | 15 | 13 | 15 |
-| Readied spells | 1 | 5 | 1 | 5 |
-| Imagination check for any other ranked spell | +4 | +5 | −1 | −1 |
-| Focus roll to keep a channel | +2 | +5 | +5 | +7 |
-| Move speed | 20 feet | 20 feet | 25 feet | 30 feet |
+| HP, on average | 18 | 89 | 20 | 102 |
+| AC | 13 | 13 | 14 | 15 |
+| Mana | 7 | 40 | 7 | 50 |
+| Save DC for Primal spells | 14 | 16 | 14 | 17 |
+| Readied spells | 3 | 7 | 3 | 7 |
+| Memorized spells | 2 | 2 | 2 | 2 |
+| Imagination check for any other ranked spell | +5 | +6 | +1 | +1 |
+| Focus roll to keep a channel | +6 | +9 | +6 | +9 |
+| Move speed | 35 feet | 35 feet | 50 feet | 55 feet |
 
 ## Spells to Lean On
 
@@ -111,26 +131,27 @@ These are good choices for Readied spells. You can change the list at every Long
 | [Poultice](/mechanics/spells/#poultice) | One ally is hurt. It costs only 1 mana |
 | [Green Rain](/mechanics/spells/#green-rain) | Several allies are hurt |
 | [Draw It Out](/mechanics/spells/#draw-it-out) | Poison, disease or a harmful spell |
-| [Vigil](/mechanics/spells/#vigil), from level 4 | A long fight. It heals without taking later actions |
-| [Not Yet](/mechanics/spells/#not-yet), from level 4 | An ally is about to drop |
+| [Vigil](/mechanics/spells/#vigil) | A long fight. It heals without taking later actions |
+| [Not Yet](/mechanics/spells/#not-yet) | An ally is about to drop |
 | [Rimefoot](/mechanics/spells/#rimefoot) | An enemy is closing in |
 | [Small Warnings](/mechanics/spells/#small-warnings), Cleric only | Before anyone is hurt |
+| [Poppet](/mechanics/spells/#poppet) | An enemy attacks the caster |
 | [Winter's Breath](/mechanics/spells/#winters-breath) | Several enemies are close together |
 
 ## How a Turn Goes
 
-**Cleric.** Stay behind the front line. From Across the Room lets Poultice reach 30 feet. It takes one action, so the Cleric can cast two in a turn. At level 5, that restores about 16 HP and gives +2 AC to one of the allies healed. If nobody is hurt yet, channel Small Warnings. Before level 3, it needs a spontaneous check, but a failed check costs no mana.
+**Cleric.** Stay behind the front line. From Across the Room lets Poultice reach 30 feet. It takes one action, so the Cleric can cast two in a turn. At level 5, that restores about 17 HP and gives +2 AC to one of the allies healed. If nobody is hurt yet, channel Small Warnings. From level 5, The Choir Below helps three allies hit instead. They can channel only one spell at a time.
 
-**Druid.** Stay close, because Poultice has a range of Touch. Heal the ally in front; Thorns damages the next enemy to hit them. If nobody needs healing, cast Winter's Breath. At level 5, it deals about 11 cold damage to everything in the cone.
+**Druid.** Stay close, because Poultice has a range of Touch. Heal the ally in front; Thorns damages the next enemy to hit them. Keep the reaction for Poppet. If nobody needs healing, cast Winter's Breath. At level 5, it deals about 12 cold damage to everything in the cone. To save mana, make a full attack combo with the staff. Poise at level 3 gives it three attacks, for about 16 damage.
 
-After the fight, both of them can treat an [Injury](/mechanics/injury-and-trauma/) during a Long Rest. The Cleric is much better at it; they roll +7 by level 5.
+After the fight, both of them can treat an [Injury](/mechanics/injury-and-trauma/) during a Long Rest. The Cleric is much better at it; they roll +9 by level 5.
 
 ## Where It Struggles
 
-- **Up close.** AC 10 is low, and the Cleric is slow.
-- **Ending a fight.** They deal little damage. They need allies who can finish the enemy.
-- **Without materials.** Poultice, Not Yet and Rot Bloom use up a material. Carry extra. Not Yet needs a lock of each ally's hair.
-- **When surprised.** Five Readied spells do not cover everything. Only the Cleric has a good chance to cast another one spontaneously.
+- **Cleric, when chased.** They have AC 13 and a move speed of 35 feet, and their staff is mostly for show.
+- **Ending a fight.** They deal less damage than a fighter or a black mage. They need allies who can finish the enemy.
+- **Without materials.** Poultice and Not Yet use up a material. Carry extra. Not Yet needs a lock of each ally's hair.
+- **When surprised.** The Druid cannot rely on casting a spell they have not prepared.
 - **While channeling.** A hard hit can interrupt Vigil.
 
 ## Make It Yours
@@ -138,8 +159,8 @@ After the fight, both of them can treat an [Injury](/mechanics/injury-and-trauma
 These are solid but basic builds. Consider changing these choices:
 
 - The Cleric does not have a [Domain Feat](/mechanics/domain-feats/).
-- The Druid's skill points at level 2 went into defense. They could go elsewhere.
-- One With Nature improves at every level of Primal. Read what it does to healing items, then look at the Druid's other Feats.
-- [Share the Hurt](/mechanics/mage-feats/#share-the-hurt) suits a white mage with high HP.
-- Neither build invests in Memory or its skills.
-- Neither build wears medium or heavy armor. A templar would.
+- The Cleric's point in Studious. A different affinity would open one more set of spells.
+- From Primal level 3, One With Nature can cast a spell faster or make it harder to resist. This guide does not use that.
+- [Share the Hurt](/mechanics/mage-feats/#share-the-hurt) suits a white mage with this much HP.
+- [Oath](/mechanics/mage-feats/#oath) heals by touch. It is not only for paladins.
+- A templar would trade the staff for a mace and a [shield](/mechanics/armor/#shields).

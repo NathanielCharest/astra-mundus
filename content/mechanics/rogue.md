@@ -18,15 +18,15 @@ This guide builds one rogue with two paths. The **Bow** keeps its distance and s
 
 ### Scores
 
-This guide uses modest scores: 14, 13, 12, 10, 9 and 8. Most players will roll a little better and have more points to spend.
+The dice for this guide gave 16, 14, 14, 12, 12 and 7. The reroll turned the 7 into a 16. This is a good set; most players will have one or two lower scores.
 
 | | STR | DEX | CON | ABS | MEM | WIL |
 | --- | --- | --- | --- | --- | --- | --- |
-| Score | 9 | 14 | 13 | 8 | 12 | 10 |
-| Modifier | −1 | +2 | +1 | −1 | +1 | +0 |
-| Reserve | −1 | 4 | 3 | −2 | 2 | 0 |
+| Score | 12 | 16 | 14 | 12 | 14 | 16 |
+| Modifier | +1 | +3 | +2 | +1 | +2 | +3 |
+| Reserve | 2 | 6 | 4 | 2 | 4 | 6 |
 
-Dexterity matters most, so it gets the best roll. Constitution comes second, for HP. Memory pays for Knowledge Bases.
+Dexterity matters most, so it gets a 16. Willpower gets the other one; it pays for skills and helps them [dodge](/mechanics/taking-a-turn/#dodge). Constitution gives HP. Memory pays for Knowledge Bases.
 
 ### Background
 
@@ -34,42 +34,48 @@ Dexterity matters most, so it gets the best roll. Constitution comes second, for
 
 ### Points
 
-- **Memory** gives 2 points. They buy Kinesthetic at level 1, for moving quietly, and Industrial at level 1, for locks.
-- **Dexterity** gives 4 points. Two of them raise the background's Style to level 2, and one buys the other Style at level 1. One is left over.
-- **Willpower** gives no points.
+- **Dexterity** gives 6 points. Five of them bring both Grace and Poise to level 2, counting the Style from the background. One is left over.
+- **Memory** gives 4 points. Two raise Anatomical to level 2. The others buy Kinesthetic at level 1, for moving quietly, and Industrial at level 1, for locks.
+- **Willpower** gives 6 points. Three buy +2 in Perception; the others buy +1 each in Precision, Nimbleness and Reaction.
+- **Strength and Abstraction** give 2 points each. This guide leaves them unspent.
+
+Grace and Poise do different jobs. Grace adds an attack to a full attack combo. Poise gives one spotting check with advantage after a combo, which is the best time to dodge. A rogue can change Style at the start of each turn.
 
 ### The Two Paths
 
 | | Bow | Knives |
 | --- | --- | --- |
-| Styles | Poise 2, Grace 1 | Grace 2, Poise 1 |
+| Styles | Grace 2, Poise 2 | Grace 2, Poise 2 |
 | Proficiencies | Poise, Nimbleness, Perception | Grace, Nimbleness, Perception |
-| First Feat | [Eyelines](/mechanics/knowledge-feats/#eyelines) | [Eyelines](/mechanics/knowledge-feats/#eyelines) |
-| Second Feat | [Measured Strike](/mechanics/fighter-feats/#measured-strike) | [Two Against One](/mechanics/fighter-feats/#two-against-one) |
+| First Feat | [Eyelines](/mechanics/knowledge-feats/#eyelines) | [Two Against One](/mechanics/fighter-feats/#two-against-one) |
+| Second Feat | [Measured Strike](/mechanics/fighter-feats/#measured-strike) | [Mortal Attack](/mechanics/knowledge-feats/#mortal-attack) |
 | Weapons | A shortbow, and a dagger for emergencies | A rapier, and a dagger in the other hand |
 | Armor | Light | Light |
 
-Nimbleness is the skill for hiding. Eyelines lets them hide with one action instead of two, which leaves the other action for an attack.
+**The Bow** needs to hide. Eyelines lets them do it with one action instead of two, which leaves the other action for a shot.
+
+**The Knives** need an ally. Two Against One gives one attack advantage. Mortal Attack then adds 2d6 to that hit, if the target is a humanoid.
 
 ## Level 2
 
-- **Attribute point:** Dexterity, to 15.
+- **Attribute point:** Dexterity, to 17.
 - **Skill points:** one in Nimbleness and one in Precision. Nimbleness improves speed and hiding; Precision improves every attack.
 
 ## Level 3
 
-- **Attribute point:** Dexterity, to 16. The modifier goes up to +3.
-- **Feat:** [Mortal Attack](/mechanics/knowledge-feats/#mortal-attack). Once per turn, a hit with advantage on a humanoid deals an extra 1d6.
-- **Armor:** none from now on. Their Nimbleness bonus is now worth more than light armor.
+- **Attribute point:** Dexterity, to 18. The modifier goes up to +4.
+- **Feat for the Bow:** [Mortal Attack](/mechanics/knowledge-feats/#mortal-attack). A shot from hiding now deals an extra 2d6 to a humanoid.
+- **Feat for the Knives:** [Main Gauche](/mechanics/fighter-feats/#main-gauche), for +2 AC after a full attack combo.
 
 ## Level 4
 
-- **Attribute point:** Constitution, to 14.
-- **Expertise:** Anatomical, to level 2. Mortal Attack now deals an extra 2d6.
+- **Attribute point:** Constitution, to 15.
+- **Expertise for the Bow:** Anatomical, to level 3. Mortal Attack now deals an extra 3d6.
+- **Expertise for the Knives:** Grace, to level 3. This adds another attack to the combo.
 
 ## Level 5
 
-- **Attribute point:** Dexterity, to 17. The modifier goes up at 18.
+- **Attribute point:** Constitution, to 16.
 - **Proficiency:** the bonus goes up to +2.
 - **Feat for the Bow:** [Loose and Gone](/mechanics/fighter-feats/#loose-and-gone), to move to new cover after each shot.
 - **Feat for the Knives:** [Gone Already](/mechanics/fighter-feats/#gone-already), to get away after a hit.
@@ -78,32 +84,37 @@ Nimbleness is the skill for hiding. Eyelines lets them hide with one action inst
 
 | | Level 1 | Level 3 | Level 5 |
 | --- | --- | --- | --- |
-| HP, on average | 10 | 27 | 49 |
-| AC | 11, in light armor | 12, without | 12, without |
-| Attack bonus | +3 | +5 | +6 |
-| Nimbleness roll to hide | +3 | +5 | +6 |
-| Move speed | 30 feet | 40 feet | 40 feet |
-| Opening a lock, with Precision and Industrial | +3 | +5 | +5 |
+| HP, on average | 13 | 35 | 64 |
+| AC, in light armor | 14 | 14 | 14 |
+| AC for the Knives, with Main Gauche | — | 16 | 16 |
+| Attack bonus, in the Style they are proficient in | +5 | +7 | +8 |
+| Nimbleness roll to hide | +5 | +7 | +8 |
+| Roll to dodge | +9 | +10 | +10 |
+| Move speed | 50 feet | 60 feet | 60 feet |
+| Opening a lock, with Precision and Industrial | +5 | +7 | +7 |
+
+The roll to dodge adds Perception and Reaction. It does not include proficiency.
 
 ## How a Turn Goes
 
-**Bow.** Hide with one action and shoot with the other. A hit from hiding deals 2d4 + 3 for the bow, 2d6 for Measured Strike and 2d6 for Mortal Attack. Loose and Gone then moves them up to 20 feet to new cover. Against AC 13, this averages about 18 damage a turn.
+**Bow.** Hide with one action and shoot with the other. At level 5, a hit from hiding deals 2d4 + 4 for the bow, 2d6 for Measured Strike and 3d6 for Mortal Attack. Loose and Gone then moves them up to 30 feet to new cover. Against AC 13, this averages about 23 damage a turn, counting the turns when an enemy notices them. When there is nowhere to hide, change to Grace and make a full attack combo. Its three arrows average about 20 damage.
 
-**Knives.** Wait for an ally to engage first. Then make a full attack combo, with three rapier attacks and one dagger attack. Two Against One gives one attack advantage, which triggers Mortal Attack. Against AC 13, this averages about 25 damage a turn. Gone Already then moves them 10 feet away.
+**Knives.** Wait for an ally to engage first. Then make a full attack combo in Grace. At level 5, this is four rapier attacks and one dagger attack. Against AC 13, it averages about 36 damage a turn. Gone Already then moves them 10 feet away. If several enemies are close, use Poise instead. It gives up two attacks for a better chance to dodge.
 
 ## Where It Struggles
 
-- **Alone.** Without an ally beside the target, the Knives lose their advantage and drop to about 17 damage a turn.
+- **Alone.** Without an ally beside the target, the Knives drop to about 28 damage a turn.
 - **In the open.** The Bow needs cover to hide.
 - **Against non-humanoids.** Mortal Attack only works on humanoids.
-- **When cornered.** AC 12 is low, and nothing in this build helps them [dodge](/mechanics/taking-a-turn/#dodge).
+- **Against a crowd.** A dodge stops one attack. Nothing in this build stops the next one.
+- **At level 1, for the Bow.** Until Mortal Attack, three quick arrows in Grace usually deal more than one shot from hiding. Hiding is safer.
 
 ## Make It Yours
 
 This is a solid but basic rogue. Consider changing these choices:
 
-- The leftover point of Dexterity. Another background might use it.
-- The expertise at level 4. It could have gone into a Weapon Style.
+- The leftover point of Dexterity. One Style could start at level 3 instead.
+- The 2 points of Abstraction. A rogue with a little magic plays very differently.
 - The bow. There are other options on the [weapons](/mechanics/weapons/) table.
-- The other Feats [for rogues](/mechanics/feats/?suits=Rogues): Quiet Shot, Pinning Shot and Quiet Work.
-- Abstraction. A rogue with a little magic plays very differently.
+- Eyelines, for the Knives. Read it next to [Quiet Work](/mechanics/fighter-feats/#quiet-work).
+- The other Feats [for rogues](/mechanics/feats/?suits=Rogues), such as Quiet Shot, Pinning Shot and Open Them Up.
