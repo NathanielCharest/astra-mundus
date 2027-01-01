@@ -3,8 +3,11 @@
 // the rules that tie them together are in src/character.ts.
 import Layout from '../../layouts/Layout.astro';
 import { readBook } from '../../book';
+import { readTerms } from '../../terms';
 
 const book = await readBook();
+const terms = await readTerms();
+const data = (value: unknown) => JSON.stringify(value).replaceAll('</', '<\\/');
 ---
 
 <Layout title="Make a Character" path="/mechanics/character-sheet/" lead="Make your choices. The sheet does the math.">
@@ -15,8 +18,10 @@ const book = await readBook();
     <div class="views" id="views" role="group" aria-label="What to show"></div>
     <div id="form"></div>
     <div id="sheet" class="sheet"></div>
+    <div id="explain" class="explain" role="tooltip" hidden></div>
   </div>
-  <script is:inline type="application/json" id="book" set:html={JSON.stringify(book).replaceAll('</', '<\\/')} />
+  <script is:inline type="application/json" id="book" set:html={data(book)} />
+  <script is:inline type="application/json" id="terms" set:html={data(terms)} />
 </Layout>
 
 <script src="../../scripts/character.ts"></script>

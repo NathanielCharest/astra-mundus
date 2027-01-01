@@ -94,6 +94,8 @@ Links to a spell or a Feat use its name, so renaming one breaks the links that c
 
 **The character maker.** `/mechanics/character-sheet/` and the Bestiary read their Feats, spells, weapons and armor from the inventories. The rules behind them (costs, HP, mana, AC, attack rolls, what each level gives) are written out in `src/character.ts`. If one of those rules changes in a chapter, change it there too. Characters are kept in the player's own browser, and never on the site.
 
+Underlined words in the character maker open a short explanation, by mouse, tap or keyboard. Skills, attributes, backgrounds, Styles, domains, Knowledge Bases and spells take theirs from the chapters, so editing the chapter changes the explanation. The others, such as HP or Expertise, are written in `src/terms.ts`.
+
 ## Passwords
 
 The Bestiary is locked. The build scrambles each faction's cards, and the right password opens them in the reader's browser. The passwords are in an Actions secret named `WIKI_PASSWORDS`, one on each line:

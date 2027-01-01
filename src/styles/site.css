@@ -964,11 +964,11 @@ main > form > h2,
   gap: 0.75rem;
   margin: 0.75rem 0;
 }
-.maker label {
+.maker :is(label, .field) {
   font-size: 0.97rem;
   font-weight: 600;
 }
-.maker label :is(input:not([type='checkbox']), select, textarea) {
+.maker :is(label, .field) :is(input:not([type='checkbox']), select, textarea) {
   display: block;
   width: 100%;
   margin-top: 0.2rem;
@@ -989,7 +989,7 @@ main > form > h2,
   margin: 0;
   vertical-align: middle;
 }
-.fields div button {
+.fields div > button:not(.term) {
   width: 100%;
   margin-top: 0.3rem;
 }
@@ -1012,6 +1012,70 @@ main > form > h2,
   flex-wrap: wrap;
   gap: 0.5rem 1.25rem;
   margin: 0.75rem 0;
+}
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+}
+/* A word that opens an explanation, and the box it opens. */
+.term {
+  display: inline;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline dotted var(--edge) 1.5px;
+  text-underline-offset: 0.2em;
+  cursor: help;
+}
+:is(.term:hover, .term[aria-describedby]) {
+  color: var(--link);
+  text-decoration-color: currentColor;
+}
+.explain {
+  position: fixed;
+  z-index: 25;
+  width: min(23rem, calc(100vw - 1.5rem));
+  max-height: min(24rem, 60vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.8rem 1rem;
+  background: #fff;
+  border: 1px solid var(--edge);
+  border-top: 3px solid var(--deep);
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgb(10 36 25 / 22%);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.explain strong {
+  color: var(--deep);
+}
+.explain p {
+  margin: 0.2rem 0 0.5rem;
+}
+.explain dl {
+  margin: 0 0 0.5rem;
+}
+.explain dl div {
+  margin-top: 0.25rem;
+}
+.explain dt {
+  display: inline;
+  font-weight: 700;
+}
+.explain dt::after {
+  content: ': ';
+}
+.explain dd {
+  display: inline;
+  margin: 0;
 }
 .maker .plain {
   display: table;
@@ -1250,6 +1314,9 @@ main > form > h2,
   }
   body:has(.maker) .opener {
     display: none;
+  }
+  .term {
+    text-decoration: none;
   }
   .maker .sheet {
     display: block;
