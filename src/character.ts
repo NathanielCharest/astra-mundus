@@ -99,6 +99,8 @@ export interface Character {
   feats: Record<string, string>;
   /** What was chosen at each Master Level, from 2. */
   growth: Record<string, Growth>;
+  /** Cantrips chosen in domains that have more of them than the affinity level allows. */
+  cantrips: string[];
   ready: string[];
   memorized: string[];
   armor: string;
@@ -129,6 +131,7 @@ export const blank = (id: string): Character => ({
   proficient: [],
   feats: {},
   growth: {},
+  cantrips: [],
   ready: [],
   memorized: [],
   armor: '',
@@ -181,6 +184,7 @@ export function clean(raw: unknown, id: string): Character {
         return [text(key), { attribute: text(given.attribute), skills: list(given.skills, 2), expertise: text(given.expertise) }];
       }),
     ),
+    cantrips: [...new Set(list(from.cantrips))],
     ready: [...new Set(list(from.ready))],
     memorized: [...new Set(list(from.memorized))],
     armor: text(from.armor),
@@ -404,6 +408,15 @@ export function work(character: Character, book: Book) {
     }));
   const usual = ({ domain, rank }: { domain: string; rank: number }) => trained[domain] > 0 && rank <= trained[domain];
   const known = book.spells.filter((spell) => usual(spell) || (oath >= 2 && spell.reaction === 'Smite' && spell.rank <= oath));
+  // The affinity level is the most cantrips from a domain. If they all fit, there is nothing to choose.
+  const cantrips = casting.map(({ domain, level: most }) => {
+    const all = known.filter((spell) => !spell.rank && spell.domain === domain);
+    const open = all.length > most;
+    const taken = open ? all.filter(({ title }) => character.cantrips.includes(title)) : all;
+    if (taken.length > most) wrong.push(`${taken.length} ${domain} cantrips are chosen, and ${domain} ${most} allows ${most}.`);
+    if (open && taken.length < most) todo.push(`There is room for ${most - taken.length} more ${domain} ${most - taken.length === 1 ? 'cantrip' : 'cantrips'}.`);
+    return { domain, most, all, open, taken };
+  });
   const ranked = known.filter(({ rank }) => rank > 0);
   const readiedLimit = casting.length ? Math.max(0, level + modifiers['Working Recall']) : 0;
   const affinityLevels = domains.reduce((sum, domain) => sum + trained[domain], 0);
@@ -467,7 +480,7 @@ export function work(character: Character, book: Book) {
   }
   return {
     start, scores, worn, gift, starting, trained, pools, skillPoints, modifiers, totals, proficiency, proficient, most,
-    meets, feats, hp: character.hp || averageHp, averageHp, hpDice, mana, saveDc, casting, known, ready, memorized,
+    meets, feats, hp: character.hp || averageHp, averageHp, hpDice, mana, saveDc, casting, known, cantrips, ready, memorized,
     readiedLimit, memorizedLimit, attacks, ac, shield, speed: 30 + 5 * Math.max(0, nimbleness), wrong, todo,
   };
 }

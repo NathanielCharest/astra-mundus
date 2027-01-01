@@ -55,6 +55,7 @@ Both attack with Strength. The Primal puts Willpower second, because it will pay
 | --- | --- | --- |
 | Styles | Aggression 2, Defense 1, Grace 1, Poise 1 | Aggression 2, Defense 1, Grace 1, Poise 1 |
 | Affinity | Primal 2 | None |
+| [Cantrips](/mechanics/spells/#cantrips) | Stormspark, Rimefoot | None |
 | Proficiencies | Aggression, Focus, Brace | Aggression, Brace, Abstain |
 | Feats | [Animal Focus](/mechanics/fighter-feats/#animal-focus) | [Overcommit](/mechanics/fighter-feats/#overcommit) and [Not Finished](/mechanics/fighter-feats/#not-finished) |
 | Weapon | A greataxe | A maul |

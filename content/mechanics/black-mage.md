@@ -66,7 +66,14 @@ Abstraction comes first for both. It pays for affinities and mana. The real choi
 - **Inquisitor.** Two [Readied spells](/mechanics/magic/#readied-spells), Flashfire and [Shield](/mechanics/spells/#shield), and one [Memorized](/mechanics/magic/#memorized-spells), Arc. Entropy Manipulation takes 1 mana off Flashfire, so they can cast it twice a day. Shield gives +4 AC to someone who cannot run.
 - **Witch.** Two Readied spells, [Poppet](/mechanics/spells/#poppet) and [Everything Rots](/mechanics/spells/#everything-rots), and one Memorized, Rot Bloom. Rot Bloom uses up grave soil. Poppet is a Primal spell with a saving throw, so Evil Eye makes it stronger.
 
-Both have [cantrips](/mechanics/spells/#cantrips) for the rest of the day. Cantrips need no check and no mana.
+Both have [cantrips](/mechanics/spells/#cantrips) for the rest of the day. Cantrips need no check and no mana. Each mage chooses as many from a domain as their affinity level in it, and can swap them at a Long Rest.
+
+| | Inquisitor | Witch |
+| --- | --- | --- |
+| Thermal | Flicker, Draw the Heat | Flicker |
+| Force | Rebuke, Step Back | None |
+| Primal | None | Stormspark, Spoil |
+| Divination | None | Whisper of Doubt |
 
 ## Level 2
 
@@ -84,7 +91,7 @@ Both have [cantrips](/mechanics/spells/#cantrips) for the rest of the day. Cantr
 ## Level 4
 
 - **Attribute point:** Abstraction to 18. The modifier goes up to +4.
-- **Expertise:** Thermal to level 3, or Primal to level 3. This opens rank 3 spells.
+- **Expertise:** Thermal to level 3, or Primal to level 3. This opens rank 3 spells and allows a third cantrip from that domain.
 - **Readied spell:** Heat Death for the Inquisitor, Call the Storm for the Witch.
 
 ## Level 5

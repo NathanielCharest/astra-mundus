@@ -58,6 +58,7 @@ The Tactician fights in the Studious Style, which attacks with Abstraction. They
 | Weapons | A rapier, and a dagger in the other hand | A longsword and a shield |
 | Armor | Light | Medium |
 | Readied spell | [Twisting Smite](/mechanics/spells/#twisting-smite) | None |
+| [Cantrips](/mechanics/spells/#cantrips) | Read the Blow, Whisper of Doubt, Thermite | None |
 
 Studious at level 2 adds Perception to every attack roll in a combo. This makes the Tactician very accurate.
 

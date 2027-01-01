@@ -62,6 +62,7 @@ The Caretaker puts Abstraction first. It pays for magic and makes their traps ha
 | Armor | Light | Medium |
 | Readied spells | [Quickset](/mechanics/spells/#quickset), [Stay](/mechanics/spells/#stay) | [Vampirism](/mechanics/spells/#vampirism) |
 | Memorized spells | [Hollow Bullet](/mechanics/spells/#hollow-bullet) | None |
+| [Cantrips](/mechanics/spells/#cantrips) | Step Back, Rebuke, Thermite, Hearth | Spoil, Hearth |
 
 Mind the Step makes the Caretaker's traps. At Industrial level 2, each one deals 2d6 damage, and two can be set at a time. [Step Back](/mechanics/spells/#step-back) is a cantrip that pushes a creature 10 feet. The creature does not get to choose where it lands.
 

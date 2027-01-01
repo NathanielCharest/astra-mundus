@@ -101,6 +101,10 @@ export async function allEnemies(): Promise<Enemy[]> {
       for (const { title, domain, rank } of cast) {
         if ((trained[domain] ?? 0) < Math.max(1, rank)) throw problem(`needs ${domain} ${Math.max(1, rank)} to cast "${title}"`);
       }
+      for (const domain of new Set(cast.map(({ domain }) => domain))) {
+        const count = cast.filter((spell) => !spell.rank && spell.domain === domain).length;
+        if (count > trained[domain]) throw problem(`has ${count} ${domain} cantrips, and ${domain} ${trained[domain]} allows ${trained[domain]}`);
+      }
       const ranked = cast.filter(({ rank }) => rank).length;
       const room = sheet.readiedLimit + sheet.memorizedLimit;
       if (ranked > room) throw problem(`has ${ranked} ranked spells, and there is room for ${room}`);

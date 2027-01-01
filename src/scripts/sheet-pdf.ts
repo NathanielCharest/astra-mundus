@@ -371,7 +371,7 @@ export async function makePdf(made: { character: Character; sheet: Sheet } | und
   const caster = !made || sheet!.casting.length > 0;
   const spells = sheet
     ? [
-        ...sheet.known.filter(({ rank }) => !rank).map((spell) => ({ spell, kept: 'Cantrip' })),
+        ...sheet.cantrips.flatMap(({ taken }) => taken).map((spell) => ({ spell, kept: 'Cantrip' })),
         ...sheet.memorized.map((spell) => ({ spell, kept: 'Memorized' })),
         ...sheet.ready.map((spell) => ({ spell, kept: 'Readied' })),
       ]

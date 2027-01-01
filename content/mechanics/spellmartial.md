@@ -62,6 +62,7 @@ The Paladin needs Strength for armor and attacks, then Constitution for HP. The 
 | Armor | Medium | Light |
 | Readied spells | Green Rain, Draw It Out | Garnish, Carbide Edge |
 | Memorized spells | [Drain](/mechanics/spells/#drain); and Burning Smite, from Oath | Shield |
+| [Cantrips](/mechanics/spells/#cantrips) | Stormspark, Spoil, Rimefoot, Flicker | Rebuke, Step Back, Thermite |
 
 The HH-68 is a burst weapon, so it adds an attack to a combo. Grace at level 2 adds another. The rifle needs a [license](/mechanics/elite-weaponry/#the-license); the Kinetic Soldier carries it under their unit's. If the DM does not allow one yet, use a shortbow. It has the same damage and range, and 1 less attack in a combo.
 
