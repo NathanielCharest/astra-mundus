@@ -25,7 +25,7 @@ A Counter Action takes one action. The character has to be within reach of the e
 
 A character without the Knowledge Base rolls d20 + 8. No skill or proficiency bonus is added.
 
-On a success, the effect ends. On a failure, it continues. The action is spent either way, and the character can try again with another one.
+On a success, the effect ends. On a failure, it continues, and that character cannot try to counter the same effect again until they finish a Short Rest. Another character can still try. The action is spent either way.
 
 ## The Effect's DC
 
@@ -41,7 +41,7 @@ For example, a caster with an Imagination modifier of +3 puts [Small Warnings](/
 
 ## Nullify
 
-The Force spell [Nullify](/mechanics/spells/#nullify) is a stronger Counter Action against spells. It works from a distance, and the caster adds their Force level.
+The Force spell [Nullify](/mechanics/spells/#nullify) is a stronger Counter Action against spells. It works from a distance, and the caster adds their Force level. It counts as the caster's one try against that spell.
 
 **d20 + 13 + Arcane level + Force level ≥ the spell's DC**
 
