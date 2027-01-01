@@ -4,6 +4,8 @@ import {
   attributes, backgrounds, blank, castingRolls, clean, cost, featSlots, giftSlots, maxLevel, modifier, reward, skills,
   skillsOf, work, type Book, type Character, type Sheet,
 } from '../character';
+import { el, type Child } from './element';
+import { explained, hideTerm, term, terms, watchTerms } from './terms';
 
 const book: Book = JSON.parse(document.querySelector('#book')!.textContent!);
 const at = (id: string) => document.getElementById(id)!;
@@ -15,18 +17,6 @@ const rollScore = () => {
   return dice.reduce((sum, roll) => sum + roll) - Math.min(...dice);
 };
 const newId = () => Math.random().toString(36).slice(2, 10);
-
-type Child = Node | string | false | null | undefined;
-/** Makes an element. Text always goes in as text, so a name can hold anything. */
-function el<K extends keyof HTMLElementTagNameMap>(tag: K, set: Record<string, unknown> = {}, ...children: Child[]) {
-  const element = document.createElement(tag);
-  for (const [name, value] of Object.entries(set)) {
-    if (name in element) (element as unknown as Record<string, unknown>)[name] = value;
-    else if (value !== false && value !== undefined) element.setAttribute(name, String(value));
-  }
-  element.append(...children.filter((child): child is Node | string => !!child));
-  return element;
-}
 
 // Keeping characters
 
@@ -113,7 +103,12 @@ function pick(name: string, value: string, choices: (Choice | string)[], set: (v
   select.addEventListener('change', () => change(() => set(select.value)));
   return select;
 }
-const labeled = (text: string, control: Node, className = '') => el('label', { className }, text, control);
+/** A choice and its name. A name that has an explanation opens it, so it is a button beside the choice and not its label. */
+function labeled(text: string, control: HTMLElement, about = text) {
+  if (!terms[about]) return el('label', {}, text, control);
+  control.setAttribute('aria-label', text);
+  return el('div', { className: 'field' }, term(text, about), control);
+}
 const button = (text: string, act: () => void, set: Record<string, unknown> = {}) => {
   const made = el('button', { type: 'button', ...set }, text);
   made.addEventListener('click', act);
@@ -132,7 +127,7 @@ function write(name: 'name' | 'concept' | 'carrying' | 'notes', most: number, hi
   return box;
 }
 const step = (title: string, href: string, help: string, ...parts: Child[]) =>
-  el('section', { className: 'step' }, el('h2', {}, title), el('p', { className: 'hint' }, help, ' ', el('a', { href }, 'The rules')), ...parts);
+  el('section', { className: 'step' }, el('h2', {}, title), el('p', { className: 'hint' }, ...explained(help), ' ', el('a', { href }, 'The rules')), ...parts);
 const grid = (...parts: Child[]) => el('div', { className: 'fields' }, ...parts);
 const upTo = (most: number, least = 0) => Array.from({ length: Math.max(0, most - least + 1) }, (_, index) => String(least + index));
 
@@ -147,7 +142,7 @@ function scoresStep(sheet: Sheet) {
       );
       const again = mine.rolled && !mine.rerolled;
       return el('div', {},
-        labeled(`Total ${index + 1}`, box),
+        labeled(`Total ${index + 1}`, box, 'Total'),
         again && button('Reroll', () => change(() => {
           mine.rolls[index] = rollScore();
           mine.rerolled = true;
@@ -165,7 +160,7 @@ function scoresStep(sheet: Sheet) {
           const other = mine.place.indexOf(Number(value));
           mine.place[other] = mine.place[index];
           mine.place[index] = Number(value);
-        }));
+        }), name);
     }),
   );
   return step('1. Scores', '/mechanics/character-creation/#1-roll-your-scores',
@@ -176,14 +171,16 @@ function scoresStep(sheet: Sheet) {
       mine.rerolled = false;
       say(`Rolled ${mine.rolls.join(', ')}. You may reroll one.`);
     })),
-    totals, el('h3', {}, 'Which goes where'), places);
+    totals, el('h3', {}, 'Which goes where'),
+    el('p', { className: 'hint' }, ...explained('The number in parentheses is the [modifier|Modifier]. Each point above 10 also gives [points|Points] to spend in step 3.')), places);
 }
 
 function backgroundStep() {
   const all = [...book.styles, ...book.domains, ...book.knowledge];
   const groupOf = (name: string) => (book.styles.includes(name) ? 'Weapon Styles' : book.domains.includes(name) ? 'Affinities' : 'Knowledge Bases');
   return step('2. Background', '/mechanics/character-creation/#2-choose-a-socioeconomic-background',
-    'Your background gives you free levels, a Feat or proficiencies.',
+    'Your background gives you free levels, a [Feat] or [proficiencies|Proficiency].',
+    el('p', { className: 'hint' }, ...explained('[Poor], [Middle Class] or [Upper Class].')),
     grid(
       labeled('Background', pick('background', mine.background, backgrounds, (value) => {
         mine.background = value;
@@ -196,8 +193,9 @@ function backgroundStep() {
       ...giftSlots(mine, book).map(({ label, from }, index) =>
         labeled(label, pick(`gift-${index}`, mine.gifts[index] ?? '',
           all.filter((name) => from.includes(name)).map((value) => ({ value, ...(from.length > 7 && { group: groupOf(value) }) })),
-          (value) => (mine.gifts[index] = value), 'Choose one'))),
+          (value) => (mine.gifts[index] = value), 'Choose one'), label === 'Magic affinity' ? 'Affinity' : label)),
     ),
+    mine.background === 'Upper Class' && el('p', { className: 'hint' }, ...explained('Choose from any [Weapon Style], [affinity|Affinity] or [Knowledge Base].')),
     mine.background === 'Poor' && el('p', { className: 'hint' }, 'A Poor character also gets a second Feat in step 5.'),
     mine.background === 'Middle Class' && el('p', { className: 'hint' }, 'A Middle Class character also gets three more skill proficiencies in step 4.'),
   );
@@ -205,12 +203,12 @@ function backgroundStep() {
 
 const pool = (sheet: Sheet, name: string) => {
   const { has, spent } = sheet.pools.find(({ attribute }) => attribute === name)!;
-  return el('p', { className: spent > has ? 'pool over' : 'pool' }, `${name}: ${spent} of ${has} spent`);
+  return el('p', { className: spent > has ? 'pool over' : 'pool' }, term(name), `: ${spent} of ${has} spent`);
 };
 
 function pointsStep(sheet: Sheet) {
   return step('3. Points', '/mechanics/character-creation/#3-spend-what-your-attributes-give-you',
-    'Level 1 costs 1 point, level 2 costs 2 more, and level 3 costs 3 more. Levels from your background are free and already counted.',
+    'Each attribute gives [points|Points] to buy levels in a [Weapon Style], an [affinity|Affinity] or a [Knowledge Base]. Level 1 costs 1 point, level 2 costs 2 more, and level 3 costs 3 more. Levels from your background are free and already counted.',
     ...sheet.pools.filter(({ attribute }) => attribute !== 'Willpower').flatMap(({ attribute, buys }) => [
       pool(sheet, attribute),
       grid(...buys.map((name) => {
@@ -237,7 +235,7 @@ function skillsStep(sheet: Sheet) {
   const rows = attributes.flatMap((attribute) =>
     skillsOf[attribute].map((name) =>
       el('tr', {},
-        el('td', {}, name),
+        el('td', {}, term(name)),
         el('td', {}, signed(sheet.totals[name])),
         el('td', {}, (() => {
           const select = pick(`training-${name}`, String(mine.training[name] ?? 0),
@@ -249,12 +247,12 @@ function skillsStep(sheet: Sheet) {
         el('td', {}, check(name)),
       )));
   return step('4. Training and proficiencies', '/mechanics/character-creation/#4-pick-three-proficiencies',
-    `Willpower pays for training in any skill. The proficiency bonus is ${signed(sheet.proficiency)} at this level.`,
+    `[Willpower] pays for [training|Training] in any skill. The [proficiency bonus|Proficiency] is ${signed(sheet.proficiency)} at this level.`,
     pool(sheet, 'Willpower'),
     el('p', { className: sheet.proficient.length > sheet.most ? 'pool over' : 'pool' }, `Proficiencies: ${sheet.proficient.length} of ${sheet.most} chosen`),
-    el('div', { className: 'checks' }, ...[castingRolls, ...book.styles].map((name) => el('label', {}, check(name), ` ${name}`))),
+    el('div', { className: 'checks' }, ...[castingRolls, ...book.styles].map((name) => el('span', { className: 'check' }, check(name), term(name)))),
     el('table', { className: 'plain' },
-      el('thead', {}, el('tr', {}, ...['Skill', 'Total', 'Training', 'Proficient'].map((text) => el('th', {}, text)))),
+      el('thead', {}, el('tr', {}, ...['Skill', '[Total|Skill total]', '[Training]', '[Proficient|Proficiency]'].map((text) => el('th', {}, ...explained(text))))),
       el('tbody', {}, ...rows)),
   );
 }
@@ -267,14 +265,14 @@ function featPicker(sheet: Sheet, slot: { key: string; label: string }) {
   return el('div', { className: 'feat-pick' },
     labeled(slot.label, pick(`feat-${slot.key}`, chosen,
       open.map(({ title, label, group }) => ({ value: title, label: `${title} (${label})`, group })),
-      (value) => (mine.feats[slot.key] = value), 'Choose a Feat')),
+      (value) => (mine.feats[slot.key] = value), 'Choose a Feat'), 'Feat'),
     feat && el('div', { className: 'rules-text', innerHTML: feat.html }),
   );
 }
 
 function featsStep(sheet: Sheet) {
   return step('5. Feats', '/mechanics/feats/',
-    'This lists only the Feats this character can take. Levels in Styles, affinities and Knowledge Bases unlock more.',
+    'This lists only the [Feats|Feat] this character can take. Levels in [Styles|Weapon Style], [affinities|Affinity] and [Knowledge Bases|Knowledge Base] unlock more.',
     ...featSlots(mine).filter(({ key }) => key === '1' || key === 'poor').map((slot) => featPicker(sheet, slot)));
 }
 
@@ -297,7 +295,7 @@ function levelsStep(sheet: Sheet) {
           ? [0, 1].map((index) =>
               labeled(`Skill point ${index + 1}`, pick(`skill-${level}-${index}`, growth.skills[index] ?? '',
                 attributes.flatMap((group) => skillsOf[group].map((value) => ({ value, group }))),
-                (value) => (growth.skills = [0, 1].map((other) => (other === index ? value : (growth.skills[other] ?? '')))), 'Choose one')))
+                (value) => (growth.skills = [0, 1].map((other) => (other === index ? value : (growth.skills[other] ?? '')))), 'Choose one'), 'Skill point'))
           : []),
         kind === 'expertise' &&
           labeled('Expertise', pick(`expertise-${level}`, growth.expertise, tracks, (value) => (growth.expertise = value), 'Choose one')),
@@ -306,12 +304,12 @@ function levelsStep(sheet: Sheet) {
   });
   const earned = el('details', { open: earnedOpen },
     el('summary', {}, 'Levels earned by use and study'),
-    el('p', { className: 'hint' }, 'Add levels gained from experience here.'),
+    el('p', { className: 'hint' }, ...explained('Add levels gained from [experience|Experience] here.')),
     grid(...tracks.map(({ value: name }) =>
       labeled(name, pick(`earned-${name}`, String(mine.earned[name] ?? 0), upTo(6), (value) => (mine.earned[name] = Number(value)))))));
   earned.addEventListener('toggle', () => (earnedOpen = earned.open));
   return step('6. Master Levels', '/mechanics/master-levels/',
-    'Every level gives an attribute point. It also gives a Feat, two skill points or an expertise.',
+    'Every level gives an [attribute point|Attribute point]. It also gives a [Feat], two [skill points|Skill point] or an [expertise|Expertise].',
     grid(labeled('Master Level', pick('level', String(mine.level), upTo(maxLevel, 1), (value) => (mine.level = Number(value))))),
     ...parts, earned);
 }
@@ -320,12 +318,12 @@ function spellsStep(sheet: Sheet) {
   const ranked = sheet.known.filter(({ rank }) => rank > 0);
   if (!sheet.casting.length) return null;
   return step('7. Spells', '/mechanics/magic/#readied-spells',
-    `There is room for ${sheet.readiedLimit} Readied and ${sheet.memorizedLimit} Memorized. Cantrips are always ready and already on the sheet.`,
-    el('p', { className: sheet.ready.length > sheet.readiedLimit ? 'pool over' : 'pool' }, `Readied: ${sheet.ready.length} of ${sheet.readiedLimit}`),
-    el('p', { className: sheet.memorized.length > sheet.memorizedLimit ? 'pool over' : 'pool' }, `Memorized: ${sheet.memorized.length} of ${sheet.memorizedLimit}`),
+    `There is room for ${sheet.readiedLimit} [Readied] and ${sheet.memorizedLimit} [Memorized]. [Cantrips|Cantrip] are always ready and already on the sheet.`,
+    el('p', { className: sheet.ready.length > sheet.readiedLimit ? 'pool over' : 'pool' }, term('Readied'), `: ${sheet.ready.length} of ${sheet.readiedLimit}`),
+    el('p', { className: sheet.memorized.length > sheet.memorizedLimit ? 'pool over' : 'pool' }, term('Memorized'), `: ${sheet.memorized.length} of ${sheet.memorizedLimit}`),
     el('table', { className: 'plain' },
-      el('thead', {}, el('tr', {}, ...['Spell', 'Mana', 'Keep it'].map((text) => el('th', {}, text)))),
-      el('tbody', {}, ...ranked.map(({ title, domain, rank, mana, href }) => {
+      el('thead', {}, el('tr', {}, ...['Spell', '[Mana]', 'Keep it'].map((text) => el('th', {}, ...explained(text))))),
+      el('tbody', {}, ...ranked.map(({ title, domain, rank, mana }) => {
         const now = mine.memorized.includes(title) ? 'Memorized' : mine.ready.includes(title) ? 'Readied' : '';
         const select = pick(`spell-${title}`, now, ['Readied', 'Memorized'], (value) => {
           mine.ready = mine.ready.filter((other) => other !== title);
@@ -334,7 +332,7 @@ function spellsStep(sheet: Sheet) {
           if (value === 'Memorized') mine.memorized.push(title);
         }, 'No');
         select.setAttribute('aria-label', `Keep ${title}`);
-        return el('tr', {}, el('td', {}, el('a', { href }, title), el('small', {}, `${domain}, rank ${rank}`)), el('td', {}, String(mana)), el('td', {}, select));
+        return el('tr', {}, el('td', {}, term(title, `spell ${title}`), el('small', {}, `${domain}, rank ${rank}`)), el('td', {}, String(mana)), el('td', {}, select));
       }))));
 }
 
@@ -345,7 +343,7 @@ function gearStep(sheet: Sheet) {
   const hp = el('input', { type: 'number', name: 'hp', min: '1', inputMode: 'numeric', value: mine.hp ? String(mine.hp) : '', placeholder: `${sheet.averageHp} on average` });
   hp.addEventListener('change', () => change(() => (mine.hp = Math.max(0, Math.trunc(hp.valueAsNumber) || 0))));
   return step(sheet.casting.length ? '8. Gear and HP' : '7. Gear and HP', '/mechanics/armory/',
-    'The DM decides what a new character can afford. Firearms and enchanted weapons need a license.',
+    'The DM decides what a new character can afford. Firearms and enchanted weapons need a [license|License].',
     grid(
       labeled('Armor', pick('armor', mine.armor, book.armor.map(({ title }) => title), (value) => (mine.armor = value), 'None')),
       labeled('Main hand', pick('main', mine.main, weapons(() => true), (value) => {
@@ -383,7 +381,7 @@ function showForm(sheet: Sheet) {
 
 const table = (heads: string[], rows: Child[][]) =>
   el('table', { className: 'plain' },
-    el('thead', {}, el('tr', {}, ...heads.map((text) => el('th', {}, text)))),
+    el('thead', {}, el('tr', {}, ...heads.map((text) => el('th', {}, ...explained(text))))),
     el('tbody', {}, ...rows.map((row) => el('tr', {}, ...row.map((cell) => el('td', {}, cell))))));
 
 function showSheet(sheet: Sheet) {
@@ -399,8 +397,13 @@ function showSheet(sheet: Sheet) {
     ['Proficiency', signed(sheet.proficiency)],
     ...(caster ? ([['Mana', String(sheet.mana)], ['Save DC', String(alone ? primal.saveDc : sheet.saveDc)]] as [string, string][]) : []),
   ];
-  const levelsOf = (names: string[]) =>
-    names.filter((name) => sheet.trained[name] > 0).map((name) => `${name} ${sheet.trained[name]}${sheet.proficient.includes(name) ? ' \u2022' : ''}`).join(', ') || 'None';
+  const levelsOf = (names: string[]): Child[] => {
+    const learned = names.filter((name) => sheet.trained[name] > 0);
+    if (!learned.length) return ['None'];
+    return learned.flatMap((name, index) => [
+      index > 0 && ', ', term(name), ` ${sheet.trained[name]}${sheet.proficient.includes(name) ? ' \u2022' : ''}`,
+    ]);
+  };
   const spells = [
     ...sheet.known.filter(({ rank }) => !rank).map((spell) => ({ spell, kept: 'Cantrip' })),
     ...sheet.memorized.map((spell) => ({ spell, kept: 'Memorized' })),
@@ -414,20 +417,20 @@ function showSheet(sheet: Sheet) {
       : []),
     el('h2', { className: 'who' }, mine.name || 'Unnamed'),
     el('p', { className: 'card-line' }, [`Master Level ${mine.level}`, mine.background, mine.concept].filter(Boolean).join(' \u00b7 ')),
-    el('div', { className: 'boxes' }, ...boxes.map(([name, value]) => el('div', {}, el('span', {}, name), el('strong', {}, value)))),
+    el('div', { className: 'boxes' }, ...boxes.map(([name, value]) => el('div', {}, el('span', {}, term(name)), el('strong', {}, value)))),
     el('div', { className: 'scores' }, ...attributes.map((name) =>
       el('div', {},
-        el('h3', {}, `${name} ${sheet.worn[name]}`, el('span', {}, signed(modifier(sheet.worn[name])))),
+        el('h3', {}, el('span', {}, term(name), ` ${sheet.worn[name]}`), el('span', {}, signed(modifier(sheet.worn[name])))),
         el('ul', {}, ...skillsOf[name].map((skill) =>
-          el('li', {}, `${skill}${sheet.proficient.includes(skill) ? ' \u2022' : ''}`, el('span', {}, signed(sheet.totals[skill])))))))),
+          el('li', {}, el('span', {}, term(skill), sheet.proficient.includes(skill) && ' \u2022'), el('span', {}, signed(sheet.totals[skill])))))))),
     el('p', { className: 'hint' }, `A dot marks a proficiency. The bonus is already counted. Spotting does not use it; roll ${signed(sheet.modifiers.Perception)} to spot.`),
     el('dl', { className: 'learned' },
-      ...([['Weapon Styles', book.styles], ['Affinities', book.domains], ['Knowledge Bases', book.knowledge]] as [string, string[]][]).map(
-        ([name, tracks]) => el('div', {}, el('dt', {}, name), el('dd', {}, levelsOf(tracks)))),
+      ...([['[Weapon Styles|Weapon Style]', book.styles], ['[Affinities|Affinity]', book.domains], ['[Knowledge Bases|Knowledge Base]', book.knowledge]] as [string, string[]][]).map(
+        ([name, tracks]) => el('div', {}, el('dt', {}, ...explained(name)), el('dd', {}, ...levelsOf(tracks)))),
       el('div', {}, el('dt', {}, 'Wearing'), el('dd', {}, [mine.armor || 'No armor', sheet.shield && 'a shield'].filter(Boolean).join(' and ')))),
     ...(sheet.attacks.length
       ? [el('h3', {}, 'Attacks'),
-          table(['Weapon', 'Attack', 'Combo', 'Damage'], sheet.attacks.map(({ weapon, style, bonus, combo, comboBonus, damageBonus }) => [
+          table(['Weapon', '[Attack|Attack bonus]', '[Combo]', '[Damage]'], sheet.attacks.map(({ weapon, style, bonus, combo, comboBonus, damageBonus }) => [
             el('span', {}, weapon.title, el('small', {}, [style || 'No Style', weapon.ranged && weapon.range].filter(Boolean).join(', '))),
             signed(bonus),
             `${combo} at ${signed(comboBonus)}`,
@@ -436,13 +439,13 @@ function showSheet(sheet: Sheet) {
           ...(mine.off && mine.off !== 'Shield' ? [el('p', { className: 'hint' }, 'The damage includes your attribute modifier. Off-hand attacks do not add it.')] : [])]
       : []),
     ...(caster
-      ? [el('h3', {}, 'Casting rolls'),
-          table(['Affinity', 'Incantation', 'Sigil', 'Material', 'Channeling'], sheet.casting.map(({ domain, level, rolls }) => [`${domain} ${level}`, ...rolls.map(({ bonus }) => signed(bonus))])),
+      ? [el('h3', {}, term('Casting rolls')),
+          table(['[Affinity]', '[Incantation]', '[Sigil]', '[Material]', '[Channeling]'], sheet.casting.map(({ domain, level, rolls }) => [el('span', {}, term(domain), ` ${level}`), ...rolls.map(({ bonus }) => signed(bonus))])),
           primal && !alone && el('p', { className: 'hint' }, `One With Nature makes the save DC of Primal spells ${primal.saveDc}.`),
-          el('p', { className: 'hint' }, `Room for ${sheet.readiedLimit} Readied and ${sheet.memorizedLimit} Memorized. Any other spell takes an Imagination check at ${signed(sheet.totals.Imagination)}.`),
+          el('p', { className: 'hint' }, ...explained(`Room for ${sheet.readiedLimit} [Readied] and ${sheet.memorizedLimit} [Memorized]. Any other spell takes an Imagination check at ${signed(sheet.totals.Imagination)}.`)),
           el('h3', {}, 'Spells'),
-          table(['Spell', 'Mana', 'Casting'], spells.map(({ spell, kept }) => [
-            el('span', {}, el('a', { href: spell.href }, spell.title), el('small', {}, [kept, spell.domain, spell.rank && `rank ${spell.rank}`].filter(Boolean).join(', '))),
+          table(['Spell', '[Mana]', '[Casting|Casting Element]'], spells.map(({ spell, kept }) => [
+            el('span', {}, term(spell.title, `spell ${spell.title}`), el('small', {}, [kept, spell.domain, spell.rank && `rank ${spell.rank}`].filter(Boolean).join(', '))),
             String(spell.mana),
             el('span', {}, spell.casting, el('small', {}, [spell.range, spell.attack && 'against AC', spell.save].filter(Boolean).join(', '))),
           ]))].filter((part) => !!part)
@@ -536,6 +539,7 @@ function look(next: typeof view) {
 }
 
 function show() {
+  hideTerm();
   const sheet = work(mine, book);
   showShelf();
   at('maker').dataset.view = view;
@@ -562,5 +566,6 @@ async function open() {
   show();
 }
 load();
+watchTerms(at('maker'));
 window.addEventListener('hashchange', open);
 open();
