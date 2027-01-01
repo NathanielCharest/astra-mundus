@@ -7,8 +7,10 @@ elements:
   - Incantation
   - Sigil
 allElements: true
-save: Focus save, for a channeled spell
-target: One spell effect
-rules: One spell effect that the caster can see ends, if its rank is equal to or lower than the rank of this spell. If somebody is channeling it, they make a Focus save. On a success, it continues.
-upcast: it can end a spell effect of the higher rank.
+target: One spell effect the caster can see
+rules: |-
+  The caster makes a [Counter Action](/mechanics/counter-actions/) against the spell effect. They roll d20 + 13 + their Arcane level + their Force level. If the roll meets or beats the spell's DC, the effect ends.
+
+  **Spell's DC = its Spontaneous DC + its caster's Imagination modifier**
+upcast: +2 to the roll for each rank.
 flavor: '"That was not authorized. It has stopped." Judge Moran'

@@ -27,7 +27,7 @@ There are seven.
 
 A Knowledge Base usually answers a question. Do I recognize these sigils? What is wrong with this patient? Is that animal frightened or hungry?
 
-These questions usually come up outside of combat, but a Knowledge Base can help in a fight too. The [Knowledge Feats](/mechanics/knowledge-feats/) are built for that.
+These questions usually come up outside of combat, but a Knowledge Base can help in a fight too. The [Knowledge Feats](/mechanics/knowledge-feats/) are built for that. A [Counter Action](/mechanics/counter-actions/) uses one to end a spell, a trap or a poison.
 
 The skill is how a character attempts something. The Knowledge Base is what they understand about it. When one applies, add its level to the skill modifier.
 
@@ -35,7 +35,7 @@ The skill is how a character attempts something. The Knowledge Base is what they
 
 Add the proficiency bonus only if the character is [proficient](/mechanics/proficiency/).
 
-One skill can do different work with different Knowledge Bases. Deconstruction with Industrial opens a lock; with Arcane, it unpicks a spell; with Psychological, it finds the flaw in a story. Imagination with Industrial builds a shelter.
+One skill can do different work with different Knowledge Bases. Deconstruction with Industrial opens a lock; with Arcane, it shows how a spell was built; with Psychological, it finds the flaw in a story. Imagination with Industrial builds a shelter.
 
 For example, a lock has a DC of 15. A character with a Deconstruction modifier of +2 and Industrial at level 3 adds 5 to the roll. They open it 55% of the time. Without Industrial, they open it 40% of the time.
 

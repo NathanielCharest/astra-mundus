@@ -137,7 +137,7 @@ Damage is against AC 11 at level 1 and AC 13 at level 5. Enemies have +2 on thei
 
 ## Outside a Fight
 
-**Caretaker.** They know how buildings work. Deconstruction with Industrial finds the loose stone, opens the lock and takes apart somebody else's trap. Their roll is +6 at level 1 and +10 at level 5. They will want to put the trap back afterward.
+**Caretaker.** They know how buildings work. Deconstruction with Industrial finds the loose stone and opens the lock. Their roll is +6 at level 1 and +10 at level 5. A [Counter Action](/mechanics/counter-actions/) with Industrial disarms somebody else's trap. They will want to put it back afterward.
 
 **Mimic.** They can be left in a room. Two allies carry the chest in, somebody signs for it, and everybody goes home except the Mimic. They hear everything said in that room until morning. Agree on a signal for being carried out again.
 

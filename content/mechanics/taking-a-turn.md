@@ -19,6 +19,7 @@ Each turn, a player gets two actions and a reaction.
 | 1 action | Cast a spell with one casting element |
 | 1 action | Enter spotting |
 | 1 action | Prepare a reaction |
+| 1 action | Try a [Counter Action](/mechanics/counter-actions/), to end a spell, a trap or a poison |
 | 2 actions | Make a full attack combo |
 | 2 actions | Cast a spell with more than one casting element |
 
