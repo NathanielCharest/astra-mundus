@@ -1,0 +1,31 @@
+name: Rage
+section: Aggression
+requires: Aggression level 1
+uses:
+  - Damage
+  - Protection
+when: One action
+suits:
+  - Berserkers
+rules: |-
+  The fighter spends an action to rage for up to ten of their turns. They can rage once, and get it back after a [Short Rest](/mechanics/short-rest/) or a [Long Rest](/mechanics/long-rest/).
+
+  While raging, the fighter:
+
+  - adds their Strength modifier to the damage of main-hand melee attacks a second time.
+  - adds their Aggression level to Brace and Insouciance saving throws.
+  - cannot cast or channel spells, and cannot [parry or dodge](/mechanics/taking-a-turn/#parry).
+
+  Rage grows with Aggression.
+
+  | Aggression | What it adds |
+  | --- | --- |
+  | 2 | The fighter can start to rage as a reaction when an enemy damages them |
+  | 3 | They can dodge while raging |
+  | 4 | Once per turn while they have less than half their full HP, they can reduce damage they take by their Insouciance modifier. They choose after the damage is rolled, and can do this on anyone's turn |
+  | 5 | They can rage twice between rests |
+
+  The rage ends early if the fighter falls unconscious, changes Style, or goes a full turn without attacking or taking damage. They can also end it on their own turn.
+
+  For example, a fighter with a Strength of 16 has a modifier of +3. While raging, their maul deals 2d6 + 6 damage instead of 2d6 + 3.
+flavor: Somebody should have let them leave.

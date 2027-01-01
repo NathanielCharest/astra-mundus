@@ -131,5 +131,6 @@ These are solid but basic builds. Consider changing these choices:
 - [One After Another](/mechanics/fighter-feats/#one-after-another) works best in a combo with many attacks. A maul does not give many.
 - [The Bite](/mechanics/fighter-feats/#the-bite) adds damage without using a reaction. A Primal with mana to burn could have both.
 - [Who's Next?](/mechanics/fighter-feats/#whos-next), for a Mortal Beast who fights groups.
+- [Rage](/mechanics/fighter-feats/#rage) adds damage to every hit. A Primal cannot cast while it lasts.
 - The Primal's expertise went into Primal. It could go into Aggression.
 - The order of the Primal's Feats. Taking One With Nature first would give them mana from level 1.
