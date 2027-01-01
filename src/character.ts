@@ -6,9 +6,28 @@ export interface Book {
   domains: string[];
   knowledge: string[];
   feats: BookFeat[];
-  spells: { title: string; domain: string; rank: number; mana: number; casting: string; reaction: string; range: string; save: string; attack: boolean; href: string }[];
+  spells: BookSpell[];
   weapons: BookWeapon[];
   armor: { title: string; base: number; rating: number }[];
+}
+export interface BookSpell {
+  title: string;
+  domain: string;
+  rank: number;
+  mana: number;
+  elements: string[];
+  casting: string;
+  reaction: string;
+  range: string;
+  target: string;
+  save: string;
+  attack: boolean;
+  href: string;
+  upcast: string;
+  /** The dice it rolls at its own rank, what each higher rank adds, and the Master Levels that add as much for free. */
+  dice: string;
+  add: string;
+  growsAt: number[];
 }
 export interface BookFeat {
   title: string;
@@ -20,6 +39,8 @@ export interface BookFeat {
   needs: { any: string[]; level: number }[];
   href: string;
   html: string;
+  /** What its higher levels add, each under a heading such as Force Level 2. */
+  more: string;
 }
 export interface BookWeapon {
   title: string;

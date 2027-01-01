@@ -94,6 +94,8 @@ Links to a spell or a Feat use its name, so renaming one breaks the links that c
 
 **The character maker.** `/mechanics/character-sheet/` and the Bestiary read their Feats, spells, weapons and armor from the inventories. The rules behind them (costs, HP, mana, AC, attack rolls, what each level gives) are written out in `src/character.ts`. If one of those rules changes in a chapter, change it there too. Characters are kept in the player's own browser, and never on the site.
 
+**The PDF sheet.** `src/scripts/sheet-pdf.ts` draws it, and `src/scripts/sheet-macros.js` is what its buttons do. Everything is made in the player's browser. The buttons read the fields of the sheet, so they follow whatever the player types over. They know a few rules of their own, such as mana costs, recharging a Barrier and death checks, so a change to one of those rules goes there too. The buttons need a PDF reader that runs scripts: Chrome, Firefox or Adobe Acrobat Reader on a computer. Elsewhere, such as on a phone, the sheet can still be filled in and printed.
+
 Underlined words in the character maker open a short explanation, by mouse, tap or keyboard. Skills, attributes, backgrounds, Styles, domains, Knowledge Bases and spells take theirs from the chapters, so editing the chapter changes the explanation. The others, such as HP or Expertise, are written in `src/terms.ts`.
 
 ## Passwords
