@@ -1,0 +1,16 @@
+name: Ice Cold Rage
+section: Aggression
+requires: Aggression level 4
+uses:
+  - Damage
+  - Protection
+when: During Rage
+suits:
+  - Berserkers
+rules: |-
+  This requires the [Rage](/mechanics/fighter-feats/#rage) Feat.
+
+  The fighter can cast spells and [parry](/mechanics/taking-a-turn/#parry) while raging. This includes [smites](/mechanics/spells/#smites) and [Shield spells](/mechanics/spells/#shields).
+
+  They still cannot channel a spell, or cast one with Channeling.
+flavor: Their breathing slows down. Their hands do not.

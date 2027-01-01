@@ -14,7 +14,7 @@ rules: |-
 
   - adds their Strength modifier to the damage of main-hand melee attacks a second time.
   - adds their Aggression level to Brace and Insouciance saving throws.
-  - cannot cast or channel spells, and cannot [parry or dodge](/mechanics/taking-a-turn/#parry).
+  - cannot cast or channel spells, and cannot [parry or dodge](/mechanics/taking-a-turn/#parry). [Ice Cold Rage](/mechanics/fighter-feats/#ice-cold-rage) changes part of this.
 
   Rage grows with Aggression.
 
@@ -22,7 +22,7 @@ rules: |-
   | --- | --- |
   | 2 | The fighter can start to rage as a reaction when an enemy damages them |
   | 3 | They can dodge while raging |
-  | 4 | Once per turn while they have less than half their full HP, they can reduce damage they take by their Insouciance modifier. They choose after the damage is rolled, and can do this on anyone's turn |
+  | 4 | While they have less than half their full HP, they can subtract their Insouciance modifier from the damage of one hit or effect. They choose after the damage is rolled, once per round |
   | 5 | They can rage twice between rests |
 
   The rage ends early if the fighter falls unconscious, changes Style, or goes a full turn without attacking or taking damage. They can also end it on their own turn.
