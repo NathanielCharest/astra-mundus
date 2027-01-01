@@ -1,0 +1,20 @@
+name: Make a Way
+domain: Primal
+rank: 3
+uses:
+  - Utility
+  - Control
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+rules: |-
+  The caster asks the land for a path, and it gives one. The path is up to 300 feet long and 10 feet wide, and lasts for an hour. The caster chooses where it runs, from a point within 60 feet:
+
+  - **Water** draws back from a river or lake bed up to 20 feet deep.
+  - **Plants** lean aside, however thick they are.
+  - **Ground** becomes firm and level, over mud, snow, sand or loose rock.
+
+  Only the land changes; the spell does not move buildings or worked stone. The caster can close the path behind them at any time. The land then returns to how it was, and water sweeps anyone still on the river bed to the nearest bank.
+upcast: 300 feet longer for each rank.
+flavor: Walk, children. The river has agreed to wait, and it has never once agreed to that before.

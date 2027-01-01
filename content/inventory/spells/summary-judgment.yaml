@@ -1,0 +1,15 @@
+name: Summary Judgment
+domain: Force
+rank: 3
+uses:
+  - Damage
+  - Control
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+target: Every creature within 15 feet of a point the caster can see
+save: Brace save, half
+rules: Each creature takes 4d6 Impact damage and is pulled up to 10 feet toward the point. On a successful save, it takes half the damage and is not pulled.
+upcast: +1d6 for each rank.
+flavor: '"The hearing was held on my way here." Judge Celeste'

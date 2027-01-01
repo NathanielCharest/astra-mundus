@@ -1,0 +1,17 @@
+name: Sacrificial Layer
+domain: Transformation
+rank: 3
+uses:
+  - Protection
+elements:
+  - Sigil
+  - Material
+allElements: true
+material: a strip of magnesium
+range: Touch
+rules: |-
+  A thin gray coating covers one willing creature for an hour. The next three times the creature would take damage, it takes 8 less. The coating is then gone.
+
+  A creature can have only one of these coatings at a time. Apply [hardening](/mechanics/armor/) first.
+upcast: it works one more time for each rank.
+flavor: The coating corrodes so that the subject does not. Inspect it daily. Replace it after three failures.

@@ -71,6 +71,8 @@ A Shield spell is a ranked spell that the caster uses to defend themselves. Each
 | Transformation | [Trust The Process](#trust-the-process) |
 | Thermal | [Drain](#drain) |
 
+Thermal has a second, [Cold Shoulder](#cold-shoulder), at rank 3.
+
 When the caster is attacked, they can use their [reaction](/mechanics/taking-a-turn/#reactions) to cast one. They decide before the attack roll is made. It works against any attack roll, including a spell made against AC.
 
 - **It follows the usual rules for spells.** It costs mana, can be upcast, and takes the Spontaneous check if it is not [Readied or Memorized](/mechanics/magic/#readied-spells). On a failure, the caster loses the reaction but keeps the mana.
@@ -130,6 +132,18 @@ Each domain has six rank 2 spells.
 | Utility | [Nullify](#nullify) | [Draw It Out](#draw-it-out) | [Look Away](#look-away) | [Sublimate](#sublimate) | [Warm Bodies](#warm-bodies) |
 | Signature | [Clear the Court](#clear-the-court) | [Toadstool Ring](#toadstool-ring) | [The Choir Below](#the-choir-below) | [Controlled Mutation](#controlled-mutation) | [Boil Over](#boil-over) |
 | More | [Disarm](#disarm), [Overruled](#overruled) | [Green Rain](#green-rain), [Winter's Breath](#winters-breath) | [Move With Grace](#move-with-grace), [You Know Me](#you-know-me) | [Quicksilver](#quicksilver), [Aerosol](#aerosol) | [Fan the Flames](#fan-the-flames), [Fogbank](#fogbank) |
+
+## Rank 3 Spells
+
+Each domain has five rank 3 spells.
+
+| | Force | Primal | Divination | Transformation | Thermal |
+| --- | --- | --- | --- | --- | --- |
+| Offense | [Kneel](#kneel) | [Call the Storm](#call-the-storm) | [Unravel the Mind](#unravel-the-mind) | [Total Dissolution](#total-dissolution) | [Bolt of Blue](#bolt-of-blue) |
+| Defense | [Ceasefire](#ceasefire) | [Not Yet](#not-yet) | [The Quiet Room](#the-quiet-room) | [Sacrificial Layer](#sacrificial-layer) | [Cold Shoulder](#cold-shoulder) |
+| Utility | [Airborne](#airborne) | [Make a Way](#make-a-way) | [The Open Eye](#the-open-eye) | [Vapor Phase](#vapor-phase) | [Updraft](#updraft) |
+| Signature | [Grip](#grip) | [Even Trade](#even-trade) | [Two Endings](#two-endings) | [Double Displacement](#double-displacement) | [Convergence](#convergence) |
+| More | [Summary Judgment](#summary-judgment) | [Vigil](#vigil) | [Wrong Enemy](#wrong-enemy) | [Accelerant](#accelerant) | [Heat Death](#heat-death) |
 
 ## Upcasting
 

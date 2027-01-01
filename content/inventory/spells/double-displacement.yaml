@@ -1,0 +1,23 @@
+name: Double Displacement
+domain: Transformation
+rank: 3
+uses:
+  - Control
+  - Boost
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+range: 30 feet
+target: Two creatures
+save: Conditioning save
+rules: |-
+  The caster chooses two creatures and one property. The two creatures swap that property until the end of the caster's third turn after this one:
+
+  - **Move speed.**
+  - **Hardening,** of every type.
+  - **AC.** Later changes to a creature's AC still count, such as a Shield spell.
+
+  An unwilling creature makes the save. If either creature succeeds, nothing is swapped. The caster can be one of the two. A creature can be part of only one swap at a time.
+upcast: one more property for each rank.
+flavor: AB + CD gives AD + CB. Neither reactant was consulted. Record which one was the knight.

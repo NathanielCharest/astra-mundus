@@ -1,0 +1,18 @@
+name: Cold Shoulder
+domain: Thermal
+rank: 3
+uses:
+  - Protection
+  - Damage
+elements:
+  - Channeling
+reaction: Shield
+range: Self
+rules: |-
+  Frost covers the caster. They have +4 AC, starting with the attack that triggered the spell. This does not add to the AC from [Shield](/mechanics/spells/#shield).
+
+  When a creature hits the caster with a melee attack, the attacker takes 2d6 cold damage. This can happen once per turn for each attacker.
+
+  The spell lasts while the caster channels it, for up to ten of their turns.
+upcast: +1d6 cold damage for each rank.
+flavor: Let them come close. Give them nothing. You learned how to do this years ago, at a dinner table.

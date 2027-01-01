@@ -1,0 +1,20 @@
+name: The Open Eye
+domain: Divination
+rank: 3
+uses:
+  - Utility
+elements:
+  - Sigil
+  - Material
+allElements: true
+material: a bowl of still water
+range: Self
+save: Focus save
+rules: |-
+  For up to ten minutes, the caster sees and hears one place as if they were standing in it. It must be within ten miles. It can be a place they have been, or the space around a creature whose belongings they are holding. They can turn to look around, but cannot move from that spot. If they are watching a creature, the view follows it.
+
+  An unwilling creature makes a Focus save when the spell begins. On a success, the spell shows nothing, and the creature knows that somebody tried to watch it.
+
+  The caster cannot see or hear what is around their own body during the spell. They can end it at any time.
+upcast: twice the distance for each rank.
+flavor: Do not blink first. It opened when you did, and it has been looking back the whole time.

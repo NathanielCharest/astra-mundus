@@ -1,0 +1,14 @@
+name: Ceasefire
+domain: Force
+rank: 3
+uses:
+  - Protection
+elements:
+  - Channeling
+range: Within 15 feet of the caster
+rules: |-
+  The caster controls the space within 15 feet of them, and it moves with them. Arrows, bolts, bullets and thrown weapons that would enter or leave the space stop at its edge and fall. Both sides are affected. Attacks made with both the attacker and the target inside work as usual, and so do spells.
+
+  The spell lasts while the caster channels it, for up to ten of their turns.
+upcast: 5 feet more in every direction for each rank.
+flavor: '"Both parties will put down their arms. The Court will hold them in the meantime." Oath of the Judicial Academy'
