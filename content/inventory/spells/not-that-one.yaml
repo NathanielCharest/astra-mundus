@@ -1,0 +1,15 @@
+name: Not That One
+domain: Divination
+rank: 1
+uses:
+  - Boost
+  - Control
+elements:
+  - Incantation
+range: Self
+rules: |-
+  The caster holds on to a second outcome for up to ten of their turns. Once in that time, after seeing a creature within 60 feet roll a d20, they can make it roll again. The creature must use the new roll. This takes no action.
+
+  The caster can have only one of these spells in place at a time.
+upcast: the caster can do this one more time for each rank, but only once for each roll.
+flavor: There were two of you a moment ago. I sent the lucky one away.

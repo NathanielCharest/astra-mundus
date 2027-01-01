@@ -1,0 +1,12 @@
+name: Hold Nothing Back
+domain: Thermal
+rank: 1
+uses:
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+againstAC: true
+rules: The target takes 2d6 heat damage. Before the casting roll, the caster can add one or two more d6 to the damage. For each die they add, they take a d6 of heat damage themselves, whether the spell hits or misses.
+upcast: +1d6 for each rank.
+flavor: You know how much is in there. You decide how much of it they meet.

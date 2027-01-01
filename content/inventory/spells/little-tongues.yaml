@@ -1,0 +1,11 @@
+name: Little Tongues
+domain: Primal
+rank: 1
+uses:
+  - Utility
+elements:
+  - Incantation
+range: Self
+rules: For an hour, the caster can speak with animals and plants, and understand their answers. An animal knows what it has seen, heard and smelled. A plant knows what has touched it. The spell does not make them friendly.
+upcast: the caster can share this with one more creature for each rank.
+flavor: Ask the crow. She saw everything, and she has been waiting for someone to ask.
