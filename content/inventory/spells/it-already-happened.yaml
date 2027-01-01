@@ -1,0 +1,15 @@
+name: It Already Happened
+domain: Divination
+rank: 0
+uses:
+  - Boost
+  - Control
+elements:
+  - Incantation
+  - Sigil
+range: Self
+rules: |-
+  The caster rolls a d4 and keeps the number. Once before the start of their next turn, after seeing a creature within 60 feet roll a d20, they can add the number to that roll or subtract it.
+
+  The caster can keep only one number at a time.
+flavor: I have already mourned this one. Go on. Do it the way you did it.

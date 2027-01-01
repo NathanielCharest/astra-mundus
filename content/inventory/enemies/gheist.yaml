@@ -40,7 +40,7 @@ spells:
   - Step Back
   - Stay
   - Spike of Will
-  - Give It Here
+  - Disarm
 carries:
   - name: Potion of Quiet
     strength: Rare

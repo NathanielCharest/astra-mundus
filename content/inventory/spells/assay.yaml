@@ -1,0 +1,11 @@
+name: Assay
+domain: Transformation
+rank: 0
+uses:
+  - Utility
+elements:
+  - Sigil
+range: Touch
+target: One object or liquid
+rules: The caster learns what the object or liquid is made of, and whether it is poisoned or enchanted. They do not learn what the poison or the enchantment does.
+flavor: Iron, carbon, a trace of copper, somebody's supper. List every component.

@@ -81,6 +81,7 @@ function tidy() {
   const { gift, known } = work(mine, book);
   for (const [name, bought] of Object.entries(mine.bought)) mine.bought[name] = Math.min(bought, 3 - (gift[name] ?? 0));
   const titles = known.map(({ title }) => title);
+  mine.cantrips = mine.cantrips.filter((title) => titles.includes(title));
   mine.ready = mine.ready.filter((title) => titles.includes(title) && !mine.memorized.includes(title));
   mine.memorized = mine.memorized.filter((title) => titles.includes(title));
 }
@@ -314,11 +315,25 @@ function levelsStep(sheet: Sheet) {
     ...parts, earned);
 }
 
+function cantripList({ domain, most, all, open, taken }: Sheet['cantrips'][number]) {
+  return el('fieldset', { className: 'cantrips' },
+    el('legend', { className: taken.length > most ? 'pool over' : 'pool' }, `${domain} cantrips: ${taken.length} of ${open ? most : all.length}`),
+    ...all.map((spell) => {
+      const { title } = spell;
+      const box = el('input', { type: 'checkbox', name: `cantrip-${title}`, checked: taken.includes(spell), disabled: !open, 'aria-label': `Take ${title}` });
+      box.addEventListener('change', () =>
+        change(() => (mine.cantrips = box.checked ? [...mine.cantrips, title] : mine.cantrips.filter((other) => other !== title))));
+      return el('div', {}, box, ' ', term(title, `spell ${title}`));
+    }),
+    !open && el('p', { className: 'hint' }, `${domain} ${most} allows all of them.`));
+}
+
 function spellsStep(sheet: Sheet) {
   const ranked = sheet.known.filter(({ rank }) => rank > 0);
   if (!sheet.casting.length) return null;
   return step('7. Spells', '/mechanics/magic/#readied-spells',
-    `There is room for ${sheet.readiedLimit} [Readied] and ${sheet.memorizedLimit} [Memorized]. [Cantrips|Cantrip] are always ready and already on the sheet.`,
+    `There is room for ${sheet.readiedLimit} [Readied] and ${sheet.memorizedLimit} [Memorized]. [Cantrips|Cantrip] do not count toward either. Each affinity level allows one cantrip from that domain.`,
+    el('div', { className: 'cantrip-lists' }, ...sheet.cantrips.map(cantripList)),
     el('p', { className: sheet.ready.length > sheet.readiedLimit ? 'pool over' : 'pool' }, term('Readied'), `: ${sheet.ready.length} of ${sheet.readiedLimit}`),
     el('p', { className: sheet.memorized.length > sheet.memorizedLimit ? 'pool over' : 'pool' }, term('Memorized'), `: ${sheet.memorized.length} of ${sheet.memorizedLimit}`),
     el('table', { className: 'plain' },
@@ -405,7 +420,7 @@ function showSheet(sheet: Sheet) {
     ]);
   };
   const spells = [
-    ...sheet.known.filter(({ rank }) => !rank).map((spell) => ({ spell, kept: 'Cantrip' })),
+    ...sheet.cantrips.flatMap(({ taken }) => taken).map((spell) => ({ spell, kept: 'Cantrip' })),
     ...sheet.memorized.map((spell) => ({ spell, kept: 'Memorized' })),
     ...sheet.ready.map((spell) => ({ spell, kept: 'Readied' })),
   ];

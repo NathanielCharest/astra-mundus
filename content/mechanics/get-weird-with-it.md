@@ -62,6 +62,7 @@ The Caretaker puts Abstraction first. It pays for magic and makes their traps ha
 | Armor | Light | Medium |
 | Readied spells | [Quickset](/mechanics/spells/#quickset), [Stay](/mechanics/spells/#stay) | [Vampirism](/mechanics/spells/#vampirism) |
 | Memorized spells | [Hollow Bullet](/mechanics/spells/#hollow-bullet) | None |
+| [Cantrips](/mechanics/spells/#cantrips) | Step Back, Cordon, Phase Change, Hearth | Spoil, Hearth |
 
 Mind the Step makes the Caretaker's traps. At Industrial level 2, each one deals 2d6 damage, and two can be set at a time. [Step Back](/mechanics/spells/#step-back) is a cantrip that pushes a creature 10 feet. The creature does not get to choose where it lands.
 
@@ -81,7 +82,7 @@ Both have [Hearth](/mechanics/spells/#hearth). The Caretaker lights torches with
 - **Attribute point:** Abstraction to 16, or Strength to 16. The modifier goes up to +3.
 - **Feat for the Caretaker:** [Put It Back](/mechanics/knowledge-feats/#put-it-back), to reset a trap as soon as it is sprung.
 - **Feat for the Mimic:** [By the Wrist](/mechanics/fighter-feats/#by-the-wrist). Somebody always reaches in.
-- **Readied spell for the Caretaker:** [Thus Far](/mechanics/spells/#thus-far), to close a corridor.
+- **Readied spell for the Caretaker:** [Barricade](/mechanics/spells/#barricade), to close a corridor.
 - **Readied spell for the Mimic:** [Poultice](/mechanics/spells/#poultice).
 - **Armor for the Mimic:** heavy, as soon as they can afford it. Ask the DM whether it can be made from oak planks and iron bands.
 

@@ -76,7 +76,9 @@ Each of them has three [Readied spells](/mechanics/magic/#readied-spells) at lev
 
 Both start with 7 mana. Vigil costs 6, so save it for the worst fight of the day.
 
-Cantrips do not need to be Readied. Any other spell is [spontaneous](/mechanics/magic/#spontaneous-casting) and takes an Imagination check. The Cleric rolls +5 and casts a rank 1 spell more than half the time. The Druid rolls +1 and should avoid it.
+Cantrips do not need to be Readied. Primal at level 3 allows three Primal [cantrips](/mechanics/spells/#cantrips). The Cleric takes Stormspark, Rimefoot and [Take Mine](/mechanics/spells/#take-mine), plus Whisper of Doubt from Divination. The Druid takes Stormspark, Rimefoot and [Ask the Roots](/mechanics/spells/#ask-the-roots).
+
+Any other spell is [spontaneous](/mechanics/magic/#spontaneous-casting) and takes an Imagination check. The Cleric rolls +5 and casts a rank 1 spell more than half the time. The Druid rolls +1 and should avoid it.
 
 ## Level 2
 

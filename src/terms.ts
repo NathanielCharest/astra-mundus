@@ -46,7 +46,7 @@ const written: Record<string, Omit<Term, 'title'>> = {
   Experience: { text: 'Styles, affinities and Knowledge Bases also gain levels from experience. You earn it by using them and from activities during a Long Rest.', href: 'long-rest/' },
   Readied: { text: 'A spell you chose at your last Long Rest. You can cast it without a check, as often as your mana allows. You can ready as many as your Master Level plus your Working Recall modifier.', href: 'magic/#readied-spells' },
   Memorized: { text: 'A spell you never need a check to cast. It does not count as Readied. Each affinity level lets you memorize one spell from that domain, up to your Long Recall modifier.', href: 'magic/#memorized-spells' },
-  Cantrip: { text: 'A spell with no rank. It costs no mana and never needs a check.', href: 'spells/#cantrips' },
+  Cantrip: { text: 'A spell with no rank. It costs no mana and never needs a check. You can have as many from each domain as your affinity level in it, and swap them at a Long Rest.', href: 'spells/#cantrips' },
   Mana: { text: 'What you pay to cast ranked spells. You have your Master Level times each point of Abstraction above 10. A Long Rest restores it.', href: 'magic/#mana' },
   'Save DC': { text: 'The number a target must meet or beat to resist your spell. It is 8 plus your Imagination modifier, plus your proficiency bonus if you are proficient in casting rolls.', href: 'magic/#save-dc' },
   HP: { text: 'Hit points: how much damage you can take. At creation you have 3 plus 1d4 for each point of Constitution above 10, and at least 1d4. Each level adds the same dice plus 1.', href: 'health/' },

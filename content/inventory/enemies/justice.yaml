@@ -40,12 +40,12 @@ feats:
 spells:
   - Rebuke
   - Step Back
-  - Garnish
+  - Reclaim
   - Stay
   - Overruled
-  - Strike It From the Record
+  - Nullify
   - Clear the Court
-  - Thus Far
+  - Barricade
   - Kneel
   - Grip
   - Telekinesis
@@ -79,6 +79,6 @@ tactics:
   - Needs no help. It is a hard fight for four characters of Master Level 12, and a deadly one below that.
   - Arrives by Orbital Justice, into the middle of the party.
   - Reads an Edict on the first turn. Reads another when the party has learned to live with the first.
-  - Uses The Court Is in Session for the CG-35 and Garnish between other turns. Garnish keeps the Barrier standing.
+  - Uses The Court Is in Session for the CG-35 and Reclaim between other turns. Reclaim keeps the Barrier standing.
   - Stops the first healing spell with Overruled. Uses Crushing Verdict on hired help and summoned creatures.
   - Accepts a surrender at any time. The sentence is then carried out in public.

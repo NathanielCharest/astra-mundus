@@ -45,7 +45,7 @@ Abstraction comes first for both. It pays for affinities and mana, and it is the
   - Willpower gives 4, which buy +1 each in Deconstruction, Imagination, Perception and Focus.
   - Dexterity gives 3, which buy Poise at level 2. Strength gives 2, which buy Aggression and Defense at level 1.
 - **Bard.**
-  - Abstraction gives 4 points. Two raise Divination to level 2; one buys Primal at level 1, for Poultice; one buys Thermal at level 1, for the cantrips.
+  - Abstraction gives 4 points. Two raise Divination to level 2; one buys Primal at level 1, for Poultice; one buys Thermal at level 1, for Flicker.
   - Memory gives 4. Two raise Cultural to level 2; the others buy Psychological and Arcane at level 1.
   - Willpower gives 4, which buy +1 each in Imagination, Focus, Nimbleness and Perception.
   - Dexterity gives 3, which buy Grace at level 2. Strength gives 2, for Aggression and Defense at level 1. A rapier uses neither.
@@ -65,6 +65,15 @@ Abstraction comes first for both. It pays for affinities and mana, and it is the
 
 - **Concoctor.** Two [Readied spells](/mechanics/magic/#readied-spells), Aerosol and [Trust The Process](/mechanics/spells/#trust-the-process), and one [Memorized](/mechanics/magic/#memorized-spells), Poultice. Aerosol turns one dose of a potion into a mist. Trust The Process hardens their armor when they are attacked. The herbs for Poultice are also an [ingredient](/mechanics/ingredients/). So are the iron filings for Thermite.
 - **Bard.** Three Readied spells, Ill Omen, The Choir Below and [Twist](/mechanics/spells/#twist), and two Memorized, Small Warnings and Such a Good Idea.
+
+Each of them also chooses [cantrips](/mechanics/spells/#cantrips), up to their affinity level in each domain. They can swap them at a Long Rest.
+
+| | Concoctor | Bard |
+| --- | --- | --- |
+| Transformation | Exotherm, Thermite | None |
+| Divination | None | Whisper of Doubt, It Already Happened |
+| Primal | Rimefoot | Spoil |
+| Thermal | Hearth | Flicker |
 
 ## Level 2
 
@@ -152,7 +161,7 @@ These are solid but basic builds. Consider changing these choices:
 - Read [Alchemy](/mechanics/domain-feats/#alchemy) at Transformation level 3 with the ingredient list open.
 - [The Dregs](/mechanics/mage-feats/#the-dregs) and [Catch](/mechanics/mage-feats/#catch) give a Concoctor more potions or more reach.
 - Read [Aerosol](/mechanics/spells/#aerosol) again and think about harmful potions.
-- Each of them uses Thermal only for cantrips.
+- Each of them uses Thermal only for one cantrip.
 - The Bard does not have [Foresight](/mechanics/domain-feats/#foresight). An Overmind can channel a second spell.
 - [Captive Audience](/mechanics/knowledge-feats/#captive-audience), for a Bard who distracts a room while the party moves.
 - A potion of Loose Tongue works well with a Bard's questions.

@@ -1,0 +1,11 @@
+name: Who Held You
+domain: Divination
+rank: 0
+uses:
+  - Utility
+elements:
+  - Sigil
+range: Touch
+target: One object
+rules: The caster sees the hands of the last person who held the object, other than the caster's own group, and learns the strongest feeling that person had while holding it. Casting this again on the same object shows the same thing.
+flavor: It remembers your hands. It would like them back.

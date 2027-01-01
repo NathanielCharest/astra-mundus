@@ -1,0 +1,14 @@
+name: Take Mine
+domain: Primal
+rank: 0
+uses:
+  - Healing
+elements:
+  - Sigil
+range: Touch
+target: One other living creature
+rules: |-
+  The caster loses 1d4 HP, but never their last one. The target regains the HP that the caster lost.
+
+  The caster's loss is not damage, and nothing can reduce it. Temporary HP cannot pay for it. Nothing can raise the amount that the target regains.
+flavor: Here, little one. I have enough for both of us today.

@@ -60,7 +60,7 @@ Some Feats lower the cost of a spell. No discount can lower it below 1 mana.
 
 A caster can attempt any spell that meets these requirements. A spell that is not [Readied](#readied-spells) or [Memorized](#memorized-spells) takes an extra check.
 
-Cantrips have no rank and cost no mana. A ranked spell can be **upcast**, which means casting it at a higher rank for a stronger effect. [Spells](/mechanics/spells/) covers both and lists the spells of each domain.
+Cantrips have no rank and cost no mana. A caster chooses [a number of them](/mechanics/spells/#cantrips) from each domain, up to their affinity level in it. A ranked spell can be **upcast**, which means casting it at a higher rank for a stronger effect. [Spells](/mechanics/spells/) covers both and lists the spells of each domain.
 
 ## Readied Spells
 

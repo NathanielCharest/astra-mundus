@@ -1,0 +1,10 @@
+name: Look Behind You
+domain: Divination
+rank: 0
+uses:
+  - Control
+elements:
+  - Incantation
+save: Focus save
+rules: The target cannot make [spotting](/mechanics/taking-a-turn/#spotting) checks until the start of the caster's next turn.
+flavor: There is nothing there. There was, and now it is in front of you.

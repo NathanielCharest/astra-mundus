@@ -32,15 +32,15 @@ feats:
   - Barrier
   - Contempt of Court
 spells:
-  - Garnish
+  - Reclaim
   - Stay
   - Clear the Court
-  - Give It Here
+  - Disarm
 carries:
   - name: Judicial Manacles
 tactics:
   - States the charge and offers a chance to surrender.
-  - Opens with Stay on whoever looks ready to run. Uses Give It Here to disarm the most dangerous weapon.
+  - Opens with Stay on whoever looks ready to run. Uses Disarm on whoever holds the most dangerous weapon.
   - Up close, releases Hollow Bullet from the CG-21 on the first hit each turn, along with Contempt of Court. Casts Clear the Court when three or more enemies are near.
   - Uses its reaction to extend the Barrier to an ally within 15 feet. When the Barrier is low, spends an action and 3 mana to restore 15 HP of it.
   - Takes prisoners. Once the Barrier and the mana are gone, it withdraws and comes back with a Magistrate.

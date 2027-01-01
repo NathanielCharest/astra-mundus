@@ -1,4 +1,4 @@
-name: Strike It From the Record
+name: Nullify
 domain: Force
 rank: 2
 uses:
@@ -11,4 +11,4 @@ save: Focus save, for a channeled spell
 target: One spell effect
 rules: One spell effect that the caster can see ends, if its rank is equal to or lower than the rank of this spell. If somebody is channeling it, they make a Focus save. On a success, it continues.
 upcast: it can end a spell effect of the higher rank.
-flavor: '"What the court has not heard did not happen." Judge Moran'
+flavor: '"That was not authorized. It has stopped." Judge Moran'

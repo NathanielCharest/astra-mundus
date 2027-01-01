@@ -35,11 +35,11 @@ feats:
 spells:
   - Rebuke
   - Step Back
-  - Garnish
+  - Reclaim
   - Stay
   - Overruled
-  - Strike It From the Record
-  - Thus Far
+  - Nullify
+  - Barricade
   - Kneel
 carries:
   - name: Judicial Manacles

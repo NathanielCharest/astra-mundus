@@ -61,10 +61,11 @@ The Sniper shoots with Dexterity and spots with Willpower. The Tinkerer fights i
 | Weapons | A longbow | Two hand crossbows |
 | Range | 150 feet | 60 feet |
 | Armor | Light | Light |
+| [Cantrips](/mechanics/spells/#cantrips) | Step Back, Deflect | Exotherm, Thermite, Assay |
 
 ### Spells
 
-- **Sniper.** They have little mana, and they use it to get away. Memorize [Shield](/mechanics/spells/#shield) and [Stay](/mechanics/spells/#stay). Of the spells they can ready, [Thus Far](/mechanics/spells/#thus-far) is the one to keep; it puts a wall in front of a charge. [Step Back](/mechanics/spells/#step-back) is a cantrip and pushes a nearby enemy 10 feet away for free.
+- **Sniper.** They have little mana, and they use it to get away. Memorize [Shield](/mechanics/spells/#shield) and [Stay](/mechanics/spells/#stay). Of the spells they can ready, [Barricade](/mechanics/spells/#barricade) is the one to keep; it puts a wall in front of a charge. [Step Back](/mechanics/spells/#step-back) is a cantrip and pushes a nearby enemy 10 feet away for free.
 - **Tinkerer.** Memorize [Carbide Edge](/mechanics/spells/#carbide-edge), which adds 1 damage to every hit with one weapon. Ready [Trust The Process](/mechanics/spells/#trust-the-process) and [Quickset](/mechanics/spells/#quickset).
 
 ## Level 2

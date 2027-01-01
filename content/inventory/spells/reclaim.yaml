@@ -1,4 +1,4 @@
-name: Garnish
+name: Reclaim
 domain: Force
 rank: 1
 uses:
@@ -9,4 +9,4 @@ elements:
 againstAC: true
 rules: The target takes 1d8 Impact damage. If the caster has the [Barrier](/mechanics/domain-feats/#barrier) Feat, their Barrier regains HP equal to the damage dealt, up to its usual maximum.
 upcast: +1d8 for each rank.
-flavor: '"The guilty party will bear the costs of the court." Judge Galbraith'
+flavor: '"Nothing I spend on you is wasted. I take it back." Judge Galbraith'
