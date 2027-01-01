@@ -1,0 +1,14 @@
+name: Warm Bodies
+domain: Thermal
+rank: 2
+uses:
+  - Utility
+elements:
+  - Sigil
+range: Self
+rules: |-
+  For an hour, the caster sees heat within 60 feet. They see living creatures in the dark, in fog and through a wall up to 1 foot thick. They also see what a living creature has touched or walked on in the last ten minutes.
+
+  Attack rolls and casting rolls the caster makes against a creature they see this way ignore the penalty from [Fogbank](/mechanics/spells/#fogbank).
+upcast: 30 feet farther for each rank.
+flavor: Everybody leaks a little. Quiet your own pulse first, and then you will see theirs.

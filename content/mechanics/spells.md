@@ -119,6 +119,18 @@ Each domain has seven rank 1 spells. Its **signature** spell shows what the doma
 | [Smite](#smites) | [Kinetic Strike](#kinetic-strike) | [Vampirism](#vampirism) | [Twisting Smite](#twisting-smite) | [Corrosive Touch](#corrosive-touch) | [Burning Smite](#burning-smite) |
 | [Shield](#shields) | [Shield](#shield) | [Poppet](#poppet) | [Twist](#twist) | [Trust The Process](#trust-the-process) | [Drain](#drain) |
 
+## Rank 2 Spells
+
+Each domain has six rank 2 spells.
+
+| | Force | Primal | Divination | Transformation | Thermal |
+| --- | --- | --- | --- | --- | --- |
+| Offense | [Shear](#shear) | [Everything Rots](#everything-rots) | [Shared Nightmare](#shared-nightmare) | [Slag](#slag) | [Flashfire](#flashfire) |
+| Defense | [Barricade](#barricade) | [Bark and Bone](#bark-and-bone) | [Eyes in the Back](#eyes-in-the-back) | [Passivation](#passivation) | [Firebreak](#firebreak) |
+| Utility | [Nullify](#nullify) | [Draw It Out](#draw-it-out) | [Look Away](#look-away) | [Sublimate](#sublimate) | [Warm Bodies](#warm-bodies) |
+| Signature | [Clear the Court](#clear-the-court) | [Toadstool Ring](#toadstool-ring) | [The Choir Below](#the-choir-below) | [Controlled Mutation](#controlled-mutation) | [Boil Over](#boil-over) |
+| More | [Disarm](#disarm), [Overruled](#overruled) | [Green Rain](#green-rain), [Winter's Breath](#winters-breath) | [Move With Grace](#move-with-grace), [You Know Me](#you-know-me) | [Quicksilver](#quicksilver), [Aerosol](#aerosol) | [Fan the Flames](#fan-the-flames), [Fogbank](#fogbank) |
+
 ## Upcasting
 
 A caster can cast a spell at a higher rank. They pay the mana cost of the higher rank and need the affinity level for it. Every ranked spell lists what it gains for each rank above its own. An upcast spell counts as a spell of the higher rank.

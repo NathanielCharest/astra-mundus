@@ -1,0 +1,14 @@
+name: Boil Over
+domain: Thermal
+rank: 2
+uses:
+  - Boost
+elements:
+  - Incantation
+range: Self
+rules: |-
+  This lasts until the end of the caster's third turn after this one. During that time, whenever they cast a Thermal spell that deals damage, they can add a d6 of damage of the same type. Each time they do, they take a d4 of heat damage themselves.
+
+  Against several targets, roll the d6 once and add it for each of them. Casting this again does not add more dice.
+upcast: one more d6 for each rank, and the caster takes one more d4.
+flavor: You have been so careful, for so long. Take the lid off. Keep your hands steady while you do.

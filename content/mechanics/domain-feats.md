@@ -67,7 +67,7 @@ As a reaction, the caster may detonate the Barrier on themselves without taking 
 
 ### Force Level 6
 
-The Barrier also recharges on a Short Rest. There is no longer a limit on the mana one recharge can spend.
+The Barrier also recharges on a [Short Rest](/mechanics/short-rest/). There is no longer a limit on the mana one recharge can spend.
 
 ## One With Nature
 

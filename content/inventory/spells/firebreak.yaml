@@ -1,0 +1,17 @@
+name: Firebreak
+domain: Thermal
+rank: 2
+uses:
+  - Protection
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+save: Reaction save, half
+rules: |-
+  A line of fire burns on the ground, up to 30 feet long and 5 feet high. It cannot start on a space where a creature is standing. A creature that crosses the line makes the save, and takes 2d6 heat damage on a failure or half on a success. This can happen once per turn for each creature. Ranged attack rolls across the line have -2.
+
+  The fire lasts for ten of the caster's turns.
+upcast: +1d6 for each rank.
+flavor: Draw the line with something you mean. Stand behind it. Do not step back.

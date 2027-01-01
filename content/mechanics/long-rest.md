@@ -4,6 +4,7 @@ subtitle: Recovery and activities
 order: 13
 group: Health and Rest
 related:
+  - short-rest
   - health
   - injury-and-trauma
   - knowledge-bases
@@ -17,6 +18,8 @@ A Long Rest is a full night's stop in a safe place.
 A Long Rest restores all [HP](/mechanics/health/) and all [mana](/mechanics/magic/).
 
 Casters choose new [Readied spells](/mechanics/magic/#readied-spells). They can also swap their [cantrips](/mechanics/spells/#cantrips).
+
+The party can heal on two [Short Rests](/mechanics/short-rest/) again.
 
 Each character also gets one free attempt to treat an [Injury or Trauma](/mechanics/injury-and-trauma/), their own or someone else's.
 

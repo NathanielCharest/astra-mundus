@@ -25,7 +25,7 @@ A Counter Action takes one action. The character has to be within reach of the e
 
 A character without the Knowledge Base rolls d20 + 8. No skill or proficiency bonus is added.
 
-On a success, the effect ends. On a failure, it continues, and that character cannot try to counter the same effect again until they finish a Short Rest. Another character can still try. The action is spent either way.
+On a success, the effect ends. On a failure, it continues, and that character cannot try to counter the same effect again until they finish a [Short Rest](/mechanics/short-rest/). Another character can still try. The action is spent either way.
 
 ## The Effect's DC
 

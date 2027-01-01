@@ -244,6 +244,14 @@ export async function makePdf(made: { character: Character; sheet: Sheet } | und
       box(`skill_${id}`, sheet ? signed(sheet.totals[skill]) : '', left + column - 31, at - 0.5, 26, 13, { size: 10, center: true, tip: skill });
       button(`roll_${id}`, 'd20', `check(this, '${skill}', 'skill_${id}');`, left + column - 79, at, 19, 12, `Roll ${skill}`, 7);
     });
+    // Short Rest healing uses Insouciance, and this panel has a row to spare.
+    if (name === 'Constitution') {
+      const at = top + 21 + 2 * 13.5;
+      label('Short Rest', left + 7, at + 9.5, 10, body, ink);
+      for (let count = 1; count <= 2; count++) tick(`short${count}`, left + 57 + (count - 1) * 13, at + 1.5, `Short Rest healing used: ${count}`);
+      button('short_rest', 'Rest', 'shortRest(this);', left + column - 79, at, 24, 12, 'Roll the Short Rest healing. It works twice between Long Rests', 7);
+      box('short_dice', sheet ? (sheet.modifiers.Insouciance > 0 ? `${sheet.modifiers.Insouciance}d8` : '0') : '', left + column - 41, at - 0.5, 36, 13, { size: 10, center: true, tip: 'Short Rest healing: a d8 for each point of Insouciance modifier' });
+    }
   });
 
   // The dice tray, which is scratch space on paper
