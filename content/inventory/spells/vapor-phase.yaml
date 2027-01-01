@@ -1,0 +1,19 @@
+name: Vapor Phase
+domain: Transformation
+rank: 3
+uses:
+  - Utility
+  - Protection
+elements:
+  - Incantation
+range: Touch
+rules: |-
+  One willing creature, and everything it carries, turns to vapor until the end of its third turn after this one. During that time:
+
+  - It can pass through any gap that air can, and it floats at its usual move speed.
+  - Piercing, Slashing and Impact damage cannot hurt it.
+  - It cannot attack, cast, channel or pick anything up.
+
+  It can end the spell early on its own turn. If the spell ends in a gap too small for it, it is pushed out on the nearest side, unharmed.
+upcast: one more creature for each rank.
+flavor: Mass is conserved. Keep the subject away from open windows until it condenses.

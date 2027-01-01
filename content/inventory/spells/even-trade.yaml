@@ -1,0 +1,18 @@
+name: Even Trade
+domain: Primal
+rank: 3
+uses:
+  - Damage
+  - Healing
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+target: One enemy
+save: Conditioning save, half
+rules: |-
+  The caster also chooses one ally within 60 feet. The target takes 4d6 necrotic damage, and the ally regains HP equal to the damage dealt. On a successful save, the target takes half the damage.
+
+  On a failed save, the caster can also move one harmful effect from the ally to the target. It must be an effect that allows a saving throw, such as a poison. It keeps its DC and the time it has left. [Injuries](/mechanics/injury-and-trauma/) cannot be moved.
+upcast: +1d6 for each rank.
+flavor: Hush, love, give it here. That one over there was not using their health for anything good.

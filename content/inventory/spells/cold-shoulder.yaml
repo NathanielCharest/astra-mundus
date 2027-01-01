@@ -1,0 +1,17 @@
+name: Cold Shoulder
+domain: Thermal
+rank: 3
+uses:
+  - Protection
+  - Damage
+elements:
+  - Incantation
+  - Sigil
+allElements: true
+range: Touch
+rules: |-
+  Frost covers one willing creature for ten of the caster's turns. It has +2 AC. When a creature hits it with a melee attack, the attacker takes 1d6 cold damage. This can happen once per turn for each attacker.
+
+  A creature can have only one of these spells on it at a time.
+upcast: +1d6 cold damage for each rank.
+flavor: Let them come close. Give them nothing. You learned how to do this years ago, at a dinner table.

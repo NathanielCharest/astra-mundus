@@ -1,0 +1,15 @@
+name: Two Endings
+domain: Divination
+rank: 3
+uses:
+  - Boost
+  - Control
+elements:
+  - Incantation
+range: Self
+rules: |-
+  The caster rolls a d20 twice and keeps both numbers. When a creature within 60 feet is about to roll a d20, the caster can give it one of the numbers in place of the roll. They must choose before the die is rolled. This takes no action, and each number can be used once.
+
+  A kept 20 or 1 counts the same as a rolled one. Numbers that are not used within ten of the caster's turns are lost. The caster cannot cast this again while they still have a number.
+upcast: one more number for each rank.
+flavor: You have already died here, and you have already walked home. Choose quickly. They are both hungry.

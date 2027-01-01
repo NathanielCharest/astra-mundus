@@ -1,0 +1,17 @@
+name: Hold It In
+domain: Thermal
+rank: 3
+uses:
+  - Damage
+elements:
+  - Channeling
+target: Every creature within 10 feet of a point the caster can see
+save: Reaction save, half
+rules: |-
+  Heat gathers in the caster while they channel the spell. It begins at 2d6 heat damage. At the start of each of their turns, it grows by the same number of dice, up to three times.
+
+  On any later turn, the caster can spend an action to let it out at a point they can see within 60 feet. Every creature within 10 feet of that point takes the damage. The spell then ends. They must let it out by the end of their third turn after this one.
+
+  If the spell ends in any other way, the heat comes out around the caster instead. Every creature within 10 feet of them makes the save, and so does the caster.
+upcast: +1d6 to the damage it begins with for each rank.
+flavor: Not yet. Breathe in. Not yet. It is allowed to hurt. It is not allowed to choose when.

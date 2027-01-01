@@ -131,6 +131,18 @@ Each domain has six rank 2 spells.
 | Signature | [Clear the Court](#clear-the-court) | [Toadstool Ring](#toadstool-ring) | [The Choir Below](#the-choir-below) | [Controlled Mutation](#controlled-mutation) | [Boil Over](#boil-over) |
 | More | [Disarm](#disarm), [Overruled](#overruled) | [Green Rain](#green-rain), [Winter's Breath](#winters-breath) | [Move With Grace](#move-with-grace), [You Know Me](#you-know-me) | [Quicksilver](#quicksilver), [Aerosol](#aerosol) | [Fan the Flames](#fan-the-flames), [Fogbank](#fogbank) |
 
+## Rank 3 Spells
+
+Each domain has five rank 3 spells.
+
+| | Force | Primal | Divination | Transformation | Thermal |
+| --- | --- | --- | --- | --- | --- |
+| Offense | [Kneel](#kneel) | [Call the Storm](#call-the-storm) | [Unravel the Mind](#unravel-the-mind) | [Total Dissolution](#total-dissolution) | [Bolt of Blue](#bolt-of-blue) |
+| Defense | [Ceasefire](#ceasefire) | [Not Yet](#not-yet) | [The Quiet Room](#the-quiet-room) | [Sacrificial Layer](#sacrificial-layer) | [Cold Shoulder](#cold-shoulder) |
+| Utility | [Transport](#transport) | [Root Road](#root-road) | [The Open Eye](#the-open-eye) | [Vapor Phase](#vapor-phase) | [Updraft](#updraft) |
+| Signature | [Grip](#grip) | [Even Trade](#even-trade) | [Two Endings](#two-endings) | [Double Displacement](#double-displacement) | [Hold It In](#hold-it-in) |
+| More | [Summary Judgment](#summary-judgment) | [Vigil](#vigil) | [Wrong Enemy](#wrong-enemy) | [Accelerant](#accelerant) | [Heat Death](#heat-death) |
+
 ## Upcasting
 
 A caster can cast a spell at a higher rank. They pay the mana cost of the higher rank and need the affinity level for it. Every ranked spell lists what it gains for each rank above its own. An upcast spell counts as a spell of the higher rank.

@@ -1,0 +1,17 @@
+name: Root Road
+domain: Primal
+rank: 3
+uses:
+  - Utility
+elements:
+  - Incantation
+  - Material
+allElements: true
+material: a fresh leaf
+range: Touch
+rules: |-
+  The caster touches a living tree that is at least as wide as they are. They, and up to five willing creatures, walk into it and come out of another tree that size within a mile. The caster must have touched the second tree before, or be able to see it.
+
+  The way stays open until the start of the caster's next turn. Only the creatures the caster chose can use it.
+upcast: one mile farther for each rank.
+flavor: Mind your head, little ones. The roots have carried worse than you, and they were gentle then too.
