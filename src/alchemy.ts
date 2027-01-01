@@ -62,7 +62,7 @@ export async function alchemy(): Promise<Alchemy> {
   const sections = await chapter('potions');
   const rows = sections.flatMap(({ html }) => rowsOf(html));
   const legendary = Number(sections.find(({ title }) => title === 'Legendary Finds')?.html.match(/1 in ([\d,]+)/)?.[1].replaceAll(',', ''));
-  if (!legendary) throw new Error('The Potions chapter needs a section called Legendary Finds, with a chance such as "1 in 5,000".');
+  if (!legendary) throw new Error('The Potions chapter needs a section called Legendary Finds, with a chance such as "1 in 10,000".');
   const having = (...names: string[]) => {
     const found = rows.filter((row) => names.every((name) => name in row));
     if (!found.length) throw new Error(`The Potions chapter needs a table with the columns ${names.join(' and ')}.`);
